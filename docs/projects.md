@@ -2,6 +2,14 @@
 
 [Back to Top 10](../README.md) · [返回中文榜单](../README.zh-CN.md) · [Setup / 环境准备](start.md)
 
+## hua-g1
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [HUA · Skydive console for a simulated Unitree G1](https://github.com/QiuQiuCave/Humanoid-Use-Agent)
+
+HUA provides a browser console and a prompt for Skydive to guide a simulated G1 with the keyboard and mouse. A second window can follow the robot as it walks and grasps objects. The authors tested the console with browser automation and have yet to report a Skydive run. / HUA 提供网页控制台和提示词，让 Skydive 通过键鼠操控仿真 G1 行走和抓取物体。第二个窗口可跟随机器人观察动作。作者用浏览器自动化验证了控制台，尚未报告 Skydive 实测结果。
+
+[Controls / 操作说明](https://github.com/QiuQiuCave/Humanoid-Use-Agent/blob/ff7662e5f048b19fafdbb24a3b522caa84388f1a/docs/skydive.md)
+
 ## bigym-teleop
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [BiGym 2.0 Teleop](https://github.com/swirl-uk/BiGym2)

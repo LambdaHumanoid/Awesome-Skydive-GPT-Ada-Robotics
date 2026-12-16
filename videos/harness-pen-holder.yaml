@@ -1,0 +1,20 @@
+kind: video
+name: Hold a pen cup while filling it
+name_zh: 双臂配合收纳散落的笔
+author: by-luckk
+url: https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/fill_pen_holder.mp4
+image: https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/fill_pen_holder.jpg
+added: 2026-12-16
+project: skydive-robot-harness
+description:
+  en: Skydive must hold the cup with one arm, insert the pens with the other and set the cup down. The command stream ends at step 755 of 1,100 with 40 points, short of a pass.
+  zh: 任务要求 Skydive 用一只机械臂握住笔筒，另一只把笔逐一放入，再放下笔筒。指令流在第 755 步结束，步数上限为 1,100，得分 40，未通过。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [manipulation]
+platforms: [robodojo, isaac-sim]
+controls: [gui, keyboard]
+outcome: failure
+evidence:
+  demonstrated: https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/fill_pen_holder.mp4
+  benchmarked: https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/latest/episodes.csv

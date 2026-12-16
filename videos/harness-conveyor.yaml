@@ -1,0 +1,20 @@
+kind: video
+name: Pick a conveyor item by its picture
+name_zh: 按图从传送带取物
+author: by-luckk
+url: https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/pick_from_conveyor_by_image.mp4
+image: https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/pick_from_conveyor_by_image.jpg
+added: 2026-12-16
+project: skydive-robot-harness
+description:
+  en: The task asks Skydive to lift a basket over 8 cm, match a conveyor item to a picture and put it in the basket. The run reaches the 700-step limit with zero points.
+  zh: 任务要求 Skydive 将篮子提起超过 8 厘米，按图找出传送带上的目标物并放进篮子。运行达到 700 步上限，得分为零。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [pick-and-place]
+platforms: [robodojo, isaac-sim]
+controls: [gui, keyboard]
+outcome: failure
+evidence:
+  demonstrated: https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/pick_from_conveyor_by_image.mp4
+  benchmarked: https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/latest/episodes.csv

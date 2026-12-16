@@ -1,0 +1,20 @@
+kind: video
+name: Complete the equation and reset the arm
+name_zh: 补全算式并复位机械臂
+author: by-luckk
+url: https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/solve_equation.mp4
+image: https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/solve_equation.jpg
+added: 2026-12-16
+project: skydive-robot-harness
+description:
+  en: Skydive selects the missing digit or operator, places it on the pad and resets the arm. The evaluator awards 100 points at step 189 of 300.
+  zh: Skydive 选出缺失的数字或运算符，放到指定位置后复位机械臂。评测器在第 189 步判定通过，满分 100 分，步数上限为 300。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [pick-and-place]
+platforms: [robodojo, isaac-sim]
+controls: [gui, keyboard]
+outcome: success
+evidence:
+  demonstrated: https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/solve_equation.mp4
+  benchmarked: https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/latest/episodes.csv

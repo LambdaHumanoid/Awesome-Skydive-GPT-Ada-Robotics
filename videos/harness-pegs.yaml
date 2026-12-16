@@ -1,0 +1,20 @@
+kind: video
+name: Match stacking toys to pegs
+name_zh: 把玩具套到对应的立柱上
+author: by-luckk
+url: https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/play_stacking_toy.mp4
+image: https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/play_stacking_toy.jpg
+added: 2026-12-16
+project: skydive-robot-harness
+description:
+  en: Skydive attempts to fit each piece onto its matching peg. After 44 submissions the command stream ends at step 769 of 1,200 with zero points.
+  zh: Skydive 尝试将每个玩具部件套上对应立柱。提交 44 次后，指令流在第 769 步结束，步数上限为 1,200，得分为零。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [stacking]
+platforms: [robodojo, isaac-sim]
+controls: [gui, keyboard]
+outcome: failure
+evidence:
+  demonstrated: https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/play_stacking_toy.mp4
+  benchmarked: https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/latest/episodes.csv

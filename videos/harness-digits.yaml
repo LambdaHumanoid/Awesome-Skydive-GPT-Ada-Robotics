@@ -1,0 +1,20 @@
+kind: video
+name: Arrange digits to make the largest number
+name_zh: 排列数字组成最大数
+author: by-luckk
+url: https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/arrange_largest_number_random.mp4
+image: https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/arrange_largest_number_random.jpg
+added: 2026-12-16
+project: skydive-robot-harness
+description:
+  en: Skydive must arrange digits from left to right on a pad. The random-layout run ends at step 165 of 1,050 when the command stream stops, scoring zero.
+  zh: Skydive 需要在底板上从左到右排出最大的数。这次随机布局测试的指令流在第 165 步结束，步数上限为 1,050，得分为零。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [manipulation]
+platforms: [robodojo, isaac-sim]
+controls: [gui, keyboard]
+outcome: failure
+evidence:
+  demonstrated: https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/arrange_largest_number_random.mp4
+  benchmarked: https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/latest/episodes.csv

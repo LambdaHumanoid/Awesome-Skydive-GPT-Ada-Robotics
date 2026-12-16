@@ -1,0 +1,20 @@
+kind: video
+name: Stack three blocks with different textures
+name_zh: 堆叠三块不同纹理的积木
+author: by-luckk
+url: https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/stack_blocks_random.mp4
+image: https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/stack_blocks_random.jpg
+added: 2026-12-16
+project: skydive-robot-harness
+description:
+  en: The task asks Skydive to stack three blocks in a random layout. The command stream ends at step 144 of 550 with zero points.
+  zh: Skydive 需要把随机摆放的三块不同纹理积木叠起来。指令流在第 144 步结束，步数上限为 550，得分为零。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [stacking]
+platforms: [robodojo, isaac-sim]
+controls: [gui, keyboard]
+outcome: failure
+evidence:
+  demonstrated: https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/stack_blocks_random.mp4
+  benchmarked: https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/latest/episodes.csv

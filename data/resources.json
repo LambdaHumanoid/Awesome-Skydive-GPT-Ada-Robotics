@@ -884,6 +884,135 @@
   },
   {
     "kind": "video",
+    "name": "Pick a conveyor item by its picture",
+    "name_zh": "按图从传送带取物",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/pick_from_conveyor_by_image.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/pick_from_conveyor_by_image.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "The task asks Skydive to lift a basket over 8 cm, match a conveyor item to a picture and put it in the basket. The run reaches the 700-step limit with zero points.",
+      "zh": "任务要求 Skydive 将篮子提起超过 8 厘米，按图找出传送带上的目标物并放进篮子。运行达到 700 步上限，得分为零。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "pick-and-place"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/pick_from_conveyor_by_image.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/latest/episodes.csv"
+    },
+    "thumbnail": "assets/thumbnails/harness-conveyor.jpg",
+    "id": "harness-conveyor",
+    "source": "videos/harness-conveyor.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "The task asks Skydive to lift a basket over 8 cm, match a conveyor item to a picture and put it in the basket. The run reaches the 700-step limit with zero points.",
+    "zh": "任务要求 Skydive 将篮子提起超过 8 厘米，按图找出传送带上的目标物并放进篮子。运行达到 700 步上限，得分为零。"
+  },
+  {
+    "kind": "video",
+    "name": "Arrange digits to make the largest number",
+    "name_zh": "排列数字组成最大数",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/arrange_largest_number_random.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/arrange_largest_number_random.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Skydive must arrange digits from left to right on a pad. The random-layout run ends at step 165 of 1,050 when the command stream stops, scoring zero.",
+      "zh": "Skydive 需要在底板上从左到右排出最大的数。这次随机布局测试的指令流在第 165 步结束，步数上限为 1,050，得分为零。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/arrange_largest_number_random.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/latest/episodes.csv"
+    },
+    "thumbnail": "assets/thumbnails/harness-digits.jpg",
+    "id": "harness-digits",
+    "source": "videos/harness-digits.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Skydive must arrange digits from left to right on a pad. The random-layout run ends at step 165 of 1,050 when the command stream stops, scoring zero.",
+    "zh": "Skydive 需要在底板上从左到右排出最大的数。这次随机布局测试的指令流在第 165 步结束，步数上限为 1,050，得分为零。"
+  },
+  {
+    "kind": "video",
+    "name": "Complete the equation and reset the arm",
+    "name_zh": "补全算式并复位机械臂",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/solve_equation.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/solve_equation.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Skydive selects the missing digit or operator, places it on the pad and resets the arm. The evaluator awards 100 points at step 189 of 300.",
+      "zh": "Skydive 选出缺失的数字或运算符，放到指定位置后复位机械臂。评测器在第 189 步判定通过，满分 100 分，步数上限为 300。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "pick-and-place"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/solve_equation.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/latest/episodes.csv"
+    },
+    "thumbnail": "assets/thumbnails/harness-equation.jpg",
+    "id": "harness-equation",
+    "source": "videos/harness-equation.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Skydive selects the missing digit or operator, places it on the pad and resets the arm. The evaluator awards 100 points at step 189 of 300.",
+    "zh": "Skydive 选出缺失的数字或运算符，放到指定位置后复位机械臂。评测器在第 189 步判定通过，满分 100 分，步数上限为 300。"
+  },
+  {
+    "kind": "video",
     "name": "Mug hanging stops before the step limit",
     "name_zh": "随机挂杯任务提前中止",
     "author": "by-luckk",
@@ -927,6 +1056,135 @@
   },
   {
     "kind": "video",
+    "name": "Match stacking toys to pegs",
+    "name_zh": "把玩具套到对应的立柱上",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/play_stacking_toy.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/play_stacking_toy.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Skydive attempts to fit each piece onto its matching peg. After 44 submissions the command stream ends at step 769 of 1,200 with zero points.",
+      "zh": "Skydive 尝试将每个玩具部件套上对应立柱。提交 44 次后，指令流在第 769 步结束，步数上限为 1,200，得分为零。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "stacking"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/play_stacking_toy.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/latest/episodes.csv"
+    },
+    "thumbnail": "assets/thumbnails/harness-pegs.jpg",
+    "id": "harness-pegs",
+    "source": "videos/harness-pegs.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Skydive attempts to fit each piece onto its matching peg. After 44 submissions the command stream ends at step 769 of 1,200 with zero points.",
+    "zh": "Skydive 尝试将每个玩具部件套上对应立柱。提交 44 次后，指令流在第 769 步结束，步数上限为 1,200，得分为零。"
+  },
+  {
+    "kind": "video",
+    "name": "Hold a pen cup while filling it",
+    "name_zh": "双臂配合收纳散落的笔",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/fill_pen_holder.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/fill_pen_holder.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Skydive must hold the cup with one arm, insert the pens with the other and set the cup down. The command stream ends at step 755 of 1,100 with 40 points, short of a pass.",
+      "zh": "任务要求 Skydive 用一只机械臂握住笔筒，另一只把笔逐一放入，再放下笔筒。指令流在第 755 步结束，步数上限为 1,100，得分 40，未通过。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/fill_pen_holder.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/latest/episodes.csv"
+    },
+    "thumbnail": "assets/thumbnails/harness-pen-holder.jpg",
+    "id": "harness-pen-holder",
+    "source": "videos/harness-pen-holder.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Skydive must hold the cup with one arm, insert the pens with the other and set the cup down. The command stream ends at step 755 of 1,100 with 40 points, short of a pass.",
+    "zh": "任务要求 Skydive 用一只机械臂握住笔筒，另一只把笔逐一放入，再放下笔筒。指令流在第 755 步结束，步数上限为 1,100，得分 40，未通过。"
+  },
+  {
+    "kind": "video",
+    "name": "Align a T-shaped block with its target",
+    "name_zh": "推动 T 形积木对齐目标",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/push_T_random.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/push_T_random.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Skydive attempts to slide a T-shaped block onto a matching gray pad. The command stream ends at step 201 of 600 with zero points.",
+      "zh": "Skydive 尝试推动 T 形积木，让它与灰色 T 形底板重合。指令流在第 201 步结束，步数上限为 600，得分为零。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "alignment"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/push_T_random.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/latest/episodes.csv"
+    },
+    "thumbnail": "assets/thumbnails/harness-push-t.jpg",
+    "id": "harness-push-t",
+    "source": "videos/harness-push-t.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Skydive attempts to slide a T-shaped block onto a matching gray pad. The command stream ends at step 201 of 600 with zero points.",
+    "zh": "Skydive 尝试推动 T 形积木，让它与灰色 T 形底板重合。指令流在第 201 步结束，步数上限为 600，得分为零。"
+  },
+  {
+    "kind": "video",
     "name": "Stack blue, yellow and orange blocks in order",
     "name_zh": "按蓝、黄、橙顺序叠放积木",
     "author": "by-luckk",
@@ -967,6 +1225,92 @@
     "category": "video",
     "en": "The G12 run asks Skydive to stack blocks from blue at the bottom to orange on top, then reset the arm. The evaluator records a pass at step 364 of 400.",
     "zh": "G12 测试要求 Skydive 从下到上按蓝、黄、橙叠放积木，再让机械臂复位。评测器在第 364 步判定通过，步数上限为 400。"
+  },
+  {
+    "kind": "video",
+    "name": "Stack three blocks with different textures",
+    "name_zh": "堆叠三块不同纹理的积木",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/stack_blocks_random.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/stack_blocks_random.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "The task asks Skydive to stack three blocks in a random layout. The command stream ends at step 144 of 550 with zero points.",
+      "zh": "Skydive 需要把随机摆放的三块不同纹理积木叠起来。指令流在第 144 步结束，步数上限为 550，得分为零。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "stacking"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/stack_blocks_random.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/latest/episodes.csv"
+    },
+    "thumbnail": "assets/thumbnails/harness-textures.jpg",
+    "id": "harness-textures",
+    "source": "videos/harness-textures.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "The task asks Skydive to stack three blocks in a random layout. The command stream ends at step 144 of 550 with zero points.",
+    "zh": "Skydive 需要把随机摆放的三块不同纹理积木叠起来。指令流在第 144 步结束，步数上限为 550，得分为零。"
+  },
+  {
+    "kind": "video",
+    "name": "Play tic-tac-toe as the first player",
+    "name_zh": "先手下井字棋",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/play_tic_tac_toe.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/play_tic_tac_toe.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Skydive plays first against an opponent. The evaluator scores the run at 50 points and marks it as failed at step 547 of 1,100.",
+      "zh": "Skydive 在井字棋对局中先手落子。评测器在第 547 步给出 50 分并判定未通过，步数上限为 1,100。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/play_tic_tac_toe.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/latest/episodes.csv"
+    },
+    "thumbnail": "assets/thumbnails/harness-tic-tac-toe.jpg",
+    "id": "harness-tic-tac-toe",
+    "source": "videos/harness-tic-tac-toe.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Skydive plays first against an opponent. The evaluator scores the run at 50 points and marks it as failed at step 547 of 1,100.",
+    "zh": "Skydive 在井字棋对局中先手落子。评测器在第 547 步给出 50 分并判定未通过，步数上限为 1,100。"
   },
   {
     "kind": "video",

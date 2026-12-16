@@ -3786,6 +3786,45 @@
   },
   {
     "kind": "video",
+    "name": "Grasp a curved needle in the SurgVLA simulator",
+    "name_zh": "在 SurgVLA 仿真中抓取弯曲的缝合针",
+    "author": "十二岁",
+    "url": "https://www.xiaohongshu.com/explore/6b22517d000000000901e82a",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T17:45:13+08:00",
+    "frame": {
+      "at": "00:48"
+    },
+    "description": {
+      "en": "Skydive uses a browser panel with color and depth views to control a simulated surgical robot. At 00:48 the gripper reaches the curved needle in a test of grasping and lifting.",
+      "zh": "Skydive 通过网页面板观察彩色图和深度图，操控仿真手术机器人尝试夹起缝合针。00:48，夹爪已靠近针身，两个视图同步显示相对位置。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "tasks": [
+      "grasping"
+    ],
+    "platforms": [
+      "surgvla"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b22517d000000000901e82a"
+    },
+    "image": "assets/frames/surgvla-needle.jpg",
+    "id": "surgvla-needle",
+    "source": "videos/surgvla-needle.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "Skydive uses a browser panel with color and depth views to control a simulated surgical robot. At 00:48 the gripper reaches the curved needle in a test of grasping and lifting.",
+    "zh": "Skydive 通过网页面板观察彩色图和深度图，操控仿真手术机器人尝试夹起缝合针。00:48，夹爪已靠近针身，两个视图同步显示相对位置。"
+  },
+  {
+    "kind": "video",
     "name": "Fine adjustments to the right arm of a Unitree G1-D",
     "name_zh": "宇树 G1-D 真机右臂微调",
     "author": "汤尤宝",

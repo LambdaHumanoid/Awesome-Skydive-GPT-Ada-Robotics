@@ -1,0 +1,17 @@
+kind: video
+name: Skydive and SuperServo build a block bridge
+name_zh: Skydive 与 SuperServo 在仿真中搭积木桥
+author: 贾金豆 Physical-AI
+url: https://www.xiaohongshu.com/explore/6b22aefa0000000004027bc6
+added: 2026-12-16
+indexed_at: "2026-12-16T23:52:37+08:00"
+frame: {at: "00:25"}
+description:
+  en: Skydive plans the motion and SuperServo tracks it in simulation. One of five clips shows an arm lowering a beam onto two block piers. The authors report slowing the simulation during planning for the conveyor and obstacle tasks.
+  zh: Skydive 规划动作，SuperServo 在仿真中跟踪轨迹。五段演示之一展示机械臂将横梁放到两座积木桥墩上。作者说明，传送带和避障任务在规划阶段放慢了仿真速度。
+environment: [simulation]
+tasks: [stacking, manipulation]
+links:
+  post: https://www.xiaohongshu.com/explore/6b22aef8000000000202c1d8
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b22aefa0000000004027bc6

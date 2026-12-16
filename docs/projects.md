@@ -44,6 +44,16 @@ The Galbot G1 extension exposes arm controls and three camera views in a browser
 
 [Controls / 操作说明](https://github.com/Intelligent-Interaction/RoboTenon/blob/main/extensions/robots/skydive_anything/galbot_g1/README.md)
 
+## roboui
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [RoboUI browser controls for Skydive](https://github.com/RoboAgentLab/RoboAgentLab.github.io/tree/main/web/blog/roboui)
+
+RoboUI runs MuJoCo in the browser and supplies a Skydive prompt for lifting a block. The Touch panel adds fingertip forces to the main and wrist views. The preview illustrates the interface. / RoboUI 在浏览器中运行 MuJoCo，提供让 Skydive 抓起方块的提示词。Touch 面板在主视角和腕部画面之外显示指尖受力。配图为界面示例。
+
+[![RoboUI browser controls for Skydive](../assets/thumbnails/roboui.jpg)](https://github.com/RoboAgentLab/RoboAgentLab.github.io/tree/main/web/blog/roboui)
+
+[Launch / 在线体验](https://roboagentlab.github.io/blog/roboui/play/) · [Original post / 原帖](https://www.xiaohongshu.com/explore/6b22acfa000000000902fcd6) · [Controls / 操作说明](https://roboagentlab.github.io/blog/roboui/)
+
 ## skydive-gui
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Skydive GUI](https://github.com/gulucaptain/skydive-GUI)
@@ -225,6 +235,8 @@ Built on SkyRUA, ThreadRUA gives each simulated arm its own Python session. Skyd
 [![ThreadRUA](../assets/thumbnails/threadrua.jpg)](https://github.com/cskrren/ThreadRUA)
 
 [Controls / 操作说明](https://github.com/cskrren/ThreadRUA#quick-start) · [Preview / 原图](https://github.com/cskrren/ThreadRUA/blob/main/docs/preview.png)
+
+<img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> [ThreadRUA sorts digits while planning the next grasp](https://www.xiaohongshu.com/explore/6b22a3db000000000202e640) / 两只仿真机械臂按降序排列数字时，Skydive 在独立的 Python 编辑器里编写下一次抓取指令。录像并排展示相机画面、执行中的命令和等待执行的代码。
 
 ## dexjoco
 

@@ -4469,6 +4469,53 @@
     "zh": "该扩展把银河通用 G1 的机械臂控制和三路相机画面放进一个网页。预览取自 Zhiwei 的真机演示，00:24 可见 Skydive 控制夹爪靠近青色盒子。仓库还介绍了控制台的独立运行方式。"
   },
   {
+    "kind": "project",
+    "name": "RoboUI browser controls for Skydive",
+    "name_zh": "RoboUI 浏览器仿真控制台",
+    "author": "LV-Robotics Lab",
+    "url": "https://github.com/RoboAgentLab/RoboAgentLab.github.io/tree/main/web/blog/roboui",
+    "added": "2026-12-16",
+    "image": "https://raw.githubusercontent.com/RoboAgentLab/RoboAgentLab.github.io/main/web/blog/roboui/sky.png",
+    "description": {
+      "en": "RoboUI runs MuJoCo in the browser and supplies a Skydive prompt for lifting a block. The Touch panel adds fingertip forces to the main and wrist views. The preview illustrates the interface.",
+      "zh": "RoboUI 在浏览器中运行 MuJoCo，提供让 Skydive 抓起方块的提示词。Touch 面板在主视角和腕部画面之外显示指尖受力。配图为界面示例。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm",
+      "dexterous-hand"
+    ],
+    "tasks": [
+      "grasping",
+      "manipulation"
+    ],
+    "platforms": [
+      "browser",
+      "mujoco"
+    ],
+    "controls": [
+      "gui",
+      "mouse",
+      "keyboard"
+    ],
+    "evidence": {
+      "instructions": "https://roboagentlab.github.io/blog/roboui/"
+    },
+    "links": {
+      "post": "https://www.xiaohongshu.com/explore/6b22acfa000000000902fcd6",
+      "demo": "https://roboagentlab.github.io/blog/roboui/play/"
+    },
+    "thumbnail": "assets/thumbnails/roboui.jpg",
+    "id": "roboui",
+    "source": "projects/roboui/project.yaml",
+    "source_platform": "GitHub",
+    "category": "simulation",
+    "en": "RoboUI runs MuJoCo in the browser and supplies a Skydive prompt for lifting a block. The Touch panel adds fingertip forces to the main and wrist views. The preview illustrates the interface.",
+    "zh": "RoboUI 在浏览器中运行 MuJoCo，提供让 Skydive 抓起方块的提示词。Touch 面板在主视角和腕部画面之外显示指尖受力。配图为界面示例。"
+  },
+  {
     "kind": "video",
     "name": "Driving a simulated RC car in RoomPilot",
     "name_zh": "Skydive 驾驶仿真遥控车寻找红球和书架",
@@ -5378,6 +5425,44 @@
   },
   {
     "kind": "video",
+    "name": "Skydive and SuperServo build a block bridge",
+    "name_zh": "Skydive 与 SuperServo 在仿真中搭积木桥",
+    "author": "贾金豆 Physical-AI",
+    "url": "https://www.xiaohongshu.com/explore/6b22aefa0000000004027bc6",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T23:52:37+08:00",
+    "frame": {
+      "at": "00:25"
+    },
+    "description": {
+      "en": "Skydive plans the motion and SuperServo tracks it in simulation. One of five clips shows an arm lowering a beam onto two block piers. The authors report slowing the simulation during planning for the conveyor and obstacle tasks.",
+      "zh": "Skydive 规划动作，SuperServo 在仿真中跟踪轨迹。五段演示之一展示机械臂将横梁放到两座积木桥墩上。作者说明，传送带和避障任务在规划阶段放慢了仿真速度。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "tasks": [
+      "stacking",
+      "manipulation"
+    ],
+    "links": {
+      "post": "https://www.xiaohongshu.com/explore/6b22aef8000000000202c1d8"
+    },
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b22aefa0000000004027bc6"
+    },
+    "image": "assets/frames/superservo-bridge.jpg",
+    "thumbnail": "assets/thumbnails/superservo-bridge.jpg",
+    "id": "superservo-bridge",
+    "source": "videos/superservo-bridge.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "Skydive plans the motion and SuperServo tracks it in simulation. One of five clips shows an arm lowering a beam onto two block piers. The authors report slowing the simulation during planning for the conveyor and obstacle tasks.",
+    "zh": "Skydive 规划动作，SuperServo 在仿真中跟踪轨迹。五段演示之一展示机械臂将横梁放到两座积木桥墩上。作者说明，传送带和避障任务在规划阶段放慢了仿真速度。"
+  },
+  {
+    "kind": "video",
     "name": "Grasp a curved needle in the SurgVLA simulator",
     "name_zh": "在 SurgVLA 仿真中抓取弯曲的缝合针",
     "author": "十二岁",
@@ -5478,6 +5563,53 @@
     "category": "simulation",
     "en": "Built on SkyRUA, ThreadRUA gives each simulated arm its own Python session. Skydive can start the right arm’s next move while the left arm is still retreating.",
     "zh": "ThreadRUA 在 SkyRUA 基础上为两只仿真机械臂各设一个 Python 会话。左臂还在回撤时，Skydive 就能通过浏览器让右臂开始下一步动作。"
+  },
+  {
+    "kind": "video",
+    "name": "ThreadRUA sorts digits while planning the next grasp",
+    "name_zh": "ThreadRUA 双臂排列数字时同步规划下一次抓取",
+    "author": "Circle",
+    "url": "https://www.xiaohongshu.com/explore/6b22a3db000000000202e640",
+    "project": "threadrua",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T23:52:37+08:00",
+    "frame": {
+      "at": "00:22"
+    },
+    "description": {
+      "en": "As two simulated arms sort digits in descending order, Skydive writes the next grasp in a separate Python editor. The recording shows camera views alongside running and queued commands.",
+      "zh": "两只仿真机械臂按降序排列数字时，Skydive 在独立的 Python 编辑器里编写下一次抓取指令。录像并排展示相机画面、执行中的命令和等待执行的代码。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "sorting",
+      "pick-and-place"
+    ],
+    "platforms": [
+      "robodojo",
+      "browser"
+    ],
+    "controls": [
+      "gui",
+      "python"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b22a3db000000000202e640"
+    },
+    "image": "assets/frames/threadrua-digits.jpg",
+    "thumbnail": "assets/thumbnails/threadrua-digits.jpg",
+    "id": "threadrua-digits",
+    "source": "videos/threadrua-digits.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "As two simulated arms sort digits in descending order, Skydive writes the next grasp in a separate Python editor. The recording shows camera views alongside running and queued commands.",
+    "zh": "两只仿真机械臂按降序排列数字时，Skydive 在独立的 Python 编辑器里编写下一次抓取指令。录像并排展示相机画面、执行中的命令和等待执行的代码。"
   },
   {
     "kind": "video",

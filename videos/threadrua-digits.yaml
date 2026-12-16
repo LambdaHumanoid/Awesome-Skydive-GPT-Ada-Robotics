@@ -1,0 +1,19 @@
+kind: video
+name: ThreadRUA sorts digits while planning the next grasp
+name_zh: ThreadRUA 双臂排列数字时同步规划下一次抓取
+author: Circle
+url: https://www.xiaohongshu.com/explore/6b22a3db000000000202e640
+project: threadrua
+added: 2026-12-16
+indexed_at: "2026-12-16T23:52:37+08:00"
+frame: {at: "00:22"}
+description:
+  en: As two simulated arms sort digits in descending order, Skydive writes the next grasp in a separate Python editor. The recording shows camera views alongside running and queued commands.
+  zh: 两只仿真机械臂按降序排列数字时，Skydive 在独立的 Python 编辑器里编写下一次抓取指令。录像并排展示相机画面、执行中的命令和等待执行的代码。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [sorting, pick-and-place]
+platforms: [robodojo, browser]
+controls: [gui, python]
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b22a3db000000000202e640

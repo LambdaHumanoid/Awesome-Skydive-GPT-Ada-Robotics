@@ -1,0 +1,20 @@
+kind: video
+name: Pack items facing left in a random layout
+name_zh: 随机布局下统一朝向装箱
+author: by-luckk
+url: https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/pack_objects_into_box_random.mp4
+image: https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/pack_objects_into_box_random.jpg
+added: 2026-12-16
+project: skydive-robot-harness
+description:
+  en: Skydive attempts to pack all objects with their front faces pointing left. The command stream ends at step 623 of 1,300 with 10 points.
+  zh: Skydive 尝试将随机摆放的物品全部装箱，并让每件物品的正面朝左。第 623 步指令流结束，上限为 1,300 步，得分 10 分。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [pick-and-place]
+platforms: [robodojo, isaac-sim]
+controls: [gui, keyboard]
+outcome: failure
+evidence:
+  demonstrated: https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/pack_objects_into_box_random.mp4
+  benchmarked: https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/latest/episodes.csv

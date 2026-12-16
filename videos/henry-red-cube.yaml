@@ -1,0 +1,16 @@
+kind: video
+name: Approach a red cube with five camera views
+name_zh: 五路相机辅助仿真机械臂靠近红方块
+author: Henry Liu
+url: https://www.xiaohongshu.com/explore/6b224c2c0000000029010e85
+added: 2026-12-16
+indexed_at: "2026-12-16T16:45:29+08:00"
+frame: {at: "01:55"}
+description:
+  en: Henry Liu shows Skydive moving a simulated arm toward a red cube. Five views beside the simulator show the gripper approaching the block from different angles.
+  zh: Henry Liu 展示 Skydive 操控仿真机械臂靠近红方块的过程。仿真窗口旁的五路画面从不同角度显示夹爪与方块的相对位置。
+environment: [simulation]
+embodiment: [single-arm]
+tasks: [grasping]
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b224c2c0000000029010e85

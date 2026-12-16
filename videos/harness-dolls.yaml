@@ -1,0 +1,20 @@
+kind: video
+name: Order five nesting dolls by size
+name_zh: 按大小给五个套娃排队
+author: by-luckk
+url: https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/sort_nesting_dolls_by_size.mp4
+image: https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/sort_nesting_dolls_by_size.jpg
+added: 2026-12-16
+project: skydive-robot-harness
+description:
+  en: The task asks Skydive to line up five dolls from smallest to largest, left to right. The command stream ends at step 214 of 1,050 with 0 points.
+  zh: 任务要求 Skydive 将五个套娃从左到右按从小到大的顺序排成一行。第 214 步指令流结束，上限为 1,050 步，得分 0 分。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [sorting]
+platforms: [robodojo, isaac-sim]
+controls: [gui, keyboard]
+outcome: failure
+evidence:
+  demonstrated: https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/sort_nesting_dolls_by_size.mp4
+  benchmarked: https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/latest/episodes.csv

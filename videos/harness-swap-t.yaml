@@ -1,0 +1,20 @@
+kind: video
+name: Swap two T-shaped blocks
+name_zh: 交换两块 T 形积木的位置
+author: by-luckk
+url: https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/swap_T.mp4
+image: https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/swap_T.jpg
+added: 2026-12-16
+project: skydive-robot-harness
+description:
+  en: Skydive must exchange the two blocks and preserve the required orientation at each destination. The run hits the step limit at step 400 of 400 with 0 points.
+  zh: Skydive 需要交换两块积木的位置，并按各自目标位置要求的朝向放下。第 400 步达到步数上限，得分 0 分。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [alignment]
+platforms: [robodojo, isaac-sim]
+controls: [gui, keyboard]
+outcome: failure
+evidence:
+  demonstrated: https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/swap_T.mp4
+  benchmarked: https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/latest/episodes.csv

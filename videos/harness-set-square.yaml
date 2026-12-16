@@ -1,0 +1,20 @@
+kind: video
+name: Line up blocks using a set square
+name_zh: 用三角尺推齐三块积木
+author: by-luckk
+url: https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/align_blocks.mp4
+image: https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/align_blocks.jpg
+added: 2026-12-16
+project: skydive-robot-harness
+description:
+  en: Skydive must use the edge of a set square to align three blocks, then reset the arm. The run hits the step limit at step 200 of 200 with 0 points.
+  zh: Skydive 需要借助三角尺的直边将三块积木推成一排，再让机械臂复位。第 200 步达到步数上限，得分 0 分。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [alignment]
+platforms: [robodojo, isaac-sim]
+controls: [gui, keyboard]
+outcome: failure
+evidence:
+  demonstrated: https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/align_blocks.mp4
+  benchmarked: https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/latest/episodes.csv

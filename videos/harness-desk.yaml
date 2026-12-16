@@ -1,0 +1,20 @@
+kind: video
+name: Organize four items on a desk
+name_zh: 整理桌面上的四件物品
+author: by-luckk
+url: https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/organize_table.mp4
+image: https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/organize_table.jpg
+added: 2026-12-16
+project: skydive-robot-harness
+description:
+  en: Skydive must position the alarm clock, figurine and mouse, then slide the keyboard into a frame. The command stream ends at step 778 of 1,000 with 50 points.
+  zh: Skydive 需将闹钟、摆件和鼠标分别放到抽屉上、底座上和鼠标垫上，再把键盘推入框内。第 778 步指令流结束，上限为 1,000 步，得分 50 分。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [manipulation]
+platforms: [robodojo, isaac-sim]
+controls: [gui, keyboard]
+outcome: failure
+evidence:
+  demonstrated: https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/organize_table.mp4
+  benchmarked: https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/latest/episodes.csv

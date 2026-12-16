@@ -1,0 +1,20 @@
+kind: video
+name: Recognize a returning conveyor item
+name_zh: 记住传送带首件并再次抓取
+author: by-luckk
+url: https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/match_and_pick_from_conveyor.mp4
+image: https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/match_and_pick_from_conveyor.jpg
+added: 2026-12-16
+project: skydive-robot-harness
+description:
+  en: Skydive remembers the first item on the belt and picks its match when it appears again. The evaluator records a pass at step 329 of 700 with 100 points.
+  zh: Skydive 记住传送带上第一个物品的外观，在匹配物品再次出现时将其抓起。第 329 步评测通过，上限为 700 步，得分 100 分。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [grasping]
+platforms: [robodojo, isaac-sim]
+controls: [gui, keyboard]
+outcome: success
+evidence:
+  demonstrated: https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/match_and_pick_from_conveyor.mp4
+  benchmarked: https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/latest/episodes.csv

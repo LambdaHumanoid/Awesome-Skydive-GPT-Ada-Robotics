@@ -1,0 +1,20 @@
+kind: video
+name: Repeat a demonstrated sorting sequence
+name_zh: 复现物品入篮顺序
+author: by-luckk
+url: https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/imitate_sorting_sequence.mp4
+image: https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/imitate_sorting_sequence.jpg
+added: 2026-12-16
+project: skydive-robot-harness
+description:
+  en: Skydive must observe the order of placement and put the same objects in a basket in that order. The evaluator records a failure at step 12 of 1,600 with 0 points.
+  zh: Skydive 需要观察并记住物品的摆放顺序，再按原顺序将对应物品放进篮子。第 12 步评测未通过，上限为 1,600 步，得分 0 分。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [sorting]
+platforms: [robodojo, isaac-sim]
+controls: [gui, keyboard]
+outcome: failure
+evidence:
+  demonstrated: https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/imitate_sorting_sequence.mp4
+  benchmarked: https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/latest/episodes.csv

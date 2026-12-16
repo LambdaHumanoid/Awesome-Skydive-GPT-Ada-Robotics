@@ -1,0 +1,20 @@
+kind: video
+name: Uncover blocks from memory
+name_zh: 凭记忆按颜色揭杯
+author: by-luckk
+url: https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/cover_blocks.mp4
+image: https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/cover_blocks.jpg
+added: 2026-12-16
+project: skydive-robot-harness
+description:
+  en: Skydive covers three blocks from left to right, then uncovers red, green and blue in order. The evaluator records a pass at step 587 of 800 with 100 points.
+  zh: Skydive 从左到右盖住三块积木，再凭记忆按红、绿、蓝的顺序揭开。第 587 步评测通过，上限为 800 步，得分 100 分。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [manipulation]
+platforms: [robodojo, isaac-sim]
+controls: [gui, keyboard]
+outcome: success
+evidence:
+  demonstrated: https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/cover_blocks.mp4
+  benchmarked: https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/latest/episodes.csv

@@ -64,25 +64,65 @@ Skydive reads three camera views and types one command at a time to control two 
 
 [Protocol / 评测规则](https://github.com/by-luckk/skydive-robot-harness#protocol) · [Controls / 操作说明](https://github.com/by-luckk/skydive-robot-harness#live-skydive)
 
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Recognize a returning conveyor item](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/match_and_pick_from_conveyor.mp4) / Skydive 记住传送带上第一个物品的外观，在匹配物品再次出现时将其抓起。第 329 步评测通过，上限为 700 步，得分 100 分。
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Stack three bowls in a random layout](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/stack_bowls_random.mp4) / 任务要求 Skydive 从随机摆放的位置拿起三只碗并叠放。第 498 步指令流结束，上限为 800 步，得分 0 分。
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Insert a charger into a power strip](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/plug_in_charger.mp4) / Skydive 在仿真中尝试将充电器对准插线板的插孔并插入。第 400 步达到步数上限，得分 0 分。
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Uncover blocks from memory](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/cover_blocks.mp4) / Skydive 从左到右盖住三块积木，再凭记忆按红、绿、蓝的顺序揭开。第 587 步评测通过，上限为 800 步，得分 100 分。
+
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Pick a conveyor item by its picture](https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/pick_from_conveyor_by_image.mp4) / 任务要求 Skydive 将篮子提起超过 8 厘米，按图找出传送带上的目标物并放进篮子。运行达到 700 步上限，得分为零。
 
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Organize four items on a desk](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/organize_table.mp4) / Skydive 需将闹钟、摆件和鼠标分别放到抽屉上、底座上和鼠标垫上，再把键盘推入框内。第 778 步指令流结束，上限为 1,000 步，得分 50 分。
+
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Arrange digits to make the largest number](https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/arrange_largest_number_random.mp4) / Skydive 需要在底板上从左到右排出最大的数。这次随机布局测试的指令流在第 165 步结束，步数上限为 1,050，得分为零。
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Make the largest number in the fixed layout](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/arrange_largest_number.mp4) / Skydive 把数字从大到小排到底板上。这次采用固定布局，另有随机布局的尝试记录。第 506 步评测通过，上限为 1,050 步，得分 100 分。
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Order five nesting dolls by size](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/sort_nesting_dolls_by_size.mp4) / 任务要求 Skydive 将五个套娃从左到右按从小到大的顺序排成一行。第 214 步指令流结束，上限为 1,050 步，得分 0 分。
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Complete the equation and reset the arm](https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/solve_equation.mp4) / Skydive 选出缺失的数字或运算符，放到指定位置后复位机械臂。评测器在第 189 步判定通过，满分 100 分，步数上限为 300。
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Mug hanging stops before the step limit](https://github.com/by-luckk/skydive-robot-harness/blob/38cf8546ccc0cbb56b8152f796c116f6b2fcf8cb/docs/media/hang_mugs_random.mp4) / Skydive 尝试把所有杯子挂上杯架。G12 记录在第 355 步以 policy\_eof 结束，未达到 800 步上限，得分为零。日志未说明指令中断原因。
 
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Pass a key between arms and turn it](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/insert_key.mp4) / 任务要求 Skydive 拿起钥匙，交给另一只机械臂，再插入锁孔并转动。第 300 步达到步数上限，得分 15 分。
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Sort cars, watches and toys by instruction](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/classify_objects_by_language.mp4) / Skydive 将汽车放入左篮、手表放入中篮、木制玩具放入右篮，随后让机械臂复位。第 999 步评测通过，上限为 1,100 步，得分 100 分。
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Pack items facing left in a random layout](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/pack_objects_into_box_random.mp4) / Skydive 尝试将随机摆放的物品全部装箱，并让每件物品的正面朝左。第 623 步指令流结束，上限为 1,300 步，得分 10 分。
+
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Match stacking toys to pegs](https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/play_stacking_toy.mp4) / Skydive 尝试将每个玩具部件套上对应立柱。提交 44 次后，指令流在第 769 步结束，步数上限为 1,200，得分为零。
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Hold a pen cup while filling it](https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/fill_pen_holder.mp4) / 任务要求 Skydive 用一只机械臂握住笔筒，另一只把笔逐一放入，再放下笔筒。指令流在第 755 步结束，步数上限为 1,100，得分 40，未通过。
 
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Pour into bowls by color and position](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/pour_by_language.mp4) / 任务指定紫瓶对黑碗、红瓶对白碗、青瓶对棕碗，还要求按序号选择对应瓶碗，倒完后复位。第 583 步指令流结束，上限为 800 步，得分 0 分。
+
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Align a T-shaped block with its target](https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/push_T_random.mp4) / Skydive 尝试推动 T 形积木，让它与灰色 T 形底板重合。指令流在第 201 步结束，步数上限为 600，得分为零。
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Repeat a demonstrated sorting sequence](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/imitate_sorting_sequence.mp4) / Skydive 需要观察并记住物品的摆放顺序，再按原顺序将对应物品放进篮子。第 12 步评测未通过，上限为 1,600 步，得分 0 分。
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Line up blocks using a set square](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/align_blocks.mp4) / Skydive 需要借助三角尺的直边将三块积木推成一排，再让机械臂复位。第 200 步达到步数上限，得分 0 分。
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Stack blue, yellow and orange blocks in order](https://github.com/by-luckk/skydive-robot-harness/blob/38cf8546ccc0cbb56b8152f796c116f6b2fcf8cb/docs/media/stack_blocks_by_language.mp4) / G12 测试要求 Skydive 从下到上按蓝、黄、橙叠放积木，再让机械臂复位。评测器在第 364 步判定通过，步数上限为 400。
 
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Swap two T-shaped blocks](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/swap_T.mp4) / Skydive 需要交换两块积木的位置，并按各自目标位置要求的朝向放下。第 400 步达到步数上限，得分 0 分。
+
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Stack three blocks with different textures](https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/stack_blocks_random.mp4) / Skydive 需要把随机摆放的三块不同纹理积木叠起来。指令流在第 144 步结束，步数上限为 550，得分为零。
 
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Group objects across three baskets](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/classify_objects.mp4) / Skydive 将物品分类放进三个篮子，指令没有指定各类物品对应的篮子。第 1,038 步评测通过，上限为 1,100 步，得分 100 分。
+
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Play tic-tac-toe as the first player](https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/play_tic_tac_toe.mp4) / Skydive 在井字棋对局中先手落子。评测器在第 547 步给出 50 分并判定未通过，步数上限为 1,100。
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Toast two slices in a fixed layout](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/make_toast.mp4) / 固定布局中，Skydive 需要将两片面包放入烤面包机，再压下拨杆。第 586 步指令流结束，上限为 1,400 步，得分 0 分。
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Load a toaster in a random layout](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/make_toast_random.mp4) / Skydive 尝试从随机位置取出两片面包，放进烤面包机并压下拨杆。第 386 步指令流结束，上限为 1,400 步，得分 0 分。
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Return tools to their slots](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/store_tools_in_toolbox.mp4) / Skydive 需要辨认工具箱内的槽位，放回对应的工具并复位机械臂。第 737 步指令流结束，上限为 900 步，得分 0 分。
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Build a tower with blocks and boards](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/build_tower.mp4) / 任务要求 Skydive 将木板和木块组合堆叠成塔。第 667 步指令流结束，上限为 1,050 步，得分 0 分。
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Play the xylophone from left to right](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/play_Xylophone.mp4) / Skydive 需要先抓住琴槌，再从左到右逐一敲击琴键。第 455 步指令流结束，上限为 500 步，得分 0 分。
 
 ## skylive-so-arm101
 

@@ -885,6 +885,178 @@
   },
   {
     "kind": "video",
+    "name": "Recognize a returning conveyor item",
+    "name_zh": "记住传送带首件并再次抓取",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/match_and_pick_from_conveyor.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/match_and_pick_from_conveyor.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Skydive remembers the first item on the belt and picks its match when it appears again. The evaluator records a pass at step 329 of 700 with 100 points.",
+      "zh": "Skydive 记住传送带上第一个物品的外观，在匹配物品再次出现时将其抓起。第 329 步评测通过，上限为 700 步，得分 100 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "grasping"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/match_and_pick_from_conveyor.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/latest/episodes.csv"
+    },
+    "thumbnail": "assets/thumbnails/harness-belt-memory.jpg",
+    "id": "harness-belt-memory",
+    "source": "videos/harness-belt-memory.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Skydive remembers the first item on the belt and picks its match when it appears again. The evaluator records a pass at step 329 of 700 with 100 points.",
+    "zh": "Skydive 记住传送带上第一个物品的外观，在匹配物品再次出现时将其抓起。第 329 步评测通过，上限为 700 步，得分 100 分。"
+  },
+  {
+    "kind": "video",
+    "name": "Stack three bowls in a random layout",
+    "name_zh": "随机布局下叠放三只碗",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/stack_bowls_random.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/stack_bowls_random.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "The task asks Skydive to nest three bowls starting from randomized positions. The command stream ends at step 498 of 800 with 0 points.",
+      "zh": "任务要求 Skydive 从随机摆放的位置拿起三只碗并叠放。第 498 步指令流结束，上限为 800 步，得分 0 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "stacking"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/stack_bowls_random.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/latest/episodes.csv"
+    },
+    "thumbnail": "assets/thumbnails/harness-bowls-random.jpg",
+    "id": "harness-bowls-random",
+    "source": "videos/harness-bowls-random.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "The task asks Skydive to nest three bowls starting from randomized positions. The command stream ends at step 498 of 800 with 0 points.",
+    "zh": "任务要求 Skydive 从随机摆放的位置拿起三只碗并叠放。第 498 步指令流结束，上限为 800 步，得分 0 分。"
+  },
+  {
+    "kind": "video",
+    "name": "Insert a charger into a power strip",
+    "name_zh": "将充电器插入插线板",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/plug_in_charger.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/plug_in_charger.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Skydive attempts to align the charger with a socket and insert it in simulation. The run hits the step limit at step 400 of 400 with 0 points.",
+      "zh": "Skydive 在仿真中尝试将充电器对准插线板的插孔并插入。第 400 步达到步数上限，得分 0 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "alignment"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/plug_in_charger.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/latest/episodes.csv"
+    },
+    "thumbnail": "assets/thumbnails/harness-charger.jpg",
+    "id": "harness-charger",
+    "source": "videos/harness-charger.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Skydive attempts to align the charger with a socket and insert it in simulation. The run hits the step limit at step 400 of 400 with 0 points.",
+    "zh": "Skydive 在仿真中尝试将充电器对准插线板的插孔并插入。第 400 步达到步数上限，得分 0 分。"
+  },
+  {
+    "kind": "video",
+    "name": "Uncover blocks from memory",
+    "name_zh": "凭记忆按颜色揭杯",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/cover_blocks.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/cover_blocks.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Skydive covers three blocks from left to right, then uncovers red, green and blue in order. The evaluator records a pass at step 587 of 800 with 100 points.",
+      "zh": "Skydive 从左到右盖住三块积木，再凭记忆按红、绿、蓝的顺序揭开。第 587 步评测通过，上限为 800 步，得分 100 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/cover_blocks.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/latest/episodes.csv"
+    },
+    "thumbnail": "assets/thumbnails/harness-color-memory.jpg",
+    "id": "harness-color-memory",
+    "source": "videos/harness-color-memory.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Skydive covers three blocks from left to right, then uncovers red, green and blue in order. The evaluator records a pass at step 587 of 800 with 100 points.",
+    "zh": "Skydive 从左到右盖住三块积木，再凭记忆按红、绿、蓝的顺序揭开。第 587 步评测通过，上限为 800 步，得分 100 分。"
+  },
+  {
+    "kind": "video",
     "name": "Pick a conveyor item by its picture",
     "name_zh": "按图从传送带取物",
     "author": "by-luckk",
@@ -928,6 +1100,49 @@
   },
   {
     "kind": "video",
+    "name": "Organize four items on a desk",
+    "name_zh": "整理桌面上的四件物品",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/organize_table.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/organize_table.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Skydive must position the alarm clock, figurine and mouse, then slide the keyboard into a frame. The command stream ends at step 778 of 1,000 with 50 points.",
+      "zh": "Skydive 需将闹钟、摆件和鼠标分别放到抽屉上、底座上和鼠标垫上，再把键盘推入框内。第 778 步指令流结束，上限为 1,000 步，得分 50 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/organize_table.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/latest/episodes.csv"
+    },
+    "thumbnail": "assets/thumbnails/harness-desk.jpg",
+    "id": "harness-desk",
+    "source": "videos/harness-desk.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Skydive must position the alarm clock, figurine and mouse, then slide the keyboard into a frame. The command stream ends at step 778 of 1,000 with 50 points.",
+    "zh": "Skydive 需将闹钟、摆件和鼠标分别放到抽屉上、底座上和鼠标垫上，再把键盘推入框内。第 778 步指令流结束，上限为 1,000 步，得分 50 分。"
+  },
+  {
+    "kind": "video",
     "name": "Arrange digits to make the largest number",
     "name_zh": "排列数字组成最大数",
     "author": "by-luckk",
@@ -968,6 +1183,92 @@
     "category": "video",
     "en": "Skydive must arrange digits from left to right on a pad. The random-layout run ends at step 165 of 1,050 when the command stream stops, scoring zero.",
     "zh": "Skydive 需要在底板上从左到右排出最大的数。这次随机布局测试的指令流在第 165 步结束，步数上限为 1,050，得分为零。"
+  },
+  {
+    "kind": "video",
+    "name": "Make the largest number in the fixed layout",
+    "name_zh": "固定布局下排出最大数",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/arrange_largest_number.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/arrange_largest_number.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Skydive arranges the digits on a pad in descending order. This run uses the fixed layout, unlike the separate random-layout attempt. The evaluator records a pass at step 506 of 1,050 with 100 points.",
+      "zh": "Skydive 把数字从大到小排到底板上。这次采用固定布局，另有随机布局的尝试记录。第 506 步评测通过，上限为 1,050 步，得分 100 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "sorting"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/arrange_largest_number.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/latest/episodes.csv"
+    },
+    "thumbnail": "assets/thumbnails/harness-digits-fixed.jpg",
+    "id": "harness-digits-fixed",
+    "source": "videos/harness-digits-fixed.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Skydive arranges the digits on a pad in descending order. This run uses the fixed layout, unlike the separate random-layout attempt. The evaluator records a pass at step 506 of 1,050 with 100 points.",
+    "zh": "Skydive 把数字从大到小排到底板上。这次采用固定布局，另有随机布局的尝试记录。第 506 步评测通过，上限为 1,050 步，得分 100 分。"
+  },
+  {
+    "kind": "video",
+    "name": "Order five nesting dolls by size",
+    "name_zh": "按大小给五个套娃排队",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/sort_nesting_dolls_by_size.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/sort_nesting_dolls_by_size.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "The task asks Skydive to line up five dolls from smallest to largest, left to right. The command stream ends at step 214 of 1,050 with 0 points.",
+      "zh": "任务要求 Skydive 将五个套娃从左到右按从小到大的顺序排成一行。第 214 步指令流结束，上限为 1,050 步，得分 0 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "sorting"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/sort_nesting_dolls_by_size.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/latest/episodes.csv"
+    },
+    "thumbnail": "assets/thumbnails/harness-dolls.jpg",
+    "id": "harness-dolls",
+    "source": "videos/harness-dolls.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "The task asks Skydive to line up five dolls from smallest to largest, left to right. The command stream ends at step 214 of 1,050 with 0 points.",
+    "zh": "任务要求 Skydive 将五个套娃从左到右按从小到大的顺序排成一行。第 214 步指令流结束，上限为 1,050 步，得分 0 分。"
   },
   {
     "kind": "video",
@@ -1057,6 +1358,135 @@
   },
   {
     "kind": "video",
+    "name": "Pass a key between arms and turn it",
+    "name_zh": "双臂交接钥匙并开锁",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/insert_key.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/insert_key.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "The task requires a handoff before inserting the key into the lock and turning it. The run hits the step limit at step 300 of 300 with 15 points.",
+      "zh": "任务要求 Skydive 拿起钥匙，交给另一只机械臂，再插入锁孔并转动。第 300 步达到步数上限，得分 15 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/insert_key.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/latest/episodes.csv"
+    },
+    "thumbnail": "assets/thumbnails/harness-key.jpg",
+    "id": "harness-key",
+    "source": "videos/harness-key.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "The task requires a handoff before inserting the key into the lock and turning it. The run hits the step limit at step 300 of 300 with 15 points.",
+    "zh": "任务要求 Skydive 拿起钥匙，交给另一只机械臂，再插入锁孔并转动。第 300 步达到步数上限，得分 15 分。"
+  },
+  {
+    "kind": "video",
+    "name": "Sort cars, watches and toys by instruction",
+    "name_zh": "按指令分拣汽车、手表和木制玩具",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/classify_objects_by_language.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/classify_objects_by_language.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Skydive puts cars on the left, watches in the middle and wooden toys on the right, then resets the arm. The evaluator records a pass at step 999 of 1,100 with 100 points.",
+      "zh": "Skydive 将汽车放入左篮、手表放入中篮、木制玩具放入右篮，随后让机械臂复位。第 999 步评测通过，上限为 1,100 步，得分 100 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "sorting"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/classify_objects_by_language.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/latest/episodes.csv"
+    },
+    "thumbnail": "assets/thumbnails/harness-named-baskets.jpg",
+    "id": "harness-named-baskets",
+    "source": "videos/harness-named-baskets.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Skydive puts cars on the left, watches in the middle and wooden toys on the right, then resets the arm. The evaluator records a pass at step 999 of 1,100 with 100 points.",
+    "zh": "Skydive 将汽车放入左篮、手表放入中篮、木制玩具放入右篮，随后让机械臂复位。第 999 步评测通过，上限为 1,100 步，得分 100 分。"
+  },
+  {
+    "kind": "video",
+    "name": "Pack items facing left in a random layout",
+    "name_zh": "随机布局下统一朝向装箱",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/pack_objects_into_box_random.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/pack_objects_into_box_random.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Skydive attempts to pack all objects with their front faces pointing left. The command stream ends at step 623 of 1,300 with 10 points.",
+      "zh": "Skydive 尝试将随机摆放的物品全部装箱，并让每件物品的正面朝左。第 623 步指令流结束，上限为 1,300 步，得分 10 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "pick-and-place"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/pack_objects_into_box_random.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/latest/episodes.csv"
+    },
+    "thumbnail": "assets/thumbnails/harness-pack-random.jpg",
+    "id": "harness-pack-random",
+    "source": "videos/harness-pack-random.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Skydive attempts to pack all objects with their front faces pointing left. The command stream ends at step 623 of 1,300 with 10 points.",
+    "zh": "Skydive 尝试将随机摆放的物品全部装箱，并让每件物品的正面朝左。第 623 步指令流结束，上限为 1,300 步，得分 10 分。"
+  },
+  {
+    "kind": "video",
     "name": "Match stacking toys to pegs",
     "name_zh": "把玩具套到对应的立柱上",
     "author": "by-luckk",
@@ -1143,6 +1573,49 @@
   },
   {
     "kind": "video",
+    "name": "Pour into bowls by color and position",
+    "name_zh": "按颜色和位置向三只碗倒液体",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/pour_by_language.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/pour_by_language.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "The instruction pairs violet with black, red with white and turquoise with brown. It also specifies which bottle and bowl to use for each pour. The command stream ends at step 583 of 800 with 0 points.",
+      "zh": "任务指定紫瓶对黑碗、红瓶对白碗、青瓶对棕碗，还要求按序号选择对应瓶碗，倒完后复位。第 583 步指令流结束，上限为 800 步，得分 0 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/pour_by_language.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/latest/episodes.csv"
+    },
+    "thumbnail": "assets/thumbnails/harness-pour.jpg",
+    "id": "harness-pour",
+    "source": "videos/harness-pour.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "The instruction pairs violet with black, red with white and turquoise with brown. It also specifies which bottle and bowl to use for each pour. The command stream ends at step 583 of 800 with 0 points.",
+    "zh": "任务指定紫瓶对黑碗、红瓶对白碗、青瓶对棕碗，还要求按序号选择对应瓶碗，倒完后复位。第 583 步指令流结束，上限为 800 步，得分 0 分。"
+  },
+  {
+    "kind": "video",
     "name": "Align a T-shaped block with its target",
     "name_zh": "推动 T 形积木对齐目标",
     "author": "by-luckk",
@@ -1183,6 +1656,92 @@
     "category": "video",
     "en": "Skydive attempts to slide a T-shaped block onto a matching gray pad. The command stream ends at step 201 of 600 with zero points.",
     "zh": "Skydive 尝试推动 T 形积木，让它与灰色 T 形底板重合。指令流在第 201 步结束，步数上限为 600，得分为零。"
+  },
+  {
+    "kind": "video",
+    "name": "Repeat a demonstrated sorting sequence",
+    "name_zh": "复现物品入篮顺序",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/imitate_sorting_sequence.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/imitate_sorting_sequence.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Skydive must observe the order of placement and put the same objects in a basket in that order. The evaluator records a failure at step 12 of 1,600 with 0 points.",
+      "zh": "Skydive 需要观察并记住物品的摆放顺序，再按原顺序将对应物品放进篮子。第 12 步评测未通过，上限为 1,600 步，得分 0 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "sorting"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/imitate_sorting_sequence.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/latest/episodes.csv"
+    },
+    "thumbnail": "assets/thumbnails/harness-sequence.jpg",
+    "id": "harness-sequence",
+    "source": "videos/harness-sequence.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Skydive must observe the order of placement and put the same objects in a basket in that order. The evaluator records a failure at step 12 of 1,600 with 0 points.",
+    "zh": "Skydive 需要观察并记住物品的摆放顺序，再按原顺序将对应物品放进篮子。第 12 步评测未通过，上限为 1,600 步，得分 0 分。"
+  },
+  {
+    "kind": "video",
+    "name": "Line up blocks using a set square",
+    "name_zh": "用三角尺推齐三块积木",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/align_blocks.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/align_blocks.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Skydive must use the edge of a set square to align three blocks, then reset the arm. The run hits the step limit at step 200 of 200 with 0 points.",
+      "zh": "Skydive 需要借助三角尺的直边将三块积木推成一排，再让机械臂复位。第 200 步达到步数上限，得分 0 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "alignment"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/align_blocks.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/latest/episodes.csv"
+    },
+    "thumbnail": "assets/thumbnails/harness-set-square.jpg",
+    "id": "harness-set-square",
+    "source": "videos/harness-set-square.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Skydive must use the edge of a set square to align three blocks, then reset the arm. The run hits the step limit at step 200 of 200 with 0 points.",
+    "zh": "Skydive 需要借助三角尺的直边将三块积木推成一排，再让机械臂复位。第 200 步达到步数上限，得分 0 分。"
   },
   {
     "kind": "video",
@@ -1229,6 +1788,49 @@
   },
   {
     "kind": "video",
+    "name": "Swap two T-shaped blocks",
+    "name_zh": "交换两块 T 形积木的位置",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/swap_T.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/swap_T.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Skydive must exchange the two blocks and preserve the required orientation at each destination. The run hits the step limit at step 400 of 400 with 0 points.",
+      "zh": "Skydive 需要交换两块积木的位置，并按各自目标位置要求的朝向放下。第 400 步达到步数上限，得分 0 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "alignment"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/swap_T.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/latest/episodes.csv"
+    },
+    "thumbnail": "assets/thumbnails/harness-swap-t.jpg",
+    "id": "harness-swap-t",
+    "source": "videos/harness-swap-t.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Skydive must exchange the two blocks and preserve the required orientation at each destination. The run hits the step limit at step 400 of 400 with 0 points.",
+    "zh": "Skydive 需要交换两块积木的位置，并按各自目标位置要求的朝向放下。第 400 步达到步数上限，得分 0 分。"
+  },
+  {
+    "kind": "video",
     "name": "Stack three blocks with different textures",
     "name_zh": "堆叠三块不同纹理的积木",
     "author": "by-luckk",
@@ -1272,6 +1874,49 @@
   },
   {
     "kind": "video",
+    "name": "Group objects across three baskets",
+    "name_zh": "按类别把物品分进三个篮子",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/classify_objects.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/classify_objects.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Skydive groups objects by category. The instruction leaves the basket assignment open. The evaluator records a pass at step 1,038 of 1,100 with 100 points.",
+      "zh": "Skydive 将物品分类放进三个篮子，指令没有指定各类物品对应的篮子。第 1,038 步评测通过，上限为 1,100 步，得分 100 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "sorting"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/classify_objects.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/latest/episodes.csv"
+    },
+    "thumbnail": "assets/thumbnails/harness-three-baskets.jpg",
+    "id": "harness-three-baskets",
+    "source": "videos/harness-three-baskets.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Skydive groups objects by category. The instruction leaves the basket assignment open. The evaluator records a pass at step 1,038 of 1,100 with 100 points.",
+    "zh": "Skydive 将物品分类放进三个篮子，指令没有指定各类物品对应的篮子。第 1,038 步评测通过，上限为 1,100 步，得分 100 分。"
+  },
+  {
+    "kind": "video",
     "name": "Play tic-tac-toe as the first player",
     "name_zh": "先手下井字棋",
     "author": "by-luckk",
@@ -1312,6 +1957,257 @@
     "category": "video",
     "en": "Skydive plays first against an opponent. The evaluator scores the run at 50 points and marks it as failed at step 547 of 1,100.",
     "zh": "Skydive 在井字棋对局中先手落子。评测器在第 547 步给出 50 分并判定未通过，步数上限为 1,100。"
+  },
+  {
+    "kind": "video",
+    "name": "Toast two slices in a fixed layout",
+    "name_zh": "固定布局下烤两片面包",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/make_toast.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/make_toast.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Skydive must place both slices into the toaster and depress the lever in the fixed layout. The command stream ends at step 586 of 1,400 with 0 points.",
+      "zh": "固定布局中，Skydive 需要将两片面包放入烤面包机，再压下拨杆。第 586 步指令流结束，上限为 1,400 步，得分 0 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/make_toast.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/latest/episodes.csv"
+    },
+    "thumbnail": "assets/thumbnails/harness-toast-fixed.jpg",
+    "id": "harness-toast-fixed",
+    "source": "videos/harness-toast-fixed.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Skydive must place both slices into the toaster and depress the lever in the fixed layout. The command stream ends at step 586 of 1,400 with 0 points.",
+    "zh": "固定布局中，Skydive 需要将两片面包放入烤面包机，再压下拨杆。第 586 步指令流结束，上限为 1,400 步，得分 0 分。"
+  },
+  {
+    "kind": "video",
+    "name": "Load a toaster in a random layout",
+    "name_zh": "随机布局下操作烤面包机",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/make_toast_random.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/make_toast_random.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Skydive attempts to load two slices and press the lever with randomized starting positions. The command stream ends at step 386 of 1,400 with 0 points.",
+      "zh": "Skydive 尝试从随机位置取出两片面包，放进烤面包机并压下拨杆。第 386 步指令流结束，上限为 1,400 步，得分 0 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/make_toast_random.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/latest/episodes.csv"
+    },
+    "thumbnail": "assets/thumbnails/harness-toast-random.jpg",
+    "id": "harness-toast-random",
+    "source": "videos/harness-toast-random.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Skydive attempts to load two slices and press the lever with randomized starting positions. The command stream ends at step 386 of 1,400 with 0 points.",
+    "zh": "Skydive 尝试从随机位置取出两片面包，放进烤面包机并压下拨杆。第 386 步指令流结束，上限为 1,400 步，得分 0 分。"
+  },
+  {
+    "kind": "video",
+    "name": "Return tools to their slots",
+    "name_zh": "将工具放回对应槽位",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/store_tools_in_toolbox.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/store_tools_in_toolbox.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Skydive must match each tool to its slot in the case and reset the arm. The command stream ends at step 737 of 900 with 0 points.",
+      "zh": "Skydive 需要辨认工具箱内的槽位，放回对应的工具并复位机械臂。第 737 步指令流结束，上限为 900 步，得分 0 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "pick-and-place"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/store_tools_in_toolbox.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/latest/episodes.csv"
+    },
+    "thumbnail": "assets/thumbnails/harness-toolbox.jpg",
+    "id": "harness-toolbox",
+    "source": "videos/harness-toolbox.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Skydive must match each tool to its slot in the case and reset the arm. The command stream ends at step 737 of 900 with 0 points.",
+    "zh": "Skydive 需要辨认工具箱内的槽位，放回对应的工具并复位机械臂。第 737 步指令流结束，上限为 900 步，得分 0 分。"
+  },
+  {
+    "kind": "video",
+    "name": "Build a tower with blocks and boards",
+    "name_zh": "用木块和木板搭塔",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/build_tower.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/build_tower.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "The task asks Skydive to combine wooden boards and blocks into a tower. The command stream ends at step 667 of 1,050 with 0 points.",
+      "zh": "任务要求 Skydive 将木板和木块组合堆叠成塔。第 667 步指令流结束，上限为 1,050 步，得分 0 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "stacking"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/build_tower.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/latest/episodes.csv"
+    },
+    "thumbnail": "assets/thumbnails/harness-tower.jpg",
+    "id": "harness-tower",
+    "source": "videos/harness-tower.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "The task asks Skydive to combine wooden boards and blocks into a tower. The command stream ends at step 667 of 1,050 with 0 points.",
+    "zh": "任务要求 Skydive 将木板和木块组合堆叠成塔。第 667 步指令流结束，上限为 1,050 步，得分 0 分。"
+  },
+  {
+    "kind": "video",
+    "name": "Play the xylophone from left to right",
+    "name_zh": "从左到右敲木琴",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/play_Xylophone.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/play_Xylophone.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Skydive must grasp a mallet and strike each key in sequence. The command stream ends at step 455 of 500 with 0 points.",
+      "zh": "Skydive 需要先抓住琴槌，再从左到右逐一敲击琴键。第 455 步指令流结束，上限为 500 步，得分 0 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/play_Xylophone.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/latest/episodes.csv"
+    },
+    "thumbnail": "assets/thumbnails/harness-xylophone.jpg",
+    "id": "harness-xylophone",
+    "source": "videos/harness-xylophone.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Skydive must grasp a mallet and strike each key in sequence. The command stream ends at step 455 of 500 with 0 points.",
+    "zh": "Skydive 需要先抓住琴槌，再从左到右逐一敲击琴键。第 455 步指令流结束，上限为 500 步，得分 0 分。"
+  },
+  {
+    "kind": "video",
+    "name": "Approach a red cube with five camera views",
+    "name_zh": "五路相机辅助仿真机械臂靠近红方块",
+    "author": "Henry Liu",
+    "url": "https://www.xiaohongshu.com/explore/6b224c2c0000000029010e85",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T16:45:29+08:00",
+    "frame": {
+      "at": "01:55"
+    },
+    "description": {
+      "en": "Henry Liu shows Skydive moving a simulated arm toward a red cube. Five views beside the simulator show the gripper approaching the block from different angles.",
+      "zh": "Henry Liu 展示 Skydive 操控仿真机械臂靠近红方块的过程。仿真窗口旁的五路画面从不同角度显示夹爪与方块的相对位置。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "grasping"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b224c2c0000000029010e85"
+    },
+    "image": "assets/frames/henry-red-cube.jpg",
+    "id": "henry-red-cube",
+    "source": "videos/henry-red-cube.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "Henry Liu shows Skydive moving a simulated arm toward a red cube. Five views beside the simulator show the gripper approaching the block from different angles.",
+    "zh": "Henry Liu 展示 Skydive 操控仿真机械臂靠近红方块的过程。仿真窗口旁的五路画面从不同角度显示夹爪与方块的相对位置。"
   },
   {
     "kind": "video",

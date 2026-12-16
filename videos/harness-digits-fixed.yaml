@@ -1,0 +1,20 @@
+kind: video
+name: Make the largest number in the fixed layout
+name_zh: 固定布局下排出最大数
+author: by-luckk
+url: https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/arrange_largest_number.mp4
+image: https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/arrange_largest_number.jpg
+added: 2026-12-16
+project: skydive-robot-harness
+description:
+  en: Skydive arranges the digits on a pad in descending order. This run uses the fixed layout, unlike the separate random-layout attempt. The evaluator records a pass at step 506 of 1,050 with 100 points.
+  zh: Skydive 把数字从大到小排到底板上。这次采用固定布局，另有随机布局的尝试记录。第 506 步评测通过，上限为 1,050 步，得分 100 分。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [sorting]
+platforms: [robodojo, isaac-sim]
+controls: [gui, keyboard]
+outcome: success
+evidence:
+  demonstrated: https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/arrange_largest_number.mp4
+  benchmarked: https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/latest/episodes.csv

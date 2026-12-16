@@ -1,0 +1,20 @@
+kind: video
+name: Group objects across three baskets
+name_zh: 按类别把物品分进三个篮子
+author: by-luckk
+url: https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/classify_objects.mp4
+image: https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/classify_objects.jpg
+added: 2026-12-16
+project: skydive-robot-harness
+description:
+  en: Skydive groups objects by category. The instruction leaves the basket assignment open. The evaluator records a pass at step 1,038 of 1,100 with 100 points.
+  zh: Skydive 将物品分类放进三个篮子，指令没有指定各类物品对应的篮子。第 1,038 步评测通过，上限为 1,100 步，得分 100 分。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [sorting]
+platforms: [robodojo, isaac-sim]
+controls: [gui, keyboard]
+outcome: success
+evidence:
+  demonstrated: https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/classify_objects.mp4
+  benchmarked: https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/latest/episodes.csv

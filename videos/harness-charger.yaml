@@ -1,0 +1,20 @@
+kind: video
+name: Insert a charger into a power strip
+name_zh: 将充电器插入插线板
+author: by-luckk
+url: https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/plug_in_charger.mp4
+image: https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/plug_in_charger.jpg
+added: 2026-12-16
+project: skydive-robot-harness
+description:
+  en: Skydive attempts to align the charger with a socket and insert it in simulation. The run hits the step limit at step 400 of 400 with 0 points.
+  zh: Skydive 在仿真中尝试将充电器对准插线板的插孔并插入。第 400 步达到步数上限，得分 0 分。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [alignment]
+platforms: [robodojo, isaac-sim]
+controls: [gui, keyboard]
+outcome: failure
+evidence:
+  demonstrated: https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/plug_in_charger.mp4
+  benchmarked: https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/latest/episodes.csv

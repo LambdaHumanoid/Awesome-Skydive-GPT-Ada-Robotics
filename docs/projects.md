@@ -150,11 +150,13 @@ A browser shows RoboDojo camera views and a Python editor for controlling two ar
 
 [![SkyRUA](https://raw.githubusercontent.com/HexaFuture/SkyRUA/main/docs/skyrua_demo1.webp)](https://github.com/HexaFuture/SkyRUA)
 
-[Controls / 操作说明](https://github.com/HexaFuture/SkyRUA) · [Preview / 原图](https://github.com/HexaFuture/SkyRUA/blob/main/docs/skyrua_demo1.webp)
+[Original post / 原帖](https://www.xiaohongshu.com/explore/6b212c73000000002a005eb8) · [Controls / 操作说明](https://github.com/HexaFuture/SkyRUA) · [Preview / 原图](https://github.com/HexaFuture/SkyRUA/blob/main/docs/skyrua_demo1.webp)
 
 <img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> [Run two RoboDojo tasks side by side](https://www.xiaohongshu.com/explore/6b215b36000000000401c17b) / Skydive 在同一网页为两个仿真场景编写 Python，按红、绿、蓝顺序揭杯，并把数字排成最大数。RoboDojo 两项均给出 100 分。
 
 <img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> [Pass a broom between arms to sweep blocks](https://www.xiaohongshu.com/explore/6b224144000000000202d4c6) / Skydive 在 SkyRUA 中编写 Python 指令，让左臂夹起扫帚，再交给右臂。RoboDojo 的任务目标是把彩色积木扫进簸箕。
+
+<img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> [Stack three bowls in RoboDojo](https://www.xiaohongshu.com/explore/6b212e30000000000d006196) / Skydive 在网页中编写并运行 Python 代码，控制仿真双臂把三只碗叠在一起。02:36，RoboDojo 显示任务成功，得分 100，共 203 个仿真步。
 
 ## dexjoco
 

@@ -437,6 +437,7 @@ def project_guide(items):
             src = preview_src(project, "../")
             lines.append(f'[![{plain(project["name"])}]({src})]({project["url"]})')
         links = {"demo": "Launch / 在线体验", "protocol": "Protocol / 评测规则",
+                 "post": "Original post / 原帖",
                  "instructions": "Controls / 操作说明", "preview": "Preview / 原图"}
         targets = {**project.get("links", {}), **project["evidence"]}
         actions = [f"[{text}]({targets[k]})" for k, text in links.items() if k in targets]

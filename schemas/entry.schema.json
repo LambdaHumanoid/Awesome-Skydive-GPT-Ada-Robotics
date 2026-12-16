@@ -143,6 +143,9 @@
         "demo": {
           "$ref": "#/$defs/url"
         },
+        "post": {
+          "$ref": "#/$defs/url"
+        },
         "preview": {
           "$ref": "#/$defs/url"
         },

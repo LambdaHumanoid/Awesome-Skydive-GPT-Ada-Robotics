@@ -3,6 +3,7 @@ name: Stack three bowls in RoboDojo
 name_zh: RoboDojo 双臂叠三只碗
 author: 樱花雪
 url: https://www.xiaohongshu.com/explore/6b212e30000000000d006196
+project: skyrua
 added: 2026-12-15
 indexed_at: "2026-12-15T21:04:23+08:00"
 frame: {at: "02:12"}

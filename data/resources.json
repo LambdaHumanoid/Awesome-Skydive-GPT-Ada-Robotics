@@ -36,7 +36,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 28.0,
-      "rank": 57
+      "rank": 56
     },
     "category": "video",
     "outcome": "unknown",
@@ -305,7 +305,7 @@
       "as_of": "2026-12-16",
       "open_source_factor": 1.1,
       "score": 0.1,
-      "rank": 65
+      "rank": 64
     },
     "category": "simulation",
     "en": "BiGym provides a Skydive prompt for closing a kitchen drawer with a simulated G1. The browser shows camera views and controls for walking, arms and grippers. A script drives the mouse in the 3× preview.",
@@ -381,7 +381,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 45.7,
-      "rank": 41
+      "rank": 40
     },
     "category": "video",
     "outcome": "unknown",
@@ -462,7 +462,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 34.9,
-      "rank": 51
+      "rank": 50
     },
     "category": "video",
     "outcome": "unknown",
@@ -558,7 +558,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 36.5,
-      "rank": 49
+      "rank": 48
     },
     "category": "video",
     "outcome": "unknown",
@@ -649,7 +649,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 43.7,
-      "rank": 43
+      "rank": 42
     },
     "category": "video",
     "outcome": "unknown",
@@ -942,7 +942,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 31.0,
-      "rank": 55
+      "rank": 54
     },
     "category": "video",
     "outcome": "unknown",
@@ -988,7 +988,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 34.4,
-      "rank": 53
+      "rank": 52
     },
     "category": "video",
     "outcome": "unknown",
@@ -1026,7 +1026,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 44.3,
-      "rank": 42
+      "rank": 41
     },
     "category": "video",
     "outcome": "unknown",
@@ -2496,7 +2496,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 20.9,
-      "rank": 64
+      "rank": 63
     },
     "category": "video",
     "en": "Lucas reports that Skydive stacked three blocks in five minutes using a dual-arm control panel. It enlarged selected color and depth views to guide the gripper.",
@@ -2737,7 +2737,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 42.6,
-      "rank": 44
+      "rank": 43
     },
     "category": "video",
     "en": "ORIBOT reports that Skydive used multiple camera views, a 3D model and a Cartesian control panel to pick up and stack physical blocks on OpenArmX.",
@@ -3282,7 +3282,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 34.9,
-      "rank": 52
+      "rank": 51
     },
     "category": "video",
     "en": "In Shaowei’s Skydive test, a simulated arm picks up a purple hexagonal prism from a grid of nine objects. The control panel confirms delivery to the green zone before the arm picks up a pink capsule.",
@@ -3356,7 +3356,7 @@
       "as_of": "2026-12-16",
       "open_source_factor": 1.1,
       "score": 37.9,
-      "rank": 47
+      "rank": 46
     },
     "category": "simulation",
     "en": "This extension of Skydive in Robotics adds fingertip contact maps and external tactile image streams alongside two camera views. The bowl transfer used pointer replay without the Skydive client.",
@@ -3473,7 +3473,7 @@
       "as_of": "2026-12-16",
       "open_source_factor": 1.1,
       "score": 22.0,
-      "rank": 61
+      "rank": 60
     },
     "category": "simulation",
     "en": "Skydive reads three camera views and types one command at a time to control two X5 arms in Isaac Sim. Seven of ten fixed-layout retests passed. The repository includes prompts, controller versions, failure traces and a script to recompute the results.",
@@ -3519,7 +3519,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 38.0,
-      "rank": 45
+      "rank": 44
     },
     "category": "simulation",
     "en": "The guide asks Skydive to move a red block into a box using browser controls for the arm and gripper. The server defaults to a mock arm. The repository includes a serial driver but shows no Skydive hardware trial.",
@@ -3559,6 +3559,7 @@
       "python"
     ],
     "links": {
+      "post": "https://www.xiaohongshu.com/explore/6b212c73000000002a005eb8",
       "preview": "https://github.com/HexaFuture/SkyRUA/blob/main/docs/skyrua_demo1.webp"
     },
     "image": "https://raw.githubusercontent.com/HexaFuture/SkyRUA/main/docs/skyrua_demo1.webp",
@@ -3735,7 +3736,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 45.9,
-      "rank": 40
+      "rank": 39
     },
     "category": "video",
     "en": "In this 5× recording, Skydive uses the RUA Axis joint controls to move a crumpled paper ball between two dishes. The side camera shows the SO-101 lifting the ball at 00:23 and releasing it into the nearer dish by 00:27. The author reports direct servo control without ROS 2.",
@@ -3862,7 +3863,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 24.1,
-      "rank": 60
+      "rank": 59
     },
     "category": "video",
     "outcome": "unknown",
@@ -3995,7 +3996,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 47.9,
-      "rank": 38
+      "rank": 37
     },
     "category": "video",
     "outcome": "unknown",
@@ -4282,7 +4283,7 @@
       "as_of": "2026-12-16",
       "open_source_factor": 1.1,
       "score": 37.9,
-      "rank": 46
+      "rank": 45
     },
     "category": "simulation",
     "en": "A browser interface for Skydive with camera views, keyboard controls and per-run logs for Panda, LIBERO and DexJoCo tasks. The author has not tested the official Skydive client yet.",
@@ -4487,7 +4488,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 36.5,
-      "rank": 50
+      "rank": 49
     },
     "category": "video",
     "outcome": "unknown",
@@ -4596,7 +4597,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 21.8,
-      "rank": 62
+      "rank": 61
     },
     "category": "video",
     "outcome": "unknown",
@@ -4776,7 +4777,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 21.8,
-      "rank": 63
+      "rank": 62
     },
     "category": "video",
     "en": "Skydive guides the left NERO gripper to insert a 20 mm peg into a 24 mm hole. At 00:39 the simulator reports success in 18 actions and 29.3 seconds.",
@@ -5462,6 +5463,7 @@
     "name_zh": "RoboDojo 双臂叠三只碗",
     "author": "樱花雪",
     "url": "https://www.xiaohongshu.com/explore/6b212e30000000000d006196",
+    "project": "skyrua",
     "added": "2026-12-15",
     "indexed_at": "2026-12-15T21:04:23+08:00",
     "frame": {
@@ -5509,8 +5511,8 @@
       "published": "2026-12-15",
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
-      "score": 50.7,
-      "rank": 36
+      "open_source_factor": 1.1,
+      "score": 55.7
     },
     "category": "video",
     "en": "Skydive writes and runs Python commands to stack three bowls with two simulated arms. At 02:36 RoboDojo reports success with a score of 100 after 203 simulation steps.",
@@ -5623,7 +5625,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 25.3,
-      "rank": 58
+      "rank": 57
     },
     "category": "video",
     "outcome": "unknown",
@@ -5799,7 +5801,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 28.1,
-      "rank": 56
+      "rank": 55
     },
     "category": "video",
     "outcome": "unknown",
@@ -5853,7 +5855,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 24.4,
-      "rank": 59
+      "rank": 58
     },
     "category": "video",
     "outcome": "unknown",
@@ -6089,7 +6091,7 @@
       "as_of": "2026-12-16",
       "open_source_factor": 1.1,
       "score": 37.9,
-      "rank": 48
+      "rank": 47
     },
     "category": "simulation",
     "en": "Use the same MuJoCo control panel as Skydive to steer a Panda arm, sort cubes or pull open a microwave door.",
@@ -6199,7 +6201,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 49.8,
-      "rank": 37
+      "rank": 36
     },
     "category": "simulation",
     "en": "Skydive uses clicks or sustained presses to move two simulated ARX X5 arms in RoboDojo. The console shows a head camera and two wrist views. The recorded attempt did not complete the pickup.",
@@ -6362,7 +6364,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 31.6,
-      "rank": 54
+      "rank": 53
     },
     "category": "video",
     "outcome": "unknown",
@@ -6443,7 +6445,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 46.1,
-      "rank": 39
+      "rank": 38
     },
     "category": "video",
     "en": "According to the author, Skydive steers a simulated G1 by keyboard using video alone, with no access to proprioception or privileged simulator data. A locomotion policy handles walking and inverse kinematics controls the hands. The author reports moving a bottle into the green zone after several attempts.",

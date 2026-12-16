@@ -40,6 +40,16 @@ class CatalogTests(unittest.TestCase):
         item.update(changes)
         self.put(f"projects/{slug}/project.yaml", item)
 
+    def test_original_post_is_a_project_link(self):
+        post = "https://www.xiaohongshu.com/explore/6b212c73000000002a005eb8"
+        self.project("example", links={"post": post})
+        self.put("videos/demo.yaml", dict(self.example["video"], project="example"))
+        items = load(self.root)
+        self.assertEqual(len(items), 2)
+        guide = outputs(items)["docs/projects.md"]
+        self.assertEqual(guide.count(post), 1)
+        self.assertIn(self.example["video"]["url"], guide)
+
     def test_schema_and_sections_agree(self):
         VALIDATOR.check_schema(VALIDATOR.schema)
         self.assertEqual(set(SECTIONS), set(FOLDERS))

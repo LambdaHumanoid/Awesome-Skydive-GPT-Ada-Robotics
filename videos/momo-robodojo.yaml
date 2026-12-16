@@ -1,0 +1,18 @@
+kind: video
+name: Push-T and bowl stacking in RoboDojo
+name_zh: RoboDojo 双臂仿真推块对齐与叠碗
+author: momo
+url: https://www.xiaohongshu.com/explore/6b22a1fc000000001003d3b9
+added: 2026-12-16
+indexed_at: "2026-12-16T22:49:11+08:00"
+frame: {at: "00:46"}
+description:
+  en: The RoboDojo replay shows two simulated arms aligning a T-shaped block and attempting to stack bowls. The panel credits GPT-6.3 Astra with action selection and Skydive with operating the on-screen controls.
+  zh: RoboDojo 回放展示了仿真双臂推移 T 形块对齐轮廓、尝试叠碗的过程。面板标明由 GPT-6.3 Astra 选择动作，Skydive 操作屏幕上的控制按钮。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [alignment, stacking]
+platforms: [robodojo]
+controls: [gui]
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b22a1fc000000001003d3b9

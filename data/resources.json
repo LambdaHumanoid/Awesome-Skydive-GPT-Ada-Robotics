@@ -3838,6 +3838,50 @@
     "zh": "作者在家居环境中用 Skydive 协调轮式底盘、躯干和双臂，报告了网络延迟和双臂逆运动学问题。"
   },
   {
+    "kind": "video",
+    "name": "Push-T and bowl stacking in RoboDojo",
+    "name_zh": "RoboDojo 双臂仿真推块对齐与叠碗",
+    "author": "momo",
+    "url": "https://www.xiaohongshu.com/explore/6b22a1fc000000001003d3b9",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T22:49:11+08:00",
+    "frame": {
+      "at": "00:46"
+    },
+    "description": {
+      "en": "The RoboDojo replay shows two simulated arms aligning a T-shaped block and attempting to stack bowls. The panel credits GPT-6.3 Astra with action selection and Skydive with operating the on-screen controls.",
+      "zh": "RoboDojo 回放展示了仿真双臂推移 T 形块对齐轮廓、尝试叠碗的过程。面板标明由 GPT-6.3 Astra 选择动作，Skydive 操作屏幕上的控制按钮。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "alignment",
+      "stacking"
+    ],
+    "platforms": [
+      "robodojo"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b22a1fc000000001003d3b9"
+    },
+    "image": "assets/frames/momo-robodojo.jpg",
+    "thumbnail": "assets/thumbnails/momo-robodojo.jpg",
+    "id": "momo-robodojo",
+    "source": "videos/momo-robodojo.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "The RoboDojo replay shows two simulated arms aligning a T-shaped block and attempting to stack bowls. The panel credits GPT-6.3 Astra with action selection and Skydive with operating the on-screen controls.",
+    "zh": "RoboDojo 回放展示了仿真双臂推移 T 形块对齐轮廓、尝试叠碗的过程。面板标明由 GPT-6.3 Astra 选择动作，Skydive 操作屏幕上的控制按钮。"
+  },
+  {
     "kind": "tool",
     "name": "NanoSkydive MuJoCo block sorting and stacking",
     "name_zh": "NanoSkydive 在 MuJoCo 中分拣和堆叠方块",
@@ -5179,6 +5223,51 @@
     "category": "video",
     "en": "In this 5× recording, Skydive uses the RUA Axis joint controls to move a crumpled paper ball between two dishes. The side camera shows the SO-101 lifting the ball at 00:23 and releasing it into the nearer dish by 00:27. The author reports direct servo control without ROS 2.",
     "zh": "这段五倍速录屏中，Skydive 通过 RUA Axis 关节面板操控 SO-101。侧面相机拍到机械臂在 00:23 提起纸团，到 00:27 已将纸团放入近处的浅碟。作者称直接控制真机舵机，未使用 ROS 2。"
+  },
+  {
+    "kind": "video",
+    "name": "SO-101 places a red cube on a white plate",
+    "name_zh": "SO-101 将红色方块放到白盘上",
+    "author": "KawaiiiZp",
+    "url": "https://www.xiaohongshu.com/explore/6b2263ef0000000016008a9e",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T22:49:11+08:00",
+    "frame": {
+      "at": "00:46"
+    },
+    "description": {
+      "en": "Skydive operates a real SO-101 through the author's custom interface. Wrist and external cameras show the gripper lifting a red cube and releasing it onto a white plate.",
+      "zh": "Skydive 通过作者自制的控制面板操作 SO-101 真机。腕部和外部相机同步拍下夹爪抓起红色方块、移至白盘上方并松开的过程。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "grasping",
+      "pick-and-place"
+    ],
+    "platforms": [
+      "so101"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "supervision": "The author does not specify whether a person intervened.",
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b2263ef0000000016008a9e"
+    },
+    "image": "assets/frames/so101-red-cube.jpg",
+    "thumbnail": "assets/thumbnails/so101-red-cube.jpg",
+    "id": "so101-red-cube",
+    "source": "videos/so101-red-cube.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "en": "Skydive operates a real SO-101 through the author's custom interface. Wrist and external cameras show the gripper lifting a red cube and releasing it onto a white plate.",
+    "zh": "Skydive 通过作者自制的控制面板操作 SO-101 真机。腕部和外部相机同步拍下夹爪抓起红色方块、移至白盘上方并松开的过程。"
   },
   {
     "kind": "video",

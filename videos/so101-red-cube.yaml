@@ -1,0 +1,20 @@
+kind: video
+name: SO-101 places a red cube on a white plate
+name_zh: SO-101 将红色方块放到白盘上
+author: KawaiiiZp
+url: https://www.xiaohongshu.com/explore/6b2263ef0000000016008a9e
+added: 2026-12-16
+indexed_at: "2026-12-16T22:49:11+08:00"
+frame: {at: "00:46"}
+description:
+  en: Skydive operates a real SO-101 through the author's custom interface. Wrist and external cameras show the gripper lifting a red cube and releasing it onto a white plate.
+  zh: Skydive 通过作者自制的控制面板操作 SO-101 真机。腕部和外部相机同步拍下夹爪抓起红色方块、移至白盘上方并松开的过程。
+environment: [hardware]
+embodiment: [single-arm]
+tasks: [grasping, pick-and-place]
+platforms: [so101]
+controls: [gui]
+supervision: The author does not specify whether a person intervened.
+outcome: success
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b2263ef0000000016008a9e

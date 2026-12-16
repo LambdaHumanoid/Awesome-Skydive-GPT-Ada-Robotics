@@ -1,0 +1,17 @@
+kind: video
+name: A short indoor drone flight through a mirrored phone screen
+name_zh: Skydive 通过手机投屏操控无人机在室内短途飞行
+author: Paul J Lipsky
+url: https://www.youtube.com/watch?v=LWGo6K3vrM0
+added: 2026-12-17
+frame: {at: "12:30"}
+description:
+  en: At 12:30 the mirrored flight app shows the takeoff prompt as Paul J Lipsky speaks to Skydive. The edited recording shows the drone lifting off indoors. Lipsky reports a short flight and difficulty judging depth.
+  zh: 12 分 30 秒，Paul J Lipsky 向 Skydive 发出口头指令，投屏的手机应用显示起飞提示。剪辑画面随后展示了无人机在室内升空。作者报告飞行距离较短，判断远近仍有困难。
+environment: [hardware]
+embodiment: [drone]
+tasks: [navigation]
+controls: [gui]
+supervision: Paul J Lipsky gives spoken directions throughout the flight. The recording is edited.
+evidence:
+  demonstrated: https://www.youtube.com/watch?v=LWGo6K3vrM0

@@ -1,0 +1,19 @@
+kind: video
+name: Moving a beaker to a target in MuJoCo
+name_zh: Skydive 在 MuJoCo 中将烧杯搬到指定位置
+author: HaochengWang23
+url: https://github.com/HaochengWang23/SkydivetoLab/blob/5f73ce8b3c98f3b609a7704fbcec3fc9d7fb8fce/dist/media/skydive-beaker-transport-seed17-1x.mp4
+added: 2026-12-17
+project: skydivelab
+description:
+  en: In one simulated trial, Skydive used the unofficial Freefall client to move a beaker and withdraw the gripper. All four checks passed in 8.4 seconds of simulation time. The simulator provided high-level actions and assisted grasping near the object.
+  zh: 在一次仿真测试中，Skydive 通过非官方客户端 Freefall 搬运烧杯并撤回夹爪，四项检查全部通过，仿真用时 8.4 秒。仿真器提供高层动作，并在夹爪靠近物体时辅助抓取。
+environment: [simulation]
+embodiment: [single-arm]
+tasks: [grasping, pick-and-place]
+platforms: [mujoco]
+outcome: success
+evidence:
+  demonstrated: https://github.com/HaochengWang23/SkydivetoLab/blob/5f73ce8b3c98f3b609a7704fbcec3fc9d7fb8fce/dist/media/skydive-beaker-transport-seed17-1x.mp4
+links:
+  protocol: https://github.com/HaochengWang23/SkydivetoLab/blob/5f73ce8b3c98f3b609a7704fbcec3fc9d7fb8fce/evidence/skydive-beaker-transport-seed17.json

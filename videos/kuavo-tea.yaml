@@ -1,0 +1,20 @@
+kind: video
+name: KUAVO-5W moves a tea bottle onto a plate
+name_zh: 乐聚 KUAVO-5W 将绿茶瓶放到盘中
+author: 邴振山
+url: https://www.xiaohongshu.com/explore/6b228266000000001502697b
+added: 2026-12-16
+indexed_at: "2026-12-16T20:48:10+08:00"
+frame: {at: "00:48"}
+description:
+  en: Skydive guides the wheeled robot to a table to pick up a tea bottle and put it on a plate. The team reports that after revising the prompt, the final run took five minutes without a human takeover.
+  zh: Skydive 控制轮式机器人靠近桌子，拿起绿茶瓶放到盘中。团队称，最初一次用时 20 分钟，中途需要人工纠正。调整提示词后，最后一次用时 5 分钟，全程无人接管。
+environment: [hardware]
+embodiment: [mobile-robot, dual-arm]
+tasks: [locomotion, pick-and-place]
+platforms: [kuavo-5w]
+controls: [gui]
+supervision: The team reports human corrections in the initial run and no takeover in the final run.
+outcome: success
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b228266000000001502697b

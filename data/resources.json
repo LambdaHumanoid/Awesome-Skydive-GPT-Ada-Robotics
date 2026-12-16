@@ -3600,6 +3600,51 @@
   },
   {
     "kind": "video",
+    "name": "KUAVO-5W moves a tea bottle onto a plate",
+    "name_zh": "乐聚 KUAVO-5W 将绿茶瓶放到盘中",
+    "author": "邴振山",
+    "url": "https://www.xiaohongshu.com/explore/6b228266000000001502697b",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T20:48:10+08:00",
+    "frame": {
+      "at": "00:48"
+    },
+    "description": {
+      "en": "Skydive guides the wheeled robot to a table to pick up a tea bottle and put it on a plate. The team reports that after revising the prompt, the final run took five minutes without a human takeover.",
+      "zh": "Skydive 控制轮式机器人靠近桌子，拿起绿茶瓶放到盘中。团队称，最初一次用时 20 分钟，中途需要人工纠正。调整提示词后，最后一次用时 5 分钟，全程无人接管。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "mobile-robot",
+      "dual-arm"
+    ],
+    "tasks": [
+      "locomotion",
+      "pick-and-place"
+    ],
+    "platforms": [
+      "kuavo-5w"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "supervision": "The team reports human corrections in the initial run and no takeover in the final run.",
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b228266000000001502697b"
+    },
+    "image": "assets/frames/kuavo-tea.jpg",
+    "id": "kuavo-tea",
+    "source": "videos/kuavo-tea.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "en": "Skydive guides the wheeled robot to a table to pick up a tea bottle and put it on a plate. The team reports that after revising the prompt, the final run took five minutes without a human takeover.",
+    "zh": "Skydive 控制轮式机器人靠近桌子，拿起绿茶瓶放到盘中。团队称，最初一次用时 20 分钟，中途需要人工纠正。调整提示词后，最后一次用时 5 分钟，全程无人接管。"
+  },
+  {
+    "kind": "video",
     "name": "Dual arms stack three blocks using color and depth views",
     "name_zh": "双臂真机借助彩色图和深度图叠放三个方块",
     "author": "Lucas亡命天涯",
@@ -3943,6 +3988,50 @@
     "outcome": "unknown",
     "en": "Skydive guides two simulated arms at an 88-key piano. The author reports that each note sounds when a fingertip physically depresses a key in MuJoCo.",
     "zh": "Skydive 操控两只仿真机械臂的十根手指弹奏钢琴。作者说明，只有指尖在 MuJoCo 中实际按下琴键，才会触发对应的音符。"
+  },
+  {
+    "kind": "video",
+    "name": "PiPER places a yellow ball in a white box",
+    "name_zh": "松灵 PiPER 将黄球放进白盒",
+    "author": "尤里卡",
+    "url": "https://www.xiaohongshu.com/explore/6b22873200000000090182c0",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T20:48:10+08:00",
+    "frame": {
+      "at": "00:10"
+    },
+    "description": {
+      "en": "Skydive clicks a web panel to move a PiPER arm using tabletop and gripper views. The author reports 3 minutes 50 seconds for Skydive and 15 minutes for chrome-use, which used a different control interface. The video runs at 10× speed.",
+      "zh": "Skydive 观察桌面和夹爪视角，点击网页按钮操控 PiPER。作者报告，Skydive 用时 3 分 50 秒，通过浏览器调试模式控制的 chrome-use 用时 15 分钟。录像以 10 倍速播放。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "grasping",
+      "pick-and-place"
+    ],
+    "platforms": [
+      "piper"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "supervision": "The author does not specify whether a person intervened.",
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b22873200000000090182c0"
+    },
+    "image": "assets/frames/piper-yellow-ball.jpg",
+    "id": "piper-yellow-ball",
+    "source": "videos/piper-yellow-ball.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "en": "Skydive clicks a web panel to move a PiPER arm using tabletop and gripper views. The author reports 3 minutes 50 seconds for Skydive and 15 minutes for chrome-use, which used a different control interface. The video runs at 10× speed.",
+    "zh": "Skydive 观察桌面和夹爪视角，点击网页按钮操控 PiPER。作者报告，Skydive 用时 3 分 50 秒，通过浏览器调试模式控制的 chrome-use 用时 15 分钟。录像以 10 倍速播放。"
   },
   {
     "kind": "video",

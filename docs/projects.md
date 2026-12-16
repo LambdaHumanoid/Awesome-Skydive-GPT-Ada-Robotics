@@ -34,6 +34,16 @@ PyRUA streams multiple camera views to Skydive at 15 Hz. It uses depth to map cl
 
 [Controls / 操作说明](https://github.com/DAGroup-PKU/PyRUA-Lean/blob/Skydive/docs/skydive/RECIPE.md)
 
+## robotenon-galbot
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [RoboTenon browser console for Galbot G1](https://github.com/Intelligent-Interaction/RoboTenon/tree/main/extensions/robots/skydive_anything/galbot_g1)
+
+The Galbot G1 extension exposes arm controls and three camera views in a browser. Zhiwei’s hardware recording at 00:24 shows Skydive using the console to approach a turquoise case. The repository also documents the standalone console. / 该扩展把银河通用 G1 的机械臂控制和三路相机画面放进一个网页。预览取自 Zhiwei 的真机演示，00:24 可见 Skydive 控制夹爪靠近青色盒子。仓库还介绍了控制台的独立运行方式。
+
+[![RoboTenon browser console for Galbot G1](../assets/thumbnails/robotenon-galbot.jpg)](https://github.com/Intelligent-Interaction/RoboTenon/tree/main/extensions/robots/skydive_anything/galbot_g1)
+
+[Controls / 操作说明](https://github.com/Intelligent-Interaction/RoboTenon/blob/main/extensions/robots/skydive_anything/galbot_g1/README.md)
+
 ## skydive-gui
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Skydive GUI](https://github.com/gulucaptain/skydive-GUI)

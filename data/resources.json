@@ -164,6 +164,51 @@
   },
   {
     "kind": "video",
+    "name": "BENI navigates from a desk to the office pantry",
+    "name_zh": "BENI 从工位出发寻找茶水间的咖啡机",
+    "author": "HandsomeWu",
+    "url": "https://www.xiaohongshu.com/explore/6b2253730000000028022744",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T17:17:12+08:00",
+    "frame": {
+      "at": "02:59"
+    },
+    "description": {
+      "en": "Skydive navigates a simulated office with single steps, queued commands and held keys. The author reports that all three modes worked in simulation. The physical robot reached the pantry with repeated human intervention.",
+      "zh": "作者用单步、连续指令排队和长按三种方式测试 Skydive 导航。仿真中三种方式均能完成任务，真机经过多次人工干预才抵达茶水间。"
+    },
+    "environment": [
+      "simulation",
+      "hardware"
+    ],
+    "embodiment": [
+      "mobile-robot"
+    ],
+    "tasks": [
+      "locomotion"
+    ],
+    "controls": [
+      "keyboard"
+    ],
+    "supervision": "The operator reports repeatedly intervening during the physical run.",
+    "outcome": "partial",
+    "incident": {
+      "en": "BENI repeatedly stopped near people or obstacles and needed help to continue.",
+      "zh": "BENI 在遇到行人或障碍物时多次停止移动，需要人工协助才能继续。"
+    },
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b2253730000000028022744"
+    },
+    "image": "assets/frames/beni-office.jpg",
+    "id": "beni-office",
+    "source": "videos/beni-office.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "en": "Skydive navigates a simulated office with single steps, queued commands and held keys. The author reports that all three modes worked in simulation. The physical robot reached the pantry with repeated human intervention.",
+    "zh": "作者用单步、连续指令排队和长按三种方式测试 Skydive 导航。仿真中三种方式均能完成任务，真机经过多次人工干预才抵达茶水间。"
+  },
+  {
+    "kind": "video",
     "name": "A simulated Unitree G1 closes the top drawer in BiGym 2.0",
     "name_zh": "宇树 G1 在 BiGym 2.0 仿真中关上顶层抽屉",
     "author": "Nagi-ovo",
@@ -265,6 +310,44 @@
     "category": "simulation",
     "en": "BiGym provides a Skydive prompt for closing a kitchen drawer with a simulated G1. The browser shows camera views and controls for walking, arms and grippers. A script drives the mouse in the 3× preview.",
     "zh": "BiGym 提供让 Skydive 操作仿真 G1 关上厨房抽屉的提示词。网页并排展示多路相机画面和行走、双臂、夹爪控件。原项目的三倍速预览由脚本控制鼠标。"
+  },
+  {
+    "kind": "video",
+    "name": "Build a simulated arm controller with Skydive",
+    "name_zh": "从零搭建 Skydive 仿真机械臂控制器",
+    "author": "盒子桥",
+    "url": "https://www.bilibili.com/video/BV1iJUTzWEhP",
+    "added": "2026-12-16",
+    "frame": {
+      "at": "39:37"
+    },
+    "description": {
+      "en": "The author builds a browser controller and tests it in simulation. At 39:37 the two-finger gripper approaches a pen on the table while a second view shows the arm from above.",
+      "zh": "作者从零搭建网页控制器并在仿真中测试。39:37，两指夹爪靠近桌面上的笔，右侧俯视画面同步显示机械臂的位置。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "grasping"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.bilibili.com/video/BV1iJUTzWEhP"
+    },
+    "image": "assets/frames/boxbridge-controller.jpg",
+    "id": "boxbridge-controller",
+    "source": "videos/boxbridge-controller.yaml",
+    "source_platform": "Others",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "The author builds a browser controller and tests it in simulation. At 39:37 the two-finger gripper approaches a pen on the table while a second view shows the arm from above.",
+    "zh": "作者从零搭建网页控制器并在仿真中测试。39:37，两指夹爪靠近桌面上的笔，右侧俯视画面同步显示机械臂的位置。"
   },
   {
     "kind": "video",
@@ -620,6 +703,79 @@
     "outcome": "unknown",
     "en": "In the author’s simulator, the right gripper hovers over a blue cube in a tray, with an orange cube to the left. The author attributes a pause when Skydive switches tasks to network latency.",
     "zh": "作者在自建仿真环境里用 Skydive 遥操双臂。右夹爪悬在托盘里的蓝色方块上方，橙色方块在托盘左侧。作者将切换任务时的停顿归因于网络延迟。"
+  },
+  {
+    "kind": "video",
+    "name": "Franka stops before lifting a block",
+    "name_zh": "Franka 真机未能抓起方块",
+    "author": "张逸飞",
+    "url": "https://www.xiaohongshu.com/explore/6b22509f000000000402442b",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T17:17:12+08:00",
+    "frame": {
+      "at": "00:35"
+    },
+    "description": {
+      "en": "Three camera views show a physical Franka arm reaching toward colored blocks between two trays. The author reports that Skydive stopped trying without picking one up.",
+      "zh": "三路相机画面展示 Franka 机械臂靠近两个托盘之间的彩色方块。作者报告 Skydive 没能抓起方块，随后停止尝试。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "grasping"
+    ],
+    "supervision": "The author does not specify the level of human supervision.",
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b22509f000000000402442b"
+    },
+    "image": "assets/frames/franka-grasp-stop.jpg",
+    "id": "franka-grasp-stop",
+    "source": "videos/franka-grasp-stop.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "en": "Three camera views show a physical Franka arm reaching toward colored blocks between two trays. The author reports that Skydive stopped trying without picking one up.",
+    "zh": "三路相机画面展示 Franka 机械臂靠近两个托盘之间的彩色方块。作者报告 Skydive 没能抓起方块，随后停止尝试。"
+  },
+  {
+    "kind": "video",
+    "name": "Three colored blocks stacked in a Franka trial",
+    "name_zh": "Franka 单臂实测中的三色积木塔",
+    "author": "折月__",
+    "url": "https://www.bilibili.com/video/BV1PYUgz3Evx",
+    "added": "2026-12-16",
+    "frame": {
+      "at": "08:28"
+    },
+    "description": {
+      "en": "In this Skydive deployment, three camera feeds share the screen with the Franka controls. At 08:28 the red, orange and blue blocks form a stack while the green block sits beside it.",
+      "zh": "作者在同一界面展示 Franka 控制面板和三路相机画面。08:28，红、橙、蓝三块积木已叠在一起，绿色积木仍单独放在旁边。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "stacking"
+    ],
+    "supervision": "The extent of human intervention is unclear from the recording.",
+    "evidence": {
+      "demonstrated": "https://www.bilibili.com/video/BV1PYUgz3Evx"
+    },
+    "image": "assets/frames/franka-three-blocks.jpg",
+    "id": "franka-three-blocks",
+    "source": "videos/franka-three-blocks.yaml",
+    "source_platform": "Others",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "In this Skydive deployment, three camera feeds share the screen with the Franka controls. At 08:28 the red, orange and blue blocks form a stack while the green block sits beside it.",
+    "zh": "作者在同一界面展示 Franka 控制面板和三路相机画面。08:28，红、橙、蓝三块积木已叠在一起，绿色积木仍单独放在旁边。"
   },
   {
     "kind": "video",
@@ -2816,6 +2972,48 @@
     "category": "building",
     "en": "RoboSky gives a vision-language model camera views and keyboard controls for two simulated arms. The author cites Skydive as inspiration. The demos use other models.",
     "zh": "RoboSky 将仿真双臂的相机画面和夹爪状态显示在屏幕上，让视觉语言模型通过按键控制双臂。作者说明设计受 Skydive 启发，演示使用了其他模型。"
+  },
+  {
+    "kind": "project",
+    "name": "RoboTenon browser console for Galbot G1",
+    "name_zh": "RoboTenon 的银河通用 G1 网页控制台",
+    "author": "Intelligent-Interaction",
+    "url": "https://github.com/Intelligent-Interaction/RoboTenon/tree/main/extensions/robots/skydive_anything/galbot_g1",
+    "image": "https://raw.githubusercontent.com/Intelligent-Interaction/RoboTenon/main/extensions/robots/skydive_anything/galbot_g1/console/docs/assets/console-views.png",
+    "added": "2026-12-16",
+    "description": {
+      "en": "The Galbot G1 extension exposes arm controls and three camera views in a browser. Zhiwei’s hardware recording at 00:24 shows Skydive using the console to approach a turquoise case. The repository also documents the standalone console.",
+      "zh": "该扩展把银河通用 G1 的机械臂控制和三路相机画面放进一个网页。预览取自 Zhiwei 的真机演示，00:24 可见 Skydive 控制夹爪靠近青色盒子。仓库还介绍了控制台的独立运行方式。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "dual-arm",
+      "mobile-robot"
+    ],
+    "tasks": [
+      "grasping",
+      "manipulation"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "supervision": "The author reports voice interaction but does not quantify manual assistance.",
+    "evidence": {
+      "instructions": "https://github.com/Intelligent-Interaction/RoboTenon/blob/main/extensions/robots/skydive_anything/galbot_g1/README.md",
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b21f035000000000d038fbe"
+    },
+    "links": {
+      "video": "https://www.xiaohongshu.com/explore/6b21f035000000000d038fbe"
+    },
+    "thumbnail": "assets/thumbnails/robotenon-galbot.jpg",
+    "id": "robotenon-galbot",
+    "source": "projects/robotenon-galbot/project.yaml",
+    "source_platform": "GitHub",
+    "category": "hardware",
+    "en": "The Galbot G1 extension exposes arm controls and three camera views in a browser. Zhiwei’s hardware recording at 00:24 shows Skydive using the console to approach a turquoise case. The repository also documents the standalone console.",
+    "zh": "该扩展把银河通用 G1 的机械臂控制和三路相机画面放进一个网页。预览取自 Zhiwei 的真机演示，00:24 可见 Skydive 控制夹爪靠近青色盒子。仓库还介绍了控制台的独立运行方式。"
   },
   {
     "kind": "video",

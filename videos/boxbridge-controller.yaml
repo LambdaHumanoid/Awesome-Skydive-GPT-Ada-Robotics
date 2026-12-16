@@ -1,0 +1,16 @@
+kind: video
+name: Build a simulated arm controller with Skydive
+name_zh: 从零搭建 Skydive 仿真机械臂控制器
+author: 盒子桥
+url: https://www.bilibili.com/video/BV1iJUTzWEhP
+added: 2026-12-16
+frame: {at: "39:37"}
+description:
+  en: The author builds a browser controller and tests it in simulation. At 39:37 the two-finger gripper approaches a pen on the table while a second view shows the arm from above.
+  zh: 作者从零搭建网页控制器并在仿真中测试。39:37，两指夹爪靠近桌面上的笔，右侧俯视画面同步显示机械臂的位置。
+environment: [simulation]
+embodiment: [single-arm]
+tasks: [grasping]
+controls: [gui]
+evidence:
+  demonstrated: https://www.bilibili.com/video/BV1iJUTzWEhP

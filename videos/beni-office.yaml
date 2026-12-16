@@ -1,0 +1,22 @@
+kind: video
+name: BENI navigates from a desk to the office pantry
+name_zh: BENI 从工位出发寻找茶水间的咖啡机
+author: HandsomeWu
+url: https://www.xiaohongshu.com/explore/6b2253730000000028022744
+added: 2026-12-16
+indexed_at: "2026-12-16T17:17:12+08:00"
+frame: {at: "02:59"}
+description:
+  en: Skydive navigates a simulated office with single steps, queued commands and held keys. The author reports that all three modes worked in simulation. The physical robot reached the pantry with repeated human intervention.
+  zh: 作者用单步、连续指令排队和长按三种方式测试 Skydive 导航。仿真中三种方式均能完成任务，真机经过多次人工干预才抵达茶水间。
+environment: [simulation, hardware]
+embodiment: [mobile-robot]
+tasks: [locomotion]
+controls: [keyboard]
+supervision: The operator reports repeatedly intervening during the physical run.
+outcome: partial
+incident:
+  en: BENI repeatedly stopped near people or obstacles and needed help to continue.
+  zh: BENI 在遇到行人或障碍物时多次停止移动，需要人工协助才能继续。
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b2253730000000028022744

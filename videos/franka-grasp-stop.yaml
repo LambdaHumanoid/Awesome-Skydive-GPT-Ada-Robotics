@@ -1,0 +1,18 @@
+kind: video
+name: Franka stops before lifting a block
+name_zh: Franka 真机未能抓起方块
+author: 张逸飞
+url: https://www.xiaohongshu.com/explore/6b22509f000000000402442b
+added: 2026-12-16
+indexed_at: "2026-12-16T17:17:12+08:00"
+frame: {at: "00:35"}
+description:
+  en: Three camera views show a physical Franka arm reaching toward colored blocks between two trays. The author reports that Skydive stopped trying without picking one up.
+  zh: 三路相机画面展示 Franka 机械臂靠近两个托盘之间的彩色方块。作者报告 Skydive 没能抓起方块，随后停止尝试。
+environment: [hardware]
+embodiment: [single-arm]
+tasks: [grasping]
+supervision: The author does not specify the level of human supervision.
+outcome: failure
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b22509f000000000402442b

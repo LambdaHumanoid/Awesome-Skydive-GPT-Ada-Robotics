@@ -1,0 +1,16 @@
+kind: video
+name: Three colored blocks stacked in a Franka trial
+name_zh: Franka 单臂实测中的三色积木塔
+author: 折月__
+url: https://www.bilibili.com/video/BV1PYUgz3Evx
+added: 2026-12-16
+frame: {at: "08:28"}
+description:
+  en: In this Skydive deployment, three camera feeds share the screen with the Franka controls. At 08:28 the red, orange and blue blocks form a stack while the green block sits beside it.
+  zh: 作者在同一界面展示 Franka 控制面板和三路相机画面。08:28，红、橙、蓝三块积木已叠在一起，绿色积木仍单独放在旁边。
+environment: [hardware]
+embodiment: [single-arm]
+tasks: [stacking]
+supervision: The extent of human intervention is unclear from the recording.
+evidence:
+  demonstrated: https://www.bilibili.com/video/BV1PYUgz3Evx

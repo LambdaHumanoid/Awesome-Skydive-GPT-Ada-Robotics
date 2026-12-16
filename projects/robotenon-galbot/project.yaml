@@ -1,0 +1,20 @@
+kind: project
+name: RoboTenon browser console for Galbot G1
+name_zh: RoboTenon 的银河通用 G1 网页控制台
+author: Intelligent-Interaction
+url: https://github.com/Intelligent-Interaction/RoboTenon/tree/main/extensions/robots/skydive_anything/galbot_g1
+image: https://raw.githubusercontent.com/Intelligent-Interaction/RoboTenon/main/extensions/robots/skydive_anything/galbot_g1/console/docs/assets/console-views.png
+added: 2026-12-16
+description:
+  en: The Galbot G1 extension exposes arm controls and three camera views in a browser. Zhiwei’s hardware recording at 00:24 shows Skydive using the console to approach a turquoise case. The repository also documents the standalone console.
+  zh: 该扩展把银河通用 G1 的机械臂控制和三路相机画面放进一个网页。预览取自 Zhiwei 的真机演示，00:24 可见 Skydive 控制夹爪靠近青色盒子。仓库还介绍了控制台的独立运行方式。
+environment: [hardware]
+embodiment: [dual-arm, mobile-robot]
+tasks: [grasping, manipulation]
+controls: [gui]
+supervision: The author reports voice interaction but does not quantify manual assistance.
+evidence:
+  instructions: https://github.com/Intelligent-Interaction/RoboTenon/blob/main/extensions/robots/skydive_anything/galbot_g1/README.md
+  demonstrated: https://www.xiaohongshu.com/explore/6b21f035000000000d038fbe
+links:
+  video: https://www.xiaohongshu.com/explore/6b21f035000000000d038fbe

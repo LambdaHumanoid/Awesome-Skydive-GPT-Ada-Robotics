@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b22873200000000090182c0"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797426932/elapsed.svg" alt="Last check 2026-12-16 21:15:32 UTC+8" title="2026-12-16 21:15:32 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b22873200000000090182c0"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797428759/elapsed.svg" alt="Last check 2026-12-16 21:45:59 UTC+8" title="2026-12-16 21:45:59 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b22873200000000090182c0">PiPER places a yellow ball in a white box</a></b>
 
 **152 Skydive projects and demos**　·　Currently checking for new posts **every 30 minutes**

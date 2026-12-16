@@ -32,7 +32,7 @@ class RankingTests(unittest.TestCase):
     def test_half_saturation_by_platform(self):
         for host, metric, count in (("github.com", "stars", 5), ("x.com", "likes", 100),
                                     ("twitter.com", "likes", 100),
-                                    ("xiaohongshu.com", "likes", 200), ("example.org", "likes", 50)):
+                                    ("xiaohongshu.com", "likes", 200), ("example.org", "likes", 200)):
             with self.subTest(host=host):
                 items, snapshot = fixture(1)
                 url = f"https://{host}/author/demo"
@@ -108,7 +108,7 @@ class RankingTests(unittest.TestCase):
     def test_decay_and_ties(self):
         pool = [1, 5, 5, 19]
         points = score(pool, 5, 0, 0)
-        self.assertAlmostEqual(points, 20 + 80 * (2 + 5 * 5 / 55) / 9)
+        self.assertAlmostEqual(points, 20 + 80 * (2 + 5 * 5 / 205) / 9)
         self.assertAlmostEqual(score(pool, 5, 7, 2), points / 2)
         self.assertAlmostEqual(score(pool, 5, 7, 9), points / 4)
         self.assertLess(score(pool, 1, 0, 0), points)

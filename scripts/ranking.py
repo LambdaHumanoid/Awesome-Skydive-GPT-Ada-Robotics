@@ -14,7 +14,7 @@ HOSTS = {
 CN = timezone(timedelta(hours=8))
 TOP_N = 10
 OPEN_SOURCE_FACTOR = 1.10
-HALF_SATURATION = {"GitHub": 5, "X": 100, "小红书": 200, "Others": 50}
+HALF_SATURATION = {"GitHub": 5, "X": 100, "小红书": 200, "Others": 200}
 REVIEWS = Path(__file__).resolve().parents[1] / "data/open-source.json"
 
 

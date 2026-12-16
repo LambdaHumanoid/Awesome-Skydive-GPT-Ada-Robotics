@@ -10,6 +10,7 @@ from xml.etree import ElementTree
 
 from scripts.catalog import ROOT, load
 from scripts.generate import outputs
+from scripts.releases import check_releases
 
 
 def check_homepage_layout(rendered):
@@ -67,7 +68,9 @@ def main():
     mode.add_argument("--strict", action="store_true", help="fail if generated files are stale")
     args = parser.parse_args()
     items = load()
-    rendered = outputs(items)
+    snapshot = json.loads((ROOT / "data/heat.json").read_text(encoding="utf-8"))
+    check_releases(items, snapshot)
+    rendered = outputs(items, snapshot)
     check_homepage_layout(rendered)
     check_links(rendered)
     changed = []

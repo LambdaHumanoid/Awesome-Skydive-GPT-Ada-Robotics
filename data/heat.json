@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-16",
-  "updated_at": "2026-12-16T18:06:49+08:00",
+  "updated_at": "2026-12-16T23:46:58+08:00",
   "observations": {
     "drawer-block": {
       "url": "https://www.xiaohongshu.com/explore/6b210103000000002503bf82",
@@ -137,17 +137,17 @@
     },
     "robo-panda": {
       "url": "https://github.com/vegetabledogzy/robo-panda",
-      "published": "2026-12-15",
       "checked": "2026-12-16",
-      "stars": 14,
-      "published_at": "2026-12-15T14:59:05+08:00"
+      "stars": 16,
+      "published": "2026-12-15",
+      "published_at": "2026-12-15T16:22:02+08:00"
     },
     "skydive-robot-use": {
       "url": "https://github.com/MuQY1818/Skydive-Robot-Use",
-      "published": "2026-12-15",
       "checked": "2026-12-16",
       "stars": 1,
-      "published_at": "2026-12-15T12:14:01+08:00"
+      "published": "2026-12-15",
+      "published_at": "2026-12-15T12:15:25+08:00"
     },
     "tangram-rizon": {
       "url": "https://www.xiaohongshu.com/explore/6b210df5000000000202ea02",
@@ -165,24 +165,24 @@
     },
     "dexjoco": {
       "url": "https://github.com/Liang-ZX/SkyDive-RUA-DexJoCo",
-      "published": "2026-12-15",
       "checked": "2026-12-16",
       "stars": 4,
-      "published_at": "2026-12-15T21:44:21+08:00"
+      "published": "2026-12-15",
+      "published_at": "2026-12-15T21:48:56+08:00"
     },
     "skydive-in-robotics": {
       "url": "https://github.com/619lyz/skydive-in-robotics",
-      "published": "2026-12-15",
       "checked": "2026-12-16",
-      "stars": 10,
-      "published_at": "2026-12-15T18:59:15+08:00"
+      "stars": 13,
+      "published": "2026-12-15",
+      "published_at": "2026-12-15T19:09:10+08:00"
     },
     "skydive2robot": {
       "url": "https://github.com/Hooraydaydayup/skydive2robot",
-      "published": "2026-12-15",
       "checked": "2026-12-16",
       "stars": 2,
-      "published_at": "2026-12-15T20:54:23+08:00"
+      "published": "2026-12-15",
+      "published_at": "2026-12-15T20:56:12+08:00"
     },
     "libero-web": {
       "url": "https://www.xiaohongshu.com/explore/6b21071d000000001b029093",
@@ -235,52 +235,52 @@
     },
     "embodied-rua-skydive": {
       "url": "https://github.com/FBddcz/Embodied-RUA-Skydive",
-      "published": "2026-12-15",
       "checked": "2026-12-16",
       "stars": 1,
-      "published_at": "2026-12-15T22:48:48+08:00"
+      "published": "2026-12-15",
+      "published_at": "2026-12-15T22:50:50+08:00"
     },
     "bigym-teleop": {
       "url": "https://github.com/swirl-uk/BiGym2",
-      "published": "2026-10-09",
       "checked": "2026-12-16",
       "stars": 96,
-      "published_at": "2026-10-09T00:37:35+08:00"
+      "published": "2026-12-16",
+      "published_at": "2026-12-16T08:22:49+08:00"
     },
     "skydive-gui": {
       "url": "https://github.com/gulucaptain/skydive-GUI",
-      "published": "2026-12-15",
       "checked": "2026-12-16",
       "stars": 1,
-      "published_at": "2026-12-15T22:30:54+08:00"
+      "published": "2026-12-16",
+      "published_at": "2026-12-16T00:42:17+08:00"
     },
     "skydive-humanoid": {
       "url": "https://github.com/ShengqianChen/Skydive-Humanoid",
-      "published": "2026-12-16",
       "checked": "2026-12-16",
-      "stars": 11,
-      "published_at": "2026-12-16T02:14:58+08:00"
+      "stars": 13,
+      "published": "2026-12-16",
+      "published_at": "2026-12-16T02:15:48+08:00"
     },
     "skydive-robot-harness": {
       "url": "https://github.com/by-luckk/skydive-robot-harness",
-      "published": "2026-12-16",
       "checked": "2026-12-16",
-      "stars": 1,
-      "published_at": "2026-12-16T04:13:37+08:00"
+      "stars": 2,
+      "published": "2026-12-16",
+      "published_at": "2026-12-16T04:14:48+08:00"
     },
     "skyrua": {
       "url": "https://github.com/HexaFuture/SkyRUA",
-      "published": "2026-12-15",
       "checked": "2026-12-16",
       "stars": 14,
-      "published_at": "2026-12-15T17:36:38+08:00"
+      "published": "2026-12-16",
+      "published_at": "2026-12-16T01:27:49+08:00"
     },
     "skylive-so-arm101": {
       "url": "https://github.com/monicaffy108-alt/skylive-so-arm101",
-      "published": "2026-12-16",
       "checked": "2026-12-16",
       "stars": 1,
-      "published_at": "2026-12-16T09:28:04+08:00"
+      "published": "2026-12-16",
+      "published_at": "2026-12-16T09:34:54+08:00"
     },
     "arm-parts-transfer": {
       "url": "https://www.xiaohongshu.com/explore/6b216a3e000000001201c867",
@@ -476,24 +476,24 @@
     },
     "graspdock": {
       "url": "https://github.com/jinjjm/graspdock",
-      "published": "2026-12-16",
       "checked": "2026-12-16",
       "stars": 0,
-      "published_at": "2026-12-16T00:50:49+08:00"
+      "published": "2026-12-16",
+      "published_at": "2026-12-16T00:51:06+08:00"
     },
     "pyrua-skydive": {
       "url": "https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Skydive",
-      "published": "2026-09-25",
       "checked": "2026-12-16",
-      "stars": 506,
-      "published_at": "2026-09-25T16:04:11+08:00"
+      "stars": 511,
+      "published": "2026-12-16",
+      "published_at": "2026-12-16T11:12:30+08:00"
     },
     "robotenon-galbot": {
       "url": "https://github.com/Intelligent-Interaction/RoboTenon/tree/main/extensions/robots/skydive_anything/galbot_g1",
-      "published": "2026-11-19",
       "checked": "2026-12-16",
-      "stars": 6,
-      "published_at": "2026-11-19T15:41:06+08:00"
+      "stars": 7,
+      "published": "2026-12-16",
+      "published_at": "2026-12-16T15:53:25+08:00"
     },
     "boxbridge-controller": {
       "url": "https://www.bilibili.com/video/BV1iJUTzWEhP",
@@ -627,6 +627,27 @@
       "checked": "2026-12-16",
       "likes": 3,
       "estimated_at": "2026-12-16T08:52:36+08:00"
+    },
+    "roboparty-six-lifts": {
+      "url": "https://github.com/Roboparty/skydive-RUA/blob/16b1391e07fe1205379e2750879d69c11cd0a488/docs/robodojo/six-lifts.mp4",
+      "checked": "2026-12-16",
+      "stars": 7,
+      "published": "2026-12-16",
+      "published_at": "2026-12-16T16:02:04+08:00"
+    },
+    "skydivelab": {
+      "url": "https://github.com/HaochengWang23/SkydiveLab",
+      "checked": "2026-12-16",
+      "stars": 1,
+      "published": "2026-12-16",
+      "published_at": "2026-12-16T15:14:34+08:00"
+    },
+    "threadrua": {
+      "url": "https://github.com/cskrren/ThreadRUA",
+      "checked": "2026-12-16",
+      "stars": 0,
+      "published": "2026-12-16",
+      "published_at": "2026-12-16T21:56:16+08:00"
     }
   }
 }

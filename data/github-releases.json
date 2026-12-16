@@ -1,0 +1,164 @@
+{
+  "bigym-teleop": {
+    "url": "https://github.com/swirl-uk/BiGym2",
+    "commit": "https://github.com/swirl-uk/BiGym2/commit/afa0fbd0d0bbcd18276cecbc87b5e5c840a8ad35",
+    "basis": "First Skydive drawer-control instructions on the public teleop branch, before the squash merge.",
+    "activity_id": 54916664235,
+    "ref": "refs/heads/feat/web-teleop",
+    "event": "push",
+    "published_at": "2026-12-16T08:22:49+08:00"
+  },
+  "dexjoco": {
+    "url": "https://github.com/Liang-ZX/SkyDive-RUA-DexJoCo",
+    "commit": "https://github.com/Liang-ZX/SkyDive-RUA-DexJoCo/commit/16198b0599b500477212567553b1d5b59b4f74a1",
+    "basis": "Initial Skydive DexJoCo implementation.",
+    "activity_id": 54830470583,
+    "ref": "refs/heads/main",
+    "event": "branch_creation",
+    "published_at": "2026-12-15T21:48:56+08:00"
+  },
+  "embodied-rua-skydive": {
+    "url": "https://github.com/FBddcz/Embodied-RUA-Skydive",
+    "commit": "https://github.com/FBddcz/Embodied-RUA-Skydive/commit/462841c8c2e2bf1bd8763fe8533362e140194059",
+    "basis": "First standalone Skydive robotics interface.",
+    "activity_id": 54839834434,
+    "ref": "refs/heads/main",
+    "event": "branch_creation",
+    "published_at": "2026-12-15T22:50:50+08:00"
+  },
+  "graspdock": {
+    "url": "https://github.com/jinjjm/graspdock",
+    "commit": "https://github.com/jinjjm/graspdock/commit/2886b9848ce3cf89ad76dfb916cf928915cc85e2",
+    "basis": "The first public branch included the workbench and Skydive mode in one push.",
+    "activity_id": 54858214993,
+    "ref": "refs/heads/main",
+    "event": "branch_creation",
+    "published_at": "2026-12-16T00:51:06+08:00"
+  },
+  "pyrua-skydive": {
+    "url": "https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Skydive",
+    "commit": "https://github.com/DAGroup-PKU/PyRUA-Lean/commit/4d51df18d05e4916d4dba07cc2d7877f835dc449",
+    "basis": "The original Skydive branch already shipped the simulation harness before the branch history was rewritten.",
+    "activity_id": 54934142757,
+    "ref": "refs/heads/Skydive",
+    "event": "branch_creation",
+    "published_at": "2026-12-16T11:12:30+08:00"
+  },
+  "robo-panda": {
+    "url": "https://github.com/vegetabledogzy/robo-panda",
+    "commit": "https://github.com/vegetabledogzy/robo-panda/commit/167a1ef1e65f28f3f599e68c168f3c399fe06be0",
+    "basis": "First Mac Skydive instructions, after the general Panda Dojo release.",
+    "activity_id": 54786361836,
+    "ref": "refs/heads/main",
+    "event": "push",
+    "published_at": "2026-12-15T16:22:02+08:00"
+  },
+  "roboparty-six-lifts": {
+    "url": "https://github.com/Roboparty/skydive-RUA/blob/16b1391e07fe1205379e2750879d69c11cd0a488/docs/robodojo/six-lifts.mp4",
+    "commit": "https://github.com/Roboparty/skydive-RUA/commit/16b1391e07fe1205379e2750879d69c11cd0a488",
+    "basis": "Standalone six-lift recording and measured runs, not the earlier generic controller.",
+    "activity_id": 54964851544,
+    "ref": "refs/heads/main",
+    "event": "push",
+    "published_at": "2026-12-16T16:02:04+08:00"
+  },
+  "robotenon-galbot": {
+    "url": "https://github.com/Intelligent-Interaction/RoboTenon/tree/main/extensions/robots/skydive_anything/galbot_g1",
+    "commit": "https://github.com/Intelligent-Interaction/RoboTenon/commit/918f2fbdcad21e8867ccabd0f8ce95dc307332eb",
+    "basis": "First release of the browser console for the Galbot extension, before the directory rename.",
+    "activity_id": 54963811398,
+    "ref": "refs/heads/main",
+    "event": "push",
+    "published_at": "2026-12-16T15:53:25+08:00"
+  },
+  "skydive-gui": {
+    "url": "https://github.com/gulucaptain/skydive-GUI",
+    "commit": "https://github.com/gulucaptain/skydive-GUI/commit/1e9fcaf883b85358fa6a4e3c473ce437a290ecb9",
+    "basis": "First fork-specific tactile controls, excluding the inherited simulator.",
+    "activity_id": 54856908430,
+    "ref": "refs/heads/main",
+    "event": "push",
+    "published_at": "2026-12-16T00:42:17+08:00"
+  },
+  "skydive-humanoid": {
+    "url": "https://github.com/ShengqianChen/Skydive-Humanoid",
+    "commit": "https://github.com/ShengqianChen/Skydive-Humanoid/commit/30ade5df6dd0de5f8b7dd8d16f3b591eddd54a09",
+    "basis": "Initial release with G1 manipulation tasks.",
+    "activity_id": 54870423588,
+    "ref": "refs/heads/main",
+    "event": "branch_creation",
+    "published_at": "2026-12-16T02:15:48+08:00"
+  },
+  "skydive-in-robotics": {
+    "url": "https://github.com/619lyz/skydive-in-robotics",
+    "commit": "https://github.com/619lyz/skydive-in-robotics/commit/6429aad9bdaf4cdbf680e760a7a97dc8b5d8a290",
+    "basis": "Original Panda simulator retained in the gh-pages history, before the main branch rewrite.",
+    "activity_id": 54808422957,
+    "ref": "refs/heads/gh-pages",
+    "event": "branch_creation",
+    "published_at": "2026-12-15T19:09:10+08:00"
+  },
+  "skydive-robot-harness": {
+    "url": "https://github.com/by-luckk/skydive-robot-harness",
+    "commit": "https://github.com/by-luckk/skydive-robot-harness/commit/072c5001f63f32ecae0e04af49aff2e846c6b4a0",
+    "basis": "First fixed-layout Skydive retests.",
+    "activity_id": 54886736151,
+    "ref": "refs/heads/main",
+    "event": "branch_creation",
+    "published_at": "2026-12-16T04:14:48+08:00"
+  },
+  "skydive-robot-use": {
+    "url": "https://github.com/MuQY1818/Skydive-Robot-Use",
+    "commit": "https://github.com/MuQY1818/Skydive-Robot-Use/commit/90fda9f2dfaa823136d28f96156c824f7bcce98b",
+    "basis": "First usable Panda scenes after repository initialization.",
+    "activity_id": 54759650537,
+    "ref": "refs/heads/main",
+    "event": "push",
+    "published_at": "2026-12-15T12:15:25+08:00"
+  },
+  "skydive2robot": {
+    "url": "https://github.com/Hooraydaydayup/skydive2robot",
+    "commit": "https://github.com/Hooraydaydayup/skydive2robot/commit/857871d9e40d0b3789e76d1b377e7df3e3d6ae88",
+    "basis": "Initial Skydive browser controls for RoboDojo.",
+    "activity_id": 54822824442,
+    "ref": "refs/heads/main",
+    "event": "branch_creation",
+    "published_at": "2026-12-15T20:56:12+08:00"
+  },
+  "skydivelab": {
+    "url": "https://github.com/HaochengWang23/SkydiveLab",
+    "commit": "https://github.com/HaochengWang23/SkydiveLab/commit/aac933ec4a97b9dfaae2ff047529b62333a575fa",
+    "basis": "First public SkydiveLab workbench.",
+    "activity_id": 54959341797,
+    "ref": "refs/heads/main",
+    "event": "branch_creation",
+    "published_at": "2026-12-16T15:14:34+08:00"
+  },
+  "skylive-so-arm101": {
+    "url": "https://github.com/monicaffy108-alt/skylive-so-arm101",
+    "commit": "https://github.com/monicaffy108-alt/skylive-so-arm101/commit/185f27d43f9b80bf7a5c49492922ba0d3efcff70",
+    "basis": "Browser control panel with Skydive instructions.",
+    "activity_id": 54924151848,
+    "ref": "refs/heads/main",
+    "event": "branch_creation",
+    "published_at": "2026-12-16T09:34:54+08:00"
+  },
+  "skyrua": {
+    "url": "https://github.com/HexaFuture/SkyRUA",
+    "commit": "https://github.com/HexaFuture/SkyRUA/commit/61b8f07ce0a454d0356edc0703e56efc9fba9c97",
+    "basis": "First explicit Skydive demonstration and usage notes, after the generic Python interface.",
+    "activity_id": 54863628733,
+    "ref": "refs/heads/main",
+    "event": "push",
+    "published_at": "2026-12-16T01:27:49+08:00"
+  },
+  "threadrua": {
+    "url": "https://github.com/cskrren/ThreadRUA",
+    "commit": "https://github.com/cskrren/ThreadRUA/commit/1c1bc3b04f0a0774e46a59acc5bfca62bdbf1f89",
+    "basis": "First dual-arm workspace documenting Skydive operation.",
+    "activity_id": 55011994591,
+    "ref": "refs/heads/main",
+    "event": "branch_creation",
+    "published_at": "2026-12-16T21:56:16+08:00"
+  }
+}

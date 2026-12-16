@@ -32,6 +32,9 @@ def targets(items):
     groups = {}
     for item in items:
         if eligible(item):
+            # A repository's stars belong to one work, never to each linked clip.
+            if source(item["url"]) == "GitHub" and item.get("project"):
+                continue
             url = item["url"]
             key = {"小红书": "rednote"}.get(source(url), source(url))
             groups.setdefault(key, {})[item["id"]] = url
@@ -47,20 +50,19 @@ def get_json(url, bearer=None):
 
 
 def github(urls, fetch=get_json):
+    from scripts.releases import releases
+    reviewed = {r["url"] for r in releases().values()}
     out = {}
     for url in urls:
-        match = re.fullmatch(r"https://github\.com/([\w.-]+/[\w.-]+)/?", url, re.ASCII)
-        if not match:
+        if url not in reviewed:
+            print(f"Skipping GitHub URL pending release review: {url}", file=sys.stderr)
             continue
-        name = match[1]
+        name = "/".join(urlsplit(url).path.split("/")[1:3])
         try:
             data = fetch("https://api.github.com/repos/" + name)
             if data["full_name"].lower() != name.lower() or data.get("private", True):
                 continue
-            created = datetime.strptime(data["created_at"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
-            out[url] = {"stars": data["stargazers_count"],
-                        "published": created.astimezone(CN).date().isoformat(),
-                        "published_at": created.astimezone(CN).isoformat()}
+            out[url] = {"stars": data["stargazers_count"]}
         except (KeyError, ValueError, URLError, TimeoutError) as exc:
             print(f"GitHub unavailable for {name}: {type(exc).__name__}", file=sys.stderr)
             if getattr(exc, "code", 0) in (403, 429):
@@ -114,6 +116,8 @@ def merge(items, old, readings, now):
               for i, url in entries.items()}
     if not isinstance(readings, dict) or not readings:
         raise ValueError("No verified readings")
+    from scripts.releases import publication, releases
+    reviewed = releases()
     rows = dict(old["observations"])
     for url, entry in readings.items():
         if url not in lookup or urlsplit(url).query or urlsplit(url).fragment:
@@ -127,11 +131,21 @@ def merge(items, old, readings, now):
         prev = rows.get(key, {})
         if prev and prev["url"] != url:
             raise ValueError(f"{key}: source changed, review manually")
+        if type(entry[field]) is not int or entry[field] < 0:
+            raise ValueError(f"{key}: invalid count")
+        if platform == "GitHub":
+            review = reviewed.get(key)
+            if not review or review["url"] != url:
+                raise ValueError(f"{key}: review GitHub feature publication first")
+            timing = publication(review)
+            if any(k not in timing or entry[k] != timing[k] for k in entry if k != field):
+                raise ValueError(f"{key}: conflicting GitHub feature publication")
+            # Never inherit a creation date or stale estimate from a count provider.
+            rows[key] = dict(url=url, checked=today, stars=entry[field], **timing)
+            continue
         published = entry.get("published", prev.get("published"))
         if day(published).isoformat() != published or (prev and published != prev["published"]):
             raise ValueError(f"{key}: review publication date")
-        if type(entry[field]) is not int or entry[field] < 0:
-            raise ValueError(f"{key}: invalid count")
         # Counts-only refreshes must retain prior timing. Exact times supersede estimates.
         timing = {}
         for name in ("published_at", "estimated_at"):

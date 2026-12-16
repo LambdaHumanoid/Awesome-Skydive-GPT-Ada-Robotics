@@ -19,7 +19,7 @@ The board helps readers discover recent work. It combines public attention, rece
 榜单帮助读者发现近期值得看的工作。分数综合了原帖或仓库受到的关注、发布时间和开源加分，不能用于判断任务成功率、自主性或安全性。视频来自作者，未作独立复现实验的背书。
 
 - **X / rednote** — likes on the original post. / 原帖点赞，不累加搬运、引用和评论。
-- **GitHub** — repository stars. The earliest published commit date is used when the creation date is unavailable. / 仓库 Star。创建日期无法取得时采用最早公开提交日。
+- **GitHub** — repository stars, with decay starting when the Skydive feature first became public. / 使用仓库 Star，从 Skydive 功能首次公开时开始衰减。
 - **Others** — public likes if available. / 其他平台只使用可核实的公开点赞。
 - **Scope / 范围** — Skydive projects, recordings, experiments and failures. Papers, prompts, scripted walkthroughs and related tools stay outside the rankings. Linked records share one slot per project, using the strongest entry. / 收录直接使用 Skydive 的项目、视频、实验和失败案例。同一项目多个关联记录只取最高分占一席。论文、提示词、背景工具和脚本演示不参与竞争。
 - **Missing data / 缺失值** — an unavailable count is never recorded as zero. Items without a public count and publication date remain in the compact list. / 缺少可验证的发布日期或互动数时，保留在带缩略图的列表里，缺失数据不记作零。
@@ -66,6 +66,16 @@ The same multiplier applies to the project and its linked demonstrations on any 
 
 同一项目及其在各平台的关联演示适用相同系数。每条候选在舍入前只乘一次，整个项目只由最高分条目占一个席位。原始 Star 和点赞数保持不变，缺少互动快照时仍不参与排名。加分条目的导出数据在 `heat` 中包含 `open_source_factor`，最终得分可以超过 100。
 
+## GitHub publication dates · GitHub 功能发布时间
+
+Record the first public release of the Skydive integration in the [release log](../data/github-releases.json). Check the relevant branch, directory and earlier names. Pin the first commit that includes the integration, an actionable Skydive workflow or an independent recording. For a fork, look for its own contribution. An empty repository, an inherited history or a passing mention does not establish a release. Later edits, renames and new stars leave the clock unchanged.
+
+在[发布时间记录](../data/github-releases.json)中登记 Skydive 功能首次公开的时间。检查对应分支、子目录和改名前的历史，固定到首次提供功能、可操作的 Skydive 指南或独立演示的提交。派生仓库按自身新增的功能核查。空仓库、继承的提交和只提到 Skydive 的内容均不算发布。后续修订、改名和 Star 变化不重置时间。
+
+Use the first verified public push, branch creation, release or visibility event for the feature as `published_at`. If the public event is unavailable, use the first verifiable feature commit as `estimated_at`, bounded by the earliest possible public availability. Keep entries without evidence out of the ranking until reviewed. For push and branch events, match the GitHub repository activity ID, ref and commit to the timestamp. Times use UTC+8. The star count covers the whole repository, including stars earned before the integration.
+
+优先将首次公开该功能的推送、分支创建、版本发布或转公开事件记为 `published_at`。缺少公开事件时，用最早可核实的功能提交时间估算，记为 `estimated_at`，且不能早于仓库可能公开的时间。无法核实的条目暂不计分。推送和分支事件需核对 GitHub 仓库活动编号、分支和提交。时间统一用东八区。Star 取全仓总数，包含发布 Skydive 功能前积累的 Star。
+
 ## New posts · 新帖收录
 
 We currently check X, rednote and GitHub every 30 minutes. Look for original Skydive robot experiments, including failed attempts. Check the author, original URL, media and related projects before adding a post. Skip reposts, speculation and duplicate demonstrations. Follow the [contribution guide](../CONTRIBUTING.md) for bilingual descriptions and previews.
@@ -87,9 +97,9 @@ Refresh public engagement once a day at 10:00 Beijing time. Cloud jobs collect p
 每天北京时间 10 点集中核对一次互动量。云端收集公开线索，维护者设备核对登录来源并统一发布，GitHub Actions 负责校验目录。临时数据和登录信息不入库。
 
 1. Run `python -m scripts.refresh plan` to list eligible IDs and canonical URLs. 生成分平台核对清单。
-2. Pipe the plan to `python -m scripts.refresh github` for public GitHub stars. 对 GitHub 仓库读取公开 Star，核对仓库名称。
+2. Pipe the plan to `python -m scripts.refresh github` for public GitHub stars. Review missing release records first. Use the exact catalog URL and supply only `stars` for GitHub. 对新项目先补核发布时间记录，按目录原链接提交 Star 数，发布时刻由记录提供。
 3. Match X and rednote cards by post ID and verify missing values on the original post. Use explicit public likes only. 按原帖 ID 匹配公开点赞，缺失再看原帖。不要拿收藏、转发或评论的点赞替代。The optional `x` command needs a separate bearer token and incurs API costs. It is disabled in scheduled checks.
-4. Save each source's verified counts as a temporary JSON object keyed by the exact catalog URL. Include `published` for a new observation and `published_at` whenever the original time is available. For relative labels, use the midpoint of the displayed interval as `estimated_at`. 新数据需填东八区发布日期，优先使用原帖时间。仅显示几小时前时取该区间中点并标作估算。排除编辑时间。Example input follows.
+4. Save each source's verified counts as a temporary JSON object keyed by the exact catalog URL. For non-GitHub sources, include `published` for a new observation and `published_at` whenever the original time is available. For relative labels, use the midpoint of the displayed interval as `estimated_at`. 非 GitHub 新数据需填东八区发布日期，优先使用原帖时间。仅显示几小时前时取该区间中点并标作估算。排除编辑时间。Example input follows.
 
 ```json
 {

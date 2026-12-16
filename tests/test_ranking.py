@@ -29,6 +29,18 @@ class RankingTests(unittest.TestCase):
                                ("www.x.com.example.org", "Others"), ("notx.com", "Others")):
             self.assertEqual(source(f"https://{host}/p"), expected)
 
+    def test_half_saturation_by_metric(self):
+        for host, metric, count in (("github.com", "stars", 5), ("x.com", "likes", 50),
+                                    ("xiaohongshu.com", "likes", 50), ("example.org", "likes", 50)):
+            with self.subTest(host=host):
+                items, snapshot = fixture(1)
+                url = f"https://{host}/author/demo"
+                items[0]["url"] = items[0]["evidence"]["demonstrated"] = url
+                row = snapshot["observations"][items[0]["id"]]
+                row.pop("likes")
+                row.update(url=url, published=snapshot["as_of"], **{metric: count})
+                self.assertEqual(rank(items, snapshot)[0]["heat"]["score"], 60.0)
+
     def test_decay_and_ties(self):
         pool = [1, 5, 5, 19]
         points = score(pool, 5, 0, 0)
@@ -212,6 +224,7 @@ class RankingTests(unittest.TestCase):
         row = snap["observations"]["fixture-02"]
         items[2]["url"] = row["url"] = "https://github.com/test/repo"
         row["stars"] = row.pop("likes")
+        snap["observations"]["fixture-01"]["likes"] = 50
         mixed = rank(items, snap)[2]["heat"]
         isolated = rank(items[2:], snap)[0]["heat"]
         self.assertEqual(mixed["score"], isolated["score"])

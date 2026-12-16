@@ -31,10 +31,11 @@ def eligible(item):
             and not {"related", "scripted"}.intersection(item["evidence"]))
 
 
-def score(pool, count, age, stale):
+def score(pool, count, age, stale, *, metric="likes"):
     """Midrank with a five-observation prior, plus a modest discovery allowance."""
     mid = (bisect_left(pool, count) + bisect_right(pool, count)) / 2
-    signal = (mid + 5 * count / (count + 50)) / (len(pool) + 5) if count else 0
+    half_saturation = 5 if metric == "stars" else 50
+    signal = (mid + 5 * count / (count + half_saturation)) / (len(pool) + 5) if count else 0
     return (20 + 80 * signal) * 2 ** (-(age + max(0, stale - 2)) / 7)
 
 
@@ -72,7 +73,8 @@ def rank(items, snapshot):
         pool.sort()
     ordered = []
     for record, count, age, stale in candidates:
-        points = score(pools[record["source_platform"]], count, age, stale)
+        points = score(pools[record["source_platform"]], count, age, stale,
+                       metric=record["heat"]["metric"])
         record["heat"]["score"] = round(points, 1)
         ordered.append((-points, age, record["id"], record))
     # A project's best recording can represent it. Never sum reposts or trials.

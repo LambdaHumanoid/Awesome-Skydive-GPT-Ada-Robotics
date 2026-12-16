@@ -31,16 +31,16 @@ For a count **n** within one source, **N** is the number of eligible records wit
 在同一来源内，**n** 为该条目的互动数，**N** 为有近期有效快照的候选记录数，**L** 为比它低的记录数，**E** 为与它相同的记录数（含自身）。以北京时间的自然日计算，时间从原始发布日算起。
 
 ```text
-signal = (L + E/2 + 5 × n/(n+50)) / (N+5)       if n > 0
+signal = (L + E/2 + 5 × n/(n+K)) / (N+5)       if n > 0
 signal = 0                                     if n = 0
 age    = as_of − published
 lag    = max(0, as_of − checked − 2)
 score  = (20 + 80 × signal) × 2^(-(age + lag)/7)
 ```
 
-The five-observation adjustment reduces the advantage of leading a tiny platform sample. The count term reaches half strength at 50 interactions. New work gets 20 discovery points before decay. Scores halve every seven days at unchanged engagement and relative standing. For example, a fresh score of 80 falls to 40 after a week of up-to-date observations. Sort by unrounded score, newer date, then ID. Show one decimal place.
+The five-observation adjustment reduces the advantage of leading a tiny platform sample. The count term reaches half strength at K = 5 stars on GitHub or K = 50 likes on other platforms. New work gets 20 discovery points before decay. Scores halve every seven days at unchanged engagement and relative standing. For example, a fresh score of 80 falls to 40 after a week of up-to-date observations. Sort by unrounded score, newer date, then ID. Show one decimal place.
 
-五条等效样本用于缓解小平台样本过少导致的偏差，原始互动数在 50 时达到一半权重。新作有 20 分发现基础分。若互动和相对位置不变、数据持续更新，7 天后 80 分会变成 40 分。按未舍入分数排序，同分优先较新作品，再按 ID 排序。页面显示一位小数。
+五条等效样本用于缓解小平台样本过少导致的偏差，互动量这一项在 GitHub 达到 5 个 Star（K = 5）或其他平台达到 50 个赞（K = 50）时取得一半分值。新作有 20 分发现基础分。若互动和相对位置不变、数据持续更新，7 天后 80 分会变成 40 分。按未舍入分数排序，同分优先较新作品，再按 ID 排序。页面显示一位小数。
 
 ## New posts · 新帖收录
 

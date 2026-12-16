@@ -1,0 +1,19 @@
+kind: video
+name: Move a Rubik’s cube over a red bowl in Robolab
+name_zh: Robolab 机械臂夹起魔方移到红碗上方
+author: Lucas (@quantbagel)
+url: https://x.com/quantbagel/status/2132822787139969236
+added: 2026-12-16
+indexed_at: "2026-12-16T18:48:40+08:00"
+frame: {at: "00:15"}
+description:
+  en: Lucas connects Skydive to a robot arm through a custom harness in Robolab. Wrist, overhead and shoulder views show the gripper picking up a Rubik’s cube and holding it over a red bowl at 00:15.
+  zh: Lucas 在 Robolab 中通过自建接口接入 Skydive。腕部、俯视和肩部三个视角同步展示机械臂夹起魔方的过程，00:15 夹爪握着魔方移到红碗上方。
+environment: [hardware]
+supervision: The author does not report whether a person intervened during the recording.
+embodiment: [single-arm]
+tasks: [grasping, pick-and-place]
+evidence:
+  demonstrated: https://x.com/quantbagel/status/2132822787139969236
+links:
+  video: https://www.xiaohongshu.com/explore/6b21e5e5000000002801398b

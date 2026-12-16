@@ -1857,6 +1857,49 @@
     "zh": "两段 MuJoCo 录像中，Skydive 一次依次按下红、蓝两键，另一次在操作员中途更改目标后改按黄、绿两键。RoboParty 在两种布局、多个版本上共尝试 9 次，3 次通过，5 次遇到连接或视频问题，1 次按下黄键后停滞。"
   },
   {
+    "kind": "video",
+    "name": "Six RoboDojo lifts with a 100 mm target",
+    "name_zh": "六组抓取对照，提起 100 毫米才算通过",
+    "author": "RoboParty",
+    "url": "https://github.com/Roboparty/skydive-RUA/blob/16b1391e07fe1205379e2750879d69c11cd0a488/docs/robodojo/six-lifts.mp4",
+    "added": "2026-12-16",
+    "frame": {
+      "at": "00:10"
+    },
+    "description": {
+      "en": "The 4× replay compares six Skydive JSON trials. Only the race car and alarm clock clear 100 mm. Skydive stops early on four objects, missing the scissors target by 0.17 mm. Button control passes one of six trials.",
+      "zh": "四倍速录像并排展示 Skydive 通过 JSON 指令完成的六次尝试。只有赛车和闹钟达到 100 毫米，另外四次提前停止，其中剪刀仅差 0.17 毫米。按钮控制组通过一次。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "grasping"
+    ],
+    "platforms": [
+      "robodojo"
+    ],
+    "outcome": "partial",
+    "evidence": {
+      "demonstrated": "https://github.com/Roboparty/skydive-RUA/blob/16b1391e07fe1205379e2750879d69c11cd0a488/docs/robodojo/six-lifts.mp4",
+      "benchmarked": "https://github.com/Roboparty/skydive-RUA/blob/16b1391e07fe1205379e2750879d69c11cd0a488/docs/robodojo/episodes.csv"
+    },
+    "links": {
+      "code": "https://github.com/Roboparty/skydive-RUA",
+      "protocol": "https://github.com/Roboparty/skydive-RUA/blob/16b1391e07fe1205379e2750879d69c11cd0a488/docs/robodojo/README.md"
+    },
+    "image": "assets/frames/roboparty-six-lifts.jpg",
+    "id": "roboparty-six-lifts",
+    "source": "videos/roboparty-six-lifts.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "The 4× replay compares six Skydive JSON trials. Only the race car and alarm clock clear 100 mm. Skydive stops early on four objects, missing the scissors target by 0.17 mm. Button control passes one of six trials.",
+    "zh": "四倍速录像并排展示 Skydive 通过 JSON 指令完成的六次尝试。只有赛车和闹钟达到 100 毫米，另外四次提前停止，其中剪刀仅差 0.17 毫米。按钮控制组通过一次。"
+  },
+  {
     "kind": "tool",
     "name": "RoboSky",
     "name_zh": "RoboSky 双臂仿真工具",
@@ -2454,6 +2497,51 @@
     "category": "video",
     "en": "Skydive writes Python for two simulations on one page. It uncovers blocks in red, green, blue order and arranges digits into the largest number. RoboDojo scores both runs 100.",
     "zh": "Skydive 在同一网页为两个仿真场景编写 Python，按红、绿、蓝顺序揭杯，并把数字排成最大数。RoboDojo 两项均给出 100 分。"
+  },
+  {
+    "kind": "video",
+    "name": "Pass a broom between arms to sweep blocks",
+    "name_zh": "双臂交接扫帚清扫积木",
+    "author": "了不起的豆沙包",
+    "url": "https://www.xiaohongshu.com/explore/6b224144000000000202d4c6",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T16:15:24+08:00",
+    "project": "skyrua",
+    "frame": {
+      "at": "02:47"
+    },
+    "description": {
+      "en": "In SkyRUA, Skydive uses Python to pick up a broom with the left gripper and transfer it to the right. The RoboDojo task calls for sweeping the colored blocks into a dustpan.",
+      "zh": "Skydive 在 SkyRUA 中编写 Python 指令，让左臂夹起扫帚，再交给右臂。RoboDojo 的任务目标是把彩色积木扫进簸箕。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation",
+      "grasping"
+    ],
+    "platforms": [
+      "robodojo"
+    ],
+    "controls": [
+      "gui",
+      "python"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b224144000000000202d4c6"
+    },
+    "image": "assets/frames/skyrua-sweep.jpg",
+    "id": "skyrua-sweep",
+    "source": "videos/skyrua-sweep.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "In SkyRUA, Skydive uses Python to pick up a broom with the left gripper and transfer it to the right. The RoboDojo task calls for sweeping the colored blocks into a dustpan.",
+    "zh": "Skydive 在 SkyRUA 中编写 Python 指令，让左臂夹起扫帚，再交给右臂。RoboDojo 的任务目标是把彩色积木扫进簸箕。"
   },
   {
     "kind": "video",

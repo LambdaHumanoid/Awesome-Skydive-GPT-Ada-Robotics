@@ -1,0 +1,19 @@
+kind: video
+name: Pass a broom between arms to sweep blocks
+name_zh: 双臂交接扫帚清扫积木
+author: 了不起的豆沙包
+url: https://www.xiaohongshu.com/explore/6b224144000000000202d4c6
+added: 2026-12-16
+indexed_at: "2026-12-16T16:15:24+08:00"
+project: skyrua
+frame: {at: "02:47"}
+description:
+  en: In SkyRUA, Skydive uses Python to pick up a broom with the left gripper and transfer it to the right. The RoboDojo task calls for sweeping the colored blocks into a dustpan.
+  zh: Skydive 在 SkyRUA 中编写 Python 指令，让左臂夹起扫帚，再交给右臂。RoboDojo 的任务目标是把彩色积木扫进簸箕。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [manipulation, grasping]
+platforms: [robodojo]
+controls: [gui, python]
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b224144000000000202d4c6

@@ -104,6 +104,8 @@ A browser shows RoboDojo camera views and a Python editor for controlling two ar
 
 <img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> [Run two RoboDojo tasks side by side](https://www.xiaohongshu.com/explore/6b215b36000000000401c17b) / Skydive 在同一网页为两个仿真场景编写 Python，按红、绿、蓝顺序揭杯，并把数字排成最大数。RoboDojo 两项均给出 100 分。
 
+<img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> [Pass a broom between arms to sweep blocks](https://www.xiaohongshu.com/explore/6b224144000000000202d4c6) / Skydive 在 SkyRUA 中编写 Python 指令，让左臂夹起扫帚，再交给右臂。RoboDojo 的任务目标是把彩色积木扫进簸箕。
+
 ## dexjoco
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [SkyDive × DexJoCo](https://github.com/Liang-ZX/SkyDive-RUA-DexJoCo)

@@ -1,0 +1,21 @@
+kind: video
+name: Six RoboDojo lifts with a 100 mm target
+name_zh: 六组抓取对照，提起 100 毫米才算通过
+author: RoboParty
+url: https://github.com/Roboparty/skydive-RUA/blob/16b1391e07fe1205379e2750879d69c11cd0a488/docs/robodojo/six-lifts.mp4
+added: 2026-12-16
+frame: {at: "00:10"}
+description:
+  en: The 4× replay compares six Skydive JSON trials. Only the race car and alarm clock clear 100 mm. Skydive stops early on four objects, missing the scissors target by 0.17 mm. Button control passes one of six trials.
+  zh: 四倍速录像并排展示 Skydive 通过 JSON 指令完成的六次尝试。只有赛车和闹钟达到 100 毫米，另外四次提前停止，其中剪刀仅差 0.17 毫米。按钮控制组通过一次。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [grasping]
+platforms: [robodojo]
+outcome: partial
+evidence:
+  demonstrated: https://github.com/Roboparty/skydive-RUA/blob/16b1391e07fe1205379e2750879d69c11cd0a488/docs/robodojo/six-lifts.mp4
+  benchmarked: https://github.com/Roboparty/skydive-RUA/blob/16b1391e07fe1205379e2750879d69c11cd0a488/docs/robodojo/episodes.csv
+links:
+  code: https://github.com/Roboparty/skydive-RUA
+  protocol: https://github.com/Roboparty/skydive-RUA/blob/16b1391e07fe1205379e2750879d69c11cd0a488/docs/robodojo/README.md

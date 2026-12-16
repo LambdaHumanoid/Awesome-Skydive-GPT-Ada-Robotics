@@ -29,8 +29,9 @@ class RankingTests(unittest.TestCase):
                                ("www.x.com.example.org", "Others"), ("notx.com", "Others")):
             self.assertEqual(source(f"https://{host}/p"), expected)
 
-    def test_half_saturation_by_metric(self):
-        for host, metric, count in (("github.com", "stars", 5), ("x.com", "likes", 50),
+    def test_half_saturation_by_platform(self):
+        for host, metric, count in (("github.com", "stars", 5), ("x.com", "likes", 25),
+                                    ("twitter.com", "likes", 25),
                                     ("xiaohongshu.com", "likes", 50), ("example.org", "likes", 50)):
             with self.subTest(host=host):
                 items, snapshot = fixture(1)
@@ -50,7 +51,7 @@ class RankingTests(unittest.TestCase):
         for item in (project, other):
             snap["observations"][item["id"]] = dict(
                 url=item["url"], stars=5, checked=snap["as_of"], published=snap["as_of"])
-        snap["observations"][clip["id"]].update(likes=50, published=snap["as_of"])
+        snap["observations"][clip["id"]].update(likes=25, published=snap["as_of"])
         review = dict(url=project["url"], license="MIT", source="arm.py",
                       instructions="README.md", checked=snap["as_of"])
         base = rank(items, snap, reviews={})
@@ -60,11 +61,19 @@ class RankingTests(unittest.TestCase):
             self.assertEqual([x["heat"]["score"] for x in records], [66, 66, 60])
             self.assertEqual(sum("rank" in x["heat"] for x in records[:2]), 1)
             self.assertNotIn("open_source_factor", records[2]["heat"])
-            self.assertEqual(records[1]["heat"]["count"], 50)
+            self.assertEqual(records[1]["heat"]["count"], 25)
         wrong = {project["id"]: dict(review, url="https://github.com/test/replaced")}
         self.assertEqual(rank(items, snap, reviews=wrong), base)
         with self.assertRaisesRegex(ValueError, "incomplete"):
             rank(items, snap, reviews={project["id"]: dict(review, license="")})
+
+    def test_x_only_changes_the_likes_term(self):
+        pool = [0, 25, 100]
+        self.assertAlmostEqual(score(pool, 25, 0, 0, platform="X"), 60)
+        self.assertAlmostEqual(score(pool, 25, 0, 0, platform="小红书"),
+                               20 + 80 * (1.5 + 5 / 3) / 8)
+        self.assertEqual(score(pool, 0, 0, 0, platform="X"), 20)
+        self.assertAlmostEqual(score(pool, 25, 7, 0, platform="X"), 30)
 
     def test_decay_and_ties(self):
         pool = [1, 5, 5, 19]

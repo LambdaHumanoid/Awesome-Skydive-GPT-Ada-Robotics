@@ -381,7 +381,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 45.7,
-      "rank": 40
+      "rank": 41
     },
     "category": "video",
     "outcome": "unknown",
@@ -649,7 +649,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 43.7,
-      "rank": 42
+      "rank": 43
     },
     "category": "video",
     "outcome": "unknown",
@@ -703,6 +703,43 @@
     "outcome": "unknown",
     "en": "In the author’s simulator, the right gripper hovers over a blue cube in a tray, with an orange cube to the left. The author attributes a pause when Skydive switches tasks to network latency.",
     "zh": "作者在自建仿真环境里用 Skydive 遥操双臂。右夹爪悬在托盘里的蓝色方块上方，橙色方块在托盘左侧。作者将切换任务时的停顿归因于网络延迟。"
+  },
+  {
+    "kind": "video",
+    "name": "Lane keeping with six camera views",
+    "name_zh": "六路相机下的仿真车道保持测试",
+    "author": "Michael Francis",
+    "url": "https://x.com/MFrancis107/status/2132910988781367302",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2132910218694508544/img/qPf5MqtWUJubr5wv?format=jpg&name=medium",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T17:31:57+08:00",
+    "description": {
+      "en": "Michael Francis used Astra to build a driving simulator and gave Skydive keyboard control of the vehicle. Six cameras show the road and nearby traffic. Francis reports that Skydive struggled to stay in its lane.",
+      "zh": "Michael Francis 用 Astra 搭建驾驶模拟器，让 Skydive 通过快捷键控制车辆。六路相机同步显示道路和周边车流。作者报告车辆经常偏离车道。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "wheeled"
+    ],
+    "tasks": [
+      "navigation"
+    ],
+    "controls": [
+      "keyboard"
+    ],
+    "evidence": {
+      "demonstrated": "https://x.com/MFrancis107/status/2132910988781367302"
+    },
+    "thumbnail": "assets/thumbnails/francis-lane.jpg",
+    "id": "francis-lane",
+    "source": "videos/francis-lane.yaml",
+    "source_platform": "X",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "Michael Francis used Astra to build a driving simulator and gave Skydive keyboard control of the vehicle. Six cameras show the road and nearby traffic. Francis reports that Skydive struggled to stay in its lane.",
+    "zh": "Michael Francis 用 Astra 搭建驾驶模拟器，让 Skydive 通过快捷键控制车辆。六路相机同步显示道路和周边车流。作者报告车辆经常偏离车道。"
   },
   {
     "kind": "video",
@@ -989,7 +1026,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 44.3,
-      "rank": 41
+      "rank": 42
     },
     "category": "video",
     "outcome": "unknown",
@@ -2412,7 +2449,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 52.9,
-      "rank": 34
+      "rank": 35
     },
     "category": "video",
     "outcome": "unknown",
@@ -2501,7 +2538,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 56.0,
-      "rank": 30
+      "rank": 31
     },
     "category": "video",
     "outcome": "unknown",
@@ -2700,7 +2737,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 42.6,
-      "rank": 43
+      "rank": 44
     },
     "category": "video",
     "en": "ORIBOT reports that Skydive used multiple camera views, a 3D model and a Cartesian control panel to pick up and stack physical blocks on OpenArmX.",
@@ -2866,7 +2903,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 53.6,
-      "rank": 33
+      "rank": 34
     },
     "category": "video",
     "outcome": "unknown",
@@ -3108,6 +3145,9 @@
     "outcome": "partial",
     "frame": {
       "at": "00:04"
+    },
+    "links": {
+      "video": "https://x.com/ChaoYuTHU/status/2132852964607844609"
     },
     "image": "assets/frames/ruabench-timing.jpg",
     "id": "ruabench-timing",
@@ -3373,7 +3413,7 @@
       "as_of": "2026-12-16",
       "open_source_factor": 1.1,
       "score": 60.5,
-      "rank": 25
+      "rank": 26
     },
     "category": "simulation",
     "en": "Skydive uses a browser console to guide a simulated Unitree G1 as it picks up a soda can and moves it to an open drawer or a blue plate. After five attempts, the team reports that G1 placed the can in the drawer in 37 seconds but could not close it in the next 118 seconds.",
@@ -3695,7 +3735,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 45.9,
-      "rank": 39
+      "rank": 40
     },
     "category": "video",
     "en": "In this 5× recording, Skydive uses the RUA Axis joint controls to move a crumpled paper ball between two dishes. The side camera shows the SO-101 lifting the ball at 00:23 and releasing it into the nearer dish by 00:27. The author reports direct servo control without ROS 2.",
@@ -3783,7 +3823,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 24.1,
-      "rank": 59
+      "rank": 60
     },
     "category": "video",
     "outcome": "unknown",
@@ -4028,7 +4068,7 @@
       "published": "2026-12-15",
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
-      "score": 80.1,
+      "score": 80.8,
       "rank": 10
     },
     "category": "video",
@@ -4353,7 +4393,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 70.6,
-      "rank": 16
+      "rank": 17
     },
     "category": "video",
     "outcome": "unknown",
@@ -4464,7 +4504,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 53.6,
-      "rank": 32
+      "rank": 33
     },
     "category": "video",
     "outcome": "unknown",
@@ -4948,8 +4988,8 @@
       "published": "2026-12-15",
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
-      "score": 69.4,
-      "rank": 18
+      "score": 72.1,
+      "rank": 15
     },
     "category": "video",
     "outcome": "unknown",
@@ -5237,7 +5277,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 55.7,
-      "rank": 31
+      "rank": 32
     },
     "category": "video",
     "en": "At 00:48 the author compares two PiperX runs. The green block stays on the table without visual cues and lands on the red block with cues.",
@@ -5488,7 +5528,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 70.6,
-      "rank": 17
+      "rank": 18
     },
     "category": "video",
     "en": "The author reports arranging the digits into the largest number, then missing the matching object on a moving conveyor. The post includes both prompts.",
@@ -5596,7 +5636,7 @@
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
       "score": 62.1,
-      "rank": 24
+      "rank": 25
     },
     "category": "video",
     "outcome": "unknown",
@@ -5773,8 +5813,8 @@
       "published": "2026-12-15",
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
-      "score": 22.8,
-      "rank": 60
+      "score": 24.4,
+      "rank": 59
     },
     "category": "video",
     "outcome": "unknown",
@@ -5817,8 +5857,8 @@
       "published": "2026-12-15",
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
-      "score": 59.2,
-      "rank": 26
+      "score": 63.3,
+      "rank": 24
     },
     "category": "video",
     "en": "Runtime reports that the arm took 106 seconds to draw the trunk. The post compares strokes from several controllers.",
@@ -5956,7 +5996,7 @@
       "as_of": "2026-12-16",
       "open_source_factor": 1.1,
       "score": 71.5,
-      "rank": 15
+      "rank": 16
     },
     "category": "simulation",
     "en": "Try five MuJoCo tasks in a browser. Compare the main and wrist camera views as you guide a Panda arm with drag handles or buttons.",
@@ -6222,7 +6262,7 @@
       "published": "2026-12-15",
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
-      "score": 86.2,
+      "score": 86.9,
       "rank": 4
     },
     "category": "video",
@@ -6363,8 +6403,8 @@
       "published": "2026-12-15",
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
-      "score": 41.0,
-      "rank": 44
+      "score": 46.1,
+      "rank": 39
     },
     "category": "video",
     "en": "According to the author, Skydive steers a simulated G1 by keyboard using video alone, with no access to proprioception or privileged simulator data. A locomotion policy handles walking and inverse kinematics controls the hands. The author reports moving a bottle into the green zone after several attempts.",
@@ -6405,8 +6445,8 @@
       "published": "2026-12-15",
       "checked": "2026-12-16",
       "as_of": "2026-12-16",
-      "score": 52.4,
-      "rank": 35
+      "score": 56.7,
+      "rank": 30
     },
     "category": "video",
     "outcome": "unknown",

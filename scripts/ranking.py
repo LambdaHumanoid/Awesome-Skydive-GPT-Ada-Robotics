@@ -13,6 +13,7 @@ HOSTS = {
 }
 TOP_N = 10
 OPEN_SOURCE_FACTOR = 1.10
+HALF_SATURATION = {"GitHub": 5, "X": 25, "小红书": 50, "Others": 50}
 REVIEWS = Path(__file__).resolve().parents[1] / "data/open-source.json"
 
 
@@ -35,10 +36,10 @@ def eligible(item):
             and not {"related", "scripted"}.intersection(item["evidence"]))
 
 
-def score(pool, count, age, stale, *, metric="likes"):
+def score(pool, count, age, stale, *, platform="Others"):
     """Midrank with a five-observation prior, plus a modest discovery allowance."""
     mid = (bisect_left(pool, count) + bisect_right(pool, count)) / 2
-    half_saturation = 5 if metric == "stars" else 50
+    half_saturation = HALF_SATURATION[platform]
     signal = (mid + 5 * count / (count + half_saturation)) / (len(pool) + 5) if count else 0
     return (20 + 80 * signal) * 2 ** (-(age + max(0, stale - 2)) / 7)
 
@@ -98,8 +99,8 @@ def rank(items, snapshot, *, reviews=None):
         pool.sort()
     ordered = []
     for record, count, age, stale in candidates:
-        points = score(pools[record["source_platform"]], count, age, stale,
-                       metric=record["heat"]["metric"])
+        platform = record["source_platform"]
+        points = score(pools[platform], count, age, stale, platform=platform)
         if record.get("project", record["id"]) in open_works:
             points *= OPEN_SOURCE_FACTOR
             record["heat"]["open_source_factor"] = OPEN_SOURCE_FACTOR

@@ -51,7 +51,8 @@ class CatalogTests(unittest.TestCase):
             self.put(f"{FOLDERS[kind]}/example-{kind}.yaml", sample)
         views = outputs(load(self.root))
         self.assertIn("失败 · Example missed handle", views["README.zh-CN.md"])
-        self.assertIn("Success · Example lift attempt", views["README.md"])
+        self.assertIn(">Example lift attempt</a>", views["README.md"])
+        self.assertNotIn("Success · Example lift attempt", views["README.md"])
         records = json.loads(views["data/resources.json"])
         self.assertTrue(all(x["en"] and x["zh"] for x in records))
 

@@ -1,0 +1,79 @@
+{
+  "bigym-teleop": {
+    "url": "https://github.com/swirl-uk/BiGym2",
+    "license": "Apache-2.0",
+    "source": "bigym/envs/cupboards.py",
+    "instructions": "README.md",
+    "checked": "2026-12-16"
+  },
+  "embodied-rua-skydive": {
+    "url": "https://github.com/FBddcz/Embodied-RUA-Skydive",
+    "license": "MIT",
+    "source": "scripts/setup_skydive.py",
+    "instructions": "README.md",
+    "checked": "2026-12-16"
+  },
+  "pyrua-skydive": {
+    "url": "https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Skydive",
+    "license": "Apache-2.0",
+    "source": "src/pyrualean/hosts/sam3_service.py",
+    "instructions": "README.md",
+    "checked": "2026-12-16"
+  },
+  "robo-panda": {
+    "url": "https://github.com/vegetabledogzy/robo-panda",
+    "license": "Apache-2.0",
+    "source": "agent/parallel.mjs",
+    "instructions": "README.md",
+    "checked": "2026-12-16"
+  },
+  "roboparty-six-lifts": {
+    "url": "https://github.com/Roboparty/skydive-RUA",
+    "license": "GPL-3.0",
+    "source": "examples/pads.py",
+    "instructions": "README.md",
+    "checked": "2026-12-16"
+  },
+  "skydive-gui": {
+    "url": "https://github.com/gulucaptain/skydive-GUI",
+    "license": "MIT",
+    "source": "bridge/server.py",
+    "instructions": "README.md",
+    "checked": "2026-12-16"
+  },
+  "skydive-humanoid": {
+    "url": "https://github.com/ShengqianChen/Skydive-Humanoid",
+    "license": "Apache-2.0",
+    "source": "server.py",
+    "instructions": "README.md",
+    "checked": "2026-12-16"
+  },
+  "skydive-in-robotics": {
+    "url": "https://github.com/619lyz/skydive-in-robotics",
+    "license": "MIT",
+    "source": "bridge/server.py",
+    "instructions": "README.md",
+    "checked": "2026-12-16"
+  },
+  "skydive-robot-harness": {
+    "url": "https://github.com/by-luckk/skydive-robot-harness",
+    "license": "MIT",
+    "source": "sky_score.py",
+    "instructions": "README.md",
+    "checked": "2026-12-16"
+  },
+  "skydive-robot-use": {
+    "url": "https://github.com/MuQY1818/Skydive-Robot-Use",
+    "license": "Apache-2.0",
+    "source": "stride.py",
+    "instructions": "README.md",
+    "checked": "2026-12-16"
+  },
+  "skyrua": {
+    "url": "https://github.com/HexaFuture/SkyRUA",
+    "license": "Apache-2.0",
+    "source": "scripts/board.sh",
+    "instructions": "README.md",
+    "checked": "2026-12-16"
+  }
+}

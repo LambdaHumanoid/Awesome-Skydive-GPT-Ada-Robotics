@@ -27,12 +27,11 @@ SECTIONS = {
 BADGES = {"X": "x", "小红书": "red", "GitHub": "github", "Others": "others"}
 ENV = {"simulation": ("Simulation", "仿真"), "hardware": ("Hardware", "真机")}
 RESULTS = {
-    "success": ("Success", "成功"), "failure": ("Failure", "失败"),
+    "failure": ("Failure", "失败"),
     "partial": ("Partially completed", "部分完成"),
     "timeout": ("Timeout", "超时"), "interrupted": ("Interrupted", "中断"),
-    "unknown": ("Outcome unknown", "结果未知"),
 }
-STATUS = {"success": "🟢", "partial": "🟡", "failure": "🔴", "unknown": "⚪",
+STATUS = {"partial": "🟡", "failure": "🔴",
           "timeout": "🔴", "interrupted": "🔴"}
 BODY = {"single-arm": ("Single arm", "单臂"), "dual-arm": ("Dual arm", "双臂"),
         "humanoid": ("Humanoid", "人形")}
@@ -119,13 +118,9 @@ def thumb(item, lang, *, width=None, prefix="", align="absmiddle", desktop_only=
 def result_label(item, lang):
     zh = lang == "zh"
     result = outcome(item)
-    if not result:
+    if result not in STATUS:
         return ""
-    label = RESULTS[result][zh]
-    evidence = item["evidence"]
-    if result == "success" and "demonstrated" in evidence and "reproduced" not in evidence:
-        label = "作者报告成功" if zh else "Author reports success"
-    return f"{STATUS[result]} {label}"
+    return f"{STATUS[result]} {RESULTS[result][zh]}"
 
 
 def replication_links(item, lang):
@@ -140,8 +135,8 @@ def replication_links(item, lang):
             label = "🔵 社区已复现" if zh else "🔵 Independently reproduced"
         else:
             label = "独立复测" if zh else "Independent run"
-            if report is not item:
-                label += " · " + result_label(report, lang)
+            if report is not item and (result := result_label(report, lang)):
+                label += " · " + result
         links.append(anchor(report["evidence"]["reproduced"], label))
     return links
 
@@ -187,10 +182,11 @@ def card(item, lang):
         # Keep the title on its own line inside narrow two-column cards.
         credit = f" {author}" if author else ""
         tags = " · ".join(v for v in (env, details) if v)
+        metadata = f"<br>{tags}" if tags else ""
         return (f'<b>#{place:02d}</b> {score:.1f}&thinsp;{unit}{heat["count"]:,}'
                 f'<br><b>{anchor(item["url"], title(item, lang))}</b>'
                 f'<br>{badge(item)}{credit}'
-                f'<br>{tags}<br>{caption}')
+                f'{metadata}<br>{caption}')
     return (f'<b>#{place:02d}　{action}</b>　🔥 {score:.1f}'
             f'<br>{badge(item)}　{meta}{status}<br>{caption}')
 
@@ -206,8 +202,8 @@ def compact_row(item, lang, projects, position=None):
     zh = lang == "zh"
     prefix = f"#{position:02d} " if position is not None else ""
     label = title(item, lang)
-    if item["kind"] in RUNS:
-        label = result_label(item, lang) + " · " + label
+    if item["kind"] in RUNS and (result := result_label(item, lang)):
+        label = result + " · " + label
     details = [ENV[e][zh] for e in item.get("environment", [])]
     credit = ""
     if item["kind"] in RUNS:
@@ -227,8 +223,9 @@ def compact_row(item, lang, projects, position=None):
             details.append(author)
     caption = html.escape(localized_description(item, lang))
     if zh:
+        metadata = "<br>" + " · ".join(details) if details else ""
         body = (f'<b>{prefix}{anchor(item["url"], label)}</b>'
-                f'<br>{badge(item)}{credit}<br>{" · ".join(details)}<br>{caption}')
+                f'<br>{badge(item)}{credit}{metadata}<br>{caption}')
     else:
         meta = " · ".join([badge(item), *details])
         body = f'<b>{prefix}{anchor(item["url"], label)}</b>　{meta}<br>{caption}'
@@ -301,8 +298,8 @@ def capability_table(items, lang):
             name = anchor(item["url"], title(item, lang))
             note = html.escape(localized(item["capability"]["observation"], lang))
             details = [name]
-            if outcome(item) in FAILURES or item["kind"] in RUNS:
-                details.append(result_label(item, lang))
+            if result := result_label(item, lang):
+                details.append(result)
             if reports := replication_links(item, lang):
                 details.append(folded_links(reports, lang, 1))
             observations.append(" · ".join(details) + "<br>" + note)

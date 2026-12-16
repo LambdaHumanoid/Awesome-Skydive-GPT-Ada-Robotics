@@ -29,6 +29,10 @@ Use `added` for the date submitted (YYYY-MM-DD). One primary HTTPS URL per entry
 
 `added` 填投稿日期。每条记录使用唯一的 HTTPS 主链接。同一项目下的补充材料可以链接到独立章节、公开 Issue 或报告。同一次失败不重复投到两个目录。视频、提示词请链接原始页面，勿直接上传大文件、私有日志或无权转载的素材。
 
+To request the open-source bonus, link the repository as the project URL or provide `links.code` for a standalone demo. Include the license and run instructions in the repository. Maintainers verify eligibility under the [ranking rules](docs/ranking.md).
+
+申请开源加分时，请用仓库链接作为项目主链接，独立演示可填写 `links.code`。请在仓库提供许可证和运行说明，由维护者按[排名规则](docs/ranking.md)核实。
+
 ## Video
 
 Link to the original post on GitHub, X, Xiaohongshu or the creator's site. Include the author and describe the visible action. A video can be submitted without hosting it here. The homepage separates recordings of Skydive from scripted simulation walkthroughs.
@@ -37,9 +41,9 @@ Link to the original post on GitHub, X, Xiaohongshu or the creator's site. Inclu
 
 ### Outcomes and observations · 结果与观察
 
-For a recorded demo, use `outcome` only when the source establishes the final result. Choose `success`, `partial` or `failure` and cite the source in `evidence`. A mid-task clip defaults to `unknown`. A correction or a warning can go in `incident` without changing the final result. Scripted walkthroughs have no result label.
+For a recorded demo, use `outcome` only when the source establishes the final result. Choose `success`, `partial` or `failure` and cite the source in `evidence`. A mid-task clip defaults to `unknown`. The homepage flags only partial completion, failure, timeout or interruption. The JSON export preserves all outcomes. A correction or a warning can go in `incident` without changing the final result. Scripted walkthroughs have no result label.
 
-演示视频的 `outcome` 依据原帖中的最终结果填写，成功用 `success`，部分完成用 `partial`，失败用 `failure`。在 `evidence` 中附来源。只有中间片段时留空，默认标为 `unknown`。可用 `incident` 记录纠错或异常，单独描述它与最终结果的关系。脚本回放不标结果。
+演示视频的 `outcome` 依据原帖中的最终结果填写，成功用 `success`，部分完成用 `partial`，失败用 `failure`。在 `evidence` 中附来源。只有中间片段时留空，默认记录为 `unknown`。首页只标注部分完成、失败、超时或中断，JSON 保留所有结果。可用 `incident` 记录纠错或异常，单独描述它与最终结果的关系。脚本回放不标结果。
 
 To contribute a capability observation, use `capability.topic` with one of `retargeting`, `alignment`, `long-horizon`, `bimanual` or `hardware`. Describe the action and time in `capability.observation`. Both `observation` and `incident` accept `en`, `zh` or both. See [a change of goal](videos/panda-redirect.yaml) and [a recovered error](videos/christmas-box.yaml).
 

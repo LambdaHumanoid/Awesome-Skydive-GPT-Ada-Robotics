@@ -41,6 +41,31 @@ class RankingTests(unittest.TestCase):
                 row.update(url=url, published=snapshot["as_of"], **{metric: count})
                 self.assertEqual(rank(items, snapshot)[0]["heat"]["score"], 60.0)
 
+    def test_verified_open_source_bonus_is_shared_once(self):
+        items, snap = fixture(3)
+        project, clip, other = items
+        project.update(kind="project", url="https://github.com/test/arm")
+        clip.update(project=project["id"], links={"code": project["url"]})
+        other.update(url="https://github.com/test/other")
+        for item in (project, other):
+            snap["observations"][item["id"]] = dict(
+                url=item["url"], stars=5, checked=snap["as_of"], published=snap["as_of"])
+        snap["observations"][clip["id"]].update(likes=50, published=snap["as_of"])
+        review = dict(url=project["url"], license="MIT", source="arm.py",
+                      instructions="README.md", checked=snap["as_of"])
+        base = rank(items, snap, reviews={})
+        for reviews in ({project["id"]: review}, {clip["id"]: review},
+                        {project["id"]: review, clip["id"]: review}):
+            records = rank(items, snap, reviews=reviews)
+            self.assertEqual([x["heat"]["score"] for x in records], [66, 66, 60])
+            self.assertEqual(sum("rank" in x["heat"] for x in records[:2]), 1)
+            self.assertNotIn("open_source_factor", records[2]["heat"])
+            self.assertEqual(records[1]["heat"]["count"], 50)
+        wrong = {project["id"]: dict(review, url="https://github.com/test/replaced")}
+        self.assertEqual(rank(items, snap, reviews=wrong), base)
+        with self.assertRaisesRegex(ValueError, "incomplete"):
+            rank(items, snap, reviews={project["id"]: dict(review, license="")})
+
     def test_decay_and_ties(self):
         pool = [1, 5, 5, 19]
         points = score(pool, 5, 0, 0)

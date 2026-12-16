@@ -15,7 +15,7 @@ Open the original demo by clicking its preview or title.　♥ Likes　★ Stars
 
 $board
 
-<sub>Previews come from the linked demos and repositories. Scores reflect recent community interest. Some posts require sign-in.</sub>
+<sub>Previews come from the linked demos and repositories. Verified open-source work gets a 10% bonus. Some posts require sign-in.</sub>
 
 ${more}## Browse by task
 
@@ -32,9 +32,9 @@ $capabilities
 <details>
 <summary>How to read outcomes and replication reports</summary>
 
-🟢 Author reports success · 🟡 Partially completed · 🔴 Failure, timeout or interruption · ⚪ Outcome unknown
+🟡 Partially completed · 🔴 Failure, timeout or interruption
 
-If the footage only shows an intermediate step, the final outcome stays unknown. 🔵 Independently reproduced links to a successful community run. [Record an independent attempt](docs/trials.md)
+An unmarked demo may have succeeded or its final result may be unknown. 🔵 Independently reproduced links to a successful community run. [Record an independent attempt](docs/trials.md)
 
 </details>
 

@@ -1,7 +1,9 @@
 """Deterministic daily ranking. Inputs are public counts, never arbitrary weights in a PR."""
+import json
 from bisect import bisect_left, bisect_right
 from collections import defaultdict
 from datetime import date
+from pathlib import Path
 from urllib.parse import urlsplit
 
 HOSTS = {
@@ -10,6 +12,8 @@ HOSTS = {
     "GitHub": ("github.com", "github.io"),
 }
 TOP_N = 10
+OPEN_SOURCE_FACTOR = 1.10
+REVIEWS = Path(__file__).resolve().parents[1] / "data/open-source.json"
 
 
 def source(url):
@@ -39,7 +43,28 @@ def score(pool, count, age, stale, *, metric="likes"):
     return (20 + 80 * signal) * 2 ** (-(age + max(0, stale - 2)) / 7)
 
 
-def rank(items, snapshot):
+def verified_works(items, reviews):
+    """Match reviewed code to the catalog, never infer a license from the host."""
+    works = set()
+    for item in items:
+        review = reviews.get(item["id"])
+        if not review or not eligible(item):
+            continue
+        url = item["url"] if item["kind"] == "project" else item.get("links", {}).get("code")
+        if url != review["url"]:
+            continue
+        if not all(review.get(field) for field in ("license", "source", "instructions")):
+            raise ValueError(f"{item['id']}: incomplete open-source review")
+        day(review["checked"])
+        works.add(item.get("project", item["id"]))
+    return works
+
+
+def rank(items, snapshot, *, reviews=None):
+    if reviews is None:
+        reviews = json.loads(REVIEWS.read_text(encoding="utf-8"))
+    items = list(items)
+    open_works = verified_works(items, reviews)
     today = day(snapshot["as_of"])
     observations = snapshot["observations"]
     if not isinstance(observations, dict):
@@ -75,6 +100,9 @@ def rank(items, snapshot):
     for record, count, age, stale in candidates:
         points = score(pools[record["source_platform"]], count, age, stale,
                        metric=record["heat"]["metric"])
+        if record.get("project", record["id"]) in open_works:
+            points *= OPEN_SOURCE_FACTOR
+            record["heat"]["open_source_factor"] = OPEN_SOURCE_FACTOR
         record["heat"]["score"] = round(points, 1)
         ordered.append((-points, age, record["id"], record))
     # A project's best recording can represent it. Never sum reposts or trials.

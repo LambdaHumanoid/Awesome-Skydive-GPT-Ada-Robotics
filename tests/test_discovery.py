@@ -110,7 +110,11 @@ class DiscoveryTests(unittest.TestCase):
             views = outputs([clip], snapshot)
             for page, text in [("README.md", en), ("README.zh-CN.md", zh)]:
                 card = views[page].split("</table>")[0]
-                self.assertIn(text, card)
+                if outcome in {"success", None}:
+                    self.assertNotIn(text, views[page])
+                    self.assertNotIn("<br><br>", card)
+                else:
+                    self.assertIn(text, card)
                 self.assertNotIn("🔵", card)
             record, = json.loads(views["data/resources.json"])
             self.assertEqual(record["outcome"], outcome or "unknown")

@@ -14,9 +14,9 @@ Display numbers run continuously across both sections. Ranked entries come first
 
 ## What the score measures · 分数含义
 
-The board helps readers discover recent work. It measures attention to a public post or repository. A high score says nothing about success rates, autonomy or safety. Videos link to creator reports. No independent replication is implied.
+The board helps readers discover recent work. It combines public attention, recency and a bonus for verified open-source work. A high score says nothing about success rates, autonomy or safety. Videos link to creator reports. No independent replication is implied.
 
-榜单帮助读者发现近期值得看的工作。分数反映原帖或仓库受到的关注，不能用于判断任务成功率、自主性或安全性。视频来自作者，未作独立复现实验的背书。
+榜单帮助读者发现近期值得看的工作。分数综合了原帖或仓库受到的关注、发布时间和开源加分，不能用于判断任务成功率、自主性或安全性。视频来自作者，未作独立复现实验的背书。
 
 - **X / rednote** — likes on the original post. / 原帖点赞，不累加搬运、引用和评论。
 - **GitHub** — repository stars. The earliest published commit date is used when the creation date is unavailable. / 仓库 Star。创建日期无法取得时采用最早公开提交日。
@@ -35,12 +35,23 @@ signal = (L + E/2 + 5 × n/(n+K)) / (N+5)       if n > 0
 signal = 0                                     if n = 0
 age    = as_of − published
 lag    = max(0, as_of − checked − 2)
-score  = (20 + 80 × signal) × 2^(-(age + lag)/7)
+base   = (20 + 80 × signal) × 2^(-(age + lag)/7)
+score  = base × open_source_factor
 ```
 
 The five-observation adjustment reduces the advantage of leading a tiny platform sample. The count term reaches half strength at K = 5 stars on GitHub or K = 50 likes on other platforms. New work gets 20 discovery points before decay. Scores halve every seven days at unchanged engagement and relative standing. For example, a fresh score of 80 falls to 40 after a week of up-to-date observations. Sort by unrounded score, newer date, then ID. Show one decimal place.
 
 五条等效样本用于缓解小平台样本过少导致的偏差，互动量这一项在 GitHub 达到 5 个 Star（K = 5）或其他平台达到 50 个赞（K = 50）时取得一半分值。新作有 20 分发现基础分。若互动和相对位置不变、数据持续更新，7 天后 80 分会变成 40 分。按未舍入分数排序，同分优先较新作品，再按 ID 排序。页面显示一位小数。
+
+### Open-source bonus · 开源加分
+
+Verified open-source work receives a **1.10×** multiplier. All other work uses **1.00×**. Reviewers check the public implementation, an explicit open-source license for the code and instructions for running it. The [review log](../data/open-source.json) records the catalog ID, repository or branch, license, implementation path, instructions and date. Reviewers match the project URL or a standalone demo’s `links.code` and recheck changes to the code or license. A public GitHub URL alone does not qualify.
+
+The same multiplier applies to the project and its linked demonstrations on any platform. Each candidate receives it once before rounding. Only the highest scoring entry represents the work. Stars and likes remain unchanged. A missing observation still earns no rank. The exported heat record includes `open_source_factor` when the bonus applies. The bonus can take a score above 100.
+
+经核实的开源作品按 **1.10 倍**计分，其他作品按 **1.00 倍**计分。维护者核对公开的实现代码、适用于代码的开源许可证和运行说明，在[审核记录](../data/open-source.json)中登记条目 ID、仓库或分支、许可证、实现路径、运行文档与日期。项目按主链接匹配，独立演示按 `links.code` 匹配。代码或许可变化时需复核。仅提供 GitHub 链接不自动加分。
+
+同一项目及其在各平台的关联演示适用相同系数。每条候选在舍入前只乘一次，整个项目只由最高分条目占一个席位。原始 Star 和点赞数保持不变，缺少互动快照时仍不参与排名。加分条目的导出数据在 `heat` 中包含 `open_source_factor`，最终得分可以超过 100。
 
 ## New posts · 新帖收录
 

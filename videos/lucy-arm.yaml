@@ -1,0 +1,21 @@
+kind: video
+name: Writing on a whiteboard, sweeping a table and closing a box
+name_zh: 用键鼠操控真机机械臂写白板、扫桌面和盖盒子
+author: Lucy Cai
+url: https://x.com/lucyjcai/status/2133300419321561531
+added: 2026-12-17
+indexed_at: "2026-12-17T04:53:11+08:00"
+frame: {at: "00:11"}
+description:
+  en: Lucy Cai gives spoken instructions while Skydive holds WASD keys and moves the mouse to guide a physical arm. At 00:11 the gripper pushes blue pieces across the table with a sweep tool. A follow-up shows the arm placing a drink in a tray and nodding on request.
+  zh: Lucy Cai 口述任务，Skydive 按住 WASD 键并移动鼠标，连续控制真机机械臂。第 11 秒，夹爪握着工具把蓝色小片扫到一侧。后续录像还展示了将饮料放进托盘、回到初始位置再点头的连续动作。
+environment: [hardware]
+embodiment: [single-arm]
+tasks: [manipulation, pick-and-place]
+controls: [keyboard, mouse, gui]
+supervision: The operator issues spoken instructions during the run.
+evidence:
+  demonstrated: https://x.com/lucyjcai/status/2133300419321561531
+links:
+  video: https://x.com/lucyjcai/status/2133300421326446936
+  post: https://x.com/lucyjcai/status/2133300422869995995

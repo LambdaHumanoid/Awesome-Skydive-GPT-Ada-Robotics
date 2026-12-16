@@ -163,6 +163,54 @@
   },
   {
     "kind": "video",
+    "name": "Writing on a whiteboard, sweeping a table and closing a box",
+    "name_zh": "用键鼠操控真机机械臂写白板、扫桌面和盖盒子",
+    "author": "Lucy Cai",
+    "url": "https://x.com/lucyjcai/status/2133300419321561531",
+    "added": "2026-12-17",
+    "indexed_at": "2026-12-17T04:53:11+08:00",
+    "frame": {
+      "at": "00:11"
+    },
+    "description": {
+      "en": "Lucy Cai gives spoken instructions while Skydive holds WASD keys and moves the mouse to guide a physical arm. At 00:11 the gripper pushes blue pieces across the table with a sweep tool. A follow-up shows the arm placing a drink in a tray and nodding on request.",
+      "zh": "Lucy Cai 口述任务，Skydive 按住 WASD 键并移动鼠标，连续控制真机机械臂。第 11 秒，夹爪握着工具把蓝色小片扫到一侧。后续录像还展示了将饮料放进托盘、回到初始位置再点头的连续动作。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "manipulation",
+      "pick-and-place"
+    ],
+    "controls": [
+      "keyboard",
+      "mouse",
+      "gui"
+    ],
+    "supervision": "The operator issues spoken instructions during the run.",
+    "evidence": {
+      "demonstrated": "https://x.com/lucyjcai/status/2133300419321561531"
+    },
+    "links": {
+      "video": "https://x.com/lucyjcai/status/2133300421326446936",
+      "post": "https://x.com/lucyjcai/status/2133300422869995995"
+    },
+    "image": "assets/frames/lucy-arm.jpg",
+    "thumbnail": "assets/thumbnails/lucy-arm.jpg",
+    "id": "lucy-arm",
+    "source": "videos/lucy-arm.yaml",
+    "source_platform": "X",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "Lucy Cai gives spoken instructions while Skydive holds WASD keys and moves the mouse to guide a physical arm. At 00:11 the gripper pushes blue pieces across the table with a sweep tool. A follow-up shows the arm placing a drink in a tray and nodding on request.",
+    "zh": "Lucy Cai 口述任务，Skydive 按住 WASD 键并移动鼠标，连续控制真机机械臂。第 11 秒，夹爪握着工具把蓝色小片扫到一侧。后续录像还展示了将饮料放进托盘、回到初始位置再点头的连续动作。"
+  },
+  {
+    "kind": "video",
     "name": "Tilting a mesh basket and clearing tape to reach a screw",
     "name_zh": "夹起网篮倾倒物品，移开胶带再取螺丝",
     "author": "格子不吃蛋",
@@ -241,6 +289,50 @@
     "category": "video",
     "en": "Skydive drags the joints of a virtual arm in a web interface built with Codex. The physical PiPER reaches for a bottle on a cardboard box and lifts it. The recording runs at 10× speed.",
     "zh": "作者用 Codex 搭建网页控制台。Skydive 拖动虚拟机械臂的各个关节，控制 PiPER 真机靠近纸箱上的水瓶并将它提起。录像为 10 倍速。"
+  },
+  {
+    "kind": "video",
+    "name": "Skydive completes 21 of 120 real-time RoboClock trials",
+    "name_zh": "RoboClock 实时评测，Skydive 在 120 次试验中成功 21 次",
+    "author": "Yujie Zhao",
+    "url": "https://x.com/YujieZhao455906/status/2133299327309382015",
+    "added": "2026-12-17",
+    "indexed_at": "2026-12-17T04:53:11+08:00",
+    "frame": {
+      "at": "00:27"
+    },
+    "description": {
+      "en": "The RoboClock team reports a 17.5% success rate with Skydive operating a simulated robot through browser controls. The video shows three timing challenges involving a rolling egg, a stove and a boxing target.",
+      "zh": "RoboClock 团队报告，Skydive 通过浏览器操控仿真机器人，实时任务成功率为 17.5%。视频展示了拦截滚动的鸡蛋、关掉炉灶和按信号击打拳击靶三个场景。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "browser"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "evidence": {
+      "demonstrated": "https://x.com/YujieZhao455906/status/2133299327309382015"
+    },
+    "links": {
+      "code": "https://github.com/roboclockai/roboclock",
+      "paper": "https://arxiv.org/abs/2611.32233"
+    },
+    "image": "assets/frames/roboclock-realtime.jpg",
+    "thumbnail": "assets/thumbnails/roboclock-realtime.jpg",
+    "id": "roboclock-realtime",
+    "source": "videos/roboclock-realtime.yaml",
+    "source_platform": "X",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "The RoboClock team reports a 17.5% success rate with Skydive operating a simulated robot through browser controls. The video shows three timing challenges involving a rolling egg, a stove and a boxing target.",
+    "zh": "RoboClock 团队报告，Skydive 通过浏览器操控仿真机器人，实时任务成功率为 17.5%。视频展示了拦截滚动的鸡蛋、关掉炉灶和按信号击打拳击靶三个场景。"
   },
   {
     "kind": "video",

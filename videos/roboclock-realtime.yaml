@@ -1,0 +1,20 @@
+kind: video
+name: Skydive completes 21 of 120 real-time RoboClock trials
+name_zh: RoboClock 实时评测，Skydive 在 120 次试验中成功 21 次
+author: Yujie Zhao
+url: https://x.com/YujieZhao455906/status/2133299327309382015
+added: 2026-12-17
+indexed_at: "2026-12-17T04:53:11+08:00"
+frame: {at: "00:27"}
+description:
+  en: The RoboClock team reports a 17.5% success rate with Skydive operating a simulated robot through browser controls. The video shows three timing challenges involving a rolling egg, a stove and a boxing target.
+  zh: RoboClock 团队报告，Skydive 通过浏览器操控仿真机器人，实时任务成功率为 17.5%。视频展示了拦截滚动的鸡蛋、关掉炉灶和按信号击打拳击靶三个场景。
+environment: [simulation]
+tasks: [manipulation]
+platforms: [browser]
+controls: [gui]
+evidence:
+  demonstrated: https://x.com/YujieZhao455906/status/2133299327309382015
+links:
+  code: https://github.com/roboclockai/roboclock
+  paper: https://arxiv.org/abs/2611.32233

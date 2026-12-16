@@ -1,0 +1,19 @@
+kind: video
+name: Dragging a gripper through a point cloud to plate cheese
+name_zh: Skydive 在点云中拖动夹爪，将奶酪放入盘中
+author: 鱼子酱
+url: https://www.xiaohongshu.com/explore/6b22a695000000000f0310f0
+added: 2026-12-17
+indexed_at: "2026-12-17T00:52:30+08:00"
+frame: {at: "00:58"}
+description:
+  en: In LIBERO, Skydive drags a 3D control to move a simulated gripper. The interface combines point clouds from two cameras with a robot model. The gripper releases the cheese onto a striped plate.
+  zh: 在 LIBERO 仿真中，Skydive 拖动三维控件操纵夹爪，将奶酪放到条纹盘中。界面将两路相机的点云与机械臂模型叠加，方便观察夹爪和物体的相对位置。
+environment: [simulation]
+embodiment: [single-arm]
+tasks: [grasping, pick-and-place]
+platforms: [libero]
+controls: [gui, mouse]
+outcome: success
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b22a695000000000f0310f0

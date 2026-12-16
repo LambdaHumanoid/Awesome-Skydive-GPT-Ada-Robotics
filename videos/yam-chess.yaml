@@ -1,0 +1,17 @@
+kind: video
+name: Skydive plays both sides of a chess game with a simulated arm
+name_zh: Skydive 操控仿真机械臂，执黑白双方下国际象棋
+author: josh
+url: https://x.com/joshuajerinn/status/2132924427050635336
+added: 2026-12-17
+indexed_at: "2026-12-17T03:21:53+08:00"
+frame: {at: "00:05"}
+description:
+  en: Josh asked Skydive to play chess against itself on the Open YAM Chess Table. The 40× replay shows the simulated arm reaching for pieces from three angles, with keyboard controls for the joints and gripper.
+  zh: 作者让 Skydive 在 Open YAM Chess Table 上自己对弈。40 倍速回放从俯视、腕部和侧面三个视角展示仿真机械臂伸向棋子的过程，旁边列出了控制关节和夹爪的按键。
+environment: [simulation]
+embodiment: [single-arm]
+tasks: [manipulation]
+controls: [keyboard]
+evidence:
+  demonstrated: https://x.com/joshuajerinn/status/2132924427050635336

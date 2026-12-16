@@ -282,6 +282,48 @@
     "zh": "在一次仿真测试中，Skydive 通过非官方客户端 Freefall 搬运烧杯并撤回夹爪，四项检查全部通过，仿真用时 8.4 秒。仿真器提供高层动作，并在夹爪靠近物体时辅助抓取。"
   },
   {
+    "kind": "project",
+    "name": "Taku Live · Sort blocks with a simulated Dyna Taku",
+    "name_zh": "Taku Live · 操控仿真 Dyna Taku 分拣积木",
+    "author": "ryanrahman27",
+    "url": "https://github.com/ryanrahman27/taku-live",
+    "added": "2026-12-17",
+    "image": "https://raw.githubusercontent.com/ryanrahman27/taku-live/3265d4b703cdc2751c0eb7a531dbf46478b9b728/docs/media/dashboard.png",
+    "description": {
+      "en": "Taku Live provides a Skydive mode for sorting colored blocks into trays. The agent can check table and wrist views and click pick or place while a local controller moves the simulated arm. The published benchmarks cover scripted runs only.",
+      "zh": "Taku Live 提供 Skydive 模式，可通过桌面和腕部相机观察彩色积木，点击抓取或放置按钮，由本地控制器驱动仿真机械臂完成分拣。项目公布的评测仅覆盖脚本运行，尚无 Skydive 实测结果。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "humanoid",
+      "single-arm"
+    ],
+    "tasks": [
+      "grasping",
+      "pick-and-place"
+    ],
+    "platforms": [
+      "mujoco",
+      "browser"
+    ],
+    "controls": [
+      "mouse",
+      "gui"
+    ],
+    "evidence": {
+      "instructions": "https://github.com/ryanrahman27/taku-live/blob/3265d4b703cdc2751c0eb7a531dbf46478b9b728/docs/skydive.md"
+    },
+    "thumbnail": "assets/thumbnails/taku-live.jpg",
+    "id": "taku-live",
+    "source": "projects/taku-live/project.yaml",
+    "source_platform": "GitHub",
+    "category": "simulation",
+    "en": "Taku Live provides a Skydive mode for sorting colored blocks into trays. The agent can check table and wrist views and click pick or place while a local controller moves the simulated arm. The published benchmarks cover scripted runs only.",
+    "zh": "Taku Live 提供 Skydive 模式，可通过桌面和腕部相机观察彩色积木，点击抓取或放置按钮，由本地控制器驱动仿真机械臂完成分拣。项目公布的评测仅覆盖脚本运行，尚无 Skydive 实测结果。"
+  },
+  {
     "kind": "video",
     "name": "Skydive plays both sides of a chess game with a simulated arm",
     "name_zh": "Skydive 操控仿真机械臂，执黑白双方下国际象棋",

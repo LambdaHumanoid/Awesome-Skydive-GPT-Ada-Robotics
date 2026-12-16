@@ -10,6 +10,16 @@ HUA provides a browser console and a prompt for Skydive to guide a simulated G1 
 
 [Controls / 操作说明](https://github.com/QiuQiuCave/Humanoid-Use-Agent/blob/ff7662e5f048b19fafdbb24a3b522caa84388f1a/docs/skydive.md)
 
+## taku-live
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Taku Live · Sort blocks with a simulated Dyna Taku](https://github.com/ryanrahman27/taku-live)
+
+Taku Live provides a Skydive mode for sorting colored blocks into trays. The agent can check table and wrist views and click pick or place while a local controller moves the simulated arm. The published benchmarks cover scripted runs only. / Taku Live 提供 Skydive 模式，可通过桌面和腕部相机观察彩色积木，点击抓取或放置按钮，由本地控制器驱动仿真机械臂完成分拣。项目公布的评测仅覆盖脚本运行，尚无 Skydive 实测结果。
+
+[![Taku Live · Sort blocks with a simulated Dyna Taku](../assets/thumbnails/taku-live.jpg)](https://github.com/ryanrahman27/taku-live)
+
+[Controls / 操作说明](https://github.com/ryanrahman27/taku-live/blob/3265d4b703cdc2751c0eb7a531dbf46478b9b728/docs/skydive.md)
+
 ## bigym-teleop
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [BiGym 2.0 Teleop](https://github.com/swirl-uk/BiGym2)

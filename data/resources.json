@@ -123,6 +123,42 @@
   },
   {
     "kind": "video",
+    "name": "Tilting a mesh basket and clearing tape to reach a screw",
+    "name_zh": "夹起网篮倾倒物品，移开胶带再取螺丝",
+    "author": "格子不吃蛋",
+    "url": "https://www.xiaohongshu.com/explore/6b22cee7000000001203cbd4",
+    "added": "2026-12-17",
+    "indexed_at": "2026-12-17T02:21:33+08:00",
+    "frame": {
+      "at": "00:32"
+    },
+    "description": {
+      "en": "When the gripper cannot reach inside a black basket, Skydive lifts and tilts it over a white one. In a second task, the arm moves a roll of tape aside to reach a screw. The recording shows three hardware trials side by side.",
+      "zh": "夹爪伸不进黑色网篮，Skydive 改为夹起整个篮子，向白篮倾倒。另一项任务中，机械臂先移开挡路的胶带卷，再尝试抓取螺丝。视频并排展示了三段真机实验。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "tasks": [
+      "grasping",
+      "pick-and-place"
+    ],
+    "supervision": "The author reports no voice prompt for tilting the basket. Other human assistance is unspecified.",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b22cee7000000001203cbd4"
+    },
+    "image": "assets/frames/mesh-basket-tilt.jpg",
+    "thumbnail": "assets/thumbnails/mesh-basket-tilt.jpg",
+    "id": "mesh-basket-tilt",
+    "source": "videos/mesh-basket-tilt.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "When the gripper cannot reach inside a black basket, Skydive lifts and tilts it over a white one. In a second task, the arm moves a roll of tape aside to reach a screw. The recording shows three hardware trials side by side.",
+    "zh": "夹爪伸不进黑色网篮，Skydive 改为夹起整个篮子，向白篮倾倒。另一项任务中，机械臂先移开挡路的胶带卷，再尝试抓取螺丝。视频并排展示了三段真机实验。"
+  },
+  {
+    "kind": "video",
     "name": "PiPER lifts a bottle using a virtual arm interface",
     "name_zh": "Skydive 拖动网页虚拟关节，控制 PiPER 真机提起水瓶",
     "author": "小明在具身",

@@ -36,6 +36,48 @@
   },
   {
     "kind": "video",
+    "name": "Skydive and Lento 1.0 move an object onto a plate",
+    "name_zh": "Skydive 与 Lento 1.0 真机抓取入盘计时对照",
+    "author": "于超 THU",
+    "url": "https://www.xiaohongshu.com/explore/6b22c0c8000000000e001daa",
+    "added": "2026-12-17",
+    "indexed_at": "2026-12-17T01:22:50+08:00",
+    "frame": {
+      "at": "00:25"
+    },
+    "description": {
+      "en": "A physical arm picks up an orange object and places it on a pink plate. The side-by-side recording shows 48.3 seconds for Skydive and 28.1 seconds for Lento 1.0 in this trial. Both clips play at double speed.",
+      "zh": "两段真机画面并排展示机械臂抓起橙色物体、放入粉色盘子的过程。画面均为两倍速播放，本次实验中 Skydive 实际用时 48.3 秒，Lento 1.0 用时 28.1 秒。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "grasping",
+      "pick-and-place"
+    ],
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b22c0c8000000000e001daa"
+    },
+    "links": {
+      "video": "https://x.com/ChaoYuTHU/status/2133245016969719873"
+    },
+    "supervision": "The author does not specify whether a person intervened during the run.",
+    "image": "assets/frames/lento-plate.jpg",
+    "thumbnail": "assets/thumbnails/lento-plate.jpg",
+    "id": "lento-plate",
+    "source": "videos/lento-plate.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "en": "A physical arm picks up an orange object and places it on a pink plate. The side-by-side recording shows 48.3 seconds for Skydive and 28.1 seconds for Lento 1.0 in this trial. Both clips play at double speed.",
+    "zh": "两段真机画面并排展示机械臂抓起橙色物体、放入粉色盘子的过程。画面均为两倍速播放，本次实验中 Skydive 实际用时 48.3 秒，Lento 1.0 用时 28.1 秒。"
+  },
+  {
+    "kind": "video",
     "name": "Dragging a gripper through a point cloud to plate cheese",
     "name_zh": "Skydive 在点云中拖动夹爪，将奶酪放入盘中",
     "author": "鱼子酱",

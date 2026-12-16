@@ -1,0 +1,19 @@
+kind: video
+name: A human prompts a camera switch during a box grasp
+name_zh: 乐聚机器人抓箱时，操作者提示切换视角
+author: 邴振山
+url: https://www.xiaohongshu.com/explore/6b229fb9000000000902d4ee
+added: 2026-12-16
+indexed_at: "2026-12-16T23:18:50+08:00"
+frame: {at: "00:53"}
+description:
+  en: When the gripper misses its alignment, a person prompts Skydive to switch camera views. The Leju robot then grasps and lifts a small cardboard box.
+  zh: 夹爪未能对准纸箱时，操作者提醒 Skydive 切换相机视角。随后乐聚机器人调整抓取位置，夹起小纸箱。
+environment: [hardware]
+embodiment: [dual-arm]
+tasks: [alignment, grasping]
+controls: [gui]
+supervision: The caption at 00:14 reports a human prompt to switch camera views after a failed alignment.
+outcome: success
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b229fb9000000000902d4ee

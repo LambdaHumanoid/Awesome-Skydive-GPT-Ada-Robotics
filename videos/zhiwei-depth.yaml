@@ -1,0 +1,20 @@
+kind: video
+name: Depth-assisted grasping with a different robot arm
+name_zh: 更换机械臂后，用深度信息辅助抓取
+author: Zhiwei
+url: https://www.xiaohongshu.com/explore/6b22a89d000000002901066c
+added: 2026-12-16
+indexed_at: "2026-12-16T23:18:50+08:00"
+frame: {at: "00:57"}
+description:
+  en: Zhiwei adds coarse depth information to Skydive’s camera input on a different arm. The gripper lifts a white object from a blue plate and sets it down on a wire rack.
+  zh: Zhiwei 换用另一台机械臂，在相机画面之外向 Skydive 提供粗略的深度信息。夹爪从蓝盘中抓起白色物体，放在金属架上。
+environment: [hardware]
+embodiment: [single-arm]
+tasks: [grasping, pick-and-place]
+supervision: The author does not specify whether a person intervened.
+links:
+  code: https://github.com/Intelligent-Interaction/RoboTenon/tree/main/extensions/robots/skydive_anything
+outcome: success
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b22a89d000000002901066c

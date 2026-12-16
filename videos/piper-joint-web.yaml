@@ -1,0 +1,20 @@
+kind: video
+name: PiPER lifts a bottle using a virtual arm interface
+name_zh: Skydive 拖动网页虚拟关节，控制 PiPER 真机提起水瓶
+author: 小明在具身
+url: https://www.xiaohongshu.com/explore/6b22b2b2000000001100cd9c
+added: 2026-12-17
+indexed_at: "2026-12-17T00:21:49+08:00"
+frame: {at: "00:25"}
+description:
+  en: Skydive drags the joints of a virtual arm in a web interface built with Codex. The physical PiPER reaches for a bottle on a cardboard box and lifts it. The recording runs at 10× speed.
+  zh: 作者用 Codex 搭建网页控制台。Skydive 拖动虚拟机械臂的各个关节，控制 PiPER 真机靠近纸箱上的水瓶并将它提起。录像为 10 倍速。
+environment: [hardware]
+embodiment: [single-arm]
+tasks: [grasping]
+platforms: [piper]
+controls: [gui, mouse]
+supervision: The author does not specify whether a person intervened.
+outcome: success
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b22b2b2000000001100cd9c

@@ -1,0 +1,17 @@
+kind: video
+name: LaViRA and Skydive select objects on a crowded table
+name_zh: LaViRA 与 Skydive 在杂物中挑选指定物体
+author: Hongyu Ding
+url: https://x.com/hongyu39608/status/2133234380944572841
+image: https://pbs.twimg.com/amplify_video_thumb/2133232313974833152/img/ad7m8E4_9Z6kxl2D?format=jpg&name=medium
+added: 2026-12-17
+indexed_at: "2026-12-17T00:21:28+08:00"
+description:
+  en: Hongyu Ding pairs Skydive with LaViRA on a real arm. The recording shows a gripper reaching for a green starfruit among colorful objects, alongside camera views of the workspace.
+  zh: Hongyu Ding 将 Skydive 与 LaViRA 接入真机。录像展示机械臂在摆满彩色物件的桌上伸向指定的绿色杨桃，并同步显示工作区的相机画面。
+environment: [hardware]
+embodiment: [single-arm]
+tasks: [grasping]
+supervision: The author does not specify the extent of human intervention.
+evidence:
+  demonstrated: https://x.com/hongyu39608/status/2133234380944572841

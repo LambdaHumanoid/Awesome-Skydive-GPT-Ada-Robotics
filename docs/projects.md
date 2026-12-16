@@ -216,6 +216,16 @@ A browser shows RoboDojo camera views and a Python editor for controlling two ar
 
 <img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> [Stack three bowls in RoboDojo](https://www.xiaohongshu.com/explore/6b212e30000000000d006196) / Skydive 在网页中编写并运行 Python 代码，控制仿真双臂把三只碗叠在一起。02:36，RoboDojo 显示任务成功，得分 100，共 203 个仿真步。
 
+## threadrua
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [ThreadRUA](https://github.com/cskrren/ThreadRUA)
+
+Built on SkyRUA, ThreadRUA gives each simulated arm its own Python session. Skydive can start the right arm’s next move while the left arm is still retreating. / ThreadRUA 在 SkyRUA 基础上为两只仿真机械臂各设一个 Python 会话。左臂还在回撤时，Skydive 就能通过浏览器让右臂开始下一步动作。
+
+[![ThreadRUA](../assets/thumbnails/threadrua.jpg)](https://github.com/cskrren/ThreadRUA)
+
+[Controls / 操作说明](https://github.com/cskrren/ThreadRUA#quick-start) · [Preview / 原图](https://github.com/cskrren/ThreadRUA/blob/main/docs/preview.png)
+
 ## dexjoco
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [SkyDive × DexJoCo](https://github.com/Liang-ZX/SkyDive-RUA-DexJoCo)

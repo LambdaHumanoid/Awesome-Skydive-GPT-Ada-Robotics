@@ -5274,6 +5274,86 @@
     "zh": "Skydive 通过网页面板观察彩色图和深度图，操控仿真手术机器人尝试夹起缝合针。00:48，夹爪已靠近针身，两个视图同步显示相对位置。"
   },
   {
+    "kind": "project",
+    "name": "ThreadRUA",
+    "name_zh": "ThreadRUA 双臂并行控制",
+    "author": "cskrren",
+    "url": "https://github.com/cskrren/ThreadRUA",
+    "image": "https://raw.githubusercontent.com/cskrren/ThreadRUA/main/docs/preview.png",
+    "added": "2026-12-16",
+    "description": {
+      "en": "Built on SkyRUA, ThreadRUA gives each simulated arm its own Python session. Skydive can start the right arm’s next move while the left arm is still retreating.",
+      "zh": "ThreadRUA 在 SkyRUA 基础上为两只仿真机械臂各设一个 Python 会话。左臂还在回撤时，Skydive 就能通过浏览器让右臂开始下一步动作。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation",
+      "pick-and-place"
+    ],
+    "platforms": [
+      "robodojo",
+      "browser"
+    ],
+    "controls": [
+      "gui",
+      "python"
+    ],
+    "links": {
+      "preview": "https://github.com/cskrren/ThreadRUA/blob/main/docs/preview.png"
+    },
+    "evidence": {
+      "instructions": "https://github.com/cskrren/ThreadRUA#quick-start"
+    },
+    "thumbnail": "assets/thumbnails/threadrua.jpg",
+    "id": "threadrua",
+    "source": "projects/threadrua/project.yaml",
+    "source_platform": "GitHub",
+    "category": "simulation",
+    "en": "Built on SkyRUA, ThreadRUA gives each simulated arm its own Python session. Skydive can start the right arm’s next move while the left arm is still retreating.",
+    "zh": "ThreadRUA 在 SkyRUA 基础上为两只仿真机械臂各设一个 Python 会话。左臂还在回撤时，Skydive 就能通过浏览器让右臂开始下一步动作。"
+  },
+  {
+    "kind": "video",
+    "name": "Driving a robot through 16 MuJoCo rooms",
+    "name_zh": "在 MuJoCo 的 16 个房间里用键鼠操控机器人",
+    "author": "Trueman",
+    "url": "https://x.com/truemanv5666/status/2133200735429091755",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2133199636777332736/img/G_7IERY-HyjUB17v?format=jpg&name=medium",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T22:19:09+08:00",
+    "description": {
+      "en": "Trueman gives Skydive a mouse and keyboard to tackle BEHAVIOR-1K tasks in a simulated home. The recording shows the robot moving between rooms and setting up a scanner.",
+      "zh": "Trueman 让 Skydive 用键鼠操控仿真机器人，挑战 BEHAVIOR-1K 任务。录像展示了机器人穿行于不同房间、设置扫描仪的过程。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "tasks": [
+      "navigation",
+      "manipulation"
+    ],
+    "controls": [
+      "keyboard",
+      "mouse"
+    ],
+    "evidence": {
+      "demonstrated": "https://x.com/truemanv5666/status/2133200735429091755"
+    },
+    "thumbnail": "assets/thumbnails/trueman-mujoco.jpg",
+    "id": "trueman-mujoco",
+    "source": "videos/trueman-mujoco.yaml",
+    "source_platform": "X",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "Trueman gives Skydive a mouse and keyboard to tackle BEHAVIOR-1K tasks in a simulated home. The recording shows the robot moving between rooms and setting up a scanner.",
+    "zh": "Trueman 让 Skydive 用键鼠操控仿真机器人，挑战 BEHAVIOR-1K 任务。录像展示了机器人穿行于不同房间、设置扫描仪的过程。"
+  },
+  {
     "kind": "video",
     "name": "Fine adjustments to the right arm of a Unitree G1-D",
     "name_zh": "宇树 G1-D 真机右臂微调",

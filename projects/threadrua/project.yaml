@@ -1,0 +1,19 @@
+kind: project
+name: ThreadRUA
+name_zh: ThreadRUA 双臂并行控制
+author: cskrren
+url: https://github.com/cskrren/ThreadRUA
+image: https://raw.githubusercontent.com/cskrren/ThreadRUA/main/docs/preview.png
+added: 2026-12-16
+description:
+  en: Built on SkyRUA, ThreadRUA gives each simulated arm its own Python session. Skydive can start the right arm’s next move while the left arm is still retreating.
+  zh: ThreadRUA 在 SkyRUA 基础上为两只仿真机械臂各设一个 Python 会话。左臂还在回撤时，Skydive 就能通过浏览器让右臂开始下一步动作。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [manipulation, pick-and-place]
+platforms: [robodojo, browser]
+controls: [gui, python]
+links:
+  preview: https://github.com/cskrren/ThreadRUA/blob/main/docs/preview.png
+evidence:
+  instructions: https://github.com/cskrren/ThreadRUA#quick-start

@@ -182,6 +182,16 @@ Skydive reads three camera views and types one command at a time to control two 
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Play the xylophone from left to right](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/play_Xylophone.mp4) / Skydive 需要先抓住琴槌，再从左到右逐一敲击琴键。第 455 步指令流结束，上限为 500 步，得分 0 分。
 
+## skydivelab
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [SkydiveLab · Simulated bottle pickup](https://github.com/HaochengWang23/SkydiveLab)
+
+The author reports that Skydive used the unofficial Freefall client to control a simulated Panda arm from two camera views. In one MuJoCo trial, the arm lifted a bottle 139 mm with proximity-based grasp assistance. / 作者报告，Skydive 通过非官方客户端 Freefall 观察两个视角的画面，控制仿真 Panda 机械臂。在一次 MuJoCo 测试中，机械臂将瓶子提起 139 毫米，仿真器在夹爪靠近物体时提供抓取辅助。
+
+[![SkydiveLab · Simulated bottle pickup](../assets/thumbnails/skydivelab.jpg)](https://github.com/HaochengWang23/SkydiveLab)
+
+[Protocol / 评测规则](https://github.com/HaochengWang23/SkydiveLab/blob/60120af7cf6939440f45e6bc030beb1b0ffdddfb/evidence/skydive-direct-pick-seed17.json) · [Controls / 操作说明](https://github.com/HaochengWang23/SkydiveLab/blob/60120af7cf6939440f45e6bc030beb1b0ffdddfb/docs/AGENT_OPTIONS.md)
+
 ## skylive-so-arm101
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [skylive-so-arm101](https://github.com/monicaffy108-alt/skylive-so-arm101)

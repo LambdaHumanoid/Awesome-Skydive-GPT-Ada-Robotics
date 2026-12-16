@@ -4775,6 +4775,48 @@
   },
   {
     "kind": "project",
+    "name": "SkydiveLab · Simulated bottle pickup",
+    "name_zh": "SkydiveLab 仿真机械臂抓瓶",
+    "author": "HaochengWang23",
+    "url": "https://github.com/HaochengWang23/SkydiveLab",
+    "added": "2026-12-16",
+    "image": "https://raw.githubusercontent.com/HaochengWang23/SkydiveLab/60120af7cf6939440f45e6bc030beb1b0ffdddfb/dist/media/skydive-direct-preview.jpg",
+    "description": {
+      "en": "The author reports that Skydive used the unofficial Freefall client to control a simulated Panda arm from two camera views. In one MuJoCo trial, the arm lifted a bottle 139 mm with proximity-based grasp assistance.",
+      "zh": "作者报告，Skydive 通过非官方客户端 Freefall 观察两个视角的画面，控制仿真 Panda 机械臂。在一次 MuJoCo 测试中，机械臂将瓶子提起 139 毫米，仿真器在夹爪靠近物体时提供抓取辅助。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "grasping"
+    ],
+    "platforms": [
+      "mujoco"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "evidence": {
+      "instructions": "https://github.com/HaochengWang23/SkydiveLab/blob/60120af7cf6939440f45e6bc030beb1b0ffdddfb/docs/AGENT_OPTIONS.md",
+      "demonstrated": "https://github.com/HaochengWang23/SkydiveLab/blob/60120af7cf6939440f45e6bc030beb1b0ffdddfb/dist/media/skydive-direct-pick-seed17-1x.mp4"
+    },
+    "links": {
+      "protocol": "https://github.com/HaochengWang23/SkydiveLab/blob/60120af7cf6939440f45e6bc030beb1b0ffdddfb/evidence/skydive-direct-pick-seed17.json"
+    },
+    "thumbnail": "assets/thumbnails/skydivelab.jpg",
+    "id": "skydivelab",
+    "source": "projects/skydivelab/project.yaml",
+    "source_platform": "GitHub",
+    "category": "simulation",
+    "en": "The author reports that Skydive used the unofficial Freefall client to control a simulated Panda arm from two camera views. In one MuJoCo trial, the arm lifted a bottle 139 mm with proximity-based grasp assistance.",
+    "zh": "作者报告，Skydive 通过非官方客户端 Freefall 观察两个视角的画面，控制仿真 Panda 机械臂。在一次 MuJoCo 测试中，机械臂将瓶子提起 139 毫米，仿真器在夹爪靠近物体时提供抓取辅助。"
+  },
+  {
+    "kind": "project",
     "name": "skylive-so-arm101",
     "name_zh": "skylive-so-arm101 机械臂网页控制台",
     "author": "monicaffy108-alt",

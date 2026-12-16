@@ -26,22 +26,35 @@ The board helps readers discover recent work. It combines public attention, rece
 
 ## Formula · 公式
 
-For a count **n** within one source, **N** is the number of eligible records with recent measurements. **L** counts records with fewer interactions, **E** counts all ties including the record itself. Dates use Asia/Shanghai calendar days. We use publication date, not the date added to the catalog.
+**X and rednote** give equal weight to the like count and the post’s percentile on its own platform. Doubling the size of the catalog no longer dilutes the count weight. **GitHub and other platforms** keep the previous five-observation adjustment.
 
-在同一来源内，**n** 为该条目的互动数，**N** 为有近期有效快照的候选记录数，**L** 为比它低的记录数，**E** 为与它相同的记录数（含自身）。以北京时间的自然日计算，时间从原始发布日算起。
+**X 和小红书**各用一半权重衡量点赞数和站内相对排名。即使收录数量翻倍，点赞数的权重也保持不变。**GitHub 和其他平台**保留原来的五条等效样本调整。
+
+| Source / 来源 | Half saturation K / 半饱和参数 | Count weight / 互动数权重 |
+| --- | ---: | ---: |
+| X | 100 likes | 50% |
+| rednote / 小红书 | 200 likes | 50% |
+| GitHub | 5 stars | 5 / (N + 5) |
+| Others / 其他 | 50 likes | 5 / (N + 5) |
+
+For each platform, **N** is the number of eligible observations, **n** is the interaction count, **L** counts lower observations and **E** counts ties including the record itself. At **n = K**, the count term reaches half strength.
+
+在同一平台内，**N** 为有效记录数，**n** 为当前互动数，**L** 为互动数更低的记录数，**E** 为互动数相同的记录数（含自身）。**n = K** 时，互动数这一项达到一半分值。
 
 ```text
-signal = (L + E/2 + 5 × n/(n+K)) / (N+5)       if n > 0
-signal = 0                                     if n = 0
-age    = as_of − published
-lag    = max(0, as_of − checked − 2)
-base   = (20 + 80 × signal) × 2^(-(age + lag)/7)
-score  = base × open_source_factor
+percentile = (L + E/2) / N
+absolute   = n / (n + K)
+signal     = (1 − weight) × percentile + weight × absolute   if n > 0
+signal     = 0                                               if n = 0
+age_hours  = elapsed hours from publication to snapshot
+lag_days   = max(0, as_of − checked − 2)
+base       = (20 + 80 × signal) × 2^(-(age_hours + 24 × lag_days)/168)
+score      = base × open_source_factor
 ```
 
-The five-observation adjustment reduces the advantage of leading a tiny platform sample. The count term reaches half strength at 5 stars on GitHub (K = 5), 25 likes on X (K = 25) or 50 likes on rednote and other platforms (K = 50). New work gets 20 discovery points before decay. Scores halve every seven days at unchanged engagement and relative standing. For example, a fresh score of 80 falls to 40 after a week of up-to-date observations. Sort by unrounded score, newer date, then ID. Show one decimal place.
+The half-life stays at **7 days (168 hours)**. At equal engagement, a post from 23:30 retains 99.59% of its score at 00:30. The snapshot uses `updated_at` and the original `published_at` with UTC offsets. For approximate times use `estimated_at`. If the first catalog timestamp bounds publication on the same day, an estimate can use the midpoint from midnight to that first sighting. A date alone defaults to noon UTC+8, capped at the snapshot time. A legacy snapshot without a timestamp uses noon. The discovery clock does not affect the score. Sort by unrounded score, younger age, then ID. Display one decimal place.
 
-五条等效样本用于缓解小平台样本过少导致的偏差，互动量这一项在 GitHub 达到 5 个 Star（K = 5）、X 达到 25 个赞（K = 25）、小红书和其他平台达到 50 个赞（K = 50）时取得一半分值。新作有 20 分发现基础分。若互动和相对位置不变、数据持续更新，7 天后 80 分会变成 40 分。按未舍入分数排序，同分优先较新作品，再按 ID 排序。页面显示一位小数。
+半衰期保持 **7 天（168 小时）**。互动不变时，23:30 发布的帖子到次日 00:30 仍保留 99.59% 的分数。按热度快照时间 `updated_at` 与原始发布时间 `published_at` 的实际时差计算，时间戳须带时区。相对时间推算值单独记为 `estimated_at`。若只能确认发布日且当天已收录，可用当天零点至首次收录时刻的中点估算。仅有日期时按东八区当天中午估算，最晚取快照时刻。缺少时刻的旧快照按中午计算。巡检计时牌不影响得分。按未舍入分数排序，同分优先较新作品，再按 ID 排序。页面显示一位小数。
 
 ### Open-source bonus · 开源加分
 
@@ -76,18 +89,18 @@ Refresh public engagement once a day at 10:00 Beijing time. Cloud jobs collect p
 1. Run `python -m scripts.refresh plan` to list eligible IDs and canonical URLs. 生成分平台核对清单。
 2. Pipe the plan to `python -m scripts.refresh github` for public GitHub stars. 对 GitHub 仓库读取公开 Star，核对仓库名称。
 3. Match X and rednote cards by post ID and verify missing values on the original post. Use explicit public likes only. 按原帖 ID 匹配公开点赞，缺失再看原帖。不要拿收藏、转发或评论的点赞替代。The optional `x` command needs a separate bearer token and incurs API costs. It is disabled in scheduled checks.
-4. Save each source's verified counts as a temporary JSON object keyed by the exact catalog URL. Include `published` for a new observation. 新数据需要核对首次发布时间，日期按北京时间计算。Example input follows.
+4. Save each source's verified counts as a temporary JSON object keyed by the exact catalog URL. Include `published` for a new observation and `published_at` whenever the original time is available. For relative labels, use the midpoint of the displayed interval as `estimated_at`. 新数据需填东八区发布日期，优先使用原帖时间。仅显示几小时前时取该区间中点并标作估算。排除编辑时间。Example input follows.
 
 ```json
 {
-  "https://x.com/author/status/123": {"likes": 8, "published": "2026-12-15"}
+  "https://x.com/author/status/123": {"likes": 8, "published": "2026-12-15", "published_at": "2026-12-15T23:30:00+08:00"}
 }
 ```
 
 5. Preview with `python -m scripts.refresh apply counts.json stars.json`, then repeat with `--write` to update the snapshot. For either job, run `python check.py --write`, `python check.py --strict`, `python -m unittest discover -s tests` and `git diff --check` before publishing. Skip empty commits. 发布前先预览并检查变更，无变化不提交。
 
-The public snapshot stores the canonical URL, original publication date, last successful check and one count per ID. The page date is the snapshot date, not a live feed. If refreshing a source fails, keep its original check date and count. After two days an additional age penalty applies. After 14 days without a successful check, remove it from the ranked pool until refreshed.
+The public snapshot stores the canonical URL, publication date and available timing, last successful check and one count per ID. The page date is the snapshot date, not a live feed. If refreshing a source fails, keep its original check date and count. After two days an additional age penalty applies. After 14 days without a successful check, remove it from the ranked pool until refreshed.
 
-公开快照只保留原始链接、发布日期、最近成功核对日期和互动数。页面显示的是快照日期。刷新失败时保留旧计数与原检查日，超过两天后增加同等天数的衰减，超过 14 天暂时退出榜单，核对成功后自动恢复。
+公开快照只保留原始链接、发布日期和可用时刻、最近成功核对日期和互动数。页面显示的是快照日期。刷新失败时保留旧计数与原检查日，超过两天后增加同等天数的衰减，超过 14 天暂时退出榜单，核对成功后自动恢复。
 
 For a correction, [submit the original source](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=resource.yml). Maintainers verify counts, update the snapshot, run `python check.py --write`, then review the diff and run `python check.py --strict`. Never store cookies, signed links or account tokens. / 如需纠错请提交原始来源。维护者核对数据后更新快照并检查生成差异，禁止提交 Cookie、签名链接或登录凭据。

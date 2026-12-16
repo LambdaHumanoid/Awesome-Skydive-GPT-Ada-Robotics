@@ -30,9 +30,9 @@ class RankingTests(unittest.TestCase):
             self.assertEqual(source(f"https://{host}/p"), expected)
 
     def test_half_saturation_by_platform(self):
-        for host, metric, count in (("github.com", "stars", 5), ("x.com", "likes", 25),
-                                    ("twitter.com", "likes", 25),
-                                    ("xiaohongshu.com", "likes", 50), ("example.org", "likes", 50)):
+        for host, metric, count in (("github.com", "stars", 5), ("x.com", "likes", 100),
+                                    ("twitter.com", "likes", 100),
+                                    ("xiaohongshu.com", "likes", 200), ("example.org", "likes", 50)):
             with self.subTest(host=host):
                 items, snapshot = fixture(1)
                 url = f"https://{host}/author/demo"
@@ -51,7 +51,7 @@ class RankingTests(unittest.TestCase):
         for item in (project, other):
             snap["observations"][item["id"]] = dict(
                 url=item["url"], stars=5, checked=snap["as_of"], published=snap["as_of"])
-        snap["observations"][clip["id"]].update(likes=25, published=snap["as_of"])
+        snap["observations"][clip["id"]].update(likes=100, published=snap["as_of"])
         review = dict(url=project["url"], license="MIT", source="arm.py",
                       instructions="README.md", checked=snap["as_of"])
         base = rank(items, snap, reviews={})
@@ -61,19 +61,49 @@ class RankingTests(unittest.TestCase):
             self.assertEqual([x["heat"]["score"] for x in records], [66, 66, 60])
             self.assertEqual(sum("rank" in x["heat"] for x in records[:2]), 1)
             self.assertNotIn("open_source_factor", records[2]["heat"])
-            self.assertEqual(records[1]["heat"]["count"], 25)
+            self.assertEqual(records[1]["heat"]["count"], 100)
         wrong = {project["id"]: dict(review, url="https://github.com/test/replaced")}
         self.assertEqual(rank(items, snap, reviews=wrong), base)
         with self.assertRaisesRegex(ValueError, "incomplete"):
             rank(items, snap, reviews={project["id"]: dict(review, license="")})
 
-    def test_x_only_changes_the_likes_term(self):
-        pool = [0, 25, 100]
-        self.assertAlmostEqual(score(pool, 25, 0, 0, platform="X"), 60)
-        self.assertAlmostEqual(score(pool, 25, 0, 0, platform="小红书"),
-                               20 + 80 * (1.5 + 5 / 3) / 8)
-        self.assertEqual(score(pool, 0, 0, 0, platform="X"), 20)
-        self.assertAlmostEqual(score(pool, 25, 7, 0, platform="X"), 30)
+    def test_social_weight_does_not_shrink_with_sample_size(self):
+        for platform, k in (("X", 100), ("小红书", 200)):
+            for copies in (1, 100):
+                pool = sorted([0, k, 2*k, 3*k] * copies)
+                self.assertAlmostEqual(score(pool, k, 0, 0, platform=platform),
+                                       20 + 40 * (1.5/4 + 0.5))
+                self.assertEqual(score(pool, 0, 0, 0, platform=platform), 20)
+                self.assertAlmostEqual(score(pool, k, 7, 0, platform=platform),
+                                       score(pool, k, 0, 0, platform=platform) / 2)
+
+    def test_elapsed_hours_across_midnight(self):
+        items, snap = fixture(2)
+        snap["updated_at"] = "2026-12-15T00:30:00+08:00"
+        older, newer = snap["observations"].values()
+        older.update(likes=100, published="2026-12-14", published_at="2026-12-14T15:30:00Z")
+        newer.update(likes=100, published="2026-12-15", estimated_at=snap["updated_at"])
+        a, b = rank(items, snap)
+        self.assertEqual(a["heat"]["score"], round(60 * 2**(-1/168), 1))
+        self.assertEqual(b["heat"]["score"], 60)
+        self.assertEqual(b["heat"]["rank"], 1)
+        for invalid in ("2026-12-15T01:00:00+08:00", "2026-12-15T00:30:00",
+                        "2026-12-14T23:30:00+08:00"):
+            newer["estimated_at"] = invalid
+            with self.assertRaises(ValueError):
+                rank(items, snap)
+
+    def test_date_only_fallback_and_ambiguous_times(self):
+        items, snap = fixture(1)
+        snap["updated_at"] = "2026-12-15T18:00:00+08:00"
+        row = snap["observations"]["fixture-00"]
+        row.update(likes=100, published="2026-12-15")
+        self.assertEqual(rank(items, snap)[0]["heat"]["score"], round(60 * 2**(-6/168), 1))
+        snap["updated_at"] = "2026-12-15T08:00:00+08:00"
+        self.assertEqual(rank(items, snap)[0]["heat"]["score"], 60)
+        row.update(published_at=snap["updated_at"], estimated_at=snap["updated_at"])
+        with self.assertRaises(ValueError):
+            rank(items, snap)
 
     def test_decay_and_ties(self):
         pool = [1, 5, 5, 19]

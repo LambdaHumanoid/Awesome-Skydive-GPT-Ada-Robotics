@@ -1,8 +1,8 @@
-"""Deterministic daily ranking. Inputs are public counts, never arbitrary weights in a PR."""
+"""Deterministic snapshot ranking. Inputs are public counts, never arbitrary weights in a PR."""
 import json
 from bisect import bisect_left, bisect_right
 from collections import defaultdict
-from datetime import date
+from datetime import date, datetime, time, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -11,9 +11,10 @@ HOSTS = {
     "小红书": ("xiaohongshu.com", "xhslink.com", "rednote.com"),
     "GitHub": ("github.com", "github.io"),
 }
+CN = timezone(timedelta(hours=8))
 TOP_N = 10
 OPEN_SOURCE_FACTOR = 1.10
-HALF_SATURATION = {"GitHub": 5, "X": 25, "小红书": 50, "Others": 50}
+HALF_SATURATION = {"GitHub": 5, "X": 100, "小红书": 200, "Others": 50}
 REVIEWS = Path(__file__).resolve().parents[1] / "data/open-source.json"
 
 
@@ -31,16 +32,31 @@ def day(value):
     return date.fromisoformat(value)
 
 
+def timestamp(value, expected_day):
+    if not isinstance(value, str):
+        raise ValueError("Expected an ISO timestamp")
+    instant = datetime.fromisoformat(value.replace("Z", "+00:00"))
+    if instant.tzinfo is None or instant.astimezone(CN).date() != expected_day:
+        raise ValueError("Timestamp needs an offset and must match the UTC+8 date")
+    return instant.astimezone(CN)
+
+
 def eligible(item):
     return (item["kind"] in {"project", "video", "experiment", "failure"}
             and not {"related", "scripted"}.intersection(item["evidence"]))
 
 
 def score(pool, count, age, stale, *, platform="Others"):
-    """Midrank with a five-observation prior, plus a modest discovery allowance."""
+    """Age is fractional days. Social likes and platform percentile have equal weight."""
     mid = (bisect_left(pool, count) + bisect_right(pool, count)) / 2
     half_saturation = HALF_SATURATION[platform]
-    signal = (mid + 5 * count / (count + half_saturation)) / (len(pool) + 5) if count else 0
+    absolute = count / (count + half_saturation)
+    if not count:
+        signal = 0
+    elif platform in {"X", "小红书"}:
+        signal = (mid / len(pool) + absolute) / 2
+    else:
+        signal = (mid + 5 * absolute) / (len(pool) + 5)
     return (20 + 80 * signal) * 2 ** (-(age + max(0, stale - 2)) / 7)
 
 
@@ -67,6 +83,8 @@ def rank(items, snapshot, *, reviews=None):
     items = list(items)
     open_works = verified_works(items, reviews)
     today = day(snapshot["as_of"])
+    as_at = (timestamp(snapshot["updated_at"], today) if "updated_at" in snapshot
+             else datetime.combine(today, time(12), CN))
     observations = snapshot["observations"]
     if not isinstance(observations, dict):
         raise ValueError("heat observations must be keyed by entry ID")
@@ -82,17 +100,27 @@ def rank(items, snapshot, *, reviews=None):
         row = observations[item["id"]]
         metric = "stars" if platform == "GitHub" else "likes"
         keys = {"url", "published", "checked", metric}
-        if not isinstance(row, dict) or set(row) != keys or row["url"] != item["url"]:
+        if (not isinstance(row, dict) or row.get("url") != item["url"]
+                or set(row) not in (keys, keys | {"published_at"}, keys | {"estimated_at"})):
             raise ValueError(f"{item['id']}: check heat URL and required fields {sorted(keys)}")
         count = row[metric]
         published, checked = day(row["published"]), day(row["checked"])
         if type(count) is not int or count < 0 or not published <= checked <= today:
             raise ValueError(f"{item['id']}: invalid public count or dates")
-        age, stale = (today - published).days, (today - checked).days
+        timing = {key: row[key] for key in ("published_at", "estimated_at") if key in row}
+        if timing:
+            posted = timestamp(next(iter(timing.values())), published)
+            if posted > as_at:
+                raise ValueError(f"{item['id']}: publication after snapshot")
+        else:
+            # Date-only records use local noon, capped at the snapshot time.
+            posted = min(as_at, datetime.combine(published, time(12), CN))
+        age = (as_at - posted).total_seconds() / 86400
+        stale = (today - checked).days
         if stale > 14:
             continue
         record["heat"] = dict(metric=metric, count=count, published=row["published"],
-                              checked=row["checked"], as_of=snapshot["as_of"])
+                              checked=row["checked"], as_of=snapshot["as_of"], **timing)
         pools[platform].append(count)
         candidates.append((record, count, age, stale))
     for pool in pools.values():

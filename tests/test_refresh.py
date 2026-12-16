@@ -26,6 +26,15 @@ class RefreshTests(unittest.TestCase):
         self.assertEqual(merge(self.items, new, updates, self.time.replace(minute=15)), new)
         self.assertEqual(new["updated_at"], "2026-12-16T10:00:00+08:00")
 
+    def test_refresh_preserves_and_upgrades_timing(self):
+        self.old["observations"][self.x["id"]]["estimated_at"] = "2026-12-15T03:00:00+08:00"
+        exact = "2026-12-15T03:25:00+08:00"
+        updated = merge(self.items, self.old, {self.url: dict(likes=2, published_at=exact)}, self.time)
+        again = merge(self.items, updated, {self.url: dict(likes=3)}, self.time)
+        row = again["observations"][self.x["id"]]
+        self.assertEqual(row["published_at"], exact)
+        self.assertNotIn("estimated_at", row)
+
     def test_empty_ambiguous_or_wrong_data(self):
         for readings in ({}, {self.url: {"stars": 1}}, {self.url: {"likes": True}},
                          {self.url: {"likes": -1}}, {self.url: {"likes": None}},
@@ -43,7 +52,8 @@ class RefreshTests(unittest.TestCase):
             return dict(full_name="vegetabledogzy/robo-panda", stargazers_count=9,
                         private=False, created_at="2026-12-14T22:00:00Z")
         self.assertEqual(github([url, url + "/issues"], fetch),
-                         {url: {"stars": 9, "published": "2026-12-15"}})
+                         {url: {"stars": 9, "published": "2026-12-15",
+                                "published_at": "2026-12-15T06:00:00+08:00"}})
 
     def test_x_batched_partial_response(self):
         calls = []
@@ -56,7 +66,8 @@ class RefreshTests(unittest.TestCase):
         rows = x_posts(urls, "fixture", fetch)
         self.assertEqual(calls, [100, 1])
         self.assertEqual(set(rows), {urls[0], urls[100]})
-        self.assertEqual(rows[urls[0]], {"likes": 7, "published": "2026-12-16"})
+        self.assertEqual(rows[urls[0]], {"likes": 7, "published": "2026-12-16",
+                                         "published_at": "2026-12-16T00:03:00+08:00"})
 
     def test_latest_link_changes_only_for_new_original_post(self):
         items = [self.x]

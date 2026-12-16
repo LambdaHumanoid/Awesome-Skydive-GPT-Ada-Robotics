@@ -59,7 +59,8 @@ def github(urls, fetch=get_json):
                 continue
             created = datetime.strptime(data["created_at"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
             out[url] = {"stars": data["stargazers_count"],
-                        "published": created.astimezone(CN).date().isoformat()}
+                        "published": created.astimezone(CN).date().isoformat(),
+                        "published_at": created.astimezone(CN).isoformat()}
         except (KeyError, ValueError, URLError, TimeoutError) as exc:
             print(f"GitHub unavailable for {name}: {type(exc).__name__}", file=sys.stderr)
             if getattr(exc, "code", 0) in (403, 429):
@@ -89,8 +90,11 @@ def x_posts(urls, token, fetch=get_json):
                 continue
             try:
                 created = datetime.fromisoformat(post["created_at"].replace("Z", "+00:00"))
-                out[ids[post["id"]]] = {"likes": post["public_metrics"]["like_count"],
-                                       "published": created.astimezone(CN).date().isoformat()}
+                out[ids[post["id"]]] = {
+                    "likes": post["public_metrics"]["like_count"],
+                    "published": created.astimezone(CN).date().isoformat(),
+                    "published_at": created.astimezone(CN).isoformat(),
+                }
             except (KeyError, ValueError):
                 continue
     return out
@@ -116,7 +120,9 @@ def merge(items, old, readings, now):
             raise ValueError("Expected an exact, public catalog URL without parameters")
         key, platform = lookup[url]
         field = "stars" if platform == "GitHub" else "likes"
-        if not isinstance(entry, dict) or set(entry) not in ({field}, {field, "published"}):
+        if (not isinstance(entry, dict) or field not in entry
+                or set(entry) - {field, "published", "published_at", "estimated_at"}
+                or {"published_at", "estimated_at"} <= entry.keys()):
             raise ValueError(f"{key}: expected {field} and optional publication date")
         prev = rows.get(key, {})
         if prev and prev["url"] != url:
@@ -126,7 +132,13 @@ def merge(items, old, readings, now):
             raise ValueError(f"{key}: review publication date")
         if type(entry[field]) is not int or entry[field] < 0:
             raise ValueError(f"{key}: invalid count")
-        rows[key] = dict(url=url, published=published, checked=today, **{field: entry[field]})
+        # Counts-only refreshes must retain prior timing. Exact times supersede estimates.
+        timing = {}
+        for name in ("published_at", "estimated_at"):
+            if name in entry or name in prev:
+                timing[name] = entry.get(name, prev.get(name))
+                break
+        rows[key] = dict(url=url, published=published, checked=today, **{field: entry[field]}, **timing)
     if rows == old["observations"] and old["as_of"] == today and "updated_at" in old:
         return old
     updated = {"as_of": today, "updated_at": now.isoformat(), "observations": rows}

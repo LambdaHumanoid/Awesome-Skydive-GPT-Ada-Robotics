@@ -1,0 +1,20 @@
+kind: video
+name: Slide a T into its outline
+name_zh: 推移红色 T 形块对齐轮廓
+author: by-luckk
+url: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/push_T.mp4
+image: https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/push_T.jpg
+added: 2026-12-16
+project: skydive-robot-harness
+description:
+  en: Slide the red T onto its outline without lifting it. Match both position and angle. The Skydive v8 run passes at step 303 of 600 with 100 points.
+  zh: Skydive 需不抬起红色 T 形块，通过推移对齐位置和角度。v8 版本在第 303 步通过评测，上限为 600 步，得分 100 分。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [alignment]
+platforms: [robodojo, isaac-sim]
+controls: [gui, keyboard]
+outcome: success
+evidence:
+  demonstrated: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/push_T.mp4
+  benchmarked: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv

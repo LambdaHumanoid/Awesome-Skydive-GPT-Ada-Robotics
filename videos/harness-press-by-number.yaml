@@ -1,0 +1,20 @@
+kind: video
+name: Press buttons according to number cards
+name_zh: 按数字卡片指定的次数按键
+author: by-luckk
+url: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/press_by_number.mp4
+image: https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/press_by_number.jpg
+added: 2026-12-16
+project: skydive-robot-harness
+description:
+  en: Press the left and middle red buttons as many times as the cards indicate. Confirm each group with blue. The Skydive v3 run passes at step 570 of 700 with 100 points.
+  zh: Skydive 需按卡片指示的次数按下左侧和中间的红键，每组用蓝键确认。v3 版本在第 570 步通过评测，上限为 700 步，得分 100 分。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [manipulation]
+platforms: [robodojo, isaac-sim]
+controls: [gui, keyboard]
+outcome: success
+evidence:
+  demonstrated: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/press_by_number.mp4
+  benchmarked: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv

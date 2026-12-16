@@ -1416,6 +1416,48 @@
   },
   {
     "kind": "video",
+    "name": "Insert a coin into a coin bank",
+    "name_zh": "将硬币投入存钱罐",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/deposit_coin.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/deposit_coin.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Pick up the coin from the holder and insert it precisely into the coin bank. The Skydive G7 run reaches the step limit at step 300 of 300 with 0 points.",
+      "zh": "Skydive 需从支架上取下硬币并对准存钱罐的投币口。G7 版本在第 300 步达到步数上限，未通过评测，上限为 300 步，得分 0 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "alignment"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/deposit_coin.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv"
+    },
+    "id": "harness-deposit-coin",
+    "source": "videos/harness-deposit-coin.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Pick up the coin from the holder and insert it precisely into the coin bank. The Skydive G7 run reaches the step limit at step 300 of 300 with 0 points.",
+    "zh": "Skydive 需从支架上取下硬币并对准存钱罐的投币口。G7 版本在第 300 步达到步数上限，未通过评测，上限为 300 步，得分 0 分。"
+  },
+  {
+    "kind": "video",
     "name": "Organize four items on a desk",
     "name_zh": "整理桌面上的四件物品",
     "author": "by-luckk",
@@ -1631,6 +1673,216 @@
   },
   {
     "kind": "video",
+    "name": "Match nuts to bolts by color",
+    "name_zh": "将螺母拧到同色螺栓上",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/fasten_screws.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/fasten_screws.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Screw each nut onto the bolt of the same color. The Skydive G6 run ends when the command stream stops at step 319 of 1900 with 0 points.",
+      "zh": "Skydive 需按颜色配对螺母与螺栓，再逐个拧紧。G6 版本在第 319 步指令流结束，未通过评测，上限为 1900 步，得分 0 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "alignment"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/fasten_screws.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv"
+    },
+    "id": "harness-fasten-screws",
+    "source": "videos/harness-fasten-screws.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Screw each nut onto the bolt of the same color. The Skydive G6 run ends when the command stream stops at step 319 of 1900 with 0 points.",
+    "zh": "Skydive 需按颜色配对螺母与螺栓，再逐个拧紧。G6 版本在第 319 步指令流结束，未通过评测，上限为 1900 步，得分 0 分。"
+  },
+  {
+    "kind": "video",
+    "name": "Pack four eggs and close the lid",
+    "name_zh": "装入四枚鸡蛋并盖好盒盖",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/fill_egg_holder.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/fill_egg_holder.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Place the four eggs from the basket into the egg holder, then close the lid. The Skydive G6 run ends when the command stream stops at step 665 of 700 with 25 points.",
+      "zh": "Skydive 需将篮子里的四枚鸡蛋移入蛋盒，再盖上盒盖。G6 版本在第 665 步指令流结束，未通过评测，上限为 700 步，得分 25 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "pick-and-place"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/fill_egg_holder.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv"
+    },
+    "id": "harness-fill-egg-holder",
+    "source": "videos/harness-fill-egg-holder.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Place the four eggs from the basket into the egg holder, then close the lid. The Skydive G6 run ends when the command stream stops at step 665 of 700 with 25 points.",
+    "zh": "Skydive 需将篮子里的四枚鸡蛋移入蛋盒，再盖上盒盖。G6 版本在第 665 步指令流结束，未通过评测，上限为 700 步，得分 25 分。"
+  },
+  {
+    "kind": "video",
+    "name": "Fold clothes",
+    "name_zh": "折叠衣物",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/fold_clothes.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/fold_clothes.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Fold the clothes neatly. The Skydive G9 run reaches the step limit at step 500 of 500 with 20 points.",
+      "zh": "Skydive 需把摊开的衣物整齐叠好。G9 版本在第 500 步达到步数上限，未通过评测，上限为 500 步，得分 20 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/fold_clothes.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv"
+    },
+    "id": "harness-fold-clothes",
+    "source": "videos/harness-fold-clothes.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Fold the clothes neatly. The Skydive G9 run reaches the step limit at step 500 of 500 with 20 points.",
+    "zh": "Skydive 需把摊开的衣物整齐叠好。G9 版本在第 500 步达到步数上限，未通过评测，上限为 500 步，得分 20 分。"
+  },
+  {
+    "kind": "video",
+    "name": "Fold clothes in a random layout",
+    "name_zh": "随机布局下折叠衣物",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/fold_clothes_random.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/fold_clothes_random.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Random layout. Fold the clothes neatly. The Skydive G6 run reaches the step limit at step 500 of 500 with 0 points.",
+      "zh": "Skydive 需在随机布局中把摊开的衣物整齐叠好。G6 版本在第 500 步达到步数上限，未通过评测，上限为 500 步，得分 0 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/fold_clothes_random.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv"
+    },
+    "id": "harness-fold-clothes-random",
+    "source": "videos/harness-fold-clothes-random.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Random layout. Fold the clothes neatly. The Skydive G6 run reaches the step limit at step 500 of 500 with 0 points.",
+    "zh": "Skydive 需在随机布局中把摊开的衣物整齐叠好。G6 版本在第 500 步达到步数上限，未通过评测，上限为 500 步，得分 0 分。"
+  },
+  {
+    "kind": "video",
+    "name": "Lift and hold a pair of scissors",
+    "name_zh": "将剪刀提起至少 100 毫米",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/general_pickup.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/general_pickup.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Lift the scissors at least 100 mm and hold them in the gripper. The Skydive v1 run passes at step 130 of 200 with 100 points.",
+      "zh": "Skydive 需夹住剪刀并提起至少 100 毫米，保持夹持。v1 版本在第 130 步通过评测，上限为 200 步，得分 100 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "grasping"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/general_pickup.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv"
+    },
+    "id": "harness-general-pickup",
+    "source": "videos/harness-general-pickup.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Lift the scissors at least 100 mm and hold them in the gripper. The Skydive v1 run passes at step 130 of 200 with 100 points.",
+    "zh": "Skydive 需夹住剪刀并提起至少 100 毫米，保持夹持。v1 版本在第 130 步通过评测，上限为 200 步，得分 100 分。"
+  },
+  {
+    "kind": "video",
     "name": "Mug hanging stops before the step limit",
     "name_zh": "随机挂杯任务提前中止",
     "author": "by-luckk",
@@ -1671,6 +1923,90 @@
     "category": "video",
     "en": "Skydive attempts to hang every mug on the rack. The G12 log ends at step 355 of 800 with policy_eof and zero points. The log does not establish why the commands stopped.",
     "zh": "Skydive 尝试把所有杯子挂上杯架。G12 记录在第 355 步以 policy_eof 结束，未达到 800 步上限，得分为零。日志未说明指令中断原因。"
+  },
+  {
+    "kind": "video",
+    "name": "Hang mugs on a rack",
+    "name_zh": "将杯子挂到杯架上",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/hang_mugs.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/hang_mugs.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Hang all the mugs on the mug rack. The Skydive G6 run ends when the command stream stops at step 295 of 800 with 0 points.",
+      "zh": "Skydive 需将所有带柄杯子挂上杯架。G6 版本在第 295 步指令流结束，未通过评测，上限为 800 步，得分 0 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "pick-and-place"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/hang_mugs.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv"
+    },
+    "id": "harness-hang-mugs-fixed",
+    "source": "videos/harness-hang-mugs-fixed.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Hang all the mugs on the mug rack. The Skydive G6 run ends when the command stream stops at step 295 of 800 with 0 points.",
+    "zh": "Skydive 需将所有带柄杯子挂上杯架。G6 版本在第 295 步指令流结束，未通过评测，上限为 800 步，得分 0 分。"
+  },
+  {
+    "kind": "video",
+    "name": "Fit three tubes into a rack",
+    "name_zh": "将三根管子插入支架",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/insert_tubes.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/insert_tubes.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Place the three tubes in the rack, release them and return the arms home. The Skydive v8 run passes at step 459 of 500 with 100 points.",
+      "zh": "Skydive 需把三根管子放入支架，松开夹爪并让双臂复位。v8 版本在第 459 步通过评测，上限为 500 步，得分 100 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "alignment"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/insert_tubes.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv"
+    },
+    "id": "harness-insert-tubes",
+    "source": "videos/harness-insert-tubes.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Place the three tubes in the rack, release them and return the arms home. The Skydive v8 run passes at step 459 of 500 with 100 points.",
+    "zh": "Skydive 需把三根管子放入支架，松开夹爪并让双臂复位。v8 版本在第 459 步通过评测，上限为 500 步，得分 100 分。"
   },
   {
     "kind": "video",
@@ -1717,6 +2053,48 @@
   },
   {
     "kind": "video",
+    "name": "Declare a kong in mahjong",
+    "name_zh": "等待对手出牌后开杠",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/make_kong.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/make_kong.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Wait for the opponent to discard a tile, then declare a kong with the matching tiles. The Skydive G6 run ends when the command stream stops at step 581 of 600 with 0 points.",
+      "zh": "Skydive 需等对手打出目标牌，再用手中的同类牌开杠。G6 版本在第 581 步指令流结束，未通过评测，上限为 600 步，得分 0 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/make_kong.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv"
+    },
+    "id": "harness-make-kong",
+    "source": "videos/harness-make-kong.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Wait for the opponent to discard a tile, then declare a kong with the matching tiles. The Skydive G6 run ends when the command stream stops at step 581 of 600 with 0 points.",
+    "zh": "Skydive 需等对手打出目标牌，再用手中的同类牌开杠。G6 版本在第 581 步指令流结束，未通过评测，上限为 600 步，得分 0 分。"
+  },
+  {
+    "kind": "video",
     "name": "Sort cars, watches and toys by instruction",
     "name_zh": "按指令分拣汽车、手表和木制玩具",
     "author": "by-luckk",
@@ -1757,6 +2135,48 @@
     "category": "video",
     "en": "Skydive puts cars on the left, watches in the middle and wooden toys on the right, then resets the arm. The evaluator records a pass at step 999 of 1,100 with 100 points.",
     "zh": "Skydive 将汽车放入左篮、手表放入中篮、木制玩具放入右篮，随后让机械臂复位。第 999 步评测通过，上限为 1,100 步，得分 100 分。"
+  },
+  {
+    "kind": "video",
+    "name": "Pack objects facing left",
+    "name_zh": "将物品正面朝左装箱",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/pack_objects_into_box.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/pack_objects_into_box.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Place all the objects into the box with their front sides facing left. The Skydive G8 run ends when the command stream stops at step 612 of 1300 with 10 points.",
+      "zh": "Skydive 需把所有物品放进箱子，让正面统一朝左。G8 版本在第 612 步指令流结束，未通过评测，上限为 1300 步，得分 10 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "alignment"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/pack_objects_into_box.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv"
+    },
+    "id": "harness-pack-objects-into-box",
+    "source": "videos/harness-pack-objects-into-box.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Place all the objects into the box with their front sides facing left. The Skydive G8 run ends when the command stream stops at step 612 of 1300 with 10 points.",
+    "zh": "Skydive 需把所有物品放进箱子，让正面统一朝左。G8 版本在第 612 步指令流结束，未通过评测，上限为 1300 步，得分 10 分。"
   },
   {
     "kind": "video",
@@ -1932,6 +2352,174 @@
   },
   {
     "kind": "video",
+    "name": "Pour balls from a cup into a vase",
+    "name_zh": "把杯中小球倒入花瓶",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/pour_balls_into_vase.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/pour_balls_into_vase.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Pour all the balls from the cup into the vase. The Skydive G6 run ends when the command stream stops at step 422 of 600 with 0 points.",
+      "zh": "Skydive 需将杯子里的所有小球倒进花瓶。G6 版本在第 422 步指令流结束，未通过评测，上限为 600 步，得分 0 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/pour_balls_into_vase.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv"
+    },
+    "id": "harness-pour-balls-into-vase",
+    "source": "videos/harness-pour-balls-into-vase.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Pour all the balls from the cup into the vase. The Skydive G6 run ends when the command stream stops at step 422 of 600 with 0 points.",
+    "zh": "Skydive 需将杯子里的所有小球倒进花瓶。G6 版本在第 422 步指令流结束，未通过评测，上限为 600 步，得分 0 分。"
+  },
+  {
+    "kind": "video",
+    "name": "Pour liquid from a bottle into a cup",
+    "name_zh": "从瓶中倒液体入杯",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/pour_liquid_into_cup.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/pour_liquid_into_cup.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Pour the liquid from the bottle into the cup. The Skydive G6 run ends when the command stream stops at step 201 of 400 with 0 points.",
+      "zh": "Skydive 需控制瓶身倾角，把液体倒入杯中。G6 版本在第 201 步指令流结束，未通过评测，上限为 400 步，得分 0 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/pour_liquid_into_cup.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv"
+    },
+    "id": "harness-pour-liquid-into-cup",
+    "source": "videos/harness-pour-liquid-into-cup.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Pour the liquid from the bottle into the cup. The Skydive G6 run ends when the command stream stops at step 201 of 400 with 0 points.",
+    "zh": "Skydive 需控制瓶身倾角，把液体倒入杯中。G6 版本在第 201 步指令流结束，未通过评测，上限为 400 步，得分 0 分。"
+  },
+  {
+    "kind": "video",
+    "name": "Pour liquid from a bottle into a cup in a random layout",
+    "name_zh": "随机布局下从瓶中倒液体入杯",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/pour_liquid_into_cup_random.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/pour_liquid_into_cup_random.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Random layout. Pour the liquid from the bottle into the cup. The Skydive G6 run reaches the step limit at step 400 of 400 with 0 points.",
+      "zh": "Skydive 需在随机布局中控制瓶身倾角，把液体倒入杯中。G6 版本在第 400 步达到步数上限，未通过评测，上限为 400 步，得分 0 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/pour_liquid_into_cup_random.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv"
+    },
+    "id": "harness-pour-liquid-into-cup-random",
+    "source": "videos/harness-pour-liquid-into-cup-random.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Random layout. Pour the liquid from the bottle into the cup. The Skydive G6 run reaches the step limit at step 400 of 400 with 0 points.",
+    "zh": "Skydive 需在随机布局中控制瓶身倾角，把液体倒入杯中。G6 版本在第 400 步达到步数上限，未通过评测，上限为 400 步，得分 0 分。"
+  },
+  {
+    "kind": "video",
+    "name": "Press buttons according to number cards",
+    "name_zh": "按数字卡片指定的次数按键",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/press_by_number.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/press_by_number.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Press the left and middle red buttons as many times as the cards indicate. Confirm each group with blue. The Skydive v3 run passes at step 570 of 700 with 100 points.",
+      "zh": "Skydive 需按卡片指示的次数按下左侧和中间的红键，每组用蓝键确认。v3 版本在第 570 步通过评测，上限为 700 步，得分 100 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/press_by_number.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv"
+    },
+    "id": "harness-press-by-number",
+    "source": "videos/harness-press-by-number.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Press the left and middle red buttons as many times as the cards indicate. Confirm each group with blue. The Skydive v3 run passes at step 570 of 700 with 100 points.",
+    "zh": "Skydive 需按卡片指示的次数按下左侧和中间的红键，每组用蓝键确认。v3 版本在第 570 步通过评测，上限为 700 步，得分 100 分。"
+  },
+  {
+    "kind": "video",
     "name": "Align a T-shaped block with its target",
     "name_zh": "推动 T 形积木对齐目标",
     "author": "by-luckk",
@@ -1972,6 +2560,90 @@
     "category": "video",
     "en": "Skydive attempts to slide a T-shaped block onto a matching gray pad. The command stream ends at step 201 of 600 with zero points.",
     "zh": "Skydive 尝试推动 T 形积木，让它与灰色 T 形底板重合。指令流在第 201 步结束，步数上限为 600，得分为零。"
+  },
+  {
+    "kind": "video",
+    "name": "Slide a T into its outline",
+    "name_zh": "推移红色 T 形块对齐轮廓",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/push_T.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/push_T.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Slide the red T onto its outline without lifting it. Match both position and angle. The Skydive v8 run passes at step 303 of 600 with 100 points.",
+      "zh": "Skydive 需不抬起红色 T 形块，通过推移对齐位置和角度。v8 版本在第 303 步通过评测，上限为 600 步，得分 100 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "alignment"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/push_T.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv"
+    },
+    "id": "harness-push-t-fixed",
+    "source": "videos/harness-push-t-fixed.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Slide the red T onto its outline without lifting it. Match both position and angle. The Skydive v8 run passes at step 303 of 600 with 100 points.",
+    "zh": "Skydive 需不抬起红色 T 形块，通过推移对齐位置和角度。v8 版本在第 303 步通过评测，上限为 600 步，得分 100 分。"
+  },
+  {
+    "kind": "video",
+    "name": "Drop bottles into a bin",
+    "name_zh": "将瓶子放进垃圾桶",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/put_bottles_into_dustbin.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/put_bottles_into_dustbin.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Pick up the bottles and throw them into the dustbin, using handover when needed. The Skydive G6 run passes at step 487 of 700 with 100 points.",
+      "zh": "Skydive 需拾起瓶子放入垃圾桶，必要时在双手间交接。G6 版本在第 487 步通过评测，上限为 700 步，得分 100 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "pick-and-place"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/put_bottles_into_dustbin.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv"
+    },
+    "id": "harness-put-bottles-into-dustbin",
+    "source": "videos/harness-put-bottles-into-dustbin.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Pick up the bottles and throw them into the dustbin, using handover when needed. The Skydive G6 run passes at step 487 of 700 with 100 points.",
+    "zh": "Skydive 需拾起瓶子放入垃圾桶，必要时在双手间交接。G6 版本在第 487 步通过评测，上限为 700 步，得分 100 分。"
   },
   {
     "kind": "video",
@@ -2061,6 +2733,132 @@
   },
   {
     "kind": "video",
+    "name": "Sort five nesting dolls by size in a random layout",
+    "name_zh": "随机布局下按大小排列五个套娃",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/sort_nesting_dolls_by_size_random.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/sort_nesting_dolls_by_size_random.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Random layout. Arrange the five nesting dolls in a row from left to right, from smallest to largest. The Skydive G6 run ends when the command stream stops at step 739 of 1050 with 0 points.",
+      "zh": "Skydive 需在随机布局中从左到右按从小到大的顺序排好五个套娃。G6 版本在第 739 步指令流结束，未通过评测，上限为 1050 步，得分 0 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "sorting"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/sort_nesting_dolls_by_size_random.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv"
+    },
+    "id": "harness-sort-nesting-dolls-by-size-random",
+    "source": "videos/harness-sort-nesting-dolls-by-size-random.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Random layout. Arrange the five nesting dolls in a row from left to right, from smallest to largest. The Skydive G6 run ends when the command stream stops at step 739 of 1050 with 0 points.",
+    "zh": "Skydive 需在随机布局中从左到右按从小到大的顺序排好五个套娃。G6 版本在第 739 步指令流结束，未通过评测，上限为 1050 步，得分 0 分。"
+  },
+  {
+    "kind": "video",
+    "name": "Stack blocks with different textures",
+    "name_zh": "叠放三块不同纹理的积木",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/stack_blocks.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/stack_blocks.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Stack the three blocks with different textures. The Skydive G6 run passes at step 526 of 550 with 100 points.",
+      "zh": "Skydive 需将三块纹理不同的积木叠在一起。G6 版本在第 526 步通过评测，上限为 550 步，得分 100 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "stacking"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/stack_blocks.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv"
+    },
+    "id": "harness-stack-blocks",
+    "source": "videos/harness-stack-blocks.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Stack the three blocks with different textures. The Skydive G6 run passes at step 526 of 550 with 100 points.",
+    "zh": "Skydive 需将三块纹理不同的积木叠在一起。G6 版本在第 526 步通过评测，上限为 550 步，得分 100 分。"
+  },
+  {
+    "kind": "video",
+    "name": "Nest three bowls",
+    "name_zh": "叠放三只碗",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/stack_bowls.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/stack_bowls.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Stack the three bowls together. The Skydive G8 run passes at step 655 of 800 with 100 points.",
+      "zh": "Skydive 需把三只碗逐一套在一起。G8 版本在第 655 步通过评测，上限为 800 步，得分 100 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "stacking"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/stack_bowls.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv"
+    },
+    "id": "harness-stack-bowls",
+    "source": "videos/harness-stack-bowls.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Stack the three bowls together. The Skydive G8 run passes at step 655 of 800 with 100 points.",
+    "zh": "Skydive 需把三只碗逐一套在一起。G8 版本在第 655 步通过评测，上限为 800 步，得分 100 分。"
+  },
+  {
+    "kind": "video",
     "name": "Stack blue, yellow and orange blocks in order",
     "name_zh": "按蓝、黄、橙顺序叠放积木",
     "author": "by-luckk",
@@ -2104,6 +2902,132 @@
   },
   {
     "kind": "video",
+    "name": "Put away headphones and a laptop",
+    "name_zh": "收纳耳机与笔记本电脑",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/store_laptop_and_headphones.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/store_laptop_and_headphones.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Hang the headphones on the headphone stand, close the laptop, then place it into the vertical laptop stand. The Skydive G6 run ends when the command stream stops at step 551 of 800 with 0 points.",
+      "zh": "Skydive 需将耳机挂到支架上，合上笔记本电脑并插入立式支架。G6 版本在第 551 步指令流结束，未通过评测，上限为 800 步，得分 0 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/store_laptop_and_headphones.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv"
+    },
+    "id": "harness-store-laptop-and-headphones",
+    "source": "videos/harness-store-laptop-and-headphones.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Hang the headphones on the headphone stand, close the laptop, then place it into the vertical laptop stand. The Skydive G6 run ends when the command stream stops at step 551 of 800 with 0 points.",
+    "zh": "Skydive 需将耳机挂到支架上，合上笔记本电脑并插入立式支架。G6 版本在第 551 步指令流结束，未通过评测，上限为 800 步，得分 0 分。"
+  },
+  {
+    "kind": "video",
+    "name": "Put away headphones and a laptop in a random layout",
+    "name_zh": "随机布局下收纳耳机与笔记本电脑",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/store_laptop_and_headphones_random.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/store_laptop_and_headphones_random.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Random layout. Hang the headphones on the headphone stand, close the laptop, then place it into the vertical laptop stand. The Skydive G6 run ends when the command stream stops at step 400 of 800 with 0 points.",
+      "zh": "Skydive 需在随机布局中将耳机挂到支架上，合上笔记本电脑并插入立式支架。G6 版本在第 400 步指令流结束，未通过评测，上限为 800 步，得分 0 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/store_laptop_and_headphones_random.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv"
+    },
+    "id": "harness-store-laptop-and-headphones-random",
+    "source": "videos/harness-store-laptop-and-headphones-random.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Random layout. Hang the headphones on the headphone stand, close the laptop, then place it into the vertical laptop stand. The Skydive G6 run ends when the command stream stops at step 400 of 800 with 0 points.",
+    "zh": "Skydive 需在随机布局中将耳机挂到支架上，合上笔记本电脑并插入立式支架。G6 版本在第 400 步指令流结束，未通过评测，上限为 800 步，得分 0 分。"
+  },
+  {
+    "kind": "video",
+    "name": "Swap two blocks using a middle pad",
+    "name_zh": "借助中间垫交换方块",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/swap_blocks.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/swap_blocks.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Swap the blocks using the middle pad. Press the button after each placement. The Skydive v7 run passes at step 470 of 700 with 100 points.",
+      "zh": "Skydive 需利用中间垫交换方块，每次放好后按下按钮。v7 版本在第 470 步通过评测，上限为 700 步，得分 100 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "pick-and-place"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/swap_blocks.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv"
+    },
+    "id": "harness-swap-blocks",
+    "source": "videos/harness-swap-blocks.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Swap the blocks using the middle pad. Press the button after each placement. The Skydive v7 run passes at step 470 of 700 with 100 points.",
+    "zh": "Skydive 需利用中间垫交换方块，每次放好后按下按钮。v7 版本在第 470 步通过评测，上限为 700 步，得分 100 分。"
+  },
+  {
+    "kind": "video",
     "name": "Swap two T-shaped blocks",
     "name_zh": "交换两块 T 形积木的位置",
     "author": "by-luckk",
@@ -2144,6 +3068,90 @@
     "category": "video",
     "en": "Skydive must exchange the two blocks and preserve the required orientation at each destination. The run hits the step limit at step 400 of 400 with 0 points.",
     "zh": "Skydive 需要交换两块积木的位置，并按各自目标位置要求的朝向放下。第 400 步达到步数上限，得分 0 分。"
+  },
+  {
+    "kind": "video",
+    "name": "Hand over a broom and sweep blocks",
+    "name_zh": "双臂交接扫帚清扫积木",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/sweep_blocks.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/sweep_blocks.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Pick up the broom, hand it over to the right hand, then use the dustpan to sweep the blocks. The Skydive G6 run ends when the command stream stops at step 589 of 1000 with 0 points.",
+      "zh": "Skydive 需把扫帚交给右手，再配合簸箕清扫桌面物体。G6 版本在第 589 步指令流结束，未通过评测，上限为 1000 步，得分 0 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/sweep_blocks.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv"
+    },
+    "id": "harness-sweep-blocks",
+    "source": "videos/harness-sweep-blocks.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Pick up the broom, hand it over to the right hand, then use the dustpan to sweep the blocks. The Skydive G6 run ends when the command stream stops at step 589 of 1000 with 0 points.",
+    "zh": "Skydive 需把扫帚交给右手，再配合簸箕清扫桌面物体。G6 版本在第 589 步指令流结束，未通过评测，上限为 1000 步，得分 0 分。"
+  },
+  {
+    "kind": "video",
+    "name": "Hand over a broom and sweep objects in a random layout",
+    "name_zh": "随机布局下双臂交接扫帚清扫物体",
+    "author": "by-luckk",
+    "url": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/sweep_blocks_random.mp4",
+    "image": "https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/sweep_blocks_random.jpg",
+    "added": "2026-12-16",
+    "project": "skydive-robot-harness",
+    "description": {
+      "en": "Random layout. Pick up the broom, hand it over to the right hand, then use the dustpan to sweep the objects. The Skydive G6 run reaches the step limit at step 1000 of 1000 with 0 points.",
+      "zh": "Skydive 需在随机布局中把扫帚交给右手，再配合簸箕清扫桌面物体。G6 版本在第 1000 步达到步数上限，未通过评测，上限为 1000 步，得分 0 分。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/sweep_blocks_random.mp4",
+      "benchmarked": "https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv"
+    },
+    "id": "harness-sweep-blocks-random",
+    "source": "videos/harness-sweep-blocks-random.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Random layout. Pick up the broom, hand it over to the right hand, then use the dustpan to sweep the objects. The Skydive G6 run reaches the step limit at step 1000 of 1000 with 0 points.",
+    "zh": "Skydive 需在随机布局中把扫帚交给右手，再配合簸箕清扫桌面物体。G6 版本在第 1000 步达到步数上限，未通过评测，上限为 1000 步，得分 0 分。"
   },
   {
     "kind": "video",
@@ -3388,6 +4396,46 @@
     "category": "research",
     "en": "Inspired by Yu Chao’s Skydive demo, the author tested Qwen3-VL-4B on moving targets in a custom simulator. Across two tasks, it succeeded in 9 of 10 trials with pauses and 0 of 10 in real time. The author did not run Skydive or the full RUABench suite.",
     "zh": "受于超 THU 的 Skydive 演示启发，作者在自建模拟器中用 Qwen3-VL-4B 测试移动目标抓取和连续触点选择。两项任务合计，暂停模式成功 9/10 次，实时模式成功 0/10 次。该实验未运行 Skydive 或完整的 RUABench 套件。"
+  },
+  {
+    "kind": "video",
+    "name": "Guide a dexterous hand to screw in a bulb and hammer a nail",
+    "name_zh": "用灵巧手拧灯泡、敲钉子",
+    "author": "liang heng",
+    "url": "https://www.xiaohongshu.com/explore/6b225e21000000001203db66",
+    "added": "2026-12-16",
+    "indexed_at": "2026-12-16T18:19:59+08:00",
+    "frame": {
+      "at": "00:15"
+    },
+    "description": {
+      "en": "Skydive sets the wrist and object trajectories through a browser interface. S0 controls the simulated hand’s 20 degrees of freedom. At 00:15 the hand holds the bulb beside the socket.",
+      "zh": "Skydive 在网页上设定手腕和物体的参考轨迹，S0 负责控制仿真灵巧手的 20 个自由度。00:15，灵巧手握着灯泡移到灯座旁。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm",
+      "dexterous-hand"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b225e21000000001203db66"
+    },
+    "image": "assets/frames/s0-bulb.jpg",
+    "id": "s0-bulb",
+    "source": "videos/s0-bulb.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "Skydive sets the wrist and object trajectories through a browser interface. S0 controls the simulated hand’s 20 degrees of freedom. At 00:15 the hand holds the bulb beside the socket.",
+    "zh": "Skydive 在网页上设定手腕和物体的参考轨迹，S0 负责控制仿真灵巧手的 20 个自由度。00:15，灵巧手握着灯泡移到灯座旁。"
   },
   {
     "kind": "video",

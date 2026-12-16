@@ -1,0 +1,20 @@
+kind: video
+name: Lift and hold a pair of scissors
+name_zh: 将剪刀提起至少 100 毫米
+author: by-luckk
+url: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/general_pickup.mp4
+image: https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/general_pickup.jpg
+added: 2026-12-16
+project: skydive-robot-harness
+description:
+  en: Lift the scissors at least 100 mm and hold them in the gripper. The Skydive v1 run passes at step 130 of 200 with 100 points.
+  zh: Skydive 需夹住剪刀并提起至少 100 毫米，保持夹持。v1 版本在第 130 步通过评测，上限为 200 步，得分 100 分。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [grasping]
+platforms: [robodojo, isaac-sim]
+controls: [gui, keyboard]
+outcome: success
+evidence:
+  demonstrated: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/general_pickup.mp4
+  benchmarked: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv

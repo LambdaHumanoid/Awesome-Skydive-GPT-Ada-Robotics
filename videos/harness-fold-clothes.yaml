@@ -1,0 +1,20 @@
+kind: video
+name: Fold clothes
+name_zh: 折叠衣物
+author: by-luckk
+url: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/fold_clothes.mp4
+image: https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/fold_clothes.jpg
+added: 2026-12-16
+project: skydive-robot-harness
+description:
+  en: Fold the clothes neatly. The Skydive G9 run reaches the step limit at step 500 of 500 with 20 points.
+  zh: Skydive 需把摊开的衣物整齐叠好。G9 版本在第 500 步达到步数上限，未通过评测，上限为 500 步，得分 20 分。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [manipulation]
+platforms: [robodojo, isaac-sim]
+controls: [gui, keyboard]
+outcome: failure
+evidence:
+  demonstrated: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/fold_clothes.mp4
+  benchmarked: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv

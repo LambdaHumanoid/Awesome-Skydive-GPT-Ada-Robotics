@@ -1,0 +1,20 @@
+kind: video
+name: Hang mugs on a rack
+name_zh: 将杯子挂到杯架上
+author: by-luckk
+url: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/hang_mugs.mp4
+image: https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/hang_mugs.jpg
+added: 2026-12-16
+project: skydive-robot-harness
+description:
+  en: Hang all the mugs on the mug rack. The Skydive G6 run ends when the command stream stops at step 295 of 800 with 0 points.
+  zh: Skydive 需将所有带柄杯子挂上杯架。G6 版本在第 295 步指令流结束，未通过评测，上限为 800 步，得分 0 分。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [pick-and-place]
+platforms: [robodojo, isaac-sim]
+controls: [gui, keyboard]
+outcome: failure
+evidence:
+  demonstrated: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/hang_mugs.mp4
+  benchmarked: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv

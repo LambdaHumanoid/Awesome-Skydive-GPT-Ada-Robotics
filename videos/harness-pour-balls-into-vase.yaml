@@ -1,0 +1,20 @@
+kind: video
+name: Pour balls from a cup into a vase
+name_zh: 把杯中小球倒入花瓶
+author: by-luckk
+url: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/pour_balls_into_vase.mp4
+image: https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/pour_balls_into_vase.jpg
+added: 2026-12-16
+project: skydive-robot-harness
+description:
+  en: Pour all the balls from the cup into the vase. The Skydive G6 run ends when the command stream stops at step 422 of 600 with 0 points.
+  zh: Skydive 需将杯子里的所有小球倒进花瓶。G6 版本在第 422 步指令流结束，未通过评测，上限为 600 步，得分 0 分。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [manipulation]
+platforms: [robodojo, isaac-sim]
+controls: [gui, keyboard]
+outcome: failure
+evidence:
+  demonstrated: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/pour_balls_into_vase.mp4
+  benchmarked: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv

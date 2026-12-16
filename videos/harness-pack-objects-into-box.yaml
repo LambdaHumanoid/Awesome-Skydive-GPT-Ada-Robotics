@@ -1,0 +1,20 @@
+kind: video
+name: Pack objects facing left
+name_zh: 将物品正面朝左装箱
+author: by-luckk
+url: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/pack_objects_into_box.mp4
+image: https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/pack_objects_into_box.jpg
+added: 2026-12-16
+project: skydive-robot-harness
+description:
+  en: Place all the objects into the box with their front sides facing left. The Skydive G8 run ends when the command stream stops at step 612 of 1300 with 10 points.
+  zh: Skydive 需把所有物品放进箱子，让正面统一朝左。G8 版本在第 612 步指令流结束，未通过评测，上限为 1300 步，得分 10 分。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [alignment]
+platforms: [robodojo, isaac-sim]
+controls: [gui, keyboard]
+outcome: failure
+evidence:
+  demonstrated: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/pack_objects_into_box.mp4
+  benchmarked: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv

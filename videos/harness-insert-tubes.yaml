@@ -1,0 +1,20 @@
+kind: video
+name: Fit three tubes into a rack
+name_zh: 将三根管子插入支架
+author: by-luckk
+url: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/insert_tubes.mp4
+image: https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/insert_tubes.jpg
+added: 2026-12-16
+project: skydive-robot-harness
+description:
+  en: Place the three tubes in the rack, release them and return the arms home. The Skydive v8 run passes at step 459 of 500 with 100 points.
+  zh: Skydive 需把三根管子放入支架，松开夹爪并让双臂复位。v8 版本在第 459 步通过评测，上限为 500 步，得分 100 分。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [alignment]
+platforms: [robodojo, isaac-sim]
+controls: [gui, keyboard]
+outcome: success
+evidence:
+  demonstrated: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/insert_tubes.mp4
+  benchmarked: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv

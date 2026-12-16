@@ -1,0 +1,20 @@
+kind: video
+name: Put away headphones and a laptop
+name_zh: 收纳耳机与笔记本电脑
+author: by-luckk
+url: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/store_laptop_and_headphones.mp4
+image: https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/store_laptop_and_headphones.jpg
+added: 2026-12-16
+project: skydive-robot-harness
+description:
+  en: Hang the headphones on the headphone stand, close the laptop, then place it into the vertical laptop stand. The Skydive G6 run ends when the command stream stops at step 551 of 800 with 0 points.
+  zh: Skydive 需将耳机挂到支架上，合上笔记本电脑并插入立式支架。G6 版本在第 551 步指令流结束，未通过评测，上限为 800 步，得分 0 分。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [manipulation]
+platforms: [robodojo, isaac-sim]
+controls: [gui, keyboard]
+outcome: failure
+evidence:
+  demonstrated: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/store_laptop_and_headphones.mp4
+  benchmarked: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv

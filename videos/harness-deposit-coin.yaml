@@ -1,0 +1,20 @@
+kind: video
+name: Insert a coin into a coin bank
+name_zh: 将硬币投入存钱罐
+author: by-luckk
+url: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/deposit_coin.mp4
+image: https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/deposit_coin.jpg
+added: 2026-12-16
+project: skydive-robot-harness
+description:
+  en: Pick up the coin from the holder and insert it precisely into the coin bank. The Skydive G7 run reaches the step limit at step 300 of 300 with 0 points.
+  zh: Skydive 需从支架上取下硬币并对准存钱罐的投币口。G7 版本在第 300 步达到步数上限，未通过评测，上限为 300 步，得分 0 分。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [alignment]
+platforms: [robodojo, isaac-sim]
+controls: [gui, keyboard]
+outcome: failure
+evidence:
+  demonstrated: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/deposit_coin.mp4
+  benchmarked: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv

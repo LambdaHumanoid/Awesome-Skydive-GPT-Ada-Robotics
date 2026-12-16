@@ -1,0 +1,20 @@
+kind: video
+name: Pour liquid from a bottle into a cup
+name_zh: 从瓶中倒液体入杯
+author: by-luckk
+url: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/pour_liquid_into_cup.mp4
+image: https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/pour_liquid_into_cup.jpg
+added: 2026-12-16
+project: skydive-robot-harness
+description:
+  en: Pour the liquid from the bottle into the cup. The Skydive G6 run ends when the command stream stops at step 201 of 400 with 0 points.
+  zh: Skydive 需控制瓶身倾角，把液体倒入杯中。G6 版本在第 201 步指令流结束，未通过评测，上限为 400 步，得分 0 分。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [manipulation]
+platforms: [robodojo, isaac-sim]
+controls: [gui, keyboard]
+outcome: failure
+evidence:
+  demonstrated: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/pour_liquid_into_cup.mp4
+  benchmarked: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv

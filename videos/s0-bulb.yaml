@@ -1,0 +1,17 @@
+kind: video
+name: Guide a dexterous hand to screw in a bulb and hammer a nail
+name_zh: 用灵巧手拧灯泡、敲钉子
+author: liang heng
+url: https://www.xiaohongshu.com/explore/6b225e21000000001203db66
+added: 2026-12-16
+indexed_at: "2026-12-16T18:19:59+08:00"
+frame: {at: "00:15"}
+description:
+  en: Skydive sets the wrist and object trajectories through a browser interface. S0 controls the simulated hand’s 20 degrees of freedom. At 00:15 the hand holds the bulb beside the socket.
+  zh: Skydive 在网页上设定手腕和物体的参考轨迹，S0 负责控制仿真灵巧手的 20 个自由度。00:15，灵巧手握着灯泡移到灯座旁。
+environment: [simulation]
+embodiment: [dual-arm, dexterous-hand]
+tasks: [manipulation]
+controls: [gui]
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b225e21000000001203db66

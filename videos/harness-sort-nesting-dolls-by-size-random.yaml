@@ -1,0 +1,20 @@
+kind: video
+name: Sort five nesting dolls by size in a random layout
+name_zh: 随机布局下按大小排列五个套娃
+author: by-luckk
+url: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/sort_nesting_dolls_by_size_random.mp4
+image: https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/sort_nesting_dolls_by_size_random.jpg
+added: 2026-12-16
+project: skydive-robot-harness
+description:
+  en: Random layout. Arrange the five nesting dolls in a row from left to right, from smallest to largest. The Skydive G6 run ends when the command stream stops at step 739 of 1050 with 0 points.
+  zh: Skydive 需在随机布局中从左到右按从小到大的顺序排好五个套娃。G6 版本在第 739 步指令流结束，未通过评测，上限为 1050 步，得分 0 分。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [sorting]
+platforms: [robodojo, isaac-sim]
+controls: [gui, keyboard]
+outcome: failure
+evidence:
+  demonstrated: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/sort_nesting_dolls_by_size_random.mp4
+  benchmarked: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv

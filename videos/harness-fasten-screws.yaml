@@ -1,0 +1,20 @@
+kind: video
+name: Match nuts to bolts by color
+name_zh: 将螺母拧到同色螺栓上
+author: by-luckk
+url: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/fasten_screws.mp4
+image: https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/fasten_screws.jpg
+added: 2026-12-16
+project: skydive-robot-harness
+description:
+  en: Screw each nut onto the bolt of the same color. The Skydive G6 run ends when the command stream stops at step 319 of 1900 with 0 points.
+  zh: Skydive 需按颜色配对螺母与螺栓，再逐个拧紧。G6 版本在第 319 步指令流结束，未通过评测，上限为 1900 步，得分 0 分。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [alignment]
+platforms: [robodojo, isaac-sim]
+controls: [gui, keyboard]
+outcome: failure
+evidence:
+  demonstrated: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/fasten_screws.mp4
+  benchmarked: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv

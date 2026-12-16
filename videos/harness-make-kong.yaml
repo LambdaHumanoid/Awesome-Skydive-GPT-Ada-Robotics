@@ -1,0 +1,20 @@
+kind: video
+name: Declare a kong in mahjong
+name_zh: 等待对手出牌后开杠
+author: by-luckk
+url: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/make_kong.mp4
+image: https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/make_kong.jpg
+added: 2026-12-16
+project: skydive-robot-harness
+description:
+  en: Wait for the opponent to discard a tile, then declare a kong with the matching tiles. The Skydive G6 run ends when the command stream stops at step 581 of 600 with 0 points.
+  zh: Skydive 需等对手打出目标牌，再用手中的同类牌开杠。G6 版本在第 581 步指令流结束，未通过评测，上限为 600 步，得分 0 分。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [manipulation]
+platforms: [robodojo, isaac-sim]
+controls: [gui, keyboard]
+outcome: failure
+evidence:
+  demonstrated: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/make_kong.mp4
+  benchmarked: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv

@@ -1,0 +1,20 @@
+kind: video
+name: Pour liquid from a bottle into a cup in a random layout
+name_zh: 随机布局下从瓶中倒液体入杯
+author: by-luckk
+url: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/pour_liquid_into_cup_random.mp4
+image: https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/pour_liquid_into_cup_random.jpg
+added: 2026-12-16
+project: skydive-robot-harness
+description:
+  en: Random layout. Pour the liquid from the bottle into the cup. The Skydive G6 run reaches the step limit at step 400 of 400 with 0 points.
+  zh: Skydive 需在随机布局中控制瓶身倾角，把液体倒入杯中。G6 版本在第 400 步达到步数上限，未通过评测，上限为 400 步，得分 0 分。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [manipulation]
+platforms: [robodojo, isaac-sim]
+controls: [gui, keyboard]
+outcome: failure
+evidence:
+  demonstrated: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/pour_liquid_into_cup_random.mp4
+  benchmarked: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv

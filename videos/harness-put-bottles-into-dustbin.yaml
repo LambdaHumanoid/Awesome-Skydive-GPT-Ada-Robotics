@@ -1,0 +1,20 @@
+kind: video
+name: Drop bottles into a bin
+name_zh: 将瓶子放进垃圾桶
+author: by-luckk
+url: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/put_bottles_into_dustbin.mp4
+image: https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/put_bottles_into_dustbin.jpg
+added: 2026-12-16
+project: skydive-robot-harness
+description:
+  en: Pick up the bottles and throw them into the dustbin, using handover when needed. The Skydive G6 run passes at step 487 of 700 with 100 points.
+  zh: Skydive 需拾起瓶子放入垃圾桶，必要时在双手间交接。G6 版本在第 487 步通过评测，上限为 700 步，得分 100 分。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [pick-and-place]
+platforms: [robodojo, isaac-sim]
+controls: [gui, keyboard]
+outcome: success
+evidence:
+  demonstrated: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/put_bottles_into_dustbin.mp4
+  benchmarked: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv

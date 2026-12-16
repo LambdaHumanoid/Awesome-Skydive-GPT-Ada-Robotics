@@ -1,0 +1,20 @@
+kind: video
+name: Hand over a broom and sweep objects in a random layout
+name_zh: 随机布局下双臂交接扫帚清扫物体
+author: by-luckk
+url: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/sweep_blocks_random.mp4
+image: https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/sweep_blocks_random.jpg
+added: 2026-12-16
+project: skydive-robot-harness
+description:
+  en: Random layout. Pick up the broom, hand it over to the right hand, then use the dustpan to sweep the objects. The Skydive G6 run reaches the step limit at step 1000 of 1000 with 0 points.
+  zh: Skydive 需在随机布局中把扫帚交给右手，再配合簸箕清扫桌面物体。G6 版本在第 1000 步达到步数上限，未通过评测，上限为 1000 步，得分 0 分。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [manipulation]
+platforms: [robodojo, isaac-sim]
+controls: [gui, keyboard]
+outcome: failure
+evidence:
+  demonstrated: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/sweep_blocks_random.mp4
+  benchmarked: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv

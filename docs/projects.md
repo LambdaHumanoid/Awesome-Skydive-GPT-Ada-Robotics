@@ -84,6 +84,8 @@ Skydive reads three camera views and types one command at a time to control two 
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Pick a conveyor item by its picture](https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/pick_from_conveyor_by_image.mp4) / 任务要求 Skydive 将篮子提起超过 8 厘米，按图找出传送带上的目标物并放进篮子。运行达到 700 步上限，得分为零。
 
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Insert a coin into a coin bank](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/deposit_coin.mp4) / Skydive 需从支架上取下硬币并对准存钱罐的投币口。G7 版本在第 300 步达到步数上限，未通过评测，上限为 300 步，得分 0 分。
+
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Organize four items on a desk](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/organize_table.mp4) / Skydive 需将闹钟、摆件和鼠标分别放到抽屉上、底座上和鼠标垫上，再把键盘推入框内。第 778 步指令流结束，上限为 1,000 步，得分 50 分。
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Arrange digits to make the largest number](https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/arrange_largest_number_random.mp4) / Skydive 需要在底板上从左到右排出最大的数。这次随机布局测试的指令流在第 165 步结束，步数上限为 1,050，得分为零。
@@ -94,11 +96,29 @@ Skydive reads three camera views and types one command at a time to control two 
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Complete the equation and reset the arm](https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/solve_equation.mp4) / Skydive 选出缺失的数字或运算符，放到指定位置后复位机械臂。评测器在第 189 步判定通过，满分 100 分，步数上限为 300。
 
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Match nuts to bolts by color](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/fasten_screws.mp4) / Skydive 需按颜色配对螺母与螺栓，再逐个拧紧。G6 版本在第 319 步指令流结束，未通过评测，上限为 1900 步，得分 0 分。
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Pack four eggs and close the lid](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/fill_egg_holder.mp4) / Skydive 需将篮子里的四枚鸡蛋移入蛋盒，再盖上盒盖。G6 版本在第 665 步指令流结束，未通过评测，上限为 700 步，得分 25 分。
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Fold clothes](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/fold_clothes.mp4) / Skydive 需把摊开的衣物整齐叠好。G9 版本在第 500 步达到步数上限，未通过评测，上限为 500 步，得分 20 分。
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Fold clothes in a random layout](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/fold_clothes_random.mp4) / Skydive 需在随机布局中把摊开的衣物整齐叠好。G6 版本在第 500 步达到步数上限，未通过评测，上限为 500 步，得分 0 分。
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Lift and hold a pair of scissors](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/general_pickup.mp4) / Skydive 需夹住剪刀并提起至少 100 毫米，保持夹持。v1 版本在第 130 步通过评测，上限为 200 步，得分 100 分。
+
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Mug hanging stops before the step limit](https://github.com/by-luckk/skydive-robot-harness/blob/38cf8546ccc0cbb56b8152f796c116f6b2fcf8cb/docs/media/hang_mugs_random.mp4) / Skydive 尝试把所有杯子挂上杯架。G12 记录在第 355 步以 policy\_eof 结束，未达到 800 步上限，得分为零。日志未说明指令中断原因。
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Hang mugs on a rack](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/hang_mugs.mp4) / Skydive 需将所有带柄杯子挂上杯架。G6 版本在第 295 步指令流结束，未通过评测，上限为 800 步，得分 0 分。
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Fit three tubes into a rack](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/insert_tubes.mp4) / Skydive 需把三根管子放入支架，松开夹爪并让双臂复位。v8 版本在第 459 步通过评测，上限为 500 步，得分 100 分。
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Pass a key between arms and turn it](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/insert_key.mp4) / 任务要求 Skydive 拿起钥匙，交给另一只机械臂，再插入锁孔并转动。第 300 步达到步数上限，得分 15 分。
 
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Declare a kong in mahjong](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/make_kong.mp4) / Skydive 需等对手打出目标牌，再用手中的同类牌开杠。G6 版本在第 581 步指令流结束，未通过评测，上限为 600 步，得分 0 分。
+
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Sort cars, watches and toys by instruction](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/classify_objects_by_language.mp4) / Skydive 将汽车放入左篮、手表放入中篮、木制玩具放入右篮，随后让机械臂复位。第 999 步评测通过，上限为 1,100 步，得分 100 分。
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Pack objects facing left](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/pack_objects_into_box.mp4) / Skydive 需把所有物品放进箱子，让正面统一朝左。G8 版本在第 612 步指令流结束，未通过评测，上限为 1300 步，得分 10 分。
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Pack items facing left in a random layout](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/pack_objects_into_box_random.mp4) / Skydive 尝试将随机摆放的物品全部装箱，并让每件物品的正面朝左。第 623 步指令流结束，上限为 1,300 步，得分 10 分。
 
@@ -108,15 +128,43 @@ Skydive reads three camera views and types one command at a time to control two 
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Pour into bowls by color and position](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/pour_by_language.mp4) / 任务指定紫瓶对黑碗、红瓶对白碗、青瓶对棕碗，还要求按序号选择对应瓶碗，倒完后复位。第 583 步指令流结束，上限为 800 步，得分 0 分。
 
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Pour balls from a cup into a vase](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/pour_balls_into_vase.mp4) / Skydive 需将杯子里的所有小球倒进花瓶。G6 版本在第 422 步指令流结束，未通过评测，上限为 600 步，得分 0 分。
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Pour liquid from a bottle into a cup](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/pour_liquid_into_cup.mp4) / Skydive 需控制瓶身倾角，把液体倒入杯中。G6 版本在第 201 步指令流结束，未通过评测，上限为 400 步，得分 0 分。
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Pour liquid from a bottle into a cup in a random layout](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/pour_liquid_into_cup_random.mp4) / Skydive 需在随机布局中控制瓶身倾角，把液体倒入杯中。G6 版本在第 400 步达到步数上限，未通过评测，上限为 400 步，得分 0 分。
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Press buttons according to number cards](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/press_by_number.mp4) / Skydive 需按卡片指示的次数按下左侧和中间的红键，每组用蓝键确认。v3 版本在第 570 步通过评测，上限为 700 步，得分 100 分。
+
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Align a T-shaped block with its target](https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/push_T_random.mp4) / Skydive 尝试推动 T 形积木，让它与灰色 T 形底板重合。指令流在第 201 步结束，步数上限为 600，得分为零。
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Slide a T into its outline](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/push_T.mp4) / Skydive 需不抬起红色 T 形块，通过推移对齐位置和角度。v8 版本在第 303 步通过评测，上限为 600 步，得分 100 分。
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Drop bottles into a bin](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/put_bottles_into_dustbin.mp4) / Skydive 需拾起瓶子放入垃圾桶，必要时在双手间交接。G6 版本在第 487 步通过评测，上限为 700 步，得分 100 分。
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Repeat a demonstrated sorting sequence](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/imitate_sorting_sequence.mp4) / Skydive 需要观察并记住物品的摆放顺序，再按原顺序将对应物品放进篮子。第 12 步评测未通过，上限为 1,600 步，得分 0 分。
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Line up blocks using a set square](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/align_blocks.mp4) / Skydive 需要借助三角尺的直边将三块积木推成一排，再让机械臂复位。第 200 步达到步数上限，得分 0 分。
 
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Sort five nesting dolls by size in a random layout](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/sort_nesting_dolls_by_size_random.mp4) / Skydive 需在随机布局中从左到右按从小到大的顺序排好五个套娃。G6 版本在第 739 步指令流结束，未通过评测，上限为 1050 步，得分 0 分。
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Stack blocks with different textures](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/stack_blocks.mp4) / Skydive 需将三块纹理不同的积木叠在一起。G6 版本在第 526 步通过评测，上限为 550 步，得分 100 分。
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Nest three bowls](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/stack_bowls.mp4) / Skydive 需把三只碗逐一套在一起。G8 版本在第 655 步通过评测，上限为 800 步，得分 100 分。
+
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Stack blue, yellow and orange blocks in order](https://github.com/by-luckk/skydive-robot-harness/blob/38cf8546ccc0cbb56b8152f796c116f6b2fcf8cb/docs/media/stack_blocks_by_language.mp4) / G12 测试要求 Skydive 从下到上按蓝、黄、橙叠放积木，再让机械臂复位。评测器在第 364 步判定通过，步数上限为 400。
 
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Put away headphones and a laptop](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/store_laptop_and_headphones.mp4) / Skydive 需将耳机挂到支架上，合上笔记本电脑并插入立式支架。G6 版本在第 551 步指令流结束，未通过评测，上限为 800 步，得分 0 分。
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Put away headphones and a laptop in a random layout](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/store_laptop_and_headphones_random.mp4) / Skydive 需在随机布局中将耳机挂到支架上，合上笔记本电脑并插入立式支架。G6 版本在第 400 步指令流结束，未通过评测，上限为 800 步，得分 0 分。
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Swap two blocks using a middle pad](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/swap_blocks.mp4) / Skydive 需利用中间垫交换方块，每次放好后按下按钮。v7 版本在第 470 步通过评测，上限为 700 步，得分 100 分。
+
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Swap two T-shaped blocks](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/swap_T.mp4) / Skydive 需要交换两块积木的位置，并按各自目标位置要求的朝向放下。第 400 步达到步数上限，得分 0 分。
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Hand over a broom and sweep blocks](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/sweep_blocks.mp4) / Skydive 需把扫帚交给右手，再配合簸箕清扫桌面物体。G6 版本在第 589 步指令流结束，未通过评测，上限为 1000 步，得分 0 分。
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Hand over a broom and sweep objects in a random layout](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/sweep_blocks_random.mp4) / Skydive 需在随机布局中把扫帚交给右手，再配合簸箕清扫桌面物体。G6 版本在第 1000 步达到步数上限，未通过评测，上限为 1000 步，得分 0 分。
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Stack three blocks with different textures](https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/stack_blocks_random.mp4) / Skydive 需要把随机摆放的三块不同纹理积木叠起来。指令流在第 144 步结束，步数上限为 550，得分为零。
 

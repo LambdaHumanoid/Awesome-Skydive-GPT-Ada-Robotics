@@ -1,0 +1,20 @@
+kind: video
+name: Swap two blocks using a middle pad
+name_zh: 借助中间垫交换方块
+author: by-luckk
+url: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/swap_blocks.mp4
+image: https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/swap_blocks.jpg
+added: 2026-12-16
+project: skydive-robot-harness
+description:
+  en: Swap the blocks using the middle pad. Press the button after each placement. The Skydive v7 run passes at step 470 of 700 with 100 points.
+  zh: Skydive 需利用中间垫交换方块，每次放好后按下按钮。v7 版本在第 470 步通过评测，上限为 700 步，得分 100 分。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [pick-and-place]
+platforms: [robodojo, isaac-sim]
+controls: [gui, keyboard]
+outcome: success
+evidence:
+  demonstrated: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/swap_blocks.mp4
+  benchmarked: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv

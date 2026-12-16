@@ -1,0 +1,20 @@
+kind: video
+name: Stack blocks with different textures
+name_zh: 叠放三块不同纹理的积木
+author: by-luckk
+url: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/stack_blocks.mp4
+image: https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/stack_blocks.jpg
+added: 2026-12-16
+project: skydive-robot-harness
+description:
+  en: Stack the three blocks with different textures. The Skydive G6 run passes at step 526 of 550 with 100 points.
+  zh: Skydive 需将三块纹理不同的积木叠在一起。G6 版本在第 526 步通过评测，上限为 550 步，得分 100 分。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [stacking]
+platforms: [robodojo, isaac-sim]
+controls: [gui, keyboard]
+outcome: success
+evidence:
+  demonstrated: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/stack_blocks.mp4
+  benchmarked: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv

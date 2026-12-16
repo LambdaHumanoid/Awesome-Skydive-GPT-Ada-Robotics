@@ -1,0 +1,20 @@
+kind: video
+name: Pack four eggs and close the lid
+name_zh: 装入四枚鸡蛋并盖好盒盖
+author: by-luckk
+url: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/fill_egg_holder.mp4
+image: https://raw.githubusercontent.com/by-luckk/skydive-robot-harness/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/fill_egg_holder.jpg
+added: 2026-12-16
+project: skydive-robot-harness
+description:
+  en: Place the four eggs from the basket into the egg holder, then close the lid. The Skydive G6 run ends when the command stream stops at step 665 of 700 with 25 points.
+  zh: Skydive 需将篮子里的四枚鸡蛋移入蛋盒，再盖上盒盖。G6 版本在第 665 步指令流结束，未通过评测，上限为 700 步，得分 25 分。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [pick-and-place]
+platforms: [robodojo, isaac-sim]
+controls: [gui, keyboard]
+outcome: failure
+evidence:
+  demonstrated: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/fill_egg_holder.mp4
+  benchmarked: https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/latest/episodes.csv

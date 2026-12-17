@@ -1,0 +1,15 @@
+kind: project
+name: AeroDive · Navigate a simulated drone with Skydive
+name_zh: AeroDive · 用 Skydive 操控仿真无人机导航
+author: Admire-ljb
+url: https://github.com/Admire-ljb/AeroDive
+added: 2026-12-17
+description:
+  en: AeroDive sends first-person camera views, route instructions and motion feedback from TravelUAV to Skydive through PyRUA. It turns text commands into simulated flight actions. The authors provide evaluation code but no flight results yet.
+  zh: AeroDive 通过 PyRUA 将 TravelUAV 的第一视角画面、导航指令和运动反馈传给 Skydive，再把返回的文本指令转成仿真飞行动作。作者已公开评测代码，尚未发布飞行结果。
+environment: [simulation]
+embodiment: [drone]
+tasks: [navigation]
+controls: [text]
+evidence:
+  instructions: https://github.com/Admire-ljb/AeroDive/blob/246ec90eb698314a75726bde7f1c2bc8635fd571/docs/getting-started.md

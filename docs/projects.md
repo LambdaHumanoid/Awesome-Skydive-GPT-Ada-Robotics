@@ -2,6 +2,14 @@
 
 [Back to Top 10](../README.md) · [返回中文榜单](../README.zh-CN.md) · [Setup / 环境准备](start.md)
 
+## aerodive
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [AeroDive · Navigate a simulated drone with Skydive](https://github.com/Admire-ljb/AeroDive)
+
+AeroDive sends first-person camera views, route instructions and motion feedback from TravelUAV to Skydive through PyRUA. It turns text commands into simulated flight actions. The authors provide evaluation code but no flight results yet. / AeroDive 通过 PyRUA 将 TravelUAV 的第一视角画面、导航指令和运动反馈传给 Skydive，再把返回的文本指令转成仿真飞行动作。作者已公开评测代码，尚未发布飞行结果。
+
+[Controls / 操作说明](https://github.com/Admire-ljb/AeroDive/blob/246ec90eb698314a75726bde7f1c2bc8635fd571/docs/getting-started.md)
+
 ## hua-g1
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [HUA · Skydive console for a simulated Unitree G1](https://github.com/QiuQiuCave/Humanoid-Use-Agent)

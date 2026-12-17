@@ -1,0 +1,17 @@
+kind: project
+name: Skydive AV · Four driving trials in CARLA
+name_zh: Skydive AV · 四次 CARLA 仿真驾驶测试
+author: TaeYun240203
+url: https://github.com/TaeYun240203/skydive-AV
+added: 2026-12-18
+description:
+  en: Skydive steers and brakes by keyboard using four camera views. The author reports that it stopped and turned away from a wall on the third run but hit a barrier on the faster fourth run.
+  zh: Skydive 观察四路相机画面，通过键盘控制转向和加减速。作者报告，第三次测试中车辆刹停后转向避开墙面，第四次提速后驶出车道撞上护栏。
+environment: [simulation]
+embodiment: [wheeled]
+tasks: [navigation]
+platforms: [carla]
+controls: [keyboard]
+evidence:
+  instructions: https://github.com/TaeYun240203/skydive-AV/blob/main/pilot/README.md
+  demonstrated: https://github.com/TaeYun240203/skydive-AV/blob/main/README.md

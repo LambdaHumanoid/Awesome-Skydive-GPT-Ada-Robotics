@@ -2,6 +2,14 @@
 
 [Back to Top 10](../README.md) · [返回中文榜单](../README.zh-CN.md) · [Setup / 环境准备](start.md)
 
+## skydive-av
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Skydive AV · Four driving trials in CARLA](https://github.com/TaeYun240203/skydive-AV)
+
+Skydive steers and brakes by keyboard using four camera views. The author reports that it stopped and turned away from a wall on the third run but hit a barrier on the faster fourth run. / Skydive 观察四路相机画面，通过键盘控制转向和加减速。作者报告，第三次测试中车辆刹停后转向避开墙面，第四次提速后驶出车道撞上护栏。
+
+[Controls / 操作说明](https://github.com/TaeYun240203/skydive-AV/blob/main/pilot/README.md)
+
 ## aerodive
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [AeroDive · Navigate a simulated drone with Skydive](https://github.com/Admire-ljb/AeroDive)

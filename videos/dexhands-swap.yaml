@@ -1,0 +1,22 @@
+kind: video
+name: Skydive picks up both blocks during a failed swap
+name_zh: Skydive 同时抓起两块积木，未能交换位置
+author: Yuliang Wu, Jianwen Li, Xiaolong Huang
+url: https://yliangwu.github.io/agents-for-dexterous-hands/sky/full-swap-sim.mp4
+added: 2026-12-18
+frame: {at: "00:09"}
+description:
+  en: Skydive moved the first block to a spare pad and pressed the confirmation button. Despite access to object poses and grasp skills, it could not move the second block independently.
+  zh: Skydive 将第一块积木放上备用垫并按下确认键。即使有物体位姿和抓取技能辅助，它仍未能单独移走第二块积木。
+environment: [simulation]
+embodiment: [dual-arm, dexterous-hand]
+tasks: [grasping, manipulation]
+controls: [gui]
+outcome: failure
+incident:
+  en: The final grasp picked up both blocks, leaving the swap incomplete.
+  zh: 最后一次抓取同时带起两块积木，交换失败。
+evidence:
+  demonstrated: https://yliangwu.github.io/agents-for-dexterous-hands/sky/full-swap-sim.mp4
+links:
+  demo: https://yliangwu.github.io/agents-for-dexterous-hands/en.html

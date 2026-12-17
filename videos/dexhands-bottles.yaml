@@ -1,0 +1,19 @@
+kind: video
+name: Two hands work together to collect four bottles
+name_zh: 双手协作将四只瓶子放入收纳箱
+author: Yuliang Wu, Jianwen Li, Xiaolong Huang
+url: https://yliangwu.github.io/agents-for-dexterous-hands/sky/full-bottles-sim.mp4
+added: 2026-12-18
+frame: {at: "00:15"}
+description:
+  en: Skydive lifted no bottles using camera views alone. With object poses and grasp skills, the right hand moved two distant bottles within reach and the left placed all four in the bin.
+  zh: 仅靠相机画面时，Skydive 没能拿起瓶子。获得物体位姿和抓取技能后，它用右手将远处两只瓶子移近，再由左手完成全部四只瓶子的收纳。
+environment: [simulation]
+embodiment: [dual-arm, dexterous-hand]
+tasks: [grasping, manipulation]
+controls: [gui]
+outcome: success
+evidence:
+  demonstrated: https://yliangwu.github.io/agents-for-dexterous-hands/sky/full-bottles-sim.mp4
+links:
+  demo: https://yliangwu.github.io/agents-for-dexterous-hands/en.html

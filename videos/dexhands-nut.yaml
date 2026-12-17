@@ -1,0 +1,19 @@
+kind: video
+name: Skydive fits three nuts onto matching bolts
+name_zh: Skydive 将三枚螺母套到对应螺栓上
+author: Yuliang Wu, Jianwen Li, Xiaolong Huang
+url: https://yliangwu.github.io/agents-for-dexterous-hands/sky/full-nut-sim.mp4
+added: 2026-12-18
+frame: {at: "00:33"}
+description:
+  en: With camera views alone, Skydive lifted its hand before securing a nut. With object poses and grasp skills available, it used wrist movements to align all three nuts in 58 seconds of simulation time.
+  zh: 仅看相机画面时，Skydive 还没抓稳螺母就抬手。获得物体位姿和抓取技能后，它主要靠调整手腕对准三枚螺母，仿真用时 58 秒。
+environment: [simulation]
+embodiment: [dual-arm, dexterous-hand]
+tasks: [grasping, manipulation]
+controls: [gui]
+outcome: success
+evidence:
+  demonstrated: https://yliangwu.github.io/agents-for-dexterous-hands/sky/full-nut-sim.mp4
+links:
+  demo: https://yliangwu.github.io/agents-for-dexterous-hands/en.html

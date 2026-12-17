@@ -30,6 +30,16 @@ Taku Live provides a Skydive mode for sorting colored blocks into trays. The age
 
 [Controls / 操作说明](https://github.com/ryanrahman27/taku-live/blob/3265d4b703cdc2751c0eb7a531dbf46478b9b728/docs/skydive.md)
 
+## ur3-console
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [UR3 Console · Browser controls and interaction recording](https://github.com/Go-Youngster/-skydive-ur3)
+
+UR3 Console combines up to three RealSense camera feeds with a 3D arm view and Robotiq gripper controls. The linked recording shows Skydive using the interface on a physical UR3. The console can also record operator actions and robot motion. / UR3 Console 在网页上整合最多三路 RealSense 相机画面、机械臂三维视图和 Robotiq 夹爪控制。关联视频展示 Skydive 通过这一界面操控 UR3 真机。控制台还能记录操作指令和机械臂运动。
+
+[Controls / 操作说明](https://github.com/Go-Youngster/-skydive-ur3/blob/3cc9d12b29de32a3462c6a11f5d34e600a1e1268/README.md)
+
+<img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> [A physical UR3 aligns a charger with a power strip](https://www.xiaohongshu.com/explore/6b2365d4000000000d039117) / 00:26，UR3 夹起充电头移向插排。接触后，Skydive 因无法确认受力而暂停，请求现场人员接手。最后约一厘米由人操作控制台完成。
+
 ## bigym-teleop
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [BiGym 2.0 Teleop](https://github.com/swirl-uk/BiGym2)

@@ -1,0 +1,24 @@
+kind: video
+name: A physical UR3 aligns a charger with a power strip
+name_zh: UR3 真机抓取充电头并对准插排
+author: 知春路行人
+url: https://www.xiaohongshu.com/explore/6b2365d4000000000d039117
+project: ur3-console
+added: 2026-12-17
+indexed_at: "2026-12-17T12:51:50+08:00"
+frame: {at: "00:26"}
+environment: [hardware]
+embodiment: [single-arm]
+tasks: [grasping, alignment]
+platforms: [browser]
+controls: [gui]
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b2365d4000000000d039117
+description:
+  en: At 00:26 the UR3 carries the charger toward the power strip. Skydive pauses after contact because it cannot verify the force and asks for help. A person completes the last centimetre using the console.
+  zh: 00:26，UR3 夹起充电头移向插排。接触后，Skydive 因无法确认受力而暂停，请求现场人员接手。最后约一厘米由人操作控制台完成。
+supervision: A person completed the final insertion using the console.
+outcome: partial
+incident:
+  en: At 01:05 Skydive requests a handoff because the console lacks force feedback. The operator completes the insertion at 01:14.
+  zh: 01:05，因控制台没有力反馈，Skydive 暂停并请求接手。01:14，现场人员通过控制台完成插入。

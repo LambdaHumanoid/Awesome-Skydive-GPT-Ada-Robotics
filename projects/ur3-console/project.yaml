@@ -1,0 +1,18 @@
+kind: project
+name: UR3 Console · Browser controls and interaction recording
+name_zh: UR3 Console · 网页控制机械臂与记录交互数据
+author: Go-Youngster
+url: https://github.com/Go-Youngster/-skydive-ur3
+added: 2026-12-17
+description:
+  en: UR3 Console combines up to three RealSense camera feeds with a 3D arm view and Robotiq gripper controls. The linked recording shows Skydive using the interface on a physical UR3. The console can also record operator actions and robot motion.
+  zh: UR3 Console 在网页上整合最多三路 RealSense 相机画面、机械臂三维视图和 Robotiq 夹爪控制。关联视频展示 Skydive 通过这一界面操控 UR3 真机。控制台还能记录操作指令和机械臂运动。
+environment: [hardware]
+embodiment: [single-arm]
+tasks: [grasping, alignment]
+platforms: [browser]
+controls: [gui, mouse]
+supervision: The operator took over for the final centimetre of insertion.
+evidence:
+  instructions: https://github.com/Go-Youngster/-skydive-ur3/blob/3cc9d12b29de32a3462c6a11f5d34e600a1e1268/README.md
+  demonstrated: https://www.xiaohongshu.com/explore/6b2365d4000000000d039117

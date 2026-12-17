@@ -1,0 +1,18 @@
+kind: video
+name: Guide a Vbot quadruped through a glass doorway
+name_zh: Skydive 操控 Vbot 机器狗「大头」穿过玻璃门
+author: 余轶南-Vbot维他动力
+url: https://www.xiaohongshu.com/explore/6b234dbc000000002501de66
+added: 2026-12-17
+indexed_at: "2026-12-17T11:22:01+08:00"
+frame: {at: "00:56"}
+description:
+  en: The author shows Skydive steering a physical Vbot quadruped through a browser panel. A person opens the glass door. At 00:56 the front camera turns toward the corridor as the robot crosses the threshold.
+  zh: 作者展示了 Skydive 通过网页控制台操控 Vbot 四足机器人。有人帮忙打开玻璃门。00:56，机器狗穿过门口，前置相机的视野转向走廊。
+environment: [hardware]
+embodiment: [quadruped]
+tasks: [navigation, locomotion]
+controls: [gui]
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b234dbc000000002501de66
+supervision: A person opens the glass door for the robot.

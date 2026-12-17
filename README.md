@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://x.com/SharpaRobotics/status/2133430460466463146"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797490516/elapsed.svg" alt="Last check 2026-12-17 14:55:16 UTC+8" title="2026-12-17 14:55:16 UTC+8" width="440"></a><br>
+<a href="https://x.com/SharpaRobotics/status/2133430460466463146"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797491384/elapsed.svg" alt="Last check 2026-12-17 15:09:44 UTC+8" title="2026-12-17 15:09:44 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/x.svg" alt="X" height="19" align="absmiddle"> <b><a href="https://x.com/SharpaRobotics/status/2133430460466463146">Skydive and Sharpa CraftNet stand a pin upright in simulation and on hardware</a></b>
 
 **185 Skydive projects and demos**　·　Currently checking for new posts **every 30 minutes**

@@ -35,6 +35,15 @@
     "event": "branch_creation",
     "published_at": "2026-12-16T00:51:06+08:00"
   },
+  "hua-g1": {
+    "url": "https://github.com/QiuQiuCave/Humanoid-Use-Agent",
+    "commit": "https://github.com/QiuQiuCave/Humanoid-Use-Agent/commit/ff7662e5f048b19fafdbb24a3b522caa84388f1a",
+    "basis": "HUA v0.3.0 adds the G1 operator console and docs/skydive.md. Earlier releases provided a viewer and chat.",
+    "activity_id": 55051917851,
+    "ref": "refs/heads/main",
+    "event": "push",
+    "published_at": "2026-12-17T02:27:44+08:00"
+  },
   "pyrua-skydive": {
     "url": "https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Skydive",
     "commit": "https://github.com/DAGroup-PKU/PyRUA-Lean/commit/4d51df18d05e4916d4dba07cc2d7877f835dc449",
@@ -70,6 +79,15 @@
     "ref": "refs/heads/main",
     "event": "push",
     "published_at": "2026-12-16T15:53:25+08:00"
+  },
+  "roboui": {
+    "url": "https://github.com/RoboAgentLab/RoboAgentLab.github.io/tree/main/web/blog/roboui",
+    "commit": "https://github.com/RoboAgentLab/RoboAgentLab.github.io/commit/77a4e6fef5c712e6d66a1cf78fadc7a1e0aac028",
+    "basis": "First RoboUI playground, Skydive adapter and web/blog/roboui instructions. Earlier catalog entries linked external projects.",
+    "activity_id": 54961875197,
+    "ref": "refs/heads/main",
+    "event": "push",
+    "published_at": "2026-12-16T15:36:39+08:00"
   },
   "skydive-gui": {
     "url": "https://github.com/gulucaptain/skydive-GUI",
@@ -151,6 +169,15 @@
     "ref": "refs/heads/main",
     "event": "push",
     "published_at": "2026-12-16T01:27:49+08:00"
+  },
+  "taku-live": {
+    "url": "https://github.com/ryanrahman27/taku-live",
+    "commit": "https://github.com/ryanrahman27/taku-live/commit/5273832d6dedb6c0f56eca136d978df7806c9ae9",
+    "basis": "The initial public main branch includes docs/skydive.md and dashboard controls for picking and placing blocks.",
+    "activity_id": 54943645747,
+    "ref": "refs/heads/main",
+    "event": "branch_creation",
+    "published_at": "2026-12-16T12:47:14+08:00"
   },
   "threadrua": {
     "url": "https://github.com/cskrren/ThreadRUA",

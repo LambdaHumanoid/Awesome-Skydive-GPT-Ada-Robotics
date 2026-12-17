@@ -1,0 +1,19 @@
+kind: video
+name: A real Unitree G1-D rights a cup and drops a red ball into it
+name_zh: 宇树 G1-D 真机扶正杯子，再把红球放进杯中
+author: rex
+url: https://www.xiaohongshu.com/explore/6b24381a000000001203e8ff
+added: 2026-12-18
+indexed_at: "2026-12-18T03:42:18+08:00"
+frame: {at: "01:12"}
+description:
+  en: In ESI LAB’s sped-up recording, Skydive watches the console and clicks buttons to run existing robot skills. The G1-D approaches the table, sets the cup upright, puts the red ball inside and retracts its arms.
+  zh: 上海创智学院 ESI LAB 的倍速录像显示，Skydive 观察控制台画面，点击按钮调用已有技能。G1-D 靠近桌子，扶正倒下的杯子，将红球放进杯中，最后收回双臂。
+environment: [hardware]
+embodiment: [humanoid]
+tasks: [grasping, pick-and-place]
+controls: [gui]
+supervision: The team reports one verbal instruction and no manual takeover. Skydive selects prebuilt grasp and placement skills.
+outcome: success
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b24381a000000001203e8ff

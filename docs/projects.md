@@ -10,6 +10,16 @@ AeroDive sends first-person camera views, route instructions and motion feedback
 
 [Controls / 操作说明](https://github.com/Admire-ljb/AeroDive/blob/246ec90eb698314a75726bde7f1c2bc8635fd571/docs/getting-started.md)
 
+## embodive
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Embodive · Sort four blocks with a simulated AgiBot G1](https://github.com/AnAQwQ/Embodive)
+
+The authors used the unofficial Freefall client to send Skydive one image and a sorting rule per trial. Skydive assigned four blocks to three bins. Embodive planned and executed the grasps locally in Isaac Sim. The preview replays recorded poses. / 作者通过非官方客户端 Freefall，每次向 Skydive 提供一张图和一条分拣规则。Skydive 为四块积木分别选择三个筐中的一个，Embodive 在本地规划抓取动作并在 Isaac Sim 中执行。配图为仿真位姿回放。
+
+[![Embodive · Sort four blocks with a simulated AgiBot G1](../assets/thumbnails/embodive.jpg)](https://github.com/AnAQwQ/Embodive)
+
+[Controls / 操作说明](https://github.com/AnAQwQ/Embodive/blob/ee92a2bbfee006465246f226ec3cb1b6f1bccea2/docs/PROTOCOL.md)
+
 ## hua-g1
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [HUA · Skydive console for a simulated Unitree G1](https://github.com/QiuQiuCave/Humanoid-Use-Agent)

@@ -121,6 +121,46 @@
   },
   {
     "kind": "project",
+    "name": "Embodive · Sort four blocks with a simulated AgiBot G1",
+    "name_zh": "Embodive · 让仿真智元 G1 双臂分拣四块积木",
+    "author": "AnAQwQ",
+    "url": "https://github.com/AnAQwQ/Embodive",
+    "added": "2026-12-17",
+    "image": "https://raw.githubusercontent.com/AnAQwQ/Embodive/ee92a2bbfee006465246f226ec3cb1b6f1bccea2/media/g1_head.jpg",
+    "description": {
+      "en": "The authors used the unofficial Freefall client to send Skydive one image and a sorting rule per trial. Skydive assigned four blocks to three bins. Embodive planned and executed the grasps locally in Isaac Sim. The preview replays recorded poses.",
+      "zh": "作者通过非官方客户端 Freefall，每次向 Skydive 提供一张图和一条分拣规则。Skydive 为四块积木分别选择三个筐中的一个，Embodive 在本地规划抓取动作并在 Isaac Sim 中执行。配图为仿真位姿回放。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "grasping",
+      "pick-and-place"
+    ],
+    "platforms": [
+      "isaac-sim"
+    ],
+    "controls": [
+      "text"
+    ],
+    "evidence": {
+      "demonstrated": "https://github.com/AnAQwQ/Embodive/blob/ee92a2bbfee006465246f226ec3cb1b6f1bccea2/media/cloud_g1.mp4",
+      "instructions": "https://github.com/AnAQwQ/Embodive/blob/ee92a2bbfee006465246f226ec3cb1b6f1bccea2/docs/PROTOCOL.md"
+    },
+    "thumbnail": "assets/thumbnails/embodive.jpg",
+    "id": "embodive",
+    "source": "projects/embodive/project.yaml",
+    "source_platform": "GitHub",
+    "category": "simulation",
+    "en": "The authors used the unofficial Freefall client to send Skydive one image and a sorting rule per trial. Skydive assigned four blocks to three bins. Embodive planned and executed the grasps locally in Isaac Sim. The preview replays recorded poses.",
+    "zh": "作者通过非官方客户端 Freefall，每次向 Skydive 提供一张图和一条分拣规则。Skydive 为四块积木分别选择三个筐中的一个，Embodive 在本地规划抓取动作并在 Isaac Sim 中执行。配图为仿真位姿回放。"
+  },
+  {
+    "kind": "project",
     "name": "HUA · Skydive console for a simulated Unitree G1",
     "name_zh": "HUA · 面向 Skydive 的宇树 G1 仿真控制台",
     "author": "QiuQiuCave",

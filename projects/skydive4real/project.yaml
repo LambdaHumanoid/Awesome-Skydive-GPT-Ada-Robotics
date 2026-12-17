@@ -1,0 +1,18 @@
+kind: project
+name: Skydive4Real · A two-camera UR5e console for Linux
+name_zh: Skydive4Real · Linux 双视角 UR5e 控制台
+author: FreePolaris
+url: https://github.com/FreePolaris/Skydive4Real
+added: 2026-12-17
+image: https://raw.githubusercontent.com/FreePolaris/Skydive4Real/a3144a3f778ef4a1ca908a7dafc3e386b8c0cc93/docs/assets/ur5e-real.gif
+description:
+  en: Skydive can use the same browser controls as a human through the unofficial Freefall client. The author shows a real UR5e placing a radish in a tray at 4× speed without specifying who controlled that run.
+  zh: Skydive 可通过非官方客户端 Freefall 使用与人相同的网页控件，支持 MuJoCo 仿真和 UR5e 真机。作者的四倍速动图展示真机把萝卜放入托盘，未说明这次操作由谁控制。
+environment: [hardware, simulation]
+embodiment: [single-arm]
+tasks: [grasping, pick-and-place]
+platforms: [mujoco]
+controls: [gui]
+evidence:
+  instructions: https://github.com/FreePolaris/Skydive4Real/blob/a3144a3f778ef4a1ca908a7dafc3e386b8c0cc93/README.md
+supervision: The author does not specify whether the hardware clip shows manual or agent control.

@@ -246,6 +246,44 @@
   },
   {
     "kind": "project",
+    "name": "DexDive · A pen-spinning interface for a simulated Wuji Hand 2",
+    "name_zh": "DexDive · 仿真 Wuji Hand 2 灵巧手转笔控制台",
+    "author": "gulucaptain",
+    "url": "https://github.com/gulucaptain/DexDive",
+    "added": "2026-12-17",
+    "description": {
+      "en": "The interface lets Skydive inspect joint curves and type commands to change the spin of a pen in MuJoCo. The author provides a test guide but does not document a completed Skydive run.",
+      "zh": "Skydive 可在网页上观察关节曲线和笔的状态，输入文字指令调整仿真灵巧手转笔的速度和方向。作者提供了测试指南，尚未展示完整的 Skydive 实测。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dexterous-hand"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "mujoco",
+      "browser"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "evidence": {
+      "instructions": "https://github.com/gulucaptain/DexDive/blob/bea118052ad73dbbb50a7f2ca8fcd589d5e96988/README.md"
+    },
+    "id": "dexdive",
+    "source": "projects/dexdive/project.yaml",
+    "source_platform": "GitHub",
+    "category": "simulation",
+    "en": "The interface lets Skydive inspect joint curves and type commands to change the spin of a pen in MuJoCo. The author provides a test guide but does not document a completed Skydive run.",
+    "zh": "Skydive 可在网页上观察关节曲线和笔的状态，输入文字指令调整仿真灵巧手转笔的速度和方向。作者提供了测试指南，尚未展示完整的 Skydive 实测。"
+  },
+  {
+    "kind": "project",
     "name": "Embodive · Sort four blocks with a simulated AgiBot G1",
     "name_zh": "Embodive · 让仿真智元 G1 双臂分拣四块积木",
     "author": "AnAQwQ",
@@ -1107,6 +1145,46 @@
     "zh": "作者提供了让 Skydive 看前置相机、逐步点击按钮操控仿真小车的提示词。点击确认到达后，浏览器根据距离、车头朝向和遮挡情况判分。配图为控制台界面。"
   },
   {
+    "kind": "project",
+    "name": "Skydive4Real · A two-camera UR5e console for Linux",
+    "name_zh": "Skydive4Real · Linux 双视角 UR5e 控制台",
+    "author": "FreePolaris",
+    "url": "https://github.com/FreePolaris/Skydive4Real",
+    "added": "2026-12-17",
+    "image": "https://raw.githubusercontent.com/FreePolaris/Skydive4Real/a3144a3f778ef4a1ca908a7dafc3e386b8c0cc93/docs/assets/ur5e-real.gif",
+    "description": {
+      "en": "Skydive can use the same browser controls as a human through the unofficial Freefall client. The author shows a real UR5e placing a radish in a tray at 4× speed without specifying who controlled that run.",
+      "zh": "Skydive 可通过非官方客户端 Freefall 使用与人相同的网页控件，支持 MuJoCo 仿真和 UR5e 真机。作者的四倍速动图展示真机把萝卜放入托盘，未说明这次操作由谁控制。"
+    },
+    "environment": [
+      "hardware",
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "grasping",
+      "pick-and-place"
+    ],
+    "platforms": [
+      "mujoco"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "evidence": {
+      "instructions": "https://github.com/FreePolaris/Skydive4Real/blob/a3144a3f778ef4a1ca908a7dafc3e386b8c0cc93/README.md"
+    },
+    "supervision": "The author does not specify whether the hardware clip shows manual or agent control.",
+    "id": "skydive4real",
+    "source": "projects/skydive4real/project.yaml",
+    "source_platform": "GitHub",
+    "category": "hardware",
+    "en": "Skydive can use the same browser controls as a human through the unofficial Freefall client. The author shows a real UR5e placing a radish in a tray at 4× speed without specifying who controlled that run.",
+    "zh": "Skydive 可通过非官方客户端 Freefall 使用与人相同的网页控件，支持 MuJoCo 仿真和 UR5e 真机。作者的四倍速动图展示真机把萝卜放入托盘，未说明这次操作由谁控制。"
+  },
+  {
     "kind": "video",
     "name": "Moving a beaker to a target in MuJoCo",
     "name_zh": "Skydive 在 MuJoCo 中将烧杯搬到指定位置",
@@ -1144,6 +1222,120 @@
     "category": "video",
     "en": "In one simulated trial, Skydive used the unofficial Freefall client to move a beaker and withdraw the gripper. All four checks passed in 8.4 seconds of simulation time. The simulator provided high-level actions and assisted grasping near the object.",
     "zh": "在一次仿真测试中，Skydive 通过非官方客户端 Freefall 搬运烧杯并撤回夹爪，四项检查全部通过，仿真用时 8.4 秒。仿真器提供高层动作，并在夹爪靠近物体时辅助抓取。"
+  },
+  {
+    "kind": "video",
+    "name": "SkydivetoLab · Simulated dual-arm pipetting",
+    "name_zh": "SkydivetoLab · 仿真双臂移液",
+    "author": "HaochengWang23",
+    "url": "https://github.com/HaochengWang23/SkydivetoLab/blob/5f73ce8b3c98f3b609a7704fbcec3fc9d7fb8fce/dist/media/skydive-autobio-pipette-seed17-1x.mp4",
+    "added": "2026-12-17",
+    "project": "skydivelab",
+    "image": "https://raw.githubusercontent.com/HaochengWang23/SkydivetoLab/5f73ce8b3c98f3b609a7704fbcec3fc9d7fb8fce/dist/media/dual-arm-pipetting-preview.jpg",
+    "description": {
+      "en": "The author reports that Skydive used the unofficial Freefall client and high-level controls in AutoBio. The dual-arm trial passed the simulator’s check in 14.23 seconds of simulation time.",
+      "zh": "作者报告，Skydive 通过非官方客户端 Freefall 使用 AutoBio 的高层控制接口。双臂移液任务通过仿真器判定，仿真用时 14.23 秒。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "mujoco"
+    ],
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://github.com/HaochengWang23/SkydivetoLab/blob/5f73ce8b3c98f3b609a7704fbcec3fc9d7fb8fce/dist/media/skydive-autobio-pipette-seed17-1x.mp4"
+    },
+    "id": "skydivelab-pipette",
+    "source": "videos/skydivelab-pipette.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "The author reports that Skydive used the unofficial Freefall client and high-level controls in AutoBio. The dual-arm trial passed the simulator’s check in 14.23 seconds of simulation time.",
+    "zh": "作者报告，Skydive 通过非官方客户端 Freefall 使用 AutoBio 的高层控制接口。双臂移液任务通过仿真器判定，仿真用时 14.23 秒。"
+  },
+  {
+    "kind": "video",
+    "name": "SkydivetoLab · Closing a simulated thermal cycler lid",
+    "name_zh": "SkydivetoLab · 仿真机械臂合上热循环仪盖子",
+    "author": "HaochengWang23",
+    "url": "https://github.com/HaochengWang23/SkydivetoLab/blob/5f73ce8b3c98f3b609a7704fbcec3fc9d7fb8fce/dist/media/skydive-autobio-thermal-seed17-1x.mp4",
+    "added": "2026-12-17",
+    "project": "skydivelab",
+    "description": {
+      "en": "The author reports that Skydive used the unofficial Freefall client and high-level controls in AutoBio. The lid-closure trial passed the simulator’s check in 21.2 seconds of simulation time.",
+      "zh": "作者报告，Skydive 通过非官方客户端 Freefall 使用 AutoBio 的高层控制接口。合盖任务通过仿真器判定，仿真用时 21.2 秒。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "mujoco"
+    ],
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://github.com/HaochengWang23/SkydivetoLab/blob/5f73ce8b3c98f3b609a7704fbcec3fc9d7fb8fce/dist/media/skydive-autobio-thermal-seed17-1x.mp4"
+    },
+    "id": "skydivelab-thermal",
+    "source": "videos/skydivelab-thermal.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "The author reports that Skydive used the unofficial Freefall client and high-level controls in AutoBio. The lid-closure trial passed the simulator’s check in 21.2 seconds of simulation time.",
+    "zh": "作者报告，Skydive 通过非官方客户端 Freefall 使用 AutoBio 的高层控制接口。合盖任务通过仿真器判定，仿真用时 21.2 秒。"
+  },
+  {
+    "kind": "video",
+    "name": "SkyExplore moves a blue block with a real UR7e and runs two LIBERO simulations",
+    "name_zh": "SkyExplore 操控 UR7e 真机搬运蓝色方块，并行测试两个 LIBERO 仿真环境",
+    "author": "Lijun Sun",
+    "url": "https://x.com/LijunSun90/status/2133576476528402453",
+    "added": "2026-12-17",
+    "indexed_at": "2026-12-17T23:12:42+08:00",
+    "frame": {
+      "at": "00:43"
+    },
+    "description": {
+      "en": "The team shows its Skydive-based agent using four camera views to move a blue block onto a sheet with a UR7e. The second half shows two LIBERO tasks running side by side.",
+      "zh": "团队展示了基于 Skydive 的 SkyExplore 如何通过四路相机画面操控 UR7e，将蓝色方块移到纸板上。后半段展示了两个并行运行的 LIBERO 仿真任务。"
+    },
+    "environment": [
+      "hardware",
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "grasping",
+      "pick-and-place"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "supervision": "The authors do not specify the level of human supervision.",
+    "evidence": {
+      "demonstrated": "https://x.com/LijunSun90/status/2133576476528402453"
+    },
+    "links": {
+      "video": "https://www.xiaohongshu.com/explore/6b23f82c000000000d004b47"
+    },
+    "image": "assets/frames/skyexplore.jpg",
+    "thumbnail": "assets/thumbnails/skyexplore.jpg",
+    "id": "skyexplore",
+    "source": "videos/skyexplore.yaml",
+    "source_platform": "X",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "The team shows its Skydive-based agent using four camera views to move a blue block onto a sheet with a UR7e. The second half shows two LIBERO tasks running side by side.",
+    "zh": "团队展示了基于 Skydive 的 SkyExplore 如何通过四路相机画面操控 UR7e，将蓝色方块移到纸板上。后半段展示了两个并行运行的 LIBERO 仿真任务。"
   },
   {
     "kind": "project",

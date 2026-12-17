@@ -20,6 +20,14 @@ Skydive entered a 57-step plan in the browser and ran it once. A simulated Panda
 
 [Controls / 操作说明](https://github.com/arpitg1304/armature/blob/1037448a4debee5d1676475c65127598e88e0beb/docs/skydive/index.html)
 
+## dexdive
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [DexDive · A pen-spinning interface for a simulated Wuji Hand 2](https://github.com/gulucaptain/DexDive)
+
+The interface lets Skydive inspect joint curves and type commands to change the spin of a pen in MuJoCo. The author provides a test guide but does not document a completed Skydive run. / Skydive 可在网页上观察关节曲线和笔的状态，输入文字指令调整仿真灵巧手转笔的速度和方向。作者提供了测试指南，尚未展示完整的 Skydive 实测。
+
+[Controls / 操作说明](https://github.com/gulucaptain/DexDive/blob/bea118052ad73dbbb50a7f2ca8fcd589d5e96988/README.md)
+
 ## embodive
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Embodive · Sort four blocks with a simulated AgiBot G1](https://github.com/AnAQwQ/Embodive)
@@ -59,6 +67,16 @@ This browser simulator gives Skydive a front camera and buttons to steer a virtu
 [![Skydive2Car · Navigate a room from a front camera](../assets/thumbnails/skydive2car.jpg)](https://github.com/yijianyi/skydive2car)
 
 [Controls / 操作说明](https://github.com/yijianyi/skydive2car/blob/ce73e9ebe3bcadc4e9bfc086e05c571a01676676/README.md)
+
+## skydive4real
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Skydive4Real · A two-camera UR5e console for Linux](https://github.com/FreePolaris/Skydive4Real)
+
+Skydive can use the same browser controls as a human through the unofficial Freefall client. The author shows a real UR5e placing a radish in a tray at 4× speed without specifying who controlled that run. / Skydive 可通过非官方客户端 Freefall 使用与人相同的网页控件，支持 MuJoCo 仿真和 UR5e 真机。作者的四倍速动图展示真机把萝卜放入托盘，未说明这次操作由谁控制。
+
+[![Skydive4Real · A two-camera UR5e console for Linux](https://raw.githubusercontent.com/FreePolaris/Skydive4Real/a3144a3f778ef4a1ca908a7dafc3e386b8c0cc93/docs/assets/ur5e-real.gif)](https://github.com/FreePolaris/Skydive4Real)
+
+[Controls / 操作说明](https://github.com/FreePolaris/Skydive4Real/blob/a3144a3f778ef4a1ca908a7dafc3e386b8c0cc93/README.md)
 
 ## taku-live
 
@@ -281,6 +299,10 @@ The author reports that Skydive used the unofficial Freefall client to control a
 [Protocol / 评测规则](https://github.com/HaochengWang23/SkydiveLab/blob/60120af7cf6939440f45e6bc030beb1b0ffdddfb/evidence/skydive-direct-pick-seed17.json) · [Controls / 操作说明](https://github.com/HaochengWang23/SkydiveLab/blob/60120af7cf6939440f45e6bc030beb1b0ffdddfb/docs/AGENT_OPTIONS.md)
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Moving a beaker to a target in MuJoCo](https://github.com/HaochengWang23/SkydivetoLab/blob/5f73ce8b3c98f3b609a7704fbcec3fc9d7fb8fce/dist/media/skydive-beaker-transport-seed17-1x.mp4) / 在一次仿真测试中，Skydive 通过非官方客户端 Freefall 搬运烧杯并撤回夹爪，四项检查全部通过，仿真用时 8.4 秒。仿真器提供高层动作，并在夹爪靠近物体时辅助抓取。
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [SkydivetoLab · Simulated dual-arm pipetting](https://github.com/HaochengWang23/SkydivetoLab/blob/5f73ce8b3c98f3b609a7704fbcec3fc9d7fb8fce/dist/media/skydive-autobio-pipette-seed17-1x.mp4) / 作者报告，Skydive 通过非官方客户端 Freefall 使用 AutoBio 的高层控制接口。双臂移液任务通过仿真器判定，仿真用时 14.23 秒。
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [SkydivetoLab · Closing a simulated thermal cycler lid](https://github.com/HaochengWang23/SkydivetoLab/blob/5f73ce8b3c98f3b609a7704fbcec3fc9d7fb8fce/dist/media/skydive-autobio-thermal-seed17-1x.mp4) / 作者报告，Skydive 通过非官方客户端 Freefall 使用 AutoBio 的高层控制接口。合盖任务通过仿真器判定，仿真用时 21.2 秒。
 
 ## skylive-so-arm101
 

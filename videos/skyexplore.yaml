@@ -1,0 +1,20 @@
+kind: video
+name: SkyExplore moves a blue block with a real UR7e and runs two LIBERO simulations
+name_zh: SkyExplore 操控 UR7e 真机搬运蓝色方块，并行测试两个 LIBERO 仿真环境
+author: Lijun Sun
+url: https://x.com/LijunSun90/status/2133576476528402453
+added: 2026-12-17
+indexed_at: "2026-12-17T23:12:42+08:00"
+frame: {at: "00:43"}
+description:
+  en: The team shows its Skydive-based agent using four camera views to move a blue block onto a sheet with a UR7e. The second half shows two LIBERO tasks running side by side.
+  zh: 团队展示了基于 Skydive 的 SkyExplore 如何通过四路相机画面操控 UR7e，将蓝色方块移到纸板上。后半段展示了两个并行运行的 LIBERO 仿真任务。
+environment: [hardware, simulation]
+embodiment: [single-arm]
+tasks: [grasping, pick-and-place]
+controls: [gui]
+supervision: The authors do not specify the level of human supervision.
+evidence:
+  demonstrated: https://x.com/LijunSun90/status/2133576476528402453
+links:
+  video: https://www.xiaohongshu.com/explore/6b23f82c000000000d004b47

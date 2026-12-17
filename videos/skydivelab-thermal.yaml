@@ -1,0 +1,16 @@
+kind: video
+name: SkydivetoLab · Closing a simulated thermal cycler lid
+name_zh: SkydivetoLab · 仿真机械臂合上热循环仪盖子
+author: HaochengWang23
+url: https://github.com/HaochengWang23/SkydivetoLab/blob/5f73ce8b3c98f3b609a7704fbcec3fc9d7fb8fce/dist/media/skydive-autobio-thermal-seed17-1x.mp4
+added: 2026-12-17
+project: skydivelab
+description:
+  en: The author reports that Skydive used the unofficial Freefall client and high-level controls in AutoBio. The lid-closure trial passed the simulator’s check in 21.2 seconds of simulation time.
+  zh: 作者报告，Skydive 通过非官方客户端 Freefall 使用 AutoBio 的高层控制接口。合盖任务通过仿真器判定，仿真用时 21.2 秒。
+environment: [simulation]
+tasks: [manipulation]
+platforms: [mujoco]
+outcome: success
+evidence:
+  demonstrated: https://github.com/HaochengWang23/SkydivetoLab/blob/5f73ce8b3c98f3b609a7704fbcec3fc9d7fb8fce/dist/media/skydive-autobio-thermal-seed17-1x.mp4

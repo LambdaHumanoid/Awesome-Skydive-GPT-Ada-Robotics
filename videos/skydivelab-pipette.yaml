@@ -1,0 +1,18 @@
+kind: video
+name: SkydivetoLab · Simulated dual-arm pipetting
+name_zh: SkydivetoLab · 仿真双臂移液
+author: HaochengWang23
+url: https://github.com/HaochengWang23/SkydivetoLab/blob/5f73ce8b3c98f3b609a7704fbcec3fc9d7fb8fce/dist/media/skydive-autobio-pipette-seed17-1x.mp4
+added: 2026-12-17
+project: skydivelab
+image: https://raw.githubusercontent.com/HaochengWang23/SkydivetoLab/5f73ce8b3c98f3b609a7704fbcec3fc9d7fb8fce/dist/media/dual-arm-pipetting-preview.jpg
+description:
+  en: The author reports that Skydive used the unofficial Freefall client and high-level controls in AutoBio. The dual-arm trial passed the simulator’s check in 14.23 seconds of simulation time.
+  zh: 作者报告，Skydive 通过非官方客户端 Freefall 使用 AutoBio 的高层控制接口。双臂移液任务通过仿真器判定，仿真用时 14.23 秒。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [manipulation]
+platforms: [mujoco]
+outcome: success
+evidence:
+  demonstrated: https://github.com/HaochengWang23/SkydivetoLab/blob/5f73ce8b3c98f3b609a7704fbcec3fc9d7fb8fce/dist/media/skydive-autobio-pipette-seed17-1x.mp4

@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b24381a000000001203e8ff"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797540012/elapsed.svg" alt="上次巡检 2026-12-18 04:40:12 UTC+8" title="2026-12-18 04:40:12 UTC+8" width="440"></a>
+<a href="https://www.xiaohongshu.com/explore/6b24381a000000001203e8ff"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797541800/elapsed.svg" alt="上次巡检 2026-12-18 05:10:00 UTC+8" title="2026-12-18 05:10:00 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b24381a000000001203e8ff">宇树 G1-D 真机扶正杯子，再把红球放进杯中</a></b>

@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b24381a000000001203e8ff"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797540012/elapsed.svg" alt="Last check 2026-12-18 04:40:12 UTC+8" title="2026-12-18 04:40:12 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b24381a000000001203e8ff"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797541800/elapsed.svg" alt="Last check 2026-12-18 05:10:00 UTC+8" title="2026-12-18 05:10:00 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b24381a000000001203e8ff">A real Unitree G1-D rights a cup and drops a red ball into it</a></b>
 
 **208 Skydive projects and demos**　·　Currently checking for new posts **every 30 minutes**

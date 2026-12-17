@@ -1,0 +1,21 @@
+kind: video
+name: Skydive pauses a dual-arm grasp to ask for a calibrated pose
+name_zh: 三路画面仍难判断距离，Skydive 暂停抓取并请求标定位姿
+author: NEO杨
+url: https://www.xiaohongshu.com/explore/6b2414e60000000012038230
+added: 2026-12-18
+indexed_at: "2026-12-18T01:12:16+08:00"
+frame: {at: "00:13"}
+description:
+  en: The LCT console shows the workspace and both wrist cameras. At 00:13 Skydive says it cannot reliably judge the gap between the gripper and the target. The clip ends before a grasp is shown.
+  zh: LCT 双臂控制台显示全景和左右腕部相机画面。00:13，Skydive 提示无法可靠判断夹爪与目标之间的距离。片段结束时尚未展示抓取结果。
+environment: [hardware]
+embodiment: [dual-arm]
+tasks: [grasping]
+controls: [gui]
+supervision: Skydive asks for assistance. The clip does not show a human taking over.
+incident:
+  en: Skydive asks for a calibrated grasp pose or another camera angle before continuing.
+  zh: Skydive 请求提供标定的安全抓取位姿或更多视角后再继续。
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b2414e60000000012038230

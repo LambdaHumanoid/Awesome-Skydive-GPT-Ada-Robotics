@@ -213,6 +213,47 @@
   },
   {
     "kind": "video",
+    "name": "Two simulated hands uncover a button and switch on a light",
+    "name_zh": "双手协作移开透明罩，按下按钮点亮灯泡",
+    "author": "Jesse",
+    "url": "https://www.xiaohongshu.com/explore/6b22c37d000000000d00775b",
+    "added": "2026-12-17",
+    "indexed_at": "2026-12-17T13:22:11+08:00",
+    "frame": {
+      "at": "00:29"
+    },
+    "description": {
+      "en": "Jesse reports using Skydive with front, overhead and side views in an Isaac teleoperation demo. One hand lifts the clear cover off a red button. At 00:29 the other hand presses it with an index finger and the bulb lights up.",
+      "zh": "Jesse 在 Isaac 双臂仿真中让 Skydive 通过正面、俯视和侧面画面操控灵巧手。一只手移开红色按钮上的透明罩，00:29，另一只手用食指按下按钮，灯泡亮起。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm",
+      "dexterous-hand"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b22c37d000000000d00775b"
+    },
+    "image": "assets/frames/isaac-light-button.jpg",
+    "thumbnail": "assets/thumbnails/isaac-light-button.jpg",
+    "id": "isaac-light-button",
+    "source": "videos/isaac-light-button.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "Jesse reports using Skydive with front, overhead and side views in an Isaac teleoperation demo. One hand lifts the clear cover off a red button. At 00:29 the other hand presses it with an index finger and the bulb lights up.",
+    "zh": "Jesse 在 Isaac 双臂仿真中让 Skydive 通过正面、俯视和侧面画面操控灵巧手。一只手移开红色按钮上的透明罩，00:29，另一只手用食指按下按钮，灯泡亮起。"
+  },
+  {
+    "kind": "video",
     "name": "LaViRA and Skydive select objects on a crowded table",
     "name_zh": "LaViRA 与 Skydive 在杂物中挑选指定物体",
     "author": "Hongyu Ding",
@@ -661,6 +702,45 @@
     "outcome": "unknown",
     "en": "Skydive uses separate driving and arm controls in RoverLab. The rover turns with a blue block in its gripper and drops it into a bin. In the final shot, the arm releases a red block on top of another red block.",
     "zh": "Skydive 在 RoverLab 中分别操控底盘和机械臂。小车夹住蓝色积木后转向，将积木放进收纳箱。片尾，机械臂将一块红色积木叠到另一块红色积木上，松开夹爪。"
+  },
+  {
+    "kind": "video",
+    "name": "Skydive and Sharpa CraftNet stand a pin upright in simulation and on hardware",
+    "name_zh": "Skydive 与 Sharpa CraftNet 在仿真和真机上将细杆立起",
+    "author": "Sharpa",
+    "url": "https://x.com/SharpaRobotics/status/2133430460466463146",
+    "added": "2026-12-17",
+    "indexed_at": "2026-12-17T13:22:11+08:00",
+    "frame": {
+      "at": "00:05"
+    },
+    "description": {
+      "en": "Sharpa pairs Skydive with CraftNet (System 0). The split screen shows a simulated hand and a physical hand each rotating a small pin onto its flat end. At 00:05 both pins stand as the fingers withdraw.",
+      "zh": "Sharpa 将 Skydive 与 CraftNet（System 0）结合，左右分屏展示仿真和真机灵巧手如何把横放的细杆翻转到平底朝下。00:05，两侧的手指松开，细杆保持直立。"
+    },
+    "environment": [
+      "simulation",
+      "hardware"
+    ],
+    "embodiment": [
+      "dexterous-hand"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "supervision": "Sharpa does not specify the level of operator assistance.",
+    "evidence": {
+      "demonstrated": "https://x.com/SharpaRobotics/status/2133430460466463146"
+    },
+    "image": "assets/frames/sharpa-upright.jpg",
+    "thumbnail": "assets/thumbnails/sharpa-upright.jpg",
+    "id": "sharpa-upright",
+    "source": "videos/sharpa-upright.yaml",
+    "source_platform": "X",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "Sharpa pairs Skydive with CraftNet (System 0). The split screen shows a simulated hand and a physical hand each rotating a small pin onto its flat end. At 00:05 both pins stand as the fingers withdraw.",
+    "zh": "Sharpa 将 Skydive 与 CraftNet（System 0）结合，左右分屏展示仿真和真机灵巧手如何把横放的细杆翻转到平底朝下。00:05，两侧的手指松开，细杆保持直立。"
   },
   {
     "kind": "video",

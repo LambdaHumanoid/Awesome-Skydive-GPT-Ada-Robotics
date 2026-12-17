@@ -1,0 +1,17 @@
+kind: video
+name: Skydive and Sharpa CraftNet stand a pin upright in simulation and on hardware
+name_zh: Skydive 与 Sharpa CraftNet 在仿真和真机上将细杆立起
+author: Sharpa
+url: https://x.com/SharpaRobotics/status/2133430460466463146
+added: 2026-12-17
+indexed_at: "2026-12-17T13:22:11+08:00"
+frame: {at: "00:05"}
+description:
+  en: Sharpa pairs Skydive with CraftNet (System 0). The split screen shows a simulated hand and a physical hand each rotating a small pin onto its flat end. At 00:05 both pins stand as the fingers withdraw.
+  zh: Sharpa 将 Skydive 与 CraftNet（System 0）结合，左右分屏展示仿真和真机灵巧手如何把横放的细杆翻转到平底朝下。00:05，两侧的手指松开，细杆保持直立。
+environment: [simulation, hardware]
+embodiment: [dexterous-hand]
+tasks: [manipulation]
+supervision: Sharpa does not specify the level of operator assistance.
+evidence:
+  demonstrated: https://x.com/SharpaRobotics/status/2133430460466463146

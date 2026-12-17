@@ -1,0 +1,17 @@
+kind: video
+name: Two simulated hands uncover a button and switch on a light
+name_zh: 双手协作移开透明罩，按下按钮点亮灯泡
+author: Jesse
+url: https://www.xiaohongshu.com/explore/6b22c37d000000000d00775b
+added: 2026-12-17
+indexed_at: "2026-12-17T13:22:11+08:00"
+frame: {at: "00:29"}
+description:
+  en: Jesse reports using Skydive with front, overhead and side views in an Isaac teleoperation demo. One hand lifts the clear cover off a red button. At 00:29 the other hand presses it with an index finger and the bulb lights up.
+  zh: Jesse 在 Isaac 双臂仿真中让 Skydive 通过正面、俯视和侧面画面操控灵巧手。一只手移开红色按钮上的透明罩，00:29，另一只手用食指按下按钮，灯泡亮起。
+environment: [simulation]
+embodiment: [dual-arm, dexterous-hand]
+tasks: [manipulation]
+controls: [gui]
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b22c37d000000000d00775b

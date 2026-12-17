@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b23f76e0000000014022981"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797521997/elapsed.svg" alt="Last check 2026-12-17 23:39:57 UTC+8" title="2026-12-17 23:39:57 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b23f76e0000000014022981"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797523810/elapsed.svg" alt="Last check 2026-12-18 00:10:10 UTC+8" title="2026-12-18 00:10:10 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b23f76e0000000014022981">Skydive turns a bulb upright but drops it beside the socket</a></b>
 
 **199 Skydive projects and demos**　·　Currently checking for new posts **every 30 minutes**

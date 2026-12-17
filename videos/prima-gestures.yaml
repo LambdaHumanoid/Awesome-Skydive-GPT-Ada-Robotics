@@ -1,0 +1,18 @@
+kind: video
+name: Skydive choreographs gestures for the Prima 1 robotic hand
+name_zh: Skydive 为 Prima 1 灵巧手编排手势
+author: Xynova Robotics (@XynovaRobotics)
+url: https://x.com/XynovaRobotics/status/2133646410855895121
+added: 2026-12-18
+indexed_at: "2026-12-18T07:11:53+08:00"
+frame: {at: "01:04"}
+description:
+  en: Xynova Robotics used voice commands to have Skydive arrange a sequence of hand gestures and run it on a physical Prima 1. At 01:04 the console shows the hand model and live camera view side by side.
+  zh: Xynova Robotics 通过语音让 Skydive 编排一组手势，并在 Prima 1 灵巧手真机上执行。01:04，控制台并排显示手部模型和真机画面，可以对照各手指的姿态。
+environment: [hardware]
+embodiment: [dexterous-hand]
+tasks: [gesture-sequencing]
+controls: [gui]
+supervision: A person gives spoken instructions for the gesture sequence and its execution.
+evidence:
+  demonstrated: https://x.com/XynovaRobotics/status/2133646410855895121

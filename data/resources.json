@@ -137,6 +137,52 @@
   },
   {
     "kind": "video",
+    "name": "A real Unitree G1 carries a bottle to a blue plate",
+    "name_zh": "宇树 G1 真机沿桌移动，将瓶子放到蓝盘上",
+    "author": "ShengqianChen",
+    "url": "https://shengqianchen.github.io/Skydive-Humanoid/#real",
+    "added": "2026-12-18",
+    "frame": {
+      "at": "01:51"
+    },
+    "description": {
+      "en": "The Skydive-Humanoid team reports that Skydive used onboard RGB-D, proprioception and fingertip feedback to guide G1 via Anchor 1. G1 moves along the table holding the bottle. At 03:17 the bottle rests on the plate.",
+      "zh": "Skydive-Humanoid 团队称，Skydive 根据机载 RGB-D、本体感知和指尖触觉反馈，通过 Anchor 1 操控 G1。真机持瓶沿桌移动，03:17 可见瓶子已落在蓝盘上。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "humanoid",
+      "dexterous-hand"
+    ],
+    "tasks": [
+      "grasping",
+      "pick-and-place"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "supervision": "The authors describe autonomous operation. A person holds a controller nearby. The table obscures the feet, and the video alone cannot establish individual steps or rule out assistance.",
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://shengqianchen.github.io/Skydive-Humanoid/media/real-robot.mp4"
+    },
+    "links": {
+      "video": "https://shengqianchen.github.io/Skydive-Humanoid/media/real-robot.mp4",
+      "code": "https://github.com/ShengqianChen/Skydive-Humanoid/tree/8252054d1196e1f5ac277d9199b8401d165e39d5"
+    },
+    "image": "assets/frames/g1-bottle-plate.jpg",
+    "thumbnail": "assets/thumbnails/g1-bottle-plate.jpg",
+    "id": "g1-bottle-plate",
+    "source": "videos/g1-bottle-plate.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "The Skydive-Humanoid team reports that Skydive used onboard RGB-D, proprioception and fingertip feedback to guide G1 via Anchor 1. G1 moves along the table holding the bottle. At 03:17 the bottle rests on the plate.",
+    "zh": "Skydive-Humanoid 团队称，Skydive 根据机载 RGB-D、本体感知和指尖触觉反馈，通过 Anchor 1 操控 G1。真机持瓶沿桌移动，03:17 可见瓶子已落在蓝盘上。"
+  },
+  {
+    "kind": "video",
     "name": "Skydive pauses a dual-arm grasp to ask for a calibrated pose",
     "name_zh": "三路画面仍难判断距离，Skydive 暂停抓取并请求标定位姿",
     "author": "NEO杨",

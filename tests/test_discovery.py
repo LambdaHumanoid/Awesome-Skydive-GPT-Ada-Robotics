@@ -205,6 +205,26 @@ class DiscoveryTests(unittest.TestCase):
         del first["image"]
         self.assertNotIn("<img", capability_table([first, next_clip], "en"))
 
+    def test_failure_batches_count_cases_across_subheadings(self):
+        failed = [demo(f"failed-{i}", outcome="failure") for i in range(20)]
+        issues = [demo(f"issue-{i}", incident={"en": "Retry", "zh": "重试"}) for i in range(21)]
+        for lang, heading, labels in [
+            ("en", "Issues during a run", ["Show 20 more", "Show 1 more"]),
+            ("zh", "过程中出现的问题", ["查看更多（20 条）", "查看更多（1 条）"]),
+        ]:
+            with self.subTest(lang=lang):
+                self.assertNotIn("<details>", failure_list(failed, lang))
+                section = failure_list(failed + issues, lang)
+                batches = section.split("<details>")
+                self.assertEqual([len(re.findall(r"^- ", part, re.M)) for part in batches], [20, 20, 1])
+                self.assertEqual(re.findall(r"<summary><b>(.*?)</b></summary>", section), labels)
+                self.assertEqual(section.count(heading), 1)
+                self.assertIn(heading, batches[1])
+                self.assertNotIn("</details>", batches[1])
+                self.assertTrue(section.endswith("</details>\n\n</details>"))
+                self.assertEqual(re.findall(r"https://example.org/[\w-]+", section),
+                                 [item["url"] for item in failed + issues])
+
     def test_incident_is_not_a_failed_run_and_escapes_html(self):
         clip = demo("lift", outcome="success", incident={"zh": "重试后完成 <b>"},
                     capability={"topic": "alignment", "observation": {"zh": "靠近 <img> 目标"}})

@@ -337,6 +337,10 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
 - 🔴 Failure · [Pack items facing left in a random layout](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/pack_objects_into_box_random.mp4) — Skydive attempts to pack all objects with their front faces pointing left. The command stream ends at step 623 of 1,300 with 10 points.
 - 🔴 Failure · [Match stacking toys to pegs](https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/play_stacking_toy.mp4) — Skydive attempts to fit each piece onto its matching peg. After 44 submissions the command stream ends at step 769 of 1,200 with zero points.
 - 🔴 Failure · [Hold a pen cup while filling it](https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/fill_pen_holder.mp4) — Skydive must hold the cup with one arm, insert the pens with the other and set the cup down. The command stream ends at step 755 of 1,100 with 40 points, short of a pass.
+
+<details>
+<summary><b>Show 20 more</b></summary>
+
 - 🔴 Failure · [Pour into bowls by color and position](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/pour_by_language.mp4) — The instruction pairs violet with black, red with white and turquoise with brown. It also specifies which bottle and bowl to use for each pour. The command stream ends at step 583 of 800 with 0 points.
 - 🔴 Failure · [Pour balls from a cup into a vase](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/pour_balls_into_vase.mp4) — Pour all the balls from the cup into the vase. The Skydive G6 run ends when the command stream stops at step 422 of 600 with 0 points.
 - 🔴 Failure · [Pour liquid from a bottle into a cup](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/pour_liquid_into_cup.mp4) — Pour the liquid from the bottle into the cup. The Skydive G6 run ends when the command stream stops at step 201 of 400 with 0 points.
@@ -357,6 +361,10 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
 - 🔴 Failure · [Return tools to their slots](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/store_tools_in_toolbox.mp4) — Skydive must match each tool to its slot in the case and reset the arm. The command stream ends at step 737 of 900 with 0 points.
 - 🔴 Failure · [Build a tower with blocks and boards](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/build_tower.mp4) — The task asks Skydive to combine wooden boards and blocks into a tower. The command stream ends at step 667 of 1,050 with 0 points.
 - 🔴 Failure · [Play the xylophone from left to right](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/play_Xylophone.mp4) — Skydive must grasp a mallet and strike each key in sequence. The command stream ends at step 455 of 500 with 0 points.
+
+<details>
+<summary><b>Show 12 more</b></summary>
+
 - 🟡 Partially completed · [BENI navigates from a desk to the office pantry](https://www.xiaohongshu.com/explore/6b2253730000000028022744) — BENI repeatedly stopped near people or obstacles and needed help to continue.
 - 🟡 Partially completed · [Arrange digits and match a moving object](https://www.xiaohongshu.com/explore/6b21040d000000000e002a57) — The author reports that the conveyor grasp failed at real-time simulation speed. The digit arrangement in the same post succeeded.
 
@@ -372,6 +380,10 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
 - [Press buttons, play mahjong and turn a screw](https://www.xiaohongshu.com/explore/6b210fed000000000d007b2e) — The author reports occasional early gripper closure before reaching the object and suspects a depth estimation error.
 - [Keyboard control of two arms in RoboTwin](https://x.com/PLUS_W8VE/status/2132810554477867477) — Jiawei Wang reports multiple failed attempts without specifying which clips show failures.
 - [Walk and move a bottle with G1](https://x.com/Shi_Soul/status/2132712395860762666) — The author reports several failed attempts while Skydive learned the keyboard controls. The successful bottle transfer followed those attempts.
+
+</details>
+
+</details>
 
 [Report a failure or replication](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=trial.yml) · [See examples](docs/trials.md)
 

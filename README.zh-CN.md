@@ -340,6 +340,10 @@
 - 🔴 失败 · [随机布局下统一朝向装箱](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/pack_objects_into_box_random.mp4) — Skydive 尝试将随机摆放的物品全部装箱，并让每件物品的正面朝左。第 623 步指令流结束，上限为 1,300 步，得分 10 分。
 - 🔴 失败 · [把玩具套到对应的立柱上](https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/play_stacking_toy.mp4) — Skydive 尝试将每个玩具部件套上对应立柱。提交 44 次后，指令流在第 769 步结束，步数上限为 1,200，得分为零。
 - 🔴 失败 · [双臂配合收纳散落的笔](https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/fill_pen_holder.mp4) — 任务要求 Skydive 用一只机械臂握住笔筒，另一只把笔逐一放入，再放下笔筒。指令流在第 755 步结束，步数上限为 1,100，得分 40，未通过。
+
+<details>
+<summary><b>查看更多（20 条）</b></summary>
+
 - 🔴 失败 · [按颜色和位置向三只碗倒液体](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/pour_by_language.mp4) — 任务指定紫瓶对黑碗、红瓶对白碗、青瓶对棕碗，还要求按序号选择对应瓶碗，倒完后复位。第 583 步指令流结束，上限为 800 步，得分 0 分。
 - 🔴 失败 · [把杯中小球倒入花瓶](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/pour_balls_into_vase.mp4) — Skydive 需将杯子里的所有小球倒进花瓶。G6 版本在第 422 步指令流结束，未通过评测，上限为 600 步，得分 0 分。
 - 🔴 失败 · [从瓶中倒液体入杯](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/pour_liquid_into_cup.mp4) — Skydive 需控制瓶身倾角，把液体倒入杯中。G6 版本在第 201 步指令流结束，未通过评测，上限为 400 步，得分 0 分。
@@ -360,6 +364,10 @@
 - 🔴 失败 · [将工具放回对应槽位](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/store_tools_in_toolbox.mp4) — Skydive 需要辨认工具箱内的槽位，放回对应的工具并复位机械臂。第 737 步指令流结束，上限为 900 步，得分 0 分。
 - 🔴 失败 · [用木块和木板搭塔](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/build_tower.mp4) — 任务要求 Skydive 将木板和木块组合堆叠成塔。第 667 步指令流结束，上限为 1,050 步，得分 0 分。
 - 🔴 失败 · [从左到右敲木琴](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/play_Xylophone.mp4) — Skydive 需要先抓住琴槌，再从左到右逐一敲击琴键。第 455 步指令流结束，上限为 500 步，得分 0 分。
+
+<details>
+<summary><b>查看更多（12 条）</b></summary>
+
 - 🟡 部分完成 · [BENI 从工位出发寻找茶水间的咖啡机](https://www.xiaohongshu.com/explore/6b2253730000000028022744) — BENI 在遇到行人或障碍物时多次停止移动，需要人工协助才能继续。
 - 🟡 部分完成 · [RoboDojo 排数字与传送带抓取](https://www.xiaohongshu.com/explore/6b21040d000000000e002a57) — 作者报告，在与现实时间同步的仿真中，机械臂没能抓住传送带上的目标。同帖中的数字排列任务成功。
 
@@ -375,6 +383,10 @@
 - [RoboDojo 按键、麻将与拧螺丝](https://www.xiaohongshu.com/explore/6b210fed000000000d007b2e) — 作者观察到夹爪偶尔还没接触物体就提前闭合，推测与深度判断有关。
 - [RoboTwin 键盘操控双臂](https://x.com/PLUS_W8VE/status/2132810554477867477) — 作者提到有多次失败，未逐段标注三段录像的结果。
 - [G1 行走与搬瓶子](https://x.com/Shi_Soul/status/2132712395860762666) — 作者称，Skydive 在摸索键盘操作时失败了几次，之后才成功把瓶子移到目标区。
+
+</details>
+
+</details>
 
 [提交一次失败或复测](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=trial.yml) · [查看记录示例](docs/trials.md)
 

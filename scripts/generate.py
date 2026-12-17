@@ -321,16 +321,18 @@ def failure_list(items, lang):
                 partial.append(f'{result_label(item, lang)} · {link(item, lang)} — {note}')
             else:
                 incidents.append(f'{link(item, lang)} — {note}')
-    lines = []
-    if failed or partial:
-        lines.extend(f"- {line}" for line in failed + partial)
-    else:
-        lines.append("暂未收录明确失败、超时或中断的记录。" if zh else
-                     "No confirmed failures, timeouts or interrupted runs have been submitted yet.")
+    rows = [f"- {line}" for line in failed + partial]
     if incidents:
-        lines.append("\n**过程中出现的问题**\n" if zh else "\n**Issues during a run**\n")
-        lines.extend(f"- {line}" for line in incidents)
-    return "\n".join(lines)
+        heading = "过程中出现的问题" if zh else "Issues during a run"
+        # Keep the heading with its first case without counting it as a case.
+        rows.append(("\n" if rows else "") + f"**{heading}**\n\n- {incidents[0]}")
+        rows.extend(f"- {line}" for line in incidents[1:])
+    body = expandable_list(rows, lang, render_batch="\n".join)
+    if failed or partial:
+        return body
+    empty = ("暂未收录明确失败、超时或中断的记录。" if zh else
+             "No confirmed failures, timeouts or interrupted runs have been submitted yet.")
+    return empty + ("\n\n" + body if body else "")
 
 
 def freshness(items, lang, checked=None):
@@ -361,7 +363,11 @@ def freshness(items, lang, checked=None):
 MORE_BATCH = 20
 
 
-def expandable_list(rows, lang):
+def table_batch(rows):
+    return "\n".join(["<table>", *rows, "</table>"])
+
+
+def expandable_list(rows, lang, *, render_batch=table_batch):
     """Nest each next batch inside the previous one, leaving other sections outside."""
     blocks = []
     starts = range(0, len(rows), MORE_BATCH)
@@ -371,7 +377,7 @@ def expandable_list(rows, lang):
             count = len(batch)
             label = f"查看更多（{count} 条）" if lang == "zh" else f"Show {count} more"
             blocks.append(f"<details>\n<summary><b>{label}</b></summary>")
-        blocks.append("\n".join(["<table>", *batch, "</table>"]))
+        blocks.append(render_batch(batch))
     blocks.extend("</details>" for _ in starts[1:])
     return "\n\n".join(blocks)
 
@@ -408,7 +414,7 @@ def render(items, lang, as_of, checked):
         if previews:
             rows = [compact_row(x, lang, projects, i if numbered else None)
                     for i, x in enumerate(records, start=len(top) + 1)]
-            body = expandable_list(rows, lang) if numbered else "\n".join(["<table>", *rows, "</table>"])
+            body = expandable_list(rows, lang) if numbered else table_batch(rows)
         else:
             body = "\n\n".join(reference_row(x, lang) for x in records)
         section = "## " + names[zh] + "\n\n" + body

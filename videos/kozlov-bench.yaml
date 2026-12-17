@@ -1,0 +1,18 @@
+kind: video
+name: Guide a gripper over a workbench with camera and depth views
+name_zh: 用相机和深度图引导夹爪对准工作台上的物体
+author: Lev Kozlov
+url: https://x.com/robot_lev/status/2133497124235219333
+added: 2026-12-17
+indexed_at: "2026-12-17T17:43:03+08:00"
+image: https://pbs.twimg.com/amplify_video_thumb/2133495510858395648/img/fX2EPL-0h2ECbawn?format=jpg&name=medium
+description:
+  en: Lev Kozlov tested Skydive on a physical arm using two camera views and a depth map. In the first clip the gripper moves toward a yellow cable. The second shows it moving over a black cylinder and a red block.
+  zh: Lev Kozlov 用两路相机画面和深度图测试 Skydive 控制真机机械臂。第一段中夹爪向黄色线缆移动，第二段中夹爪在黑色圆柱和红色方块上方移动。
+environment: [hardware]
+embodiment: [single-arm]
+tasks: [grasping, manipulation]
+controls: [gui]
+supervision: The author does not specify the level of human supervision.
+evidence:
+  demonstrated: https://x.com/robot_lev/status/2133497124235219333

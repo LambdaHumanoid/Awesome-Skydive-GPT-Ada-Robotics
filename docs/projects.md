@@ -50,6 +50,16 @@ Using Freefall, Skydive steered a simulated UR5e with keyboard commands. The arm
 
 [Controls / 操作说明](https://github.com/Zeric-W/skydive-linux-ur5e/blob/7f775df1132dfbd4e30391fd0334d956034537ef/RUNNING.md)
 
+## skydive2car
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Skydive2Car · Navigate a room from a front camera](https://github.com/yijianyi/skydive2car)
+
+This browser simulator gives Skydive a front camera and buttons to steer a virtual car one step at a time. The simulator checks distance, heading and visibility when the driver declares arrival. The preview shows the interface. / 作者提供了让 Skydive 看前置相机、逐步点击按钮操控仿真小车的提示词。点击确认到达后，浏览器根据距离、车头朝向和遮挡情况判分。配图为控制台界面。
+
+[![Skydive2Car · Navigate a room from a front camera](../assets/thumbnails/skydive2car.jpg)](https://github.com/yijianyi/skydive2car)
+
+[Controls / 操作说明](https://github.com/yijianyi/skydive2car/blob/ce73e9ebe3bcadc4e9bfc086e05c571a01676676/README.md)
+
 ## taku-live
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Taku Live · Sort blocks with a simulated Dyna Taku](https://github.com/ryanrahman27/taku-live)

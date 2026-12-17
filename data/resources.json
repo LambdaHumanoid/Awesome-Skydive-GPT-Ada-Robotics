@@ -376,6 +376,45 @@
   },
   {
     "kind": "video",
+    "name": "Guide a gripper over a workbench with camera and depth views",
+    "name_zh": "用相机和深度图引导夹爪对准工作台上的物体",
+    "author": "Lev Kozlov",
+    "url": "https://x.com/robot_lev/status/2133497124235219333",
+    "added": "2026-12-17",
+    "indexed_at": "2026-12-17T17:43:03+08:00",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2133495510858395648/img/fX2EPL-0h2ECbawn?format=jpg&name=medium",
+    "description": {
+      "en": "Lev Kozlov tested Skydive on a physical arm using two camera views and a depth map. In the first clip the gripper moves toward a yellow cable. The second shows it moving over a black cylinder and a red block.",
+      "zh": "Lev Kozlov 用两路相机画面和深度图测试 Skydive 控制真机机械臂。第一段中夹爪向黄色线缆移动，第二段中夹爪在黑色圆柱和红色方块上方移动。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "grasping",
+      "manipulation"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "supervision": "The author does not specify the level of human supervision.",
+    "evidence": {
+      "demonstrated": "https://x.com/robot_lev/status/2133497124235219333"
+    },
+    "thumbnail": "assets/thumbnails/kozlov-bench.jpg",
+    "id": "kozlov-bench",
+    "source": "videos/kozlov-bench.yaml",
+    "source_platform": "X",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "Lev Kozlov tested Skydive on a physical arm using two camera views and a depth map. In the first clip the gripper moves toward a yellow cable. The second shows it moving over a black cylinder and a red block.",
+    "zh": "Lev Kozlov 用两路相机画面和深度图测试 Skydive 控制真机机械臂。第一段中夹爪向黄色线缆移动，第二段中夹爪在黑色圆柱和红色方块上方移动。"
+  },
+  {
+    "kind": "video",
     "name": "LaViRA and Skydive select objects on a crowded table",
     "name_zh": "LaViRA 与 Skydive 在杂物中挑选指定物体",
     "author": "Hongyu Ding",
@@ -945,6 +984,45 @@
     "category": "simulation",
     "en": "Using Freefall, Skydive steered a simulated UR5e with keyboard commands. The arm lifted and rotated the part, but one corner settled 0.621 mm outside the target. The trial failed. The author reconstructed the preview from logs.",
     "zh": "Skydive 通过 Freefall 发送键盘指令，操控仿真 UR5e 抓起并旋转工件。松爪后，工件一角超出目标边界 0.621 毫米，本次放置未通过。预览图由作者根据日志重建。"
+  },
+  {
+    "kind": "project",
+    "name": "Skydive2Car · Navigate a room from a front camera",
+    "name_zh": "Skydive2Car · 只看前置相机，在房间里寻找红球",
+    "author": "yijianyi",
+    "url": "https://github.com/yijianyi/skydive2car",
+    "added": "2026-12-17",
+    "image": "https://raw.githubusercontent.com/yijianyi/skydive2car/ce73e9ebe3bcadc4e9bfc086e05c571a01676676/docs/preview.png",
+    "description": {
+      "en": "This browser simulator gives Skydive a front camera and buttons to steer a virtual car one step at a time. The simulator checks distance, heading and visibility when the driver declares arrival. The preview shows the interface.",
+      "zh": "作者提供了让 Skydive 看前置相机、逐步点击按钮操控仿真小车的提示词。点击确认到达后，浏览器根据距离、车头朝向和遮挡情况判分。配图为控制台界面。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "wheeled"
+    ],
+    "tasks": [
+      "navigation"
+    ],
+    "platforms": [
+      "browser"
+    ],
+    "controls": [
+      "gui",
+      "mouse"
+    ],
+    "evidence": {
+      "instructions": "https://github.com/yijianyi/skydive2car/blob/ce73e9ebe3bcadc4e9bfc086e05c571a01676676/README.md"
+    },
+    "thumbnail": "assets/thumbnails/skydive2car.jpg",
+    "id": "skydive2car",
+    "source": "projects/skydive2car/project.yaml",
+    "source_platform": "GitHub",
+    "category": "simulation",
+    "en": "This browser simulator gives Skydive a front camera and buttons to steer a virtual car one step at a time. The simulator checks distance, heading and visibility when the driver declares arrival. The preview shows the interface.",
+    "zh": "作者提供了让 Skydive 看前置相机、逐步点击按钮操控仿真小车的提示词。点击确认到达后，浏览器根据距离、车头朝向和遮挡情况判分。配图为控制台界面。"
   },
   {
     "kind": "video",

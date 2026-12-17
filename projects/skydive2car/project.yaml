@@ -1,0 +1,17 @@
+kind: project
+name: Skydive2Car · Navigate a room from a front camera
+name_zh: Skydive2Car · 只看前置相机，在房间里寻找红球
+author: yijianyi
+url: https://github.com/yijianyi/skydive2car
+added: 2026-12-17
+image: https://raw.githubusercontent.com/yijianyi/skydive2car/ce73e9ebe3bcadc4e9bfc086e05c571a01676676/docs/preview.png
+description:
+  en: This browser simulator gives Skydive a front camera and buttons to steer a virtual car one step at a time. The simulator checks distance, heading and visibility when the driver declares arrival. The preview shows the interface.
+  zh: 作者提供了让 Skydive 看前置相机、逐步点击按钮操控仿真小车的提示词。点击确认到达后，浏览器根据距离、车头朝向和遮挡情况判分。配图为控制台界面。
+environment: [simulation]
+embodiment: [wheeled]
+tasks: [navigation]
+platforms: [browser]
+controls: [gui, mouse]
+evidence:
+  instructions: https://github.com/yijianyi/skydive2car/blob/ce73e9ebe3bcadc4e9bfc086e05c571a01676676/README.md

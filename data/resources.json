@@ -137,6 +137,54 @@
   },
   {
     "kind": "video",
+    "name": "A simulated Franka fits a wheel onto a motor shaft",
+    "name_zh": "仿真 Franka 机械臂将车轮装上电机轴",
+    "author": "Gehao Zhang (@gehao_zhang_)",
+    "url": "https://x.com/gehao_zhang_/status/2133684931205451795",
+    "added": "2026-12-18",
+    "indexed_at": "2026-12-18T06:12:36+08:00",
+    "frame": {
+      "at": "01:22"
+    },
+    "description": {
+      "en": "Skydive watches the simulation and clicks buttons to move the Franka arm and close the gripper. Gehao Zhang reports 58 clicks in two minutes and a final offset of 0.14 mm between the wheel and shaft centers.",
+      "zh": "Skydive 观察仿真画面，点击按钮移动 Franka 机械臂并控制夹爪。作者报告，整个装配过程用时两分钟、点击 58 次，车轮中心与电机轴中心最终相差 0.14 毫米。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "grasping",
+      "assembly"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "incident": {
+      "en": "Zhang reports that Skydive detected an empty grasp at 00:55 from the gripper reading, reopened the fingers, lowered the arm 20 mm and grasped the wheel at 01:04.",
+      "zh": "作者称，Skydive 在 00:55 根据夹爪读数发现抓空，重新张开夹爪并下移 20 毫米，在 01:04 抓住车轮。"
+    },
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://x.com/gehao_zhang_/status/2133684931205451795"
+    },
+    "links": {
+      "post": "https://x.com/gehao_zhang_/status/2133685518210920687"
+    },
+    "image": "assets/frames/franka-wheel-shaft.jpg",
+    "thumbnail": "assets/thumbnails/franka-wheel-shaft.jpg",
+    "id": "franka-wheel-shaft",
+    "source": "videos/franka-wheel-shaft.yaml",
+    "source_platform": "X",
+    "category": "video",
+    "en": "Skydive watches the simulation and clicks buttons to move the Franka arm and close the gripper. Gehao Zhang reports 58 clicks in two minutes and a final offset of 0.14 mm between the wheel and shaft centers.",
+    "zh": "Skydive 观察仿真画面，点击按钮移动 Franka 机械臂并控制夹爪。作者报告，整个装配过程用时两分钟、点击 58 次，车轮中心与电机轴中心最终相差 0.14 毫米。"
+  },
+  {
+    "kind": "video",
     "name": "A real Unitree G1 carries a bottle to a blue plate",
     "name_zh": "宇树 G1 真机沿桌移动，将瓶子放到蓝盘上",
     "author": "ShengqianChen",
@@ -390,6 +438,52 @@
     "outcome": "unknown",
     "en": "In a LIBERO simulation, Skydive positions a virtual gripper before moving the arm. At 00:19 the 3D view and wrist camera show where the fingers would land relative to the bowl.",
     "zh": "在 LIBERO 仿真中，Skydive 先调整虚拟夹爪的位置和朝向，再让机械臂执行动作。00:19，三维视图和腕部相机画面同步显示夹指与碗的相对位置。"
+  },
+  {
+    "kind": "video",
+    "name": "XLeRobot lifts a cup on the eighth attempt",
+    "name_zh": "XLeRobot 第八次尝试提起杯子",
+    "author": "Max Zhao (@mzhao1599)",
+    "url": "https://x.com/mzhao1599/status/2133684753454739841",
+    "added": "2026-12-18",
+    "indexed_at": "2026-12-18T06:12:36+08:00",
+    "frame": {
+      "at": "00:11"
+    },
+    "description": {
+      "en": "Max Zhao reports lifting a cup in two attempts over 2 min 20 s. Using the keyboard interface, Skydive took eight attempts and 35 min 10 s with seven hints. At 00:11 the cup is off the table.",
+      "zh": "Max Zhao 自己用两次尝试、2 分 20 秒提起杯子。Skydive 通过键盘界面操作，在七次提示下用时 35 分 10 秒，第八次尝试时成功。00:11 可见杯子离开桌面。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "mobile-robot",
+      "dual-arm"
+    ],
+    "tasks": [
+      "grasping"
+    ],
+    "controls": [
+      "keyboard"
+    ],
+    "supervision": "Zhao gave seven hints, including wrist rotation and gripper positioning, and added a side camera after the fourth attempt.",
+    "incident": {
+      "en": "After four unsuccessful attempts Zhao added a side camera. He also gave hints on wrist rotation and gripper alignment.",
+      "zh": "前四次尝试未成功，作者加装了侧面相机。操作中还提示了手腕旋转方向和夹爪对齐方式。"
+    },
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://x.com/mzhao1599/status/2133684753454739841"
+    },
+    "image": "assets/frames/xlerobot-cup.jpg",
+    "thumbnail": "assets/thumbnails/xlerobot-cup.jpg",
+    "id": "xlerobot-cup",
+    "source": "videos/xlerobot-cup.yaml",
+    "source_platform": "X",
+    "category": "video",
+    "en": "Max Zhao reports lifting a cup in two attempts over 2 min 20 s. Using the keyboard interface, Skydive took eight attempts and 35 min 10 s with seven hints. At 00:11 the cup is off the table.",
+    "zh": "Max Zhao 自己用两次尝试、2 分 20 秒提起杯子。Skydive 通过键盘界面操作，在七次提示下用时 35 分 10 秒，第八次尝试时成功。00:11 可见杯子离开桌面。"
   },
   {
     "kind": "video",

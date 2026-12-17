@@ -1,0 +1,23 @@
+kind: video
+name: A simulated Franka fits a wheel onto a motor shaft
+name_zh: 仿真 Franka 机械臂将车轮装上电机轴
+author: Gehao Zhang (@gehao_zhang_)
+url: https://x.com/gehao_zhang_/status/2133684931205451795
+added: 2026-12-18
+indexed_at: "2026-12-18T06:12:36+08:00"
+frame: {at: "01:22"}
+description:
+  en: Skydive watches the simulation and clicks buttons to move the Franka arm and close the gripper. Gehao Zhang reports 58 clicks in two minutes and a final offset of 0.14 mm between the wheel and shaft centers.
+  zh: Skydive 观察仿真画面，点击按钮移动 Franka 机械臂并控制夹爪。作者报告，整个装配过程用时两分钟、点击 58 次，车轮中心与电机轴中心最终相差 0.14 毫米。
+environment: [simulation]
+embodiment: [single-arm]
+tasks: [grasping, assembly]
+controls: [gui]
+incident:
+  en: Zhang reports that Skydive detected an empty grasp at 00:55 from the gripper reading, reopened the fingers, lowered the arm 20 mm and grasped the wheel at 01:04.
+  zh: 作者称，Skydive 在 00:55 根据夹爪读数发现抓空，重新张开夹爪并下移 20 毫米，在 01:04 抓住车轮。
+outcome: success
+evidence:
+  demonstrated: https://x.com/gehao_zhang_/status/2133684931205451795
+links:
+  post: https://x.com/gehao_zhang_/status/2133685518210920687

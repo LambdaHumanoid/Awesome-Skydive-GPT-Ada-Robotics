@@ -1,0 +1,22 @@
+kind: video
+name: XLeRobot lifts a cup on the eighth attempt
+name_zh: XLeRobot 第八次尝试提起杯子
+author: Max Zhao (@mzhao1599)
+url: https://x.com/mzhao1599/status/2133684753454739841
+added: 2026-12-18
+indexed_at: "2026-12-18T06:12:36+08:00"
+frame: {at: "00:11"}
+description:
+  en: Max Zhao reports lifting a cup in two attempts over 2 min 20 s. Using the keyboard interface, Skydive took eight attempts and 35 min 10 s with seven hints. At 00:11 the cup is off the table.
+  zh: Max Zhao 自己用两次尝试、2 分 20 秒提起杯子。Skydive 通过键盘界面操作，在七次提示下用时 35 分 10 秒，第八次尝试时成功。00:11 可见杯子离开桌面。
+environment: [hardware]
+embodiment: [mobile-robot, dual-arm]
+tasks: [grasping]
+controls: [keyboard]
+supervision: Zhao gave seven hints, including wrist rotation and gripper positioning, and added a side camera after the fourth attempt.
+incident:
+  en: After four unsuccessful attempts Zhao added a side camera. He also gave hints on wrist rotation and gripper alignment.
+  zh: 前四次尝试未成功，作者加装了侧面相机。操作中还提示了手腕旋转方向和夹爪对齐方式。
+outcome: success
+evidence:
+  demonstrated: https://x.com/mzhao1599/status/2133684753454739841

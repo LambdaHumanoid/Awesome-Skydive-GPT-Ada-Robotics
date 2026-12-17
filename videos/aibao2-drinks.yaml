@@ -1,0 +1,20 @@
+kind: video
+name: Aibao 2 switches arms to handle a cola can and a water bottle
+name_zh: 爱宝 2 双臂接力，左手放可乐罐、右手伸向水瓶
+author: Fight-Hawking (智平方 XLab)
+url: https://www.xiaohongshu.com/explore/6b23ae2000000000130065a6
+added: 2026-12-17
+indexed_at: "2026-12-17T18:12:21+08:00"
+frame: {at: "07:52"}
+description:
+  en: XLab tested Skydive on its physical Aibao 2 robot. At 07:52 the cola can stands in a dish while the right gripper reaches for the water bottle. The team reports that the arms moved one at a time.
+  zh: 智平方 XLab 用 Skydive 操控爱宝 2 真机。07:52，可乐罐已立在盘中，右侧夹爪伸向水瓶。团队表示，两只手在这次测试中只能依次动作。
+environment: [hardware]
+embodiment: [dual-arm]
+tasks: [grasping, pick-and-place]
+incident:
+  en: The team reports that the gripper sometimes fell short and needed several attempts to reach an object.
+  zh: 团队报告，夹爪有时因距离判断偏差而够不到物体，需要反复尝试。
+supervision: The team does not specify the level of human supervision.
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b23ae2000000000130065a6

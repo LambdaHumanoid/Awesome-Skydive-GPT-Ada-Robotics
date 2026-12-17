@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://x.com/XynovaRobotics/status/2133646410855895121"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797549001/elapsed.svg" alt="Last check 2026-12-18 07:10:01 UTC+8" title="2026-12-18 07:10:01 UTC+8" width="440"></a><br>
+<a href="https://x.com/XynovaRobotics/status/2133646410855895121"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797550816/elapsed.svg" alt="Last check 2026-12-18 07:40:16 UTC+8" title="2026-12-18 07:40:16 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/x.svg" alt="X" height="19" align="absmiddle"> <b><a href="https://x.com/XynovaRobotics/status/2133646410855895121">Skydive choreographs gestures for the Prima 1 robotic hand</a></b>
 
 **211 Skydive projects and demos**　·　Currently checking for new posts **every 30 minutes**

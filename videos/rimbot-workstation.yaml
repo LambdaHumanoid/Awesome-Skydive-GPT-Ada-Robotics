@@ -1,0 +1,17 @@
+kind: video
+name: RIMBOT transfers a circuit board from a tray to a fixture
+name_zh: 日冕超级工站将电路板从料盘移入夹具
+author: 日冕开物
+url: https://www.xiaohongshu.com/explore/6b23e65c000000001003ff0e
+added: 2026-12-17
+indexed_at: "2026-12-17T22:12:02+08:00"
+frame: {at: "00:48"}
+description:
+  en: RIMBOT reports testing Skydive on two industrial tasks after one human demonstration each. In the second run, the arm lifts a circuit board from a tray and lowers it into an open fixture.
+  zh: 日冕开物称，团队在两项工业任务中测试了 Skydive，每项由人遥操作示教一次。第二项中，机械臂从料盘夹起电路板，放入打开的夹具。
+environment: [hardware]
+embodiment: [single-arm]
+tasks: [grasping, pick-and-place]
+supervision: The team reports one teleoperated demonstration per task followed by autonomous execution. It does not detail how Skydive and the workstation divide control.
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b23e65c000000001003ff0e

@@ -1,0 +1,17 @@
+kind: video
+name: A RoverLab mobile arm drops a blue block into a bin and stacks two red blocks
+name_zh: Skydive 驾驶 RoverLab 仿真小车，用机械臂搬运积木
+author: Benjamin Stevens
+url: https://x.com/stevens60768/status/2133354584559190444
+added: 2026-12-17
+indexed_at: "2026-12-17T08:21:22+08:00"
+frame: {at: "00:45"}
+description:
+  en: Skydive uses separate driving and arm controls in RoverLab. The rover turns with a blue block in its gripper and drops it into a bin. In the final shot, the arm releases a red block on top of another red block.
+  zh: Skydive 在 RoverLab 中分别操控底盘和机械臂。小车夹住蓝色积木后转向，将积木放进收纳箱。片尾，机械臂将一块红色积木叠到另一块红色积木上，松开夹爪。
+environment: [simulation]
+embodiment: [mobile-robot, single-arm]
+tasks: [navigation, grasping, pick-and-place, stacking]
+controls: [gui]
+evidence:
+  demonstrated: https://x.com/stevens60768/status/2133354584559190444

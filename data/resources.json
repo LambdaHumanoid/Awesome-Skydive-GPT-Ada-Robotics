@@ -1,5 +1,43 @@
 [
   {
+    "kind": "video",
+    "name": "Navigate a simulated office and reach toward a shelf",
+    "name_zh": "在仿真办公室穿过过道，伸手靠近货架",
+    "author": "kyle (@kylecompute)",
+    "url": "https://x.com/kylecompute/status/2133472945167339652",
+    "added": "2026-12-17",
+    "indexed_at": "2026-12-17T16:13:20+08:00",
+    "frame": {
+      "at": "00:28"
+    },
+    "description": {
+      "en": "Kyle reports using Skydive in a simulation running at 10× speed. The robot walks past an office chair and boxes. At 00:28 its gripper approaches a shelf of bottles. The clip ends before a grasp can be confirmed.",
+      "zh": "据 Kyle 介绍，Skydive 在以 10 倍速运行的仿真环境中控制机器人。机器人经过办公椅和纸箱，00:28 时夹爪靠近摆着瓶子的货架。视频结束时还看不出是否抓住了瓶子。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "mobile-robot"
+    ],
+    "tasks": [
+      "locomotion",
+      "reaching"
+    ],
+    "evidence": {
+      "demonstrated": "https://x.com/kylecompute/status/2133472945167339652"
+    },
+    "image": "assets/frames/abundant-office.jpg",
+    "thumbnail": "assets/thumbnails/abundant-office.jpg",
+    "id": "abundant-office",
+    "source": "videos/abundant-office.yaml",
+    "source_platform": "X",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "Kyle reports using Skydive in a simulation running at 10× speed. The robot walks past an office chair and boxes. At 00:28 its gripper approaches a shelf of bottles. The clip ends before a grasp can be confirmed.",
+    "zh": "据 Kyle 介绍，Skydive 在以 10 倍速运行的仿真环境中控制机器人。机器人经过办公椅和纸箱，00:28 时夹爪靠近摆着瓶子的货架。视频结束时还看不出是否抓住了瓶子。"
+  },
+  {
     "kind": "project",
     "name": "AeroDive · Navigate a simulated drone with Skydive",
     "name_zh": "AeroDive · 用 Skydive 操控仿真无人机导航",

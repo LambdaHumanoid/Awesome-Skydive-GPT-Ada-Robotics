@@ -1,0 +1,19 @@
+kind: video
+name: Linkerbot lifts a cube for a two-hand transfer in MuJoCo
+name_zh: 灵心巧手用 Skydive 在 MuJoCo 中抓起方块，准备双手交接
+author: 灵心巧手
+url: https://www.xiaohongshu.com/explore/6b235926000000000202c4ed
+added: 2026-12-17
+indexed_at: "2026-12-17T11:52:44+08:00"
+frame: {at: "01:04"}
+description:
+  en: Linkerbot gives Skydive spoken instructions to control two simulated dexterous hands. At 01:04 one hand holds a cube above the table while the other turns palm up to receive it. The simulation footage plays at 10× speed.
+  zh: 灵心巧手通过语音指令让 Skydive 操控仿真双臂灵巧手。01:04，一只手已抓起方块，另一只手翻转掌心准备接住。仿真片段以 10 倍速播放。
+environment: [simulation]
+embodiment: [dual-arm, dexterous-hand]
+tasks: [grasping, manipulation]
+platforms: [mujoco]
+links:
+  code: https://github.com/linker-bot/linker-sim-mujoco
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b235926000000000202c4ed

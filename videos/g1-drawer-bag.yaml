@@ -1,0 +1,19 @@
+kind: video
+name: Skydive guides a real G1 to put a bag in a drawer
+name_zh: Skydive 操控 G1 真机迈步抓取袋子并放入抽屉
+author: IridescentJiang
+url: https://www.xiaohongshu.com/explore/6b242405000000001600a5f6
+added: 2026-12-18
+indexed_at: "2026-12-18T02:12:30+08:00"
+frame: {at: "02:53"}
+description:
+  en: Skydive uses OnboardMimic and the Anchor 1 whole-body controller to guide a Unitree G1 as it steps toward a cabinet, grasps a bag and places it in an open drawer. A person gives hints during the task, including how to turn the wrist.
+  zh: λ-humanoid 团队让 Skydive 通过 OnboardMimic 和 Anchor 1 全身控制器操控宇树 G1。机器人迈步靠近柜子，抓起袋子放入打开的抽屉。过程中人给出了外旋手腕等提示。
+environment: [hardware]
+embodiment: [humanoid, dexterous-hand]
+tasks: [grasping, pick-and-place]
+controls: [gui]
+supervision: The video shows human hints during execution, including a wrist rotation instruction.
+outcome: success
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b242405000000001600a5f6

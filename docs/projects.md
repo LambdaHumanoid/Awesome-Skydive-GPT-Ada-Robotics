@@ -10,6 +10,16 @@ AeroDive sends first-person camera views, route instructions and motion feedback
 
 [Controls / 操作说明](https://github.com/Admire-ljb/AeroDive/blob/246ec90eb698314a75726bde7f1c2bc8635fd571/docs/getting-started.md)
 
+## armature
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Armature · Sort two cubes with one motion plan](https://github.com/arpitg1304/armature)
+
+Skydive entered a 57-step plan in the browser and ran it once. A simulated Panda arm moved both cubes to matching targets. The recorded run took 36.1 seconds from the first accepted command, excluding planning and typing. / Skydive 在浏览器中一次提交 57 步动作计划，仿真 Panda 机械臂将两块积木分别放到同色目标区。这次演示从接收首条指令到完成用时 36.1 秒，不含规划和输入时间。
+
+[![Armature · Sort two cubes with one motion plan](../assets/thumbnails/armature.jpg)](https://github.com/arpitg1304/armature)
+
+[Controls / 操作说明](https://github.com/arpitg1304/armature/blob/1037448a4debee5d1676475c65127598e88e0beb/docs/skydive/index.html)
+
 ## embodive
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Embodive · Sort four blocks with a simulated AgiBot G1](https://github.com/AnAQwQ/Embodive)

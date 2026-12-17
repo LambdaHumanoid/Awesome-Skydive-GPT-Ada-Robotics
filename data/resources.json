@@ -33,6 +33,50 @@
     "zh": "AeroDive 通过 PyRUA 将 TravelUAV 的第一视角画面、导航指令和运动反馈传给 Skydive，再把返回的文本指令转成仿真飞行动作。作者已公开评测代码，尚未发布飞行结果。"
   },
   {
+    "kind": "project",
+    "name": "Armature · Sort two cubes with one motion plan",
+    "name_zh": "Armature · 一次提交动作计划，让机械臂按颜色分拣两块积木",
+    "author": "Arpit Gupta",
+    "url": "https://github.com/arpitg1304/armature",
+    "added": "2026-12-17",
+    "image": "https://raw.githubusercontent.com/arpitg1304/armature/1037448a4debee5d1676475c65127598e88e0beb/docs/skydive/poster.jpg",
+    "description": {
+      "en": "Skydive entered a 57-step plan in the browser and ran it once. A simulated Panda arm moved both cubes to matching targets. The recorded run took 36.1 seconds from the first accepted command, excluding planning and typing.",
+      "zh": "Skydive 在浏览器中一次提交 57 步动作计划，仿真 Panda 机械臂将两块积木分别放到同色目标区。这次演示从接收首条指令到完成用时 36.1 秒，不含规划和输入时间。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "sorting",
+      "pick-and-place"
+    ],
+    "platforms": [
+      "browser"
+    ],
+    "controls": [
+      "keyboard",
+      "mouse"
+    ],
+    "evidence": {
+      "demonstrated": "https://github.com/arpitg1304/armature/blob/1037448a4debee5d1676475c65127598e88e0beb/docs/skydive/sort.mp4",
+      "instructions": "https://github.com/arpitg1304/armature/blob/1037448a4debee5d1676475c65127598e88e0beb/docs/skydive/index.html"
+    },
+    "links": {
+      "video": "https://x.com/ArpitWpi/status/2133453799083888921"
+    },
+    "thumbnail": "assets/thumbnails/armature.jpg",
+    "id": "armature",
+    "source": "projects/armature/project.yaml",
+    "source_platform": "GitHub",
+    "category": "simulation",
+    "en": "Skydive entered a 57-step plan in the browser and ran it once. A simulated Panda arm moved both cubes to matching targets. The recorded run took 36.1 seconds from the first accepted command, excluding planning and typing.",
+    "zh": "Skydive 在浏览器中一次提交 57 步动作计划，仿真 Panda 机械臂将两块积木分别放到同色目标区。这次演示从接收首条指令到完成用时 36.1 秒，不含规划和输入时间。"
+  },
+  {
     "kind": "video",
     "name": "Navigate CARLA streets from a single destination prompt",
     "name_zh": "一条目的地指令，让 Skydive 在 CARLA 街道中驾驶",

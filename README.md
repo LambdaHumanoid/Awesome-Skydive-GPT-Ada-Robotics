@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b23ae2000000000130065a6"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797511200/elapsed.svg" alt="Last check 2026-12-17 20:40:00 UTC+8" title="2026-12-17 20:40:00 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b23ae2000000000130065a6"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797512999/elapsed.svg" alt="Last check 2026-12-17 21:09:59 UTC+8" title="2026-12-17 21:09:59 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b23ae2000000000130065a6">Aibao 2 switches arms to handle a cola can and a water bottle</a></b>
 
 **191 Skydive projects and demos**　·　Currently checking for new posts **every 30 minutes**

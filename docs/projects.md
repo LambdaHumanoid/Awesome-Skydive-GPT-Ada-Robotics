@@ -40,6 +40,16 @@ HUA provides a browser console and a prompt for Skydive to guide a simulated G1 
 
 [Controls / 操作说明](https://github.com/QiuQiuCave/Humanoid-Use-Agent/blob/ff7662e5f048b19fafdbb24a3b522caa84388f1a/docs/skydive.md)
 
+## skydive-linux-ur5e
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [UR5e on Linux · A placement misses by 0.621 mm](https://github.com/Zeric-W/skydive-linux-ur5e)
+
+Using Freefall, Skydive steered a simulated UR5e with keyboard commands. The arm lifted and rotated the part, but one corner settled 0.621 mm outside the target. The trial failed. The author reconstructed the preview from logs. / Skydive 通过 Freefall 发送键盘指令，操控仿真 UR5e 抓起并旋转工件。松爪后，工件一角超出目标边界 0.621 毫米，本次放置未通过。预览图由作者根据日志重建。
+
+[![UR5e on Linux · A placement misses by 0.621 mm](../assets/thumbnails/skydive-linux-ur5e.jpg)](https://github.com/Zeric-W/skydive-linux-ur5e)
+
+[Controls / 操作说明](https://github.com/Zeric-W/skydive-linux-ur5e/blob/7f775df1132dfbd4e30391fd0334d956034537ef/RUNNING.md)
+
 ## taku-live
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Taku Live · Sort blocks with a simulated Dyna Taku](https://github.com/ryanrahman27/taku-live)

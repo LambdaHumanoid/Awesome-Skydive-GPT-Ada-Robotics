@@ -691,6 +691,48 @@
   },
   {
     "kind": "video",
+    "name": "A humanoid grips a soda bottle and spills the drink",
+    "name_zh": "人形机器人夹住芬达瓶，饮料喷洒到桌面",
+    "author": "QBot的小世界",
+    "url": "https://www.xiaohongshu.com/explore/6b238e02000000000f03056f",
+    "added": "2026-12-17",
+    "indexed_at": "2026-12-17T15:43:09+08:00",
+    "frame": {
+      "at": "00:27"
+    },
+    "description": {
+      "en": "QBot attributes the humanoid’s movements to Skydive. The gripper closes around an upright soda bottle. At 00:27 the bottle is still on the table with a puddle of orange soda around it.",
+      "zh": "据 QBot的小世界介绍，Skydive 控制人形机器人移动夹爪，夹住直立的芬达瓶。00:27，瓶子仍立在桌上，橙色饮料已洒在瓶子周围。"
+    },
+    "incident": {
+      "en": "Soda sprays across the table as the gripper closes around the bottle.",
+      "zh": "夹爪合拢时，瓶中的饮料喷洒到桌面。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "humanoid"
+    ],
+    "tasks": [
+      "grasping"
+    ],
+    "supervision": "The author does not specify the level of human supervision.",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b238e02000000000f03056f"
+    },
+    "image": "assets/frames/qbot-soda.jpg",
+    "thumbnail": "assets/thumbnails/qbot-soda.jpg",
+    "id": "qbot-soda",
+    "source": "videos/qbot-soda.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "QBot attributes the humanoid’s movements to Skydive. The gripper closes around an upright soda bottle. At 00:27 the bottle is still on the table with a puddle of orange soda around it.",
+    "zh": "据 QBot的小世界介绍，Skydive 控制人形机器人移动夹爪，夹住直立的芬达瓶。00:27，瓶子仍立在桌上，橙色饮料已洒在瓶子周围。"
+  },
+  {
+    "kind": "video",
     "name": "Skydive completes 21 of 120 real-time RoboClock trials",
     "name_zh": "RoboClock 实时评测，Skydive 在 120 次试验中成功 21 次",
     "author": "Yujie Zhao",
@@ -825,6 +867,46 @@
     "outcome": "unknown",
     "en": "Sharpa pairs Skydive with CraftNet (System 0). The split screen shows a simulated hand and a physical hand each rotating a small pin onto its flat end. At 00:05 both pins stand as the fingers withdraw.",
     "zh": "Sharpa 将 Skydive 与 CraftNet（System 0）结合，左右分屏展示仿真和真机灵巧手如何把横放的细杆翻转到平底朝下。00:05，两侧的手指松开，细杆保持直立。"
+  },
+  {
+    "kind": "project",
+    "name": "UR5e on Linux · A placement misses by 0.621 mm",
+    "name_zh": "Linux 上操控 UR5e · 放置越界 0.621 毫米",
+    "author": "Zeric-W",
+    "url": "https://github.com/Zeric-W/skydive-linux-ur5e",
+    "added": "2026-12-17",
+    "image": "https://raw.githubusercontent.com/Zeric-W/skydive-linux-ur5e/7f775df1132dfbd4e30391fd0334d956034537ef/results/2026-12-17/review/frame.jpg",
+    "description": {
+      "en": "Using Freefall, Skydive steered a simulated UR5e with keyboard commands. The arm lifted and rotated the part, but one corner settled 0.621 mm outside the target. The trial failed. The author reconstructed the preview from logs.",
+      "zh": "Skydive 通过 Freefall 发送键盘指令，操控仿真 UR5e 抓起并旋转工件。松爪后，工件一角超出目标边界 0.621 毫米，本次放置未通过。预览图由作者根据日志重建。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "grasping",
+      "pick-and-place"
+    ],
+    "platforms": [
+      "mujoco"
+    ],
+    "controls": [
+      "keyboard"
+    ],
+    "evidence": {
+      "benchmarked": "https://github.com/Zeric-W/skydive-linux-ur5e/blob/7f775df1132dfbd4e30391fd0334d956034537ef/results/2026-12-17/result.json",
+      "instructions": "https://github.com/Zeric-W/skydive-linux-ur5e/blob/7f775df1132dfbd4e30391fd0334d956034537ef/RUNNING.md"
+    },
+    "thumbnail": "assets/thumbnails/skydive-linux-ur5e.jpg",
+    "id": "skydive-linux-ur5e",
+    "source": "projects/skydive-linux-ur5e/project.yaml",
+    "source_platform": "GitHub",
+    "category": "simulation",
+    "en": "Using Freefall, Skydive steered a simulated UR5e with keyboard commands. The arm lifted and rotated the part, but one corner settled 0.621 mm outside the target. The trial failed. The author reconstructed the preview from logs.",
+    "zh": "Skydive 通过 Freefall 发送键盘指令，操控仿真 UR5e 抓起并旋转工件。松爪后，工件一角超出目标边界 0.621 毫米，本次放置未通过。预览图由作者根据日志重建。"
   },
   {
     "kind": "video",

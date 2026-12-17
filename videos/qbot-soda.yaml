@@ -1,0 +1,20 @@
+kind: video
+name: A humanoid grips a soda bottle and spills the drink
+name_zh: 人形机器人夹住芬达瓶，饮料喷洒到桌面
+author: QBot的小世界
+url: https://www.xiaohongshu.com/explore/6b238e02000000000f03056f
+added: 2026-12-17
+indexed_at: "2026-12-17T15:43:09+08:00"
+frame: {at: "00:27"}
+description:
+  en: QBot attributes the humanoid’s movements to Skydive. The gripper closes around an upright soda bottle. At 00:27 the bottle is still on the table with a puddle of orange soda around it.
+  zh: 据 QBot的小世界介绍，Skydive 控制人形机器人移动夹爪，夹住直立的芬达瓶。00:27，瓶子仍立在桌上，橙色饮料已洒在瓶子周围。
+incident:
+  en: Soda sprays across the table as the gripper closes around the bottle.
+  zh: 夹爪合拢时，瓶中的饮料喷洒到桌面。
+environment: [hardware]
+embodiment: [humanoid]
+tasks: [grasping]
+supervision: The author does not specify the level of human supervision.
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b238e02000000000f03056f

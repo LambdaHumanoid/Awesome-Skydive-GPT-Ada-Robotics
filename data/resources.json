@@ -283,6 +283,56 @@
     "zh": "Skydive 可在网页上观察关节曲线和笔的状态，输入文字指令调整仿真灵巧手转笔的速度和方向。作者提供了测试指南，尚未展示完整的 Skydive 实测。"
   },
   {
+    "kind": "video",
+    "name": "Skydive turns a bulb upright but drops it beside the socket",
+    "name_zh": "Skydive 操控灵巧手转正灯泡，松手后灯泡掉在灯座旁",
+    "author": "世界毁灭鸭 (Yuliang Wu, Jianwen Li, Xiaolong Huang)",
+    "url": "https://www.xiaohongshu.com/explore/6b23f76e0000000014022981",
+    "added": "2026-12-17",
+    "indexed_at": "2026-12-17T23:43:39+08:00",
+    "frame": {
+      "at": "00:44",
+      "source": "preview"
+    },
+    "description": {
+      "en": "In the authors’ Skydive replay, a simulated hand uses System 0 to turn the bulb nearly upright over the socket. The separate Astra trial succeeds.",
+      "zh": "作者公布的 Skydive 专项回放显示，仿真灵巧手借助 System 0 多次调整灯泡，直至它在灯座上方接近竖直。另一次成功安装来自 Astra。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm",
+      "dexterous-hand"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "outcome": "failure",
+    "incident": {
+      "en": "Skydive never selected the screw-in skill. The bulb fell beside the socket when the hand opened.",
+      "zh": "Skydive 没有调用旋入技能，手指松开后灯泡掉在灯座旁。"
+    },
+    "evidence": {
+      "demonstrated": "https://yliangwu.github.io/agents-for-dexterous-hands/sky/full-assembly-sim.mp4"
+    },
+    "links": {
+      "preview": "https://yliangwu.github.io/agents-for-dexterous-hands/sky/full-assembly-sim.mp4",
+      "demo": "https://yliangwu.github.io/agents-for-dexterous-hands/en.html"
+    },
+    "image": "assets/frames/dexhands-bulb.jpg",
+    "thumbnail": "assets/thumbnails/dexhands-bulb.jpg",
+    "id": "dexhands-bulb",
+    "source": "videos/dexhands-bulb.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "en": "In the authors’ Skydive replay, a simulated hand uses System 0 to turn the bulb nearly upright over the socket. The separate Astra trial succeeds.",
+    "zh": "作者公布的 Skydive 专项回放显示，仿真灵巧手借助 System 0 多次调整灯泡，直至它在灯座上方接近竖直。另一次成功安装来自 Astra。"
+  },
+  {
     "kind": "project",
     "name": "Embodive · Sort four blocks with a simulated AgiBot G1",
     "name_zh": "Embodive · 让仿真智元 G1 双臂分拣四块积木",

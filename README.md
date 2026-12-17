@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://x.com/mzhao1599/status/2133684753454739841"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797545401/elapsed.svg" alt="Last check 2026-12-18 06:10:01 UTC+8" title="2026-12-18 06:10:01 UTC+8" width="440"></a><br>
+<a href="https://x.com/mzhao1599/status/2133684753454739841"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797547214/elapsed.svg" alt="Last check 2026-12-18 06:40:14 UTC+8" title="2026-12-18 06:40:14 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/x.svg" alt="X" height="19" align="absmiddle"> <b><a href="https://x.com/mzhao1599/status/2133684753454739841">XLeRobot lifts a cup on the eighth attempt</a></b>
 
 **210 Skydive projects and demos**　·　Currently checking for new posts **every 30 minutes**

@@ -1,0 +1,18 @@
+kind: video
+name: Skydive switches to an overhead LiDAR view to guide a Vbot quadruped
+name_zh: Skydive 切换激光雷达俯视图，操控大头机器狗绕障
+author: 张振尧
+url: https://www.xiaohongshu.com/explore/6b23c35b00000000130072fc
+added: 2026-12-17
+indexed_at: "2026-12-17T22:41:52+08:00"
+frame: {at: "00:42"}
+description:
+  en: Zhang shows an outdoor trial with a Vbot quadruped. The author reports that Skydive switched the cockpit’s 3D point cloud to a top-down view and slowed the robot to pass a railing.
+  zh: 张振尧在户外实测维他动力「大头」机器狗。据作者介绍，遇到护栏时，Skydive 将控制台里的激光雷达点云切换到俯视视角，操控机器狗减速绕行。
+environment: [hardware]
+embodiment: [quadruped]
+tasks: [navigation, locomotion]
+controls: [gui]
+supervision: The video reports no keyboard input during the run. Other forms of supervision are not specified.
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b23c35b00000000130072fc

@@ -1,0 +1,18 @@
+kind: video
+name: Navigate CARLA streets from a single destination prompt
+name_zh: 一条目的地指令，让 Skydive 在 CARLA 街道中驾驶
+author: 美式发生
+url: https://www.xiaohongshu.com/explore/6b223bd3000000001b02a12e
+added: 2026-12-17
+indexed_at: "2026-12-17T12:22:59+08:00"
+frame: {at: "00:17"}
+description:
+  en: The author gave Skydive a destination in one prompt and reports collisions and overshooting turns. At 00:17 the simulated car is stopped at an intersection, with the route map and keyboard inputs visible.
+  zh: 作者只用一条提示词指定目的地，报告途中出现碰撞和开过头的情况。00:17，仿真车停在路口，画面同时显示导航路线和键盘输入。
+environment: [simulation]
+embodiment: [wheeled]
+tasks: [navigation]
+platforms: [carla]
+controls: [keyboard]
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b223bd3000000001b02a12e

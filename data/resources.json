@@ -33,6 +33,93 @@
     "zh": "AeroDive 通过 PyRUA 将 TravelUAV 的第一视角画面、导航指令和运动反馈传给 Skydive，再把返回的文本指令转成仿真飞行动作。作者已公开评测代码，尚未发布飞行结果。"
   },
   {
+    "kind": "video",
+    "name": "Navigate CARLA streets from a single destination prompt",
+    "name_zh": "一条目的地指令，让 Skydive 在 CARLA 街道中驾驶",
+    "author": "美式发生",
+    "url": "https://www.xiaohongshu.com/explore/6b223bd3000000001b02a12e",
+    "added": "2026-12-17",
+    "indexed_at": "2026-12-17T12:22:59+08:00",
+    "frame": {
+      "at": "00:17"
+    },
+    "description": {
+      "en": "The author gave Skydive a destination in one prompt and reports collisions and overshooting turns. At 00:17 the simulated car is stopped at an intersection, with the route map and keyboard inputs visible.",
+      "zh": "作者只用一条提示词指定目的地，报告途中出现碰撞和开过头的情况。00:17，仿真车停在路口，画面同时显示导航路线和键盘输入。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "wheeled"
+    ],
+    "tasks": [
+      "navigation"
+    ],
+    "platforms": [
+      "carla"
+    ],
+    "controls": [
+      "keyboard"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b223bd3000000001b02a12e"
+    },
+    "image": "assets/frames/carla-destination.jpg",
+    "thumbnail": "assets/thumbnails/carla-destination.jpg",
+    "id": "carla-destination",
+    "source": "videos/carla-destination.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "The author gave Skydive a destination in one prompt and reports collisions and overshooting turns. At 00:17 the simulated car is stopped at an intersection, with the route map and keyboard inputs visible.",
+    "zh": "作者只用一条提示词指定目的地，报告途中出现碰撞和开过头的情况。00:17，仿真车停在路口，画面同时显示导航路线和键盘输入。"
+  },
+  {
+    "kind": "video",
+    "name": "Skydive and CARLA handle an open car door in Town13",
+    "name_zh": "Skydive 与 CARLA 协同应对路边突然打开的车门",
+    "author": "小羊习习",
+    "url": "https://www.xiaohongshu.com/explore/6b235db6000000002a010a0c",
+    "added": "2026-12-17",
+    "indexed_at": "2026-12-17T12:22:49+08:00",
+    "frame": {
+      "at": "00:22"
+    },
+    "description": {
+      "en": "Skydive selects lane, speed and braking commands through 14 buttons while CARLA’s planner handles lane following. At 00:22 the simulated car is stopped behind an open door on a parked yellow car in Fail2Drive’s Town13.",
+      "zh": "作者在 Fail2Drive 的 Town13 场景中让 Skydive 通过 14 个按钮选择车道、车速和制动方式，由 CARLA 内置规划器负责车道跟随。00:22，仿真车停在路边黄车打开的车门后方。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "wheeled"
+    ],
+    "tasks": [
+      "navigation"
+    ],
+    "platforms": [
+      "carla"
+    ],
+    "controls": [
+      "gui",
+      "mouse"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b235db6000000002a010a0c"
+    },
+    "image": "assets/frames/carla-door.jpg",
+    "thumbnail": "assets/thumbnails/carla-door.jpg",
+    "id": "carla-door",
+    "source": "videos/carla-door.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "Skydive selects lane, speed and braking commands through 14 buttons while CARLA’s planner handles lane following. At 00:22 the simulated car is stopped behind an open door on a parked yellow car in Fail2Drive’s Town13.",
+    "zh": "作者在 Fail2Drive 的 Town13 场景中让 Skydive 通过 14 个按钮选择车道、车速和制动方式，由 CARLA 内置规划器负责车道跟随。00:22，仿真车停在路边黄车打开的车门后方。"
+  },
+  {
     "kind": "project",
     "name": "HUA · Skydive console for a simulated Unitree G1",
     "name_zh": "HUA · 面向 Skydive 的宇树 G1 仿真控制台",

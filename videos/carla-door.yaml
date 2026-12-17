@@ -1,0 +1,18 @@
+kind: video
+name: Skydive and CARLA handle an open car door in Town13
+name_zh: Skydive 与 CARLA 协同应对路边突然打开的车门
+author: 小羊习习
+url: https://www.xiaohongshu.com/explore/6b235db6000000002a010a0c
+added: 2026-12-17
+indexed_at: "2026-12-17T12:22:49+08:00"
+frame: {at: "00:22"}
+description:
+  en: Skydive selects lane, speed and braking commands through 14 buttons while CARLA’s planner handles lane following. At 00:22 the simulated car is stopped behind an open door on a parked yellow car in Fail2Drive’s Town13.
+  zh: 作者在 Fail2Drive 的 Town13 场景中让 Skydive 通过 14 个按钮选择车道、车速和制动方式，由 CARLA 内置规划器负责车道跟随。00:22，仿真车停在路边黄车打开的车门后方。
+environment: [simulation]
+embodiment: [wheeled]
+tasks: [navigation]
+platforms: [carla]
+controls: [gui, mouse]
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b235db6000000002a010a0c

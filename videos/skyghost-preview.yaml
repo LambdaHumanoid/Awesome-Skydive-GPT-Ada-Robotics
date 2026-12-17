@@ -1,0 +1,19 @@
+kind: video
+name: Skydive previews a grasp across camera views with SkyGhost
+name_zh: Skydive 用 SkyGhost 在多路相机画面中预演抓取
+author: STZheng
+url: https://www.xiaohongshu.com/explore/6b242543000000000202c769
+added: 2026-12-18
+indexed_at: "2026-12-18T02:41:32+08:00"
+frame: {at: "00:19"}
+description:
+  en: In a LIBERO simulation, Skydive positions a virtual gripper before moving the arm. At 00:19 the 3D view and wrist camera show where the fingers would land relative to the bowl.
+  zh: 在 LIBERO 仿真中，Skydive 先调整虚拟夹爪的位置和朝向，再让机械臂执行动作。00:19，三维视图和腕部相机画面同步显示夹指与碗的相对位置。
+environment: [simulation]
+embodiment: [single-arm]
+tasks: [grasping]
+controls: [gui]
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b242543000000000202c769
+links:
+  demo: https://stzheng2002.github.io/skyghost-page/

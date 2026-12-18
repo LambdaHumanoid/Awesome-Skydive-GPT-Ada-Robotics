@@ -36,6 +36,8 @@ The interface lets Skydive inspect joint curves and type commands to change the 
 
 [Controls / 操作说明](https://github.com/gulucaptain/DexDive/blob/bea118052ad73dbbb50a7f2ca8fcd589d5e96988/README.md)
 
+<img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> [DexSkydive · A simulated Wuji hand spins a pen](https://www.xiaohongshu.com/explore/6b24954b00000000290131d4) / 作者演示为 Skydive 设计的转笔界面。00:49，仿真灵巧手在指间转动笔杆，画面下方同步显示各手指的关节曲线。仅凭录像无法确认每条指令由谁发出。
+
 ## embodive
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Embodive · Sort four blocks with a simulated AgiBot G1](https://github.com/AnAQwQ/Embodive)

@@ -137,6 +137,52 @@
   },
   {
     "kind": "video",
+    "name": "DexSkydive · A simulated Wuji hand spins a pen",
+    "name_zh": "DexSkydive · 仿真灵巧手转笔与实时关节曲线",
+    "author": "咕噜船长",
+    "url": "https://www.xiaohongshu.com/explore/6b24954b00000000290131d4",
+    "project": "dexdive",
+    "added": "2026-12-18",
+    "indexed_at": "2026-12-18T10:16:32+08:00",
+    "frame": {
+      "at": "00:49"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dexterous-hand"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "browser",
+      "mujoco"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "description": {
+      "en": "The author demonstrates a pen-spinning interface built for Skydive. At 00:49 the simulated hand turns the pen between its fingers while joint curves update below. The recording does not establish who issued each command.",
+      "zh": "作者演示为 Skydive 设计的转笔界面。00:49，仿真灵巧手在指间转动笔杆，画面下方同步显示各手指的关节曲线。仅凭录像无法确认每条指令由谁发出。"
+    },
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b24954b00000000290131d4"
+    },
+    "image": "assets/frames/dexskydive-pen.jpg",
+    "thumbnail": "assets/thumbnails/dexskydive-pen.jpg",
+    "id": "dexskydive-pen",
+    "source": "videos/dexskydive-pen.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "The author demonstrates a pen-spinning interface built for Skydive. At 00:49 the simulated hand turns the pen between its fingers while joint curves update below. The recording does not establish who issued each command.",
+    "zh": "作者演示为 Skydive 设计的转笔界面。00:49，仿真灵巧手在指间转动笔杆，画面下方同步显示各手指的关节曲线。仅凭录像无法确认每条指令由谁发出。"
+  },
+  {
+    "kind": "video",
     "name": "A simulated Franka fits a wheel onto a motor shaft",
     "name_zh": "仿真 Franka 机械臂将车轮装上电机轴",
     "author": "Gehao Zhang (@gehao_zhang_)",

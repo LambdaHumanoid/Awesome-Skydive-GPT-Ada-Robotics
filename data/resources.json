@@ -1,6 +1,97 @@
 [
   {
     "kind": "video",
+    "name": "rua · A six-axis arm lifts a blackboard eraser",
+    "name_zh": "rua · 六轴机械臂抓起黑板擦",
+    "author": "代号而已🤔",
+    "url": "https://www.xiaohongshu.com/explore/6b25622c000000000c00d5e5",
+    "added": "2026-12-19",
+    "indexed_at": "2026-12-19T01:10:25+08:00",
+    "frame": {
+      "at": "02:12"
+    },
+    "description": {
+      "en": "The author uses Skydive with rua’s overhead and gripper camera views to guide a physical arm. The gripper lifts the eraser, moves it across the desk and releases it on a white pad at 02:12.",
+      "zh": "作者让 Skydive 通过 rua 工作台的全景和夹爪近景操控真机。机械臂夹起黑板擦，移至白色垫板上方，02:12 松开夹爪，将黑板擦放在垫板上。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "grasping",
+      "pick-and-place"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "supervision": "The author gives a pickup instruction but does not specify the extent of manual intervention.",
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b25622c000000000c00d5e5"
+    },
+    "links": {
+      "code": "https://github.com/Dovisya/rua"
+    },
+    "image": "assets/frames/rua-eraser.jpg",
+    "thumbnail": "assets/thumbnails/rua-eraser.jpg",
+    "id": "rua-eraser",
+    "source": "videos/rua-eraser.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "en": "The author uses Skydive with rua’s overhead and gripper camera views to guide a physical arm. The gripper lifts the eraser, moves it across the desk and releases it on a white pad at 02:12.",
+    "zh": "作者让 Skydive 通过 rua 工作台的全景和夹爪近景操控真机。机械臂夹起黑板擦，移至白色垫板上方，02:12 松开夹爪，将黑板擦放在垫板上。"
+  },
+  {
+    "kind": "video",
+    "name": "AutoBio · Transfer a test tube between racks",
+    "name_zh": "AutoBio · 在两个试管架之间转移试管",
+    "author": "HaochengWang23",
+    "url": "https://github.com/HaochengWang23/SkydivetoLab/blob/6abc93064e3c3a7a6766dc2a067d76d2f99d442a/dist/media/skydive-tube-transfer-seed101-1x.mp4",
+    "image": "https://raw.githubusercontent.com/HaochengWang23/SkydivetoLab/6abc93064e3c3a7a6766dc2a067d76d2f99d442a/dist/media/tube-transfer-preview.jpg",
+    "added": "2026-12-19",
+    "project": "skydivelab",
+    "description": {
+      "en": "Skydive used the unofficial Freefall client to move a simulated test tube between racks. The replay shows seed 101. Four of five trials passed the position and height checks, which do not verify every release or safety condition.",
+      "zh": "Skydive 通过非官方客户端 Freefall 操控仿真机械臂转移试管。视频展示种子 101 的回放。5 次试验中有 4 次通过位置与高度检查，判分未覆盖全部松爪和安全条件。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "grasping",
+      "pick-and-place"
+    ],
+    "controls": [
+      "mouse",
+      "keyboard"
+    ],
+    "outcome": "success",
+    "incident": {
+      "en": "In a separate trial with seed 103, the agent opened the gripper once and stopped without submitting. The authors counted it as a failure.",
+      "zh": "另一轮使用种子 103，智能体只打开了一次夹爪便停止，未提交结果，作者将其计为失败。"
+    },
+    "evidence": {
+      "demonstrated": "https://github.com/HaochengWang23/SkydivetoLab/blob/6abc93064e3c3a7a6766dc2a067d76d2f99d442a/dist/media/skydive-tube-transfer-seed101-1x.mp4"
+    },
+    "links": {
+      "protocol": "https://github.com/HaochengWang23/SkydivetoLab/blob/6abc93064e3c3a7a6766dc2a067d76d2f99d442a/docs/EVALUATION_20261218.md"
+    },
+    "thumbnail": "assets/thumbnails/skydivelab-tube.jpg",
+    "id": "skydivelab-tube",
+    "source": "videos/skydivelab-tube.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Skydive used the unofficial Freefall client to move a simulated test tube between racks. The replay shows seed 101. Four of five trials passed the position and height checks, which do not verify every release or safety condition.",
+    "zh": "Skydive 通过非官方客户端 Freefall 操控仿真机械臂转移试管。视频展示种子 101 的回放。5 次试验中有 4 次通过位置与高度检查，判分未覆盖全部松爪和安全条件。"
+  },
+  {
+    "kind": "video",
     "name": "Two hands work together to collect four bottles",
     "name_zh": "双手协作将四只瓶子放入收纳箱",
     "author": "Yuliang Wu, Jianwen Li, Xiaolong Huang",

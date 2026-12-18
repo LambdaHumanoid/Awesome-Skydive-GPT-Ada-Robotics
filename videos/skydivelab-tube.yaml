@@ -1,0 +1,23 @@
+kind: video
+name: AutoBio · Transfer a test tube between racks
+name_zh: AutoBio · 在两个试管架之间转移试管
+author: HaochengWang23
+url: https://github.com/HaochengWang23/SkydivetoLab/blob/6abc93064e3c3a7a6766dc2a067d76d2f99d442a/dist/media/skydive-tube-transfer-seed101-1x.mp4
+image: https://raw.githubusercontent.com/HaochengWang23/SkydivetoLab/6abc93064e3c3a7a6766dc2a067d76d2f99d442a/dist/media/tube-transfer-preview.jpg
+added: 2026-12-19
+project: skydivelab
+description:
+  en: Skydive used the unofficial Freefall client to move a simulated test tube between racks. The replay shows seed 101. Four of five trials passed the position and height checks, which do not verify every release or safety condition.
+  zh: Skydive 通过非官方客户端 Freefall 操控仿真机械臂转移试管。视频展示种子 101 的回放。5 次试验中有 4 次通过位置与高度检查，判分未覆盖全部松爪和安全条件。
+environment: [simulation]
+embodiment: [single-arm]
+tasks: [grasping, pick-and-place]
+controls: [mouse, keyboard]
+outcome: success
+incident:
+  en: In a separate trial with seed 103, the agent opened the gripper once and stopped without submitting. The authors counted it as a failure.
+  zh: 另一轮使用种子 103，智能体只打开了一次夹爪便停止，未提交结果，作者将其计为失败。
+evidence:
+  demonstrated: https://github.com/HaochengWang23/SkydivetoLab/blob/6abc93064e3c3a7a6766dc2a067d76d2f99d442a/dist/media/skydive-tube-transfer-seed101-1x.mp4
+links:
+  protocol: https://github.com/HaochengWang23/SkydivetoLab/blob/6abc93064e3c3a7a6766dc2a067d76d2f99d442a/docs/EVALUATION_20261218.md

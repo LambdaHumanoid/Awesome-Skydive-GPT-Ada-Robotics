@@ -1,4 +1,22 @@
 {
+  "aerodive": {
+    "url": "https://github.com/Admire-ljb/AeroDive",
+    "commit": "https://github.com/Admire-ljb/AeroDive/commit/246ec90eb698314a75726bde7f1c2bc8635fd571",
+    "basis": "First runnable TravelUAV adapter, Skydive bridge and setup guide after the design-only README and illustrations.",
+    "activity_id": 55109799146,
+    "ref": "refs/heads/main",
+    "event": "push",
+    "published_at": "2026-12-17T10:37:54+08:00"
+  },
+  "armature": {
+    "url": "https://github.com/arpitg1304/armature",
+    "commit": "https://github.com/arpitg1304/armature/commit/ddb8eb75c590c841790e2c82150e706cef45c803",
+    "basis": "First public sorting recording and docs/skydive page on feat/pilot-controls, before the main merge.",
+    "activity_id": 55133619246,
+    "ref": "refs/heads/feat/pilot-controls",
+    "event": "branch_creation",
+    "published_at": "2026-12-17T14:35:33+08:00"
+  },
   "bigym-teleop": {
     "url": "https://github.com/swirl-uk/BiGym2",
     "commit": "https://github.com/swirl-uk/BiGym2/commit/afa0fbd0d0bbcd18276cecbc87b5e5c840a8ad35",
@@ -25,6 +43,15 @@
     "ref": "refs/heads/main",
     "event": "branch_creation",
     "published_at": "2026-12-15T22:50:50+08:00"
+  },
+  "embodive": {
+    "url": "https://github.com/AnAQwQ/Embodive",
+    "commit": "https://github.com/AnAQwQ/Embodive/commit/f4ed3263c22fff0c009539fbc292b58fc1dd4f31",
+    "basis": "Initial composite desktop workflow with instructions for Skydive and recorded robot trials.",
+    "activity_id": 55054831925,
+    "ref": "refs/heads/main",
+    "event": "branch_creation",
+    "published_at": "2026-12-17T02:49:13+08:00"
   },
   "graspdock": {
     "url": "https://github.com/jinjjm/graspdock",
@@ -89,6 +116,15 @@
     "event": "push",
     "published_at": "2026-12-16T15:36:39+08:00"
   },
+  "skydive-av": {
+    "url": "https://github.com/TaeYun240203/skydive-AV",
+    "commit": "https://github.com/TaeYun240203/skydive-AV/commit/0d74588fade3590313d21f5300caa0a825ff0320",
+    "basis": "Initial publication of four Skydive keyboard-control trials in CARLA.",
+    "activity_id": 55210947271,
+    "ref": "refs/heads/main",
+    "event": "branch_creation",
+    "published_at": "2026-12-18T00:19:11+08:00"
+  },
   "skydive-gui": {
     "url": "https://github.com/gulucaptain/skydive-GUI",
     "commit": "https://github.com/gulucaptain/skydive-GUI/commit/1e9fcaf883b85358fa6a4e3c473ce437a290ecb9",
@@ -116,6 +152,15 @@
     "event": "branch_creation",
     "published_at": "2026-12-15T19:09:10+08:00"
   },
+  "skydive-linux-ur5e": {
+    "url": "https://github.com/Zeric-W/skydive-linux-ur5e",
+    "commit": "https://github.com/Zeric-W/skydive-linux-ur5e/commit/7f775df1132dfbd4e30391fd0334d956034537ef",
+    "basis": "First UR5e implementation with skydive.py and RUNNING.md after the gitignore-only branch creation.",
+    "activity_id": 55137547649,
+    "ref": "refs/heads/main",
+    "event": "push",
+    "published_at": "2026-12-17T15:11:16+08:00"
+  },
   "skydive-robot-harness": {
     "url": "https://github.com/by-luckk/skydive-robot-harness",
     "commit": "https://github.com/by-luckk/skydive-robot-harness/commit/072c5001f63f32ecae0e04af49aff2e846c6b4a0",
@@ -134,6 +179,15 @@
     "event": "push",
     "published_at": "2026-12-15T12:15:25+08:00"
   },
+  "skydive2car": {
+    "url": "https://github.com/yijianyi/skydive2car",
+    "commit": "https://github.com/yijianyi/skydive2car/commit/ce73e9ebe3bcadc4e9bfc086e05c571a01676676",
+    "basis": "First release of the browser driving simulator with camera, step controls and Skydive instructions.",
+    "activity_id": 55152141394,
+    "ref": "refs/heads/main",
+    "event": "branch_creation",
+    "published_at": "2026-12-17T17:12:53+08:00"
+  },
   "skydive2robot": {
     "url": "https://github.com/Hooraydaydayup/skydive2robot",
     "commit": "https://github.com/Hooraydaydayup/skydive2robot/commit/857871d9e40d0b3789e76d1b377e7df3e3d6ae88",
@@ -142,6 +196,15 @@
     "ref": "refs/heads/main",
     "event": "branch_creation",
     "published_at": "2026-12-15T20:56:12+08:00"
+  },
+  "skydive4real": {
+    "url": "https://github.com/FreePolaris/Skydive4Real",
+    "commit": "https://github.com/FreePolaris/Skydive4Real/commit/11c4e08a4d6c14f76a1d2d9b7470ccd40764693f",
+    "basis": "Initial Linux workflow for controlling a physical UR5e via two camera views and the Freefall interface.",
+    "activity_id": 55192529040,
+    "ref": "refs/heads/main",
+    "event": "branch_creation",
+    "published_at": "2026-12-17T22:13:55+08:00"
   },
   "skydivelab": {
     "url": "https://github.com/HaochengWang23/SkydiveLab",

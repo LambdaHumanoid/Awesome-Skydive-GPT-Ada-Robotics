@@ -436,6 +436,30 @@
     "zh": "上海创智学院 ESI LAB 的倍速录像显示，Skydive 观察控制台画面，点击按钮调用已有技能。G1-D 靠近桌子，扶正倒下的杯子，将红球放进杯中，最后收回双臂。"
   },
   {
+    "kind": "guide",
+    "name": "Connect Skydive to a Unitree G1-D console",
+    "name_zh": "将 Skydive 接入宇树 G1-D 控制台",
+    "author": "Shanghai Innovation Institute · ESI LAB",
+    "url": "https://github.com/SII-ESILab/g1d-skydive",
+    "added": "2026-12-18",
+    "description": {
+      "en": "ESI LAB explains how to preview the console offline and connect an existing G1-D backend. In the recorded cup-and-ball trial, Skydive selected skills on screen and an operator confirmed success from the full-resolution video.",
+      "zh": "上海创智学院 ESI LAB 介绍如何离线预览控制台并接入已有的 G1-D 控制系统。在红球入杯实验中，Skydive 通过屏幕选择技能，最终由操作员回看高清录像确认成功。"
+    },
+    "evidence": {
+      "related": "https://github.com/SII-ESILab/g1d-skydive/blob/99934a4cdf11eff476ff2ddb0c63c1ecd31ac1cc/docs/SETUP.md"
+    },
+    "links": {
+      "video": "https://www.xiaohongshu.com/explore/6b24381a000000001203e8ff"
+    },
+    "id": "g1d-skydive-setup",
+    "source": "resources/g1d-skydive-setup.yaml",
+    "source_platform": "GitHub",
+    "category": "guide",
+    "en": "ESI LAB explains how to preview the console offline and connect an existing G1-D backend. In the recorded cup-and-ball trial, Skydive selected skills on screen and an operator confirmed success from the full-resolution video.",
+    "zh": "上海创智学院 ESI LAB 介绍如何离线预览控制台并接入已有的 G1-D 控制系统。在红球入杯实验中，Skydive 通过屏幕选择技能，最终由操作员回看高清录像确认成功。"
+  },
+  {
     "kind": "video",
     "name": "Skydive pauses a dual-arm grasp to ask for a calibrated pose",
     "name_zh": "三路画面仍难判断距离，Skydive 暂停抓取并请求标定位姿",
@@ -540,6 +564,27 @@
     "outcome": "unknown",
     "en": "Xynova Robotics used voice commands to have Skydive arrange a sequence of hand gestures and run it on a physical Prima 1. At 01:04 the console shows the hand model and live camera view side by side.",
     "zh": "Xynova Robotics 通过语音让 Skydive 编排一组手势，并在 Prima 1 灵巧手真机上执行。01:04，控制台并排显示手部模型和真机画面，可以对照各手指的姿态。"
+  },
+  {
+    "kind": "guide",
+    "name": "Skydive prompts for an RM65 arm and SG100 hand",
+    "name_zh": "RM65 机械臂与 SG100 灵巧手的 Skydive 操作提示词",
+    "author": "voltyyyyyy",
+    "url": "https://github.com/voltyyyyyy/RUAinterfacesg100",
+    "added": "2026-12-18",
+    "description": {
+      "en": "This adaptation of jimmy-h16’s dashboard provides separate prompts for simulation and hardware. It explains how to check the active mode and compare camera views with command feedback.",
+      "zh": "该项目在 jimmy-h16 的控制台基础上适配 RM65 与 SG100，分别提供仿真和真机提示词，说明如何核对运行模式、相机画面和指令回执。"
+    },
+    "evidence": {
+      "related": "https://github.com/voltyyyyyy/RUAinterfacesg100/blob/13294344a18c9c70da140caf2b560c57e3ff315f/README.md"
+    },
+    "id": "sg100-interface",
+    "source": "resources/sg100-interface.yaml",
+    "source_platform": "GitHub",
+    "category": "guide",
+    "en": "This adaptation of jimmy-h16’s dashboard provides separate prompts for simulation and hardware. It explains how to check the active mode and compare camera views with command feedback.",
+    "zh": "该项目在 jimmy-h16 的控制台基础上适配 RM65 与 SG100，分别提供仿真和真机提示词，说明如何核对运行模式、相机画面和指令回执。"
   },
   {
     "kind": "project",
@@ -691,6 +736,58 @@
     "category": "video",
     "en": "Skydive writes Python for two RoboDojo scenes in SkyRUA. One pair of arms places rings on a tic-tac-toe board while another plays the xylophone. RoboDojo awards 100 points for each task at 01:18 and 01:22.",
     "zh": "Skydive 在 SkyRUA 中为两个 RoboDojo 场景编写 Python 代码，一组双臂在井字棋盘上放圆环，另一组敲木琴。01:18 和 01:22，木琴和井字棋任务先后获得 100 分。"
+  },
+  {
+    "kind": "benchmark",
+    "name": "Stretch Harness · Mobile manipulation in MuJoCo",
+    "name_zh": "Stretch Harness · MuJoCo 移动操作评测",
+    "author": "LihaoboECE",
+    "url": "https://github.com/LihaoboECE/stretch_harness",
+    "added": "2026-12-18",
+    "description": {
+      "en": "The suite offers 100 kitchen tasks and 26 tabletop tasks for a simulated Stretch 3. Skydive can submit one action at a time through a browser while a separate evaluator checks contacts, poses and action order.",
+      "zh": "仿真 Stretch 3 可在 100 个厨房任务和 26 个桌面任务中接受评测。Skydive 通过浏览器逐步提交动作，独立判分程序检查接触、位姿与操作顺序。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "mujoco",
+      "browser"
+    ],
+    "evidence": {
+      "related": "https://github.com/LihaoboECE/stretch_harness/blob/ad9fc0c08e822642d86293874e169f266f6cbbec/docs/OPERATIONS.md"
+    },
+    "id": "stretch-harness",
+    "source": "resources/stretch-harness.yaml",
+    "source_platform": "GitHub",
+    "category": "research",
+    "en": "The suite offers 100 kitchen tasks and 26 tabletop tasks for a simulated Stretch 3. Skydive can submit one action at a time through a browser while a separate evaluator checks contacts, poses and action order.",
+    "zh": "仿真 Stretch 3 可在 100 个厨房任务和 26 个桌面任务中接受评测。Skydive 通过浏览器逐步提交动作，独立判分程序检查接触、位姿与操作顺序。"
+  },
+  {
+    "kind": "guide",
+    "name": "Build a Skydive cockpit for a VBOT quadruped",
+    "name_zh": "为 VBOT 四足机器人搭建 Skydive 驾驶台",
+    "author": "VitaDynamics",
+    "url": "https://github.com/VitaDynamics/vbot-vpp-studio/blob/main/docs/tutorials/skydive-teleop-cockpit.md",
+    "added": "2026-12-18",
+    "description": {
+      "en": "The tutorial combines live video, a top-down LiDAR view and motion controls in a local web page for Skydive. It also explains how an operator can take back control.",
+      "zh": "教程将实时视频、激光雷达俯视图和运动按钮整合到局域网网页中，供 Skydive 看屏操作，并介绍操作者如何接管机器人。"
+    },
+    "evidence": {
+      "related": "https://github.com/VitaDynamics/vbot-vpp-studio/tree/4b106250a56c7a8962daa180b9587f8905a73ee4/examples/skydive-cockpit"
+    },
+    "id": "vbot-cockpit",
+    "source": "resources/vbot-cockpit.yaml",
+    "source_platform": "GitHub",
+    "category": "guide",
+    "en": "The tutorial combines live video, a top-down LiDAR view and motion controls in a local web page for Skydive. It also explains how an operator can take back control.",
+    "zh": "教程将实时视频、激光雷达俯视图和运动按钮整合到局域网网页中，供 Skydive 看屏操作，并介绍操作者如何接管机器人。"
   },
   {
     "kind": "benchmark",

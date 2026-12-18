@@ -1,0 +1,13 @@
+kind: guide
+name: Connect Skydive to a Unitree G1-D console
+name_zh: 将 Skydive 接入宇树 G1-D 控制台
+author: Shanghai Innovation Institute · ESI LAB
+url: https://github.com/SII-ESILab/g1d-skydive
+added: 2026-12-18
+description:
+  en: ESI LAB explains how to preview the console offline and connect an existing G1-D backend. In the recorded cup-and-ball trial, Skydive selected skills on screen and an operator confirmed success from the full-resolution video.
+  zh: 上海创智学院 ESI LAB 介绍如何离线预览控制台并接入已有的 G1-D 控制系统。在红球入杯实验中，Skydive 通过屏幕选择技能，最终由操作员回看高清录像确认成功。
+evidence:
+  related: https://github.com/SII-ESILab/g1d-skydive/blob/99934a4cdf11eff476ff2ddb0c63c1ecd31ac1cc/docs/SETUP.md
+links:
+  video: https://www.xiaohongshu.com/explore/6b24381a000000001203e8ff

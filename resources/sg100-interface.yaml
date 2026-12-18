@@ -1,0 +1,11 @@
+kind: guide
+name: Skydive prompts for an RM65 arm and SG100 hand
+name_zh: RM65 机械臂与 SG100 灵巧手的 Skydive 操作提示词
+author: voltyyyyyy
+url: https://github.com/voltyyyyyy/RUAinterfacesg100
+added: 2026-12-18
+description:
+  en: This adaptation of jimmy-h16’s dashboard provides separate prompts for simulation and hardware. It explains how to check the active mode and compare camera views with command feedback.
+  zh: 该项目在 jimmy-h16 的控制台基础上适配 RM65 与 SG100，分别提供仿真和真机提示词，说明如何核对运行模式、相机画面和指令回执。
+evidence:
+  related: https://github.com/voltyyyyyy/RUAinterfacesg100/blob/13294344a18c9c70da140caf2b560c57e3ff315f/README.md

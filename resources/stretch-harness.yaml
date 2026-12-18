@@ -1,0 +1,14 @@
+kind: benchmark
+name: Stretch Harness · Mobile manipulation in MuJoCo
+name_zh: Stretch Harness · MuJoCo 移动操作评测
+author: LihaoboECE
+url: https://github.com/LihaoboECE/stretch_harness
+added: 2026-12-18
+description:
+  en: The suite offers 100 kitchen tasks and 26 tabletop tasks for a simulated Stretch 3. Skydive can submit one action at a time through a browser while a separate evaluator checks contacts, poses and action order.
+  zh: 仿真 Stretch 3 可在 100 个厨房任务和 26 个桌面任务中接受评测。Skydive 通过浏览器逐步提交动作，独立判分程序检查接触、位姿与操作顺序。
+environment: [simulation]
+tasks: [manipulation]
+platforms: [mujoco, browser]
+evidence:
+  related: https://github.com/LihaoboECE/stretch_harness/blob/ad9fc0c08e822642d86293874e169f266f6cbbec/docs/OPERATIONS.md

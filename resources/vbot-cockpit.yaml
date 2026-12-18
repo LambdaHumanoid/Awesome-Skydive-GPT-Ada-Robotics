@@ -1,0 +1,11 @@
+kind: guide
+name: Build a Skydive cockpit for a VBOT quadruped
+name_zh: 为 VBOT 四足机器人搭建 Skydive 驾驶台
+author: VitaDynamics
+url: https://github.com/VitaDynamics/vbot-vpp-studio/blob/main/docs/tutorials/skydive-teleop-cockpit.md
+added: 2026-12-18
+description:
+  en: The tutorial combines live video, a top-down LiDAR view and motion controls in a local web page for Skydive. It also explains how an operator can take back control.
+  zh: 教程将实时视频、激光雷达俯视图和运动按钮整合到局域网网页中，供 Skydive 看屏操作，并介绍操作者如何接管机器人。
+evidence:
+  related: https://github.com/VitaDynamics/vbot-vpp-studio/tree/4b106250a56c7a8962daa180b9587f8905a73ee4/examples/skydive-cockpit

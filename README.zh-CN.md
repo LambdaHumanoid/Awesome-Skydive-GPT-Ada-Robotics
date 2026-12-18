@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b24a4ef00000000130089b5"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797573407/elapsed.svg" alt="上次巡检 2026-12-18 13:56:47 UTC+8" title="2026-12-18 13:56:47 UTC+8" width="440"></a>
+<a href="https://www.xiaohongshu.com/explore/6b24a4ef00000000130089b5"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797576975/elapsed.svg" alt="上次巡检 2026-12-18 14:56:15 UTC+8" title="2026-12-18 14:56:15 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b24a4ef00000000130089b5">DexSkydive · 一笔画出曲线，控制仿真灵巧手的 16 个关节</a></b>
@@ -344,7 +344,7 @@
 <tr><td><b>人形机器人</b> · 12<br>键盘指令如何控制手脚？</td><td><a href="https://github.com/swirl-uk/BiGym2"><picture><source media="(max-width: 767px)" srcset="assets/text-only.svg" width="1" height="1"><img src="assets/thumbnails/bigym-teleop.jpg" width="160" alt="BiGym 2.0 仿真 G1 网页控制台" align="right"></picture></a><a href="https://github.com/swirl-uk/BiGym2">▶ BiGym 2.0 仿真 G1 网页控制台</a><br><a href="https://github.com/ShengqianChen/Skydive-Humanoid">Skydive-Humanoid 仿真 G1 搬运饮料罐</a><details><summary>另有 10 条</summary><a href="https://github.com/QiuQiuCave/Humanoid-Use-Agent">HUA · 面向 Skydive 的宇树 G1 仿真控制台</a><br><a href="https://www.xiaohongshu.com/explore/6b238e02000000000f03056f">人形机器人夹住芬达瓶，饮料喷洒到桌面</a><br><a href="https://x.com/Shi_Soul/status/2132712395860762666">G1 行走与搬瓶子</a><br><a href="https://www.xiaohongshu.com/explore/6b2221c000000000150272f5">Skydive 操控仿真人形机器人搬运红罐</a><br><a href="https://www.xiaohongshu.com/explore/6b21d4e5000000000c00d89c">宇树 G1-D 真机右臂微调</a><br><a href="https://www.xiaohongshu.com/explore/6b24381a000000001203e8ff">宇树 G1-D 真机扶正杯子，再把红球放进杯中</a><br><a href="https://www.xiaohongshu.com/explore/6b242405000000001600a5f6">Skydive 操控 G1 真机迈步抓取袋子并放入抽屉</a><br><a href="https://github.com/ryanrahman27/taku-live">Taku Live · 操控仿真 Dyna Taku 分拣积木</a><br><a href="https://github.com/jinjjm/graspdock">GraspDock 仿真 G1 抓取实验台</a><br><a href="https://shengqianchen.github.io/Skydive-Humanoid/#real">宇树 G1 真机沿桌移动，将瓶子放到蓝盘上</a></details></td></tr>
 <tr><td><b>行走与移动</b> · 22<br>谁在控制步态和前进方向？</td><td><a href="https://github.com/QiuQiuCave/Humanoid-Use-Agent"><picture><source media="(max-width: 767px)" srcset="assets/text-only.svg" width="1" height="1"><img src="assets/thumbnails/hua-g1.jpg" width="160" alt="HUA · 面向 Skydive 的宇树 G1 仿真控制台" align="right"></picture></a><a href="https://github.com/swirl-uk/BiGym2">BiGym 2.0 仿真 G1 网页控制台</a><br><a href="https://github.com/QiuQiuCave/Humanoid-Use-Agent">▶ HUA · 面向 Skydive 的宇树 G1 仿真控制台</a><details><summary>另有 20 条</summary><a href="https://www.xiaohongshu.com/explore/6b215b53000000000401aeea">轮式双臂在家居环境中边走边操作</a><br><a href="https://github.com/Admire-ljb/AeroDive">AeroDive · 用 Skydive 操控仿真无人机导航</a><br><a href="https://www.xiaohongshu.com/explore/6b234dbc000000002501de66">Skydive 操控 Vbot 机器狗「大头」穿过玻璃门</a><br><a href="https://x.com/make_robot_go/status/2133093693548539976">Skydive 通过办公室监控画面操控 Voxel 分拣垃圾</a><br><a href="https://www.xiaohongshu.com/explore/6b228266000000001502697b">乐聚 KUAVO-5W 将绿茶瓶放到盘中</a><br><a href="https://www.xiaohongshu.com/explore/6b235db6000000002a010a0c">Skydive 与 CARLA 协同应对路边突然打开的车门</a><br><a href="https://www.xiaohongshu.com/explore/6b23c35b00000000130072fc">Skydive 切换激光雷达俯视图，操控大头机器狗绕障</a><br><a href="https://x.com/Shi_Soul/status/2132712395860762666">G1 行走与搬瓶子</a><br><a href="https://www.xiaohongshu.com/explore/6b219275000000001600912d">H2-X 在仿真厨房中走向岛台</a><br><a href="https://www.xiaohongshu.com/explore/6b2253730000000028022744">BENI 从工位出发寻找茶水间的咖啡机</a><br><a href="https://x.com/MFrancis107/status/2132910988781367302">六路相机下的仿真车道保持测试</a><br><a href="https://x.com/hm0429/status/2132888993708818762">Skydive 驾驶仿真遥控车寻找红球和书架</a><br><a href="https://x.com/taylorhou/status/2132929720824041853">户外遥操轮式四足机器人</a><br><a href="https://x.com/stevens60768/status/2133354584559190444">Skydive 驾驶 RoverLab 仿真小车，用机械臂搬运积木</a><br><a href="https://github.com/TaeYun240203/skydive-AV">Skydive AV · 四次 CARLA 仿真驾驶测试</a><br><a href="https://github.com/yijianyi/skydive2car">Skydive2Car · 只看前置相机，在房间里寻找红球</a><br><a href="https://x.com/truemanv5666/status/2133200735429091755">在 MuJoCo 的 16 个房间里用键鼠操控机器人</a><br><a href="https://x.com/kylecompute/status/2133472945167339652">在仿真办公室穿过过道，伸手靠近货架</a><br><a href="https://www.xiaohongshu.com/explore/6b223bd3000000001b02a12e">一条目的地指令，让 Skydive 在 CARLA 街道中驾驶</a><br><a href="https://www.youtube.com/watch?v=LWGo6K3vrM0">Skydive 通过手机投屏操控无人机在室内短途飞行</a></details></td></tr>
 <tr><td><b>长程任务</b> · 5<br>如何跟踪进度、衔接步骤和纠错？</td><td><a href="https://x.com/nikhilabm/status/2132725993974743377"><picture><source media="(max-width: 767px)" srcset="assets/text-only.svg" width="1" height="1"><img src="assets/thumbnails/christmas-box.jpg" width="160" alt="组装圣诞礼盒" align="right"></picture></a><a href="https://x.com/nikhilabm/status/2132725993974743377">▶ 组装圣诞礼盒</a><br><a href="https://www.xiaohongshu.com/explore/6b20c01f000000001203d729">按清单装服务器</a><details><summary>另有 3 条</summary><a href="https://www.xiaohongshu.com/explore/6b210103000000002503bf82">双臂拉开抽屉收积木</a><br><a href="https://www.xiaohongshu.com/explore/6b210df5000000000202ea02">Rizon 4s 拼七巧板</a><br><a href="https://www.xiaohongshu.com/explore/6b21044e000000002a0101fe">RoboTwin 开柜收纳</a></details></td></tr>
-<tr><td><b>基准评测</b> · 6<br>任务怎样判定成功，如何计分？</td><td><a href="https://github.com/Onceinabluemoon1/wait-skydive">Wait Skydive · 机械臂听到纠正指令后多久能停下</a><br><a href="https://github.com/RLinf/RUABench">RUABench 机器人实时操作评测</a><details><summary>另有 4 条</summary><a href="https://github.com/tzhazuma/agentic-sim2real-repro/blob/main/results/Skydive_RUABench_like/report.md">Qwen3-VL-4B 暂停与实时控制对照</a><br><a href="https://github.com/RoboDojo-Benchmark/RoboDojo">RoboDojo</a><br><a href="https://github.com/RoboProbe/RoboProbe">RoboProbe</a><br><a href="https://github.com/OpenDCAI/Robodive">Robodive 仿真评测（原 Skydive-RUA）</a></details></td></tr>
+<tr><td><b>基准评测</b> · 7<br>任务怎样判定成功，如何计分？</td><td><a href="https://github.com/LihaoboECE/stretch_harness">Stretch Harness · MuJoCo 移动操作评测</a><br><a href="https://github.com/Onceinabluemoon1/wait-skydive">Wait Skydive · 机械臂听到纠正指令后多久能停下</a><details><summary>另有 5 条</summary><a href="https://github.com/RLinf/RUABench">RUABench 机器人实时操作评测</a><br><a href="https://github.com/tzhazuma/agentic-sim2real-repro/blob/main/results/Skydive_RUABench_like/report.md">Qwen3-VL-4B 暂停与实时控制对照</a><br><a href="https://github.com/RoboDojo-Benchmark/RoboDojo">RoboDojo</a><br><a href="https://github.com/RoboProbe/RoboProbe">RoboProbe</a><br><a href="https://github.com/OpenDCAI/Robodive">Robodive 仿真评测（原 Skydive-RUA）</a></details></td></tr>
 </table>
 
 ## Skydive 到底能做到什么程度？
@@ -465,6 +465,9 @@
 
 ## 论文与评测
 
+- **[Stretch Harness · MuJoCo 移动操作评测](https://github.com/LihaoboECE/stretch_harness)**　`GitHub`<br>
+  仿真 Stretch 3 可在 100 个厨房任务和 26 个桌面任务中接受评测。Skydive 通过浏览器逐步提交动作，独立判分程序检查接触、位姿与操作顺序。
+
 - **[Wait Skydive · 机械臂听到纠正指令后多久能停下](https://github.com/Onceinabluemoon1/wait-skydive)**　`GitHub`<br>
   七个 MuJoCo 场景用于测量 Skydive 控制的 Panda 机械臂听到纠正指令后多久停下，以及能否撤销放置动作。计划中的 42 次试验尚未公布 Skydive 实测成绩。
 
@@ -493,6 +496,15 @@
 
 - **[RoboParty RUA 0.3 仿真按键与中途改目标](https://github.com/Roboparty/skydive-RUA)**　`GitHub`<br>
   两段 MuJoCo 录像中，Skydive 一次依次按下红、蓝两键，另一次在操作员中途更改目标后改按黄、绿两键。RoboParty 在两种布局、多个版本上共尝试 9 次，3 次通过，5 次遇到连接或视频问题，1 次按下黄键后停滞。
+
+- **[将 Skydive 接入宇树 G1-D 控制台](https://github.com/SII-ESILab/g1d-skydive)**　`GitHub`<br>
+  上海创智学院 ESI LAB 介绍如何离线预览控制台并接入已有的 G1-D 控制系统。在红球入杯实验中，Skydive 通过屏幕选择技能，最终由操作员回看高清录像确认成功。
+
+- **[RM65 机械臂与 SG100 灵巧手的 Skydive 操作提示词](https://github.com/voltyyyyyy/RUAinterfacesg100)**　`GitHub`<br>
+  该项目在 jimmy-h16 的控制台基础上适配 RM65 与 SG100，分别提供仿真和真机提示词，说明如何核对运行模式、相机画面和指令回执。
+
+- **[为 VBOT 四足机器人搭建 Skydive 驾驶台](https://github.com/VitaDynamics/vbot-vpp-studio/blob/main/docs/tutorials/skydive-teleop-cockpit.md)**　`GitHub`<br>
+  教程将实时视频、激光雷达俯视图和运动按钮整合到局域网网页中，供 Skydive 看屏操作，并介绍操作者如何接管机器人。
 
 - **[NanoSkydive 在 MuJoCo 中分拣和堆叠方块](https://github.com/TianyuCodings/NanoSkydive)**　`GitHub`<br>
   NanoSkydive 是受 OpenAI Skydive 启发的独立开源实现。演示中，视觉模型在俯视图上发出拖拽指令，让 MuJoCo 仿真机械臂将三个方块放到同色区域，再叠成一摞。

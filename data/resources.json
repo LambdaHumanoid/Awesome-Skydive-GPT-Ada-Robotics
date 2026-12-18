@@ -526,8 +526,8 @@
       "at": "01:51"
     },
     "description": {
-      "en": "The Skydive-Humanoid team reports that Skydive used onboard RGB-D, proprioception and fingertip feedback to guide G1 via Anchor 1. G1 moves along the table holding the bottle. At 03:17 the bottle rests on the plate.",
-      "zh": "Skydive-Humanoid 团队称，Skydive 根据机载 RGB-D、本体感知和指尖触觉反馈，通过 Anchor 1 操控 G1。真机持瓶沿桌移动，03:17 可见瓶子已落在蓝盘上。"
+      "en": "The Skydive-Humanoid team reports that Skydive used onboard RGB-D, proprioception and fingertip feedback to guide G1 via Anchor 1. G1 moves along the table holding the bottle. At 03:17 the bottle rests on the plate. The team reports that noisy depth readings sometimes led Skydive to misjudge the gap between the hand and the object.",
+      "zh": "Skydive-Humanoid 团队称，Skydive 根据机载 RGB-D、本体感知和指尖触觉反馈，通过 Anchor 1 操控 G1。真机持瓶沿桌移动，03:17 可见瓶子已落在蓝盘上。团队还报告，真机深度数据的误差有时会让 Skydive 误判手与物体的距离。"
     },
     "environment": [
       "hardware"
@@ -550,7 +550,8 @@
     },
     "links": {
       "video": "https://shengqianchen.github.io/Skydive-Humanoid/media/real-robot.mp4",
-      "code": "https://github.com/ShengqianChen/Skydive-Humanoid/tree/8252054d1196e1f5ac277d9199b8401d165e39d5"
+      "code": "https://github.com/ShengqianChen/Skydive-Humanoid/tree/8252054d1196e1f5ac277d9199b8401d165e39d5",
+      "post": "https://www.xiaohongshu.com/explore/6b24263c0000000004024073"
     },
     "image": "assets/frames/g1-bottle-plate.jpg",
     "thumbnail": "assets/thumbnails/g1-bottle-plate.jpg",
@@ -558,8 +559,8 @@
     "source": "videos/g1-bottle-plate.yaml",
     "source_platform": "GitHub",
     "category": "video",
-    "en": "The Skydive-Humanoid team reports that Skydive used onboard RGB-D, proprioception and fingertip feedback to guide G1 via Anchor 1. G1 moves along the table holding the bottle. At 03:17 the bottle rests on the plate.",
-    "zh": "Skydive-Humanoid 团队称，Skydive 根据机载 RGB-D、本体感知和指尖触觉反馈，通过 Anchor 1 操控 G1。真机持瓶沿桌移动，03:17 可见瓶子已落在蓝盘上。"
+    "en": "The Skydive-Humanoid team reports that Skydive used onboard RGB-D, proprioception and fingertip feedback to guide G1 via Anchor 1. G1 moves along the table holding the bottle. At 03:17 the bottle rests on the plate. The team reports that noisy depth readings sometimes led Skydive to misjudge the gap between the hand and the object.",
+    "zh": "Skydive-Humanoid 团队称，Skydive 根据机载 RGB-D、本体感知和指尖触觉反馈，通过 Anchor 1 操控 G1。真机持瓶沿桌移动，03:17 可见瓶子已落在蓝盘上。团队还报告，真机深度数据的误差有时会让 Skydive 误判手与物体的距离。"
   },
   {
     "kind": "video",
@@ -939,8 +940,8 @@
       "at": "01:04"
     },
     "description": {
-      "en": "Xynova Robotics used voice commands to have Skydive arrange a sequence of hand gestures and run it on a physical Prima 1. At 01:04 the console shows the hand model and live camera view side by side.",
-      "zh": "Xynova Robotics 通过语音让 Skydive 编排一组手势，并在 Prima 1 灵巧手真机上执行。01:04，控制台并排显示手部模型和真机画面，可以对照各手指的姿态。"
+      "en": "Xynova Robotics used voice commands to have Skydive arrange a sequence of hand gestures in Xynova Studio and run it on a physical Prima 1. At 01:04 the console shows the hand model and live camera view side by side.",
+      "zh": "Xynova Robotics 通过语音让 Skydive 在 Xynova Studio 中编排一组手势，并在 Prima 1 灵巧手真机上执行。01:04，控制台并排显示手部模型和真机画面，可以对照各手指的姿态。"
     },
     "environment": [
       "hardware"
@@ -957,6 +958,9 @@
     "supervision": "A person gives spoken instructions for the gesture sequence and its execution.",
     "evidence": {
       "demonstrated": "https://x.com/XynovaRobotics/status/2133646410855895121"
+    },
+    "links": {
+      "post": "https://www.xiaohongshu.com/explore/6b23aed0000000001201d62d"
     },
     "image": "assets/frames/prima-gestures.jpg",
     "thumbnail": "assets/thumbnails/prima-gestures.jpg",
@@ -975,8 +979,8 @@
     },
     "category": "video",
     "outcome": "unknown",
-    "en": "Xynova Robotics used voice commands to have Skydive arrange a sequence of hand gestures and run it on a physical Prima 1. At 01:04 the console shows the hand model and live camera view side by side.",
-    "zh": "Xynova Robotics 通过语音让 Skydive 编排一组手势，并在 Prima 1 灵巧手真机上执行。01:04，控制台并排显示手部模型和真机画面，可以对照各手指的姿态。"
+    "en": "Xynova Robotics used voice commands to have Skydive arrange a sequence of hand gestures in Xynova Studio and run it on a physical Prima 1. At 01:04 the console shows the hand model and live camera view side by side.",
+    "zh": "Xynova Robotics 通过语音让 Skydive 在 Xynova Studio 中编排一组手势，并在 Prima 1 灵巧手真机上执行。01:04，控制台并排显示手部模型和真机画面，可以对照各手指的姿态。"
   },
   {
     "kind": "benchmark",
@@ -2074,8 +2078,8 @@
     "added": "2026-12-17",
     "image": "https://raw.githubusercontent.com/AnAQwQ/Embodive/ee92a2bbfee006465246f226ec3cb1b6f1bccea2/media/g1_head.jpg",
     "description": {
-      "en": "The authors used the unofficial Freefall client to send Skydive one image and a sorting rule per trial. Skydive assigned four blocks to three bins. Embodive planned and executed the grasps locally in Isaac Sim. The preview replays recorded poses.",
-      "zh": "作者通过非官方客户端 Freefall，每次向 Skydive 提供一张图和一条分拣规则。Skydive 为四块积木分别选择三个筐中的一个，Embodive 在本地规划抓取动作并在 Isaac Sim 中执行。配图为仿真位姿回放。"
+      "en": "Via the unofficial Freefall client, Skydive assigned four blocks to three bins. In two trials using one G1 head-camera image with different rules, both first replies were correct. Embodive placed all four blocks locally in Isaac Sim each time. The preview replays poses.",
+      "zh": "作者通过非官方客户端 Freefall，每次向 Skydive 提供一张图和一条分拣规则。Skydive 为四块积木分别选择三个筐中的一个，Embodive 在本地规划抓取动作并在 Isaac Sim 中执行。配图为仿真位姿回放。后续两次测试使用同一张仿真头部相机图像和两条不同的分拣规则，Skydive 的首次回答均正确，Embodive 每次都将四块积木放入指定筐中。"
     },
     "environment": [
       "simulation"
@@ -2097,6 +2101,9 @@
       "demonstrated": "https://github.com/AnAQwQ/Embodive/blob/ee92a2bbfee006465246f226ec3cb1b6f1bccea2/media/cloud_g1.mp4",
       "instructions": "https://github.com/AnAQwQ/Embodive/blob/ee92a2bbfee006465246f226ec3cb1b6f1bccea2/docs/PROTOCOL.md"
     },
+    "links": {
+      "protocol": "https://github.com/AnAQwQ/Embodive/tree/b45a647cb11dbb43279af86cb9ede386b54b34a5/experiments/head_camera"
+    },
     "thumbnail": "assets/thumbnails/embodive.jpg",
     "id": "embodive",
     "source": "projects/embodive/project.yaml",
@@ -2112,8 +2119,8 @@
       "rank": 69
     },
     "category": "simulation",
-    "en": "The authors used the unofficial Freefall client to send Skydive one image and a sorting rule per trial. Skydive assigned four blocks to three bins. Embodive planned and executed the grasps locally in Isaac Sim. The preview replays recorded poses.",
-    "zh": "作者通过非官方客户端 Freefall，每次向 Skydive 提供一张图和一条分拣规则。Skydive 为四块积木分别选择三个筐中的一个，Embodive 在本地规划抓取动作并在 Isaac Sim 中执行。配图为仿真位姿回放。"
+    "en": "Via the unofficial Freefall client, Skydive assigned four blocks to three bins. In two trials using one G1 head-camera image with different rules, both first replies were correct. Embodive placed all four blocks locally in Isaac Sim each time. The preview replays poses.",
+    "zh": "作者通过非官方客户端 Freefall，每次向 Skydive 提供一张图和一条分拣规则。Skydive 为四块积木分别选择三个筐中的一个，Embodive 在本地规划抓取动作并在 Isaac Sim 中执行。配图为仿真位姿回放。后续两次测试使用同一张仿真头部相机图像和两条不同的分拣规则，Skydive 的首次回答均正确，Embodive 每次都将四块积木放入指定筐中。"
   },
   {
     "kind": "project",
@@ -2617,8 +2624,8 @@
       "at": "00:25"
     },
     "description": {
-      "en": "Skydive drags the joints of a virtual arm in a web interface built with Codex. The physical PiPER reaches for a bottle on a cardboard box and lifts it. The recording runs at 10× speed.",
-      "zh": "作者用 Codex 搭建网页控制台。Skydive 拖动虚拟机械臂的各个关节，控制 PiPER 真机靠近纸箱上的水瓶并将它提起。录像为 10 倍速。"
+      "en": "Skydive drags the joints of a virtual arm in a web interface built with Codex. The physical PiPER reaches for a bottle on a cardboard box and lifts it. The recording runs at 10× speed. The author chose joint control because inverse kinematics could not solve some target poses.",
+      "zh": "作者用 Codex 搭建网页控制台。Skydive 拖动虚拟机械臂的各个关节，控制 PiPER 真机靠近纸箱上的水瓶并将它提起。录像为 10 倍速。作者改用关节控制，因为部分目标位姿没有逆运动学解。"
     },
     "environment": [
       "hardware"
@@ -2641,6 +2648,9 @@
     "evidence": {
       "demonstrated": "https://www.xiaohongshu.com/explore/6b22b2b2000000001100cd9c"
     },
+    "links": {
+      "post": "https://www.xiaohongshu.com/explore/6b22b659000000001203de03"
+    },
     "image": "assets/frames/piper-joint-web.jpg",
     "thumbnail": "assets/thumbnails/piper-joint-web.jpg",
     "id": "piper-joint-web",
@@ -2657,8 +2667,8 @@
       "rank": 80
     },
     "category": "video",
-    "en": "Skydive drags the joints of a virtual arm in a web interface built with Codex. The physical PiPER reaches for a bottle on a cardboard box and lifts it. The recording runs at 10× speed.",
-    "zh": "作者用 Codex 搭建网页控制台。Skydive 拖动虚拟机械臂的各个关节，控制 PiPER 真机靠近纸箱上的水瓶并将它提起。录像为 10 倍速。"
+    "en": "Skydive drags the joints of a virtual arm in a web interface built with Codex. The physical PiPER reaches for a bottle on a cardboard box and lifts it. The recording runs at 10× speed. The author chose joint control because inverse kinematics could not solve some target poses.",
+    "zh": "作者用 Codex 搭建网页控制台。Skydive 拖动虚拟机械臂的各个关节，控制 PiPER 真机靠近纸箱上的水瓶并将它提起。录像为 10 倍速。作者改用关节控制，因为部分目标位姿没有逆运动学解。"
   },
   {
     "kind": "video",

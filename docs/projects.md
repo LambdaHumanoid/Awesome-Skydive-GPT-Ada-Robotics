@@ -78,11 +78,11 @@ The interface lets Skydive inspect joint curves and type commands to change the 
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Embodive · Sort four blocks with a simulated AgiBot G1](https://github.com/AnAQwQ/Embodive)
 
-The authors used the unofficial Freefall client to send Skydive one image and a sorting rule per trial. Skydive assigned four blocks to three bins. Embodive planned and executed the grasps locally in Isaac Sim. The preview replays recorded poses. / 作者通过非官方客户端 Freefall，每次向 Skydive 提供一张图和一条分拣规则。Skydive 为四块积木分别选择三个筐中的一个，Embodive 在本地规划抓取动作并在 Isaac Sim 中执行。配图为仿真位姿回放。
+Via the unofficial Freefall client, Skydive assigned four blocks to three bins. In two trials using one G1 head-camera image with different rules, both first replies were correct. Embodive placed all four blocks locally in Isaac Sim each time. The preview replays poses. / 作者通过非官方客户端 Freefall，每次向 Skydive 提供一张图和一条分拣规则。Skydive 为四块积木分别选择三个筐中的一个，Embodive 在本地规划抓取动作并在 Isaac Sim 中执行。配图为仿真位姿回放。后续两次测试使用同一张仿真头部相机图像和两条不同的分拣规则，Skydive 的首次回答均正确，Embodive 每次都将四块积木放入指定筐中。
 
 [![Embodive · Sort four blocks with a simulated AgiBot G1](../assets/thumbnails/embodive.jpg)](https://github.com/AnAQwQ/Embodive)
 
-[Controls / 操作说明](https://github.com/AnAQwQ/Embodive/blob/ee92a2bbfee006465246f226ec3cb1b6f1bccea2/docs/PROTOCOL.md)
+[Protocol / 评测规则](https://github.com/AnAQwQ/Embodive/tree/b45a647cb11dbb43279af86cb9ede386b54b34a5/experiments/head_camera) · [Controls / 操作说明](https://github.com/AnAQwQ/Embodive/blob/ee92a2bbfee006465246f226ec3cb1b6f1bccea2/docs/PROTOCOL.md)
 
 ## hua-g1
 

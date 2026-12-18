@@ -6,8 +6,8 @@ url: https://shengqianchen.github.io/Skydive-Humanoid/#real
 added: 2026-12-18
 frame: {at: "01:51"}
 description:
-  en: The Skydive-Humanoid team reports that Skydive used onboard RGB-D, proprioception and fingertip feedback to guide G1 via Anchor 1. G1 moves along the table holding the bottle. At 03:17 the bottle rests on the plate.
-  zh: Skydive-Humanoid 团队称，Skydive 根据机载 RGB-D、本体感知和指尖触觉反馈，通过 Anchor 1 操控 G1。真机持瓶沿桌移动，03:17 可见瓶子已落在蓝盘上。
+  en: The Skydive-Humanoid team reports that Skydive used onboard RGB-D, proprioception and fingertip feedback to guide G1 via Anchor 1. G1 moves along the table holding the bottle. At 03:17 the bottle rests on the plate. The team reports that noisy depth readings sometimes led Skydive to misjudge the gap between the hand and the object.
+  zh: Skydive-Humanoid 团队称，Skydive 根据机载 RGB-D、本体感知和指尖触觉反馈，通过 Anchor 1 操控 G1。真机持瓶沿桌移动，03:17 可见瓶子已落在蓝盘上。团队还报告，真机深度数据的误差有时会让 Skydive 误判手与物体的距离。
 environment: [hardware]
 embodiment: [humanoid, dexterous-hand]
 tasks: [grasping, pick-and-place]
@@ -19,3 +19,4 @@ evidence:
 links:
   video: https://shengqianchen.github.io/Skydive-Humanoid/media/real-robot.mp4
   code: https://github.com/ShengqianChen/Skydive-Humanoid/tree/8252054d1196e1f5ac277d9199b8401d165e39d5
+  post: https://www.xiaohongshu.com/explore/6b24263c0000000004024073

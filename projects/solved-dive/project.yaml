@@ -1,0 +1,17 @@
+kind: project
+name: Solved-Dive · Guide a simulated arm from two camera views
+name_zh: Solved-Dive · 双视角点击控制仿真机械臂
+author: RoboXYZ
+url: https://github.com/RoboXYZ/Solved-Dive
+added: 2026-12-19
+image: https://raw.githubusercontent.com/RoboXYZ/Solved-Dive/582690a6f055c8048f5b586cde839f5c56e72885/docs/assets/drawer.gif
+description:
+  en: Click in the overhead view to set a target and use the side view to choose its height. The drawer preview replays scripted clicks. A separate bowl task supports Skydive through the RUA adapter.
+  zh: 在俯视图点击确定水平位置，再用侧视图设置高度。抽屉预览回放的是脚本点击。另一个带深度信息的碗操作任务可通过 RUA 接入 Skydive。
+environment: [simulation]
+embodiment: [single-arm]
+tasks: [manipulation, grasping]
+platforms: [mujoco, libero, browser]
+controls: [gui, mouse]
+evidence:
+  instructions: https://github.com/RoboXYZ/Solved-Dive/blob/582690a6f055c8048f5b586cde839f5c56e72885/docs/development.md#optional-skydive-rua-experiment

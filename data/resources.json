@@ -91,6 +91,48 @@
     "zh": "Skydive 通过非官方客户端 Freefall 操控仿真机械臂转移试管。视频展示种子 101 的回放。5 次试验中有 4 次通过位置与高度检查，判分未覆盖全部松爪和安全条件。"
   },
   {
+    "kind": "project",
+    "name": "Solved-Dive · Guide a simulated arm from two camera views",
+    "name_zh": "Solved-Dive · 双视角点击控制仿真机械臂",
+    "author": "RoboXYZ",
+    "url": "https://github.com/RoboXYZ/Solved-Dive",
+    "added": "2026-12-19",
+    "image": "https://raw.githubusercontent.com/RoboXYZ/Solved-Dive/582690a6f055c8048f5b586cde839f5c56e72885/docs/assets/drawer.gif",
+    "description": {
+      "en": "Click in the overhead view to set a target and use the side view to choose its height. The drawer preview replays scripted clicks. A separate bowl task supports Skydive through the RUA adapter.",
+      "zh": "在俯视图点击确定水平位置，再用侧视图设置高度。抽屉预览回放的是脚本点击。另一个带深度信息的碗操作任务可通过 RUA 接入 Skydive。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "manipulation",
+      "grasping"
+    ],
+    "platforms": [
+      "mujoco",
+      "libero",
+      "browser"
+    ],
+    "controls": [
+      "gui",
+      "mouse"
+    ],
+    "evidence": {
+      "instructions": "https://github.com/RoboXYZ/Solved-Dive/blob/582690a6f055c8048f5b586cde839f5c56e72885/docs/development.md#optional-skydive-rua-experiment"
+    },
+    "thumbnail": "assets/thumbnails/solved-dive.jpg",
+    "id": "solved-dive",
+    "source": "projects/solved-dive/project.yaml",
+    "source_platform": "GitHub",
+    "category": "simulation",
+    "en": "Click in the overhead view to set a target and use the side view to choose its height. The drawer preview replays scripted clicks. A separate bowl task supports Skydive through the RUA adapter.",
+    "zh": "在俯视图点击确定水平位置，再用侧视图设置高度。抽屉预览回放的是脚本点击。另一个带深度信息的碗操作任务可通过 RUA 接入 Skydive。"
+  },
+  {
     "kind": "video",
     "name": "Two hands work together to collect four bottles",
     "name_zh": "双手协作将四只瓶子放入收纳箱",

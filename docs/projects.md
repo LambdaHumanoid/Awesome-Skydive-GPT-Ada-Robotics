@@ -2,6 +2,16 @@
 
 [Back to Top 10](../README.md) · [返回中文榜单](../README.zh-CN.md) · [Setup / 环境准备](start.md)
 
+## solved-dive
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Solved-Dive · Guide a simulated arm from two camera views](https://github.com/RoboXYZ/Solved-Dive)
+
+Click in the overhead view to set a target and use the side view to choose its height. The drawer preview replays scripted clicks. A separate bowl task supports Skydive through the RUA adapter. / 在俯视图点击确定水平位置，再用侧视图设置高度。抽屉预览回放的是脚本点击。另一个带深度信息的碗操作任务可通过 RUA 接入 Skydive。
+
+[![Solved-Dive · Guide a simulated arm from two camera views](../assets/thumbnails/solved-dive.jpg)](https://github.com/RoboXYZ/Solved-Dive)
+
+[Controls / 操作说明](https://github.com/RoboXYZ/Solved-Dive/blob/582690a6f055c8048f5b586cde839f5c56e72885/docs/development.md#optional-skydive-rua-experiment)
+
 ## lunarbot-console
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [LunarBot Console · A mobile base and two PiperX arms](https://github.com/Bingqi-Huang/skydive-lunarbot-console)

@@ -12,6 +12,8 @@ Click in the overhead view to set a target and use the side view to choose its h
 
 [Controls / 操作说明](https://github.com/RoboXYZ/Solved-Dive/blob/582690a6f055c8048f5b586cde839f5c56e72885/docs/development.md#optional-skydive-rua-experiment)
 
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Solved-Dive · Retry a drawer pull and put cream cheese inside](https://github.com/RoboXYZ/Solved-Dive/releases/download/v0.1.0/skydive-drawer.mp4) / 在这段 89 秒的 LIBERO 仿真录像中，Skydive 根据双视角画面和屏幕提示执行了 30 次单击和 8 次双击。作者通过画面确认，这次试验结束时奶油奶酪已放进中层抽屉。
+
 ## lunarbot-console
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [LunarBot Console · A mobile base and two PiperX arms](https://github.com/Bingqi-Huang/skydive-lunarbot-console)

@@ -134,6 +134,61 @@
   },
   {
     "kind": "video",
+    "name": "Solved-Dive · Retry a drawer pull and put cream cheese inside",
+    "name_zh": "Solved-Dive · 重试拉开抽屉，放入奶油奶酪",
+    "author": "RoboXYZ",
+    "project": "solved-dive",
+    "url": "https://github.com/RoboXYZ/Solved-Dive/releases/download/v0.1.0/skydive-drawer.mp4",
+    "added": "2026-12-19",
+    "frame": {
+      "at": "01:07",
+      "source": "preview"
+    },
+    "description": {
+      "en": "In this 89-second LIBERO run, Skydive chose 30 clicks and 8 double-clicks using two camera views and on-screen guidance. The authors visually confirmed that the cheese was inside the middle drawer at the end of this single trial.",
+      "zh": "在这段 89 秒的 LIBERO 仿真录像中，Skydive 根据双视角画面和屏幕提示执行了 30 次单击和 8 次双击。作者通过画面确认，这次试验结束时奶油奶酪已放进中层抽屉。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "manipulation",
+      "pick-and-place"
+    ],
+    "platforms": [
+      "mujoco",
+      "libero",
+      "browser"
+    ],
+    "controls": [
+      "gui",
+      "mouse"
+    ],
+    "incident": {
+      "en": "The first pull missed the handle. Skydive adjusted its grip and opened the drawer on the next attempt.",
+      "zh": "第一次没拉到把手，Skydive 调整抓取位置后再次尝试，成功打开抽屉。"
+    },
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://github.com/RoboXYZ/Solved-Dive/blob/89dac820e0a6bf14580a00346c3f86149d2f88a2/README.md"
+    },
+    "links": {
+      "preview": "https://github.com/RoboXYZ/Solved-Dive/blob/89dac820e0a6bf14580a00346c3f86149d2f88a2/docs/assets/drawer.gif"
+    },
+    "image": "assets/frames/solved-dive-drawer.jpg",
+    "thumbnail": "assets/thumbnails/solved-dive-drawer.jpg",
+    "id": "solved-dive-drawer",
+    "source": "videos/solved-dive-drawer.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "In this 89-second LIBERO run, Skydive chose 30 clicks and 8 double-clicks using two camera views and on-screen guidance. The authors visually confirmed that the cheese was inside the middle drawer at the end of this single trial.",
+    "zh": "在这段 89 秒的 LIBERO 仿真录像中，Skydive 根据双视角画面和屏幕提示执行了 30 次单击和 8 次双击。作者通过画面确认，这次试验结束时奶油奶酪已放进中层抽屉。"
+  },
+  {
+    "kind": "video",
     "name": "Two hands work together to collect four bottles",
     "name_zh": "双手协作将四只瓶子放入收纳箱",
     "author": "Yuliang Wu, Jianwen Li, Xiaolong Huang",

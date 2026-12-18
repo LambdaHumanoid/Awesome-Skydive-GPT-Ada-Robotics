@@ -1,0 +1,16 @@
+kind: video
+name: X500 · Drone navigation through a simulated forest
+name_zh: X500 无人机仿真穿越树林
+author: 鼠鼠我啊
+url: https://www.xiaohongshu.com/explore/6b254247000000000f02a17f
+added: 2026-12-18
+indexed_at: "2026-12-18T23:09:19+08:00"
+frame: {at: "00:09"}
+description:
+  en: The author reports feeding RGB video and local point clouds to Skydive and using MINCO to refine the flight path. The first-person view shows a simulated X500 weaving between trees with no global map supplied, according to the author.
+  zh: 作者称将 RGB 视频流和局部点云输入 Skydive，再用 MINCO 在线优化飞行轨迹。第一视角画面展示了仿真 X500 在树木之间穿行的过程。作者称未提供全局地图。
+environment: [simulation]
+embodiment: [drone]
+tasks: [navigation]
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b254247000000000f02a17f

@@ -1,0 +1,23 @@
+kind: video
+name: OpenArm 2.0 · Insert a peg in simulation and pack a jar on hardware
+name_zh: OpenArm 2.0 · 仿真圆柱插孔与真机抓罐入箱
+author: 西图Situr
+url: https://www.xiaohongshu.com/explore/6b2545b9000000000e00228c
+added: 2026-12-18
+indexed_at: "2026-12-18T23:09:19+08:00"
+frame: {at: "00:47"}
+description:
+  en: Skydive aligns a blue cylinder with a socket in MuJoCo. On the physical OpenArm, it uses camera views and 1 cm steps to guide the right gripper. The video marks the jar placement in a white box complete at 00:51.
+  zh: Skydive 先在 MuJoCo 中把蓝色圆柱插入底座。换到真机后，它根据相机画面以 1 厘米步长移动右侧夹爪，将黄盖罐子放进白色纸箱。00:51 画面标注任务完成。
+environment: [simulation, hardware]
+embodiment: [dual-arm]
+tasks: [pick-and-place, manipulation]
+platforms: [mujoco]
+controls: [gui, keyboard]
+supervision: The author describes the control panel but does not specify whether a person intervened during the hardware trial.
+outcome: success
+incident:
+  en: The cylinder catches on the rim in simulation. Skydive switches to the overhead view, lifts the cylinder and realigns it in 2 mm steps.
+  zh: 仿真中圆柱第一次下压时卡在孔边。Skydive 切回俯视画面，抬起圆柱，以 2 毫米步长重新对齐。
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b2545b9000000000e00228c

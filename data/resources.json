@@ -461,6 +461,51 @@
   },
   {
     "kind": "video",
+    "name": "G2 · A cup tips over during a grasp attempt",
+    "name_zh": "G2 真机抓杯时碰倒水杯",
+    "author": "隋伟",
+    "url": "https://www.xiaohongshu.com/explore/6b2539bc000000000d030c9c",
+    "added": "2026-12-18",
+    "indexed_at": "2026-12-18T23:09:19+08:00",
+    "frame": {
+      "at": "05:06"
+    },
+    "description": {
+      "en": "Skydive uses a G2 control panel with head and wrist camera views to reach for a white cup. At 05:06 the right gripper is beside the cup. The recording ends with the cup lying on the table.",
+      "zh": "Skydive 通过 G2 控制台查看头部和腕部相机画面，尝试用右侧夹爪抓取白色水杯。05:06 夹爪靠近杯壁，视频结束时杯子侧倒在桌上。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "grasping"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "supervision": "The author mentions voice control but does not specify how often the operator gave instructions.",
+    "outcome": "failure",
+    "incident": {
+      "en": "At 05:10 the cup tips onto its side. The gripper does not lift it before the clip ends.",
+      "zh": "05:10 杯子侧倒，直到视频结束夹爪都没有将它拿起。"
+    },
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b2539bc000000000d030c9c"
+    },
+    "image": "assets/frames/g2-cup-tip.jpg",
+    "thumbnail": "assets/thumbnails/g2-cup-tip.jpg",
+    "id": "g2-cup-tip",
+    "source": "videos/g2-cup-tip.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "en": "Skydive uses a G2 control panel with head and wrist camera views to reach for a white cup. At 05:06 the right gripper is beside the cup. The recording ends with the cup lying on the table.",
+    "zh": "Skydive 通过 G2 控制台查看头部和腕部相机画面，尝试用右侧夹爪抓取白色水杯。05:06 夹爪靠近杯壁，视频结束时杯子侧倒在桌上。"
+  },
+  {
+    "kind": "video",
     "name": "Skydive pauses a dual-arm grasp to ask for a calibrated pose",
     "name_zh": "三路画面仍难判断距离，Skydive 暂停抓取并请求标定位姿",
     "author": "NEO杨",
@@ -553,6 +598,57 @@
     "category": "simulation",
     "en": "This browser console gives Skydive three camera views and buttons for steering a Ranger Mini base and moving two PiperX arms. The published simulator generates the camera feeds. Physical robot adapters are still placeholders.",
     "zh": "控制台为 Skydive 提供三路画面和操作按钮，可控制 Ranger Mini 底盘和两台 PiperX 机械臂。当前版本用模拟后端生成相机画面，真机适配器尚未实现。"
+  },
+  {
+    "kind": "video",
+    "name": "OpenArm 2.0 · Insert a peg in simulation and pack a jar on hardware",
+    "name_zh": "OpenArm 2.0 · 仿真圆柱插孔与真机抓罐入箱",
+    "author": "西图Situr",
+    "url": "https://www.xiaohongshu.com/explore/6b2545b9000000000e00228c",
+    "added": "2026-12-18",
+    "indexed_at": "2026-12-18T23:09:19+08:00",
+    "frame": {
+      "at": "00:47"
+    },
+    "description": {
+      "en": "Skydive aligns a blue cylinder with a socket in MuJoCo. On the physical OpenArm, it uses camera views and 1 cm steps to guide the right gripper. The video marks the jar placement in a white box complete at 00:51.",
+      "zh": "Skydive 先在 MuJoCo 中把蓝色圆柱插入底座。换到真机后，它根据相机画面以 1 厘米步长移动右侧夹爪，将黄盖罐子放进白色纸箱。00:51 画面标注任务完成。"
+    },
+    "environment": [
+      "simulation",
+      "hardware"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "pick-and-place",
+      "manipulation"
+    ],
+    "platforms": [
+      "mujoco"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "supervision": "The author describes the control panel but does not specify whether a person intervened during the hardware trial.",
+    "outcome": "success",
+    "incident": {
+      "en": "The cylinder catches on the rim in simulation. Skydive switches to the overhead view, lifts the cylinder and realigns it in 2 mm steps.",
+      "zh": "仿真中圆柱第一次下压时卡在孔边。Skydive 切回俯视画面，抬起圆柱，以 2 毫米步长重新对齐。"
+    },
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b2545b9000000000e00228c"
+    },
+    "image": "assets/frames/openarm-jar.jpg",
+    "thumbnail": "assets/thumbnails/openarm-jar.jpg",
+    "id": "openarm-jar",
+    "source": "videos/openarm-jar.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "en": "Skydive aligns a blue cylinder with a socket in MuJoCo. On the physical OpenArm, it uses camera views and 1 cm steps to guide the right gripper. The video marks the jar placement in a white box complete at 00:51.",
+    "zh": "Skydive 先在 MuJoCo 中把蓝色圆柱插入底座。换到真机后，它根据相机画面以 1 厘米步长移动右侧夹爪，将黄盖罐子放进白色纸箱。00:51 画面标注任务完成。"
   },
   {
     "kind": "video",
@@ -1205,6 +1301,43 @@
     "category": "research",
     "en": "Seven MuJoCo scenarios test how quickly a Panda arm controlled through Skydive stops after a spoken correction and whether it can undo a placement. The 42 planned trials have no published Skydive scores yet.",
     "zh": "七个 MuJoCo 场景用于测量 Skydive 控制的 Panda 机械臂听到纠正指令后多久停下，以及能否撤销放置动作。计划中的 42 次试验尚未公布 Skydive 实测成绩。"
+  },
+  {
+    "kind": "video",
+    "name": "X500 · Drone navigation through a simulated forest",
+    "name_zh": "X500 无人机仿真穿越树林",
+    "author": "鼠鼠我啊",
+    "url": "https://www.xiaohongshu.com/explore/6b254247000000000f02a17f",
+    "added": "2026-12-18",
+    "indexed_at": "2026-12-18T23:09:19+08:00",
+    "frame": {
+      "at": "00:09"
+    },
+    "description": {
+      "en": "The author reports feeding RGB video and local point clouds to Skydive and using MINCO to refine the flight path. The first-person view shows a simulated X500 weaving between trees with no global map supplied, according to the author.",
+      "zh": "作者称将 RGB 视频流和局部点云输入 Skydive，再用 MINCO 在线优化飞行轨迹。第一视角画面展示了仿真 X500 在树木之间穿行的过程。作者称未提供全局地图。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "drone"
+    ],
+    "tasks": [
+      "navigation"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b254247000000000f02a17f"
+    },
+    "image": "assets/frames/x500-forest.jpg",
+    "thumbnail": "assets/thumbnails/x500-forest.jpg",
+    "id": "x500-forest",
+    "source": "videos/x500-forest.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "The author reports feeding RGB video and local point clouds to Skydive and using MINCO to refine the flight path. The first-person view shows a simulated X500 weaving between trees with no global map supplied, according to the author.",
+    "zh": "作者称将 RGB 视频流和局部点云输入 Skydive，再用 MINCO 在线优化飞行轨迹。第一视角画面展示了仿真 X500 在树木之间穿行的过程。作者称未提供全局地图。"
   },
   {
     "kind": "video",

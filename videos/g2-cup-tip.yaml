@@ -1,0 +1,22 @@
+kind: video
+name: G2 · A cup tips over during a grasp attempt
+name_zh: G2 真机抓杯时碰倒水杯
+author: 隋伟
+url: https://www.xiaohongshu.com/explore/6b2539bc000000000d030c9c
+added: 2026-12-18
+indexed_at: "2026-12-18T23:09:19+08:00"
+frame: {at: "05:06"}
+description:
+  en: Skydive uses a G2 control panel with head and wrist camera views to reach for a white cup. At 05:06 the right gripper is beside the cup. The recording ends with the cup lying on the table.
+  zh: Skydive 通过 G2 控制台查看头部和腕部相机画面，尝试用右侧夹爪抓取白色水杯。05:06 夹爪靠近杯壁，视频结束时杯子侧倒在桌上。
+environment: [hardware]
+embodiment: [dual-arm]
+tasks: [grasping]
+controls: [gui]
+supervision: The author mentions voice control but does not specify how often the operator gave instructions.
+outcome: failure
+incident:
+  en: At 05:10 the cup tips onto its side. The gripper does not lift it before the clip ends.
+  zh: 05:10 杯子侧倒，直到视频结束夹爪都没有将它拿起。
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b2539bc000000000d030c9c

@@ -693,6 +693,44 @@
     "zh": "Skydive 在 SkyRUA 中为两个 RoboDojo 场景编写 Python 代码，一组双臂在井字棋盘上放圆环，另一组敲木琴。01:18 和 01:22，木琴和井字棋任务先后获得 100 分。"
   },
   {
+    "kind": "benchmark",
+    "name": "Wait, that's not what I mean · Interrupting a robot arm",
+    "name_zh": "Wait Skydive · 机械臂听到纠正指令后多久能停下",
+    "author": "Onceinabluemoon1",
+    "url": "https://github.com/Onceinabluemoon1/wait-skydive",
+    "added": "2026-12-18",
+    "description": {
+      "en": "Seven MuJoCo scenarios test how quickly a Panda arm controlled through Skydive stops after a spoken correction and whether it can undo a placement. The 42 planned trials have no published Skydive scores yet.",
+      "zh": "七个 MuJoCo 场景用于测量 Skydive 控制的 Panda 机械臂听到纠正指令后多久停下，以及能否撤销放置动作。计划中的 42 次试验尚未公布 Skydive 实测成绩。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "pick-and-place"
+    ],
+    "platforms": [
+      "mujoco",
+      "browser"
+    ],
+    "controls": [
+      "gui",
+      "voice"
+    ],
+    "evidence": {
+      "related": "https://github.com/Onceinabluemoon1/wait-skydive/blob/787088803a60a4051a0b20fc6f09046597f1cccf/README.md"
+    },
+    "id": "wait-skydive",
+    "source": "resources/wait-skydive.yaml",
+    "source_platform": "GitHub",
+    "category": "research",
+    "en": "Seven MuJoCo scenarios test how quickly a Panda arm controlled through Skydive stops after a spoken correction and whether it can undo a placement. The 42 planned trials have no published Skydive scores yet.",
+    "zh": "七个 MuJoCo 场景用于测量 Skydive 控制的 Panda 机械臂听到纠正指令后多久停下，以及能否撤销放置动作。计划中的 42 次试验尚未公布 Skydive 实测成绩。"
+  },
+  {
     "kind": "video",
     "name": "XLeRobot lifts a cup on the eighth attempt",
     "name_zh": "XLeRobot 第八次尝试提起杯子",

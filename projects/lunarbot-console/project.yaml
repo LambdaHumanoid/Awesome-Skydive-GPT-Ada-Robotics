@@ -1,0 +1,17 @@
+kind: project
+name: LunarBot Console · A mobile base and two PiperX arms
+name_zh: LunarBot 控制台 · 移动底盘与 PiperX 双臂
+author: Bingqi-Huang
+url: https://github.com/Bingqi-Huang/skydive-lunarbot-console
+added: 2026-12-18
+image: https://raw.githubusercontent.com/Bingqi-Huang/skydive-lunarbot-console/0b852564204723c680d4cab490f6ba62a08ab86e/docs/images/manipulation.png
+description:
+  en: This browser console gives Skydive three camera views and buttons for steering a Ranger Mini base and moving two PiperX arms. The published simulator generates the camera feeds. Physical robot adapters are still placeholders.
+  zh: 控制台为 Skydive 提供三路画面和操作按钮，可控制 Ranger Mini 底盘和两台 PiperX 机械臂。当前版本用模拟后端生成相机画面，真机适配器尚未实现。
+environment: [simulation]
+embodiment: [mobile-robot, dual-arm]
+tasks: [navigation, manipulation]
+platforms: [browser]
+controls: [gui]
+evidence:
+  instructions: https://github.com/Bingqi-Huang/skydive-lunarbot-console/blob/0b852564204723c680d4cab490f6ba62a08ab86e/README.md

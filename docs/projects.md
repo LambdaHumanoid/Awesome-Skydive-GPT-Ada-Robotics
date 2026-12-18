@@ -2,6 +2,16 @@
 
 [Back to Top 10](../README.md) · [返回中文榜单](../README.zh-CN.md) · [Setup / 环境准备](start.md)
 
+## lunarbot-console
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [LunarBot Console · A mobile base and two PiperX arms](https://github.com/Bingqi-Huang/skydive-lunarbot-console)
+
+This browser console gives Skydive three camera views and buttons for steering a Ranger Mini base and moving two PiperX arms. The published simulator generates the camera feeds. Physical robot adapters are still placeholders. / 控制台为 Skydive 提供三路画面和操作按钮，可控制 Ranger Mini 底盘和两台 PiperX 机械臂。当前版本用模拟后端生成相机画面，真机适配器尚未实现。
+
+[![LunarBot Console · A mobile base and two PiperX arms](../assets/thumbnails/lunarbot-console.jpg)](https://github.com/Bingqi-Huang/skydive-lunarbot-console)
+
+[Controls / 操作说明](https://github.com/Bingqi-Huang/skydive-lunarbot-console/blob/0b852564204723c680d4cab490f6ba62a08ab86e/README.md)
+
 ## skydive-av
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Skydive AV · Four driving trials in CARLA](https://github.com/TaeYun240203/skydive-AV)

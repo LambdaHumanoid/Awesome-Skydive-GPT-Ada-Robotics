@@ -34,7 +34,7 @@ The board helps readers discover recent work. It combines public attention, rece
 | --- | ---: | ---: |
 | X | 100 likes | 50% |
 | rednote / 小红书 | 200 likes | 50% |
-| GitHub | 5 stars | 5 / (N + 5) |
+| GitHub | 10 stars | 5 / (N + 5) |
 | Others / 其他 | 200 likes | 5 / (N + 5) |
 
 For each platform, **N** is the number of eligible observations, **n** is the interaction count, **L** counts lower observations and **E** counts ties including the record itself. At **n = K**, the count term reaches half strength.

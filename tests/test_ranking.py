@@ -30,7 +30,7 @@ class RankingTests(unittest.TestCase):
             self.assertEqual(source(f"https://{host}/p"), expected)
 
     def test_half_saturation_by_platform(self):
-        for host, metric, count in (("github.com", "stars", 5), ("x.com", "likes", 100),
+        for host, metric, count in (("github.com", "stars", 10), ("x.com", "likes", 100),
                                     ("twitter.com", "likes", 100),
                                     ("xiaohongshu.com", "likes", 200), ("example.org", "likes", 200)):
             with self.subTest(host=host):
@@ -50,7 +50,7 @@ class RankingTests(unittest.TestCase):
         other.update(url="https://github.com/test/other")
         for item in (project, other):
             snap["observations"][item["id"]] = dict(
-                url=item["url"], stars=5, checked=snap["as_of"], published=snap["as_of"])
+                url=item["url"], stars=10, checked=snap["as_of"], published=snap["as_of"])
         snap["observations"][clip["id"]].update(likes=100, published=snap["as_of"])
         review = dict(url=project["url"], license="MIT", source="arm.py",
                       instructions="README.md", checked=snap["as_of"])

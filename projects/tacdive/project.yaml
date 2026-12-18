@@ -1,0 +1,17 @@
+kind: project
+name: TacDive · Test tactile feedback in a weight sorting task
+name_zh: TacDive · 用机械臂按重量分拣，对比两种触觉反馈
+author: flyingc2004
+url: https://github.com/flyingc2004/tacdive
+added: 2026-12-18
+image: https://raw.githubusercontent.com/flyingc2004/tacdive/839ccfd06d6f7beb8a6bde6bec5b867cea28108e/docs/tactile-features.png
+description:
+  en: TacDive gives Skydive two camera views and browser controls for a simulated arm in Isaac Sim. The experiment compares raw fingertip images and depth readings with a panel that also shows contact and shear. The repository provides a test protocol.
+  zh: TacDive 让 Skydive 通过双路相机画面和网页面板操控 Isaac Sim 仿真机械臂。按重量分拣时，一组显示指尖触觉图和深度读数，另一组额外显示接触和剪切信息。仓库提供了对照实验流程。
+environment: [simulation]
+embodiment: [single-arm]
+tasks: [grasping, sorting]
+platforms: [isaac-sim, browser]
+controls: [gui]
+evidence:
+  instructions: https://github.com/flyingc2004/tacdive/blob/839ccfd06d6f7beb8a6bde6bec5b867cea28108e/README.md

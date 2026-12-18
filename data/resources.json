@@ -990,6 +990,80 @@
     "zh": "仿真 Stretch 3 可在 100 个厨房任务和 26 个桌面任务中接受评测。Skydive 通过浏览器逐步提交动作，独立判分程序检查接触、位姿与操作顺序。"
   },
   {
+    "kind": "project",
+    "name": "TacDive · Test tactile feedback in a weight sorting task",
+    "name_zh": "TacDive · 用机械臂按重量分拣，对比两种触觉反馈",
+    "author": "flyingc2004",
+    "url": "https://github.com/flyingc2004/tacdive",
+    "added": "2026-12-18",
+    "image": "https://raw.githubusercontent.com/flyingc2004/tacdive/839ccfd06d6f7beb8a6bde6bec5b867cea28108e/docs/tactile-features.png",
+    "description": {
+      "en": "TacDive gives Skydive two camera views and browser controls for a simulated arm in Isaac Sim. The experiment compares raw fingertip images and depth readings with a panel that also shows contact and shear. The repository provides a test protocol.",
+      "zh": "TacDive 让 Skydive 通过双路相机画面和网页面板操控 Isaac Sim 仿真机械臂。按重量分拣时，一组显示指尖触觉图和深度读数，另一组额外显示接触和剪切信息。仓库提供了对照实验流程。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "grasping",
+      "sorting"
+    ],
+    "platforms": [
+      "isaac-sim",
+      "browser"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "evidence": {
+      "instructions": "https://github.com/flyingc2004/tacdive/blob/839ccfd06d6f7beb8a6bde6bec5b867cea28108e/README.md"
+    },
+    "thumbnail": "assets/thumbnails/tacdive.jpg",
+    "id": "tacdive",
+    "source": "projects/tacdive/project.yaml",
+    "source_platform": "GitHub",
+    "category": "simulation",
+    "en": "TacDive gives Skydive two camera views and browser controls for a simulated arm in Isaac Sim. The experiment compares raw fingertip images and depth readings with a panel that also shows contact and shear. The repository provides a test protocol.",
+    "zh": "TacDive 让 Skydive 通过双路相机画面和网页面板操控 Isaac Sim 仿真机械臂。按重量分拣时，一组显示指尖触觉图和深度读数，另一组额外显示接触和剪切信息。仓库提供了对照实验流程。"
+  },
+  {
+    "kind": "prompt",
+    "name": "Test the weight of a block by lifting it",
+    "name_zh": "试提方块判断轻重",
+    "author": "flyingc2004",
+    "url": "https://github.com/flyingc2004/tacdive/blob/839ccfd06d6f7beb8a6bde6bec5b867cea28108e/docs/skydive-weight-classify.txt",
+    "image": "https://raw.githubusercontent.com/flyingc2004/tacdive/839ccfd06d6f7beb8a6bde6bec5b867cea28108e/docs/tactile-raw.png",
+    "added": "2026-12-18",
+    "project": "tacdive",
+    "description": {
+      "en": "Ask Skydive to lift a black block in three 10 mm steps, inspect the fingertip readings and place it upright on the blue tray if light or the yellow tray if heavy.",
+      "zh": "让 Skydive 分三次试提黑色方块，每次上升 10 毫米，观察指尖读数判断轻重。轻的直立放到蓝盘，重的直立放到黄盘。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "tasks": [
+      "grasping",
+      "sorting"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "evidence": {
+      "instructions": "https://github.com/flyingc2004/tacdive/blob/839ccfd06d6f7beb8a6bde6bec5b867cea28108e/README.md"
+    },
+    "thumbnail": "assets/thumbnails/tacdive-weight.jpg",
+    "id": "tacdive-weight",
+    "source": "prompts/tacdive-weight.yaml",
+    "source_platform": "GitHub",
+    "category": "prompt",
+    "en": "Ask Skydive to lift a black block in three 10 mm steps, inspect the fingertip readings and place it upright on the blue tray if light or the yellow tray if heavy.",
+    "zh": "让 Skydive 分三次试提黑色方块，每次上升 10 毫米，观察指尖读数判断轻重。轻的直立放到蓝盘，重的直立放到黄盘。"
+  },
+  {
     "kind": "video",
     "name": "TeleHand Pro P21 · Two simulated hands turn a puzzle cube",
     "name_zh": "TeleHand Pro P21 · 两只仿真灵巧手协作拧魔方",

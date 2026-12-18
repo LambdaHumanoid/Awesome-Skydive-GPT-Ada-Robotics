@@ -1,0 +1,16 @@
+kind: prompt
+name: Test the weight of a block by lifting it
+name_zh: 试提方块判断轻重
+author: flyingc2004
+url: https://github.com/flyingc2004/tacdive/blob/839ccfd06d6f7beb8a6bde6bec5b867cea28108e/docs/skydive-weight-classify.txt
+image: https://raw.githubusercontent.com/flyingc2004/tacdive/839ccfd06d6f7beb8a6bde6bec5b867cea28108e/docs/tactile-raw.png
+added: 2026-12-18
+project: tacdive
+description:
+  en: Ask Skydive to lift a black block in three 10 mm steps, inspect the fingertip readings and place it upright on the blue tray if light or the yellow tray if heavy.
+  zh: 让 Skydive 分三次试提黑色方块，每次上升 10 毫米，观察指尖读数判断轻重。轻的直立放到蓝盘，重的直立放到黄盘。
+environment: [simulation]
+tasks: [grasping, sorting]
+controls: [gui]
+evidence:
+  instructions: https://github.com/flyingc2004/tacdive/blob/839ccfd06d6f7beb8a6bde6bec5b867cea28108e/README.md

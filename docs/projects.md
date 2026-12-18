@@ -20,6 +20,18 @@ Skydive steers and brakes by keyboard using four camera views. The author report
 
 [Controls / 操作说明](https://github.com/TaeYun240203/skydive-AV/blob/main/pilot/README.md)
 
+## tacdive
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [TacDive · Test tactile feedback in a weight sorting task](https://github.com/flyingc2004/tacdive)
+
+TacDive gives Skydive two camera views and browser controls for a simulated arm in Isaac Sim. The experiment compares raw fingertip images and depth readings with a panel that also shows contact and shear. The repository provides a test protocol. / TacDive 让 Skydive 通过双路相机画面和网页面板操控 Isaac Sim 仿真机械臂。按重量分拣时，一组显示指尖触觉图和深度读数，另一组额外显示接触和剪切信息。仓库提供了对照实验流程。
+
+[![TacDive · Test tactile feedback in a weight sorting task](../assets/thumbnails/tacdive.jpg)](https://github.com/flyingc2004/tacdive)
+
+[Controls / 操作说明](https://github.com/flyingc2004/tacdive/blob/839ccfd06d6f7beb8a6bde6bec5b867cea28108e/README.md)
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Test the weight of a block by lifting it](https://github.com/flyingc2004/tacdive/blob/839ccfd06d6f7beb8a6bde6bec5b867cea28108e/docs/skydive-weight-classify.txt) / 让 Skydive 分三次试提黑色方块，每次上升 10 毫米，观察指尖读数判断轻重。轻的直立放到蓝盘，重的直立放到黄盘。
+
 ## aerodive
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [AeroDive · Navigate a simulated drone with Skydive](https://github.com/Admire-ljb/AeroDive)

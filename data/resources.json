@@ -137,6 +137,51 @@
   },
   {
     "kind": "video",
+    "name": "DexSkydive · Draw one curve to pose a simulated hand",
+    "name_zh": "DexSkydive · 一笔画出曲线，控制仿真灵巧手的 16 个关节",
+    "author": "咕噜船长",
+    "url": "https://www.xiaohongshu.com/explore/6b24a4ef00000000130089b5",
+    "project": "dexdive",
+    "added": "2026-12-18",
+    "indexed_at": "2026-12-18T11:45:31+08:00",
+    "frame": {
+      "at": "00:12"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dexterous-hand"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "browser"
+    ],
+    "controls": [
+      "gui",
+      "mouse"
+    ],
+    "description": {
+      "en": "The author reports that Skydive draws a curve to set 16 joint angles in one stroke. Between 00:06 and 00:12, the simulated hand changes pose and the displayed thumb-to-index fingertip distance drops from 106.4 to 25.1 mm.",
+      "zh": "作者称，Skydive 在界面上画一条曲线就能设置 16 个关节角度。00:06 至 00:12，仿真手改变手势，界面显示拇指与食指指尖的距离从 106.4 毫米缩短到 25.1 毫米。"
+    },
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b24a4ef00000000130089b5"
+    },
+    "image": "assets/frames/dexskydive-curve.jpg",
+    "thumbnail": "assets/thumbnails/dexskydive-curve.jpg",
+    "id": "dexskydive-curve",
+    "source": "videos/dexskydive-curve.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "The author reports that Skydive draws a curve to set 16 joint angles in one stroke. Between 00:06 and 00:12, the simulated hand changes pose and the displayed thumb-to-index fingertip distance drops from 106.4 to 25.1 mm.",
+    "zh": "作者称，Skydive 在界面上画一条曲线就能设置 16 个关节角度。00:06 至 00:12，仿真手改变手势，界面显示拇指与食指指尖的距离从 106.4 毫米缩短到 25.1 毫米。"
+  },
+  {
+    "kind": "video",
     "name": "DexSkydive · A simulated Wuji hand spins a pen",
     "name_zh": "DexSkydive · 仿真灵巧手转笔与实时关节曲线",
     "author": "咕噜船长",

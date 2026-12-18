@@ -36,6 +36,8 @@ The interface lets Skydive inspect joint curves and type commands to change the 
 
 [Controls / 操作说明](https://github.com/gulucaptain/DexDive/blob/bea118052ad73dbbb50a7f2ca8fcd589d5e96988/README.md)
 
+<img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> [DexSkydive · Draw one curve to pose a simulated hand](https://www.xiaohongshu.com/explore/6b24a4ef00000000130089b5) / 作者称，Skydive 在界面上画一条曲线就能设置 16 个关节角度。00:06 至 00:12，仿真手改变手势，界面显示拇指与食指指尖的距离从 106.4 毫米缩短到 25.1 毫米。
+
 <img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> [DexSkydive · A simulated Wuji hand spins a pen](https://www.xiaohongshu.com/explore/6b24954b00000000290131d4) / 作者演示为 Skydive 设计的转笔界面。00:49，仿真灵巧手在指间转动笔杆，画面下方同步显示各手指的关节曲线。仅凭录像无法确认每条指令由谁发出。
 
 ## embodive

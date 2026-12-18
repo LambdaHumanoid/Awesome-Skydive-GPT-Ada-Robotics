@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b25622c000000000c00d5e5"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797631598/elapsed.svg" alt="Last check 2026-12-19 06:06:38 UTC+8" title="2026-12-19 06:06:38 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b25622c000000000c00d5e5"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797635290/elapsed.svg" alt="Last check 2026-12-19 07:08:10 UTC+8" title="2026-12-19 07:08:10 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b25622c000000000c00d5e5">rua · A six-axis arm lifts a blackboard eraser</a></b>
 
 **232 Skydive projects and demos**　·　Currently checking for new posts **every 60 minutes**
@@ -529,6 +529,9 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
 
 - **[RoboParty RUA 0.3](https://github.com/Roboparty/skydive-RUA)**　`GitHub`<br>
   In two MuJoCo recordings, Skydive presses red then blue, or switches to yellow then green when the operator changes the goal mid-motion. RoboParty reports 3 passes in 9 development attempts across two layouts and several revisions. Five attempts had connection or video problems and one stalled after yellow.
+
+- **[Robot AGENTS.md · Debugging in simulation and on hardware](https://github.com/XiaohanLei/robot-agents.md)**　`GitHub`<br>
+  Drawing on experience controlling robots with Skydive, XiaohanLei explains how to test small changes, reuse existing tools and retain required safety checks. The guide distinguishes permission to run a simulation from permission to move hardware.
 
 - **[Connect Skydive to a Unitree G1-D console](https://github.com/SII-ESILab/g1d-skydive)**　`GitHub`<br>
   ESI LAB explains how to preview the console offline and connect an existing G1-D backend. In the recorded cup-and-ball trial, Skydive selected skills on screen and an operator confirmed success from the full-resolution video.

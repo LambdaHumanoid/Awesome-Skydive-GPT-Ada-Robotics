@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b25622c000000000c00d5e5"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797631598/elapsed.svg" alt="上次巡检 2026-12-19 06:06:38 UTC+8" title="2026-12-19 06:06:38 UTC+8" width="440"></a>
+<a href="https://www.xiaohongshu.com/explore/6b25622c000000000c00d5e5"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797635290/elapsed.svg" alt="上次巡检 2026-12-19 07:08:10 UTC+8" title="2026-12-19 07:08:10 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b25622c000000000c00d5e5">rua · 六轴机械臂抓起黑板擦</a></b>
@@ -532,6 +532,9 @@
 
 - **[RoboParty RUA 0.3 仿真按键与中途改目标](https://github.com/Roboparty/skydive-RUA)**　`GitHub`<br>
   两段 MuJoCo 录像中，Skydive 一次依次按下红、蓝两键，另一次在操作员中途更改目标后改按黄、绿两键。RoboParty 在两种布局、多个版本上共尝试 9 次，3 次通过，5 次遇到连接或视频问题，1 次按下黄键后停滞。
+
+- **[Robot AGENTS.md · 仿真与真机调试指南](https://github.com/XiaohanLei/robot-agents.md)**　`GitHub`<br>
+  XiaohanLei 结合用 Skydive 控制机器人的经历，介绍如何用现有工具逐项测试小改动，并保留必要的安全检查。指南强调，获准运行仿真并不代表可以启动真机。
 
 - **[将 Skydive 接入宇树 G1-D 控制台](https://github.com/SII-ESILab/g1d-skydive)**　`GitHub`<br>
   上海创智学院 ESI LAB 介绍如何离线预览控制台并接入已有的 G1-D 控制系统。在红球入杯实验中，Skydive 通过屏幕选择技能，最终由操作员回看高清录像确认成功。

@@ -8,7 +8,7 @@
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b24a4ef00000000130089b5">DexSkydive · 一笔画出曲线，控制仿真灵巧手的 16 个关节</a></b>
 
-收录 **214 个项目与演示** · 每 **30 分钟**搜帖
+收录 **214 个项目与演示** · 每 **60 分钟**搜帖
 
 [任务](#按任务浏览) · [能力](#skydive-到底能做到什么程度) · [纠错](#失败与纠错) · [指南](docs/projects.md) · [投稿](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=resource.yml) · [EN](README.md)
 

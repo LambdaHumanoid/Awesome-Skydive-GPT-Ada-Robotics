@@ -3,7 +3,7 @@
 
 <div align="center">
 
-${freshness}收录 **$work_count 个项目与演示** · 每 **30 分钟**搜帖
+${freshness}收录 **$work_count 个项目与演示** · 每 **60 分钟**搜帖
 
 [任务](#按任务浏览) · [能力](#skydive-到底能做到什么程度) · [纠错](#失败与纠错) · [指南](docs/projects.md) · [投稿](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=resource.yml) · [EN](README.md)
 

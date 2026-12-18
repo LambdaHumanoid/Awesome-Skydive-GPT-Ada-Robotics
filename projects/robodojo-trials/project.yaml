@@ -1,0 +1,17 @@
+kind: project
+name: Skydive RoboDojo Trials · Three views of two ARX X5 arms
+name_zh: Skydive RoboDojo Trials · 三视角控制双 ARX X5 机械臂
+author: zk-yue
+url: https://github.com/zk-yue/skydive-robodojo-trials
+added: 2026-12-19
+description:
+  en: Skydive uses three camera feeds in a browser to control two ARX X5 arms in Isaac Sim. The repository includes the console, a fixed starting layout for conveyor trials and recordings of two tasks scored by RoboDojo.
+  zh: Skydive 通过浏览器中的三路相机画面操控 Isaac Sim 里的两台 ARX X5 机械臂。仓库提供控制台、传送带任务的固定初始布局，以及两段由 RoboDojo 判定结果的录像。
+environment: [simulation]
+embodiment: [dual-arm]
+platforms: [robodojo, isaac-sim, arx-x5]
+controls: [gui]
+tasks: [grasping, sorting]
+evidence:
+  instructions: https://github.com/zk-yue/skydive-robodojo-trials/blob/2ee2eab39b9922b31b340a35fcf834eb331d1aea/README.md
+  demonstrated: https://github.com/zk-yue/skydive-robodojo-trials/releases/tag/demo

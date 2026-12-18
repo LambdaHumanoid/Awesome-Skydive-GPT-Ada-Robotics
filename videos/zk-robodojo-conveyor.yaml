@@ -1,0 +1,19 @@
+kind: video
+name: RoboDojo · Match the first object on a conveyor
+name_zh: RoboDojo · 在传送带上抓取与首件匹配的物体
+author: zk-yue
+url: https://github.com/zk-yue/skydive-robodojo-trials/releases/download/demo/match-and-pick-from-conveyor.mp4
+image: https://raw.githubusercontent.com/zk-yue/skydive-robodojo-trials/2ee2eab39b9922b31b340a35fcf834eb331d1aea/docs/demos/match-and-pick-from-conveyor.gif
+added: 2026-12-19
+project: robodojo-trials
+description:
+  en: Skydive had to remember the first item on the belt and pick up a matching one. A wrist camera shows a green object between the gripper fingers. The author reports that the run failed the RoboDojo check.
+  zh: 任务要求记住传送带上的首件物体，再抓取与它匹配的物体。腕部画面中，两根夹指之间可见绿色物体。作者报告本次尝试未通过 RoboDojo 判定。
+environment: [simulation]
+embodiment: [dual-arm]
+platforms: [robodojo, isaac-sim, arx-x5]
+controls: [gui]
+tasks: [grasping]
+outcome: failure
+evidence:
+  demonstrated: https://github.com/zk-yue/skydive-robodojo-trials/blob/2ee2eab39b9922b31b340a35fcf834eb331d1aea/README.md#match-and-pick-from-conveyor

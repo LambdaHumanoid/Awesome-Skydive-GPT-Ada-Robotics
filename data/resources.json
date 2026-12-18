@@ -42,6 +42,46 @@
     "zh": "Skydive 通过非官方客户端 Freefall 根据截图选择七个预设动作。一只机械臂扶住离心管，另一只旋松并提起管盖。五次仿真均通过 AutoBio 判定，录像展示种子 101 的试验。"
   },
   {
+    "kind": "project",
+    "name": "Skydive RoboDojo Trials · Three views of two ARX X5 arms",
+    "name_zh": "Skydive RoboDojo Trials · 三视角控制双 ARX X5 机械臂",
+    "author": "zk-yue",
+    "url": "https://github.com/zk-yue/skydive-robodojo-trials",
+    "added": "2026-12-19",
+    "description": {
+      "en": "Skydive uses three camera feeds in a browser to control two ARX X5 arms in Isaac Sim. The repository includes the console, a fixed starting layout for conveyor trials and recordings of two tasks scored by RoboDojo.",
+      "zh": "Skydive 通过浏览器中的三路相机画面操控 Isaac Sim 里的两台 ARX X5 机械臂。仓库提供控制台、传送带任务的固定初始布局，以及两段由 RoboDojo 判定结果的录像。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim",
+      "arx-x5"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "tasks": [
+      "grasping",
+      "sorting"
+    ],
+    "evidence": {
+      "instructions": "https://github.com/zk-yue/skydive-robodojo-trials/blob/2ee2eab39b9922b31b340a35fcf834eb331d1aea/README.md",
+      "demonstrated": "https://github.com/zk-yue/skydive-robodojo-trials/releases/tag/demo"
+    },
+    "id": "robodojo-trials",
+    "source": "projects/robodojo-trials/project.yaml",
+    "source_platform": "GitHub",
+    "category": "simulation",
+    "en": "Skydive uses three camera feeds in a browser to control two ARX X5 arms in Isaac Sim. The repository includes the console, a fixed starting layout for conveyor trials and recordings of two tasks scored by RoboDojo.",
+    "zh": "Skydive 通过浏览器中的三路相机画面操控 Isaac Sim 里的两台 ARX X5 机械臂。仓库提供控制台、传送带任务的固定初始布局，以及两段由 RoboDojo 判定结果的录像。"
+  },
+  {
     "kind": "video",
     "name": "rua · A six-axis arm lifts a blackboard eraser",
     "name_zh": "rua · 六轴机械臂抓起黑板擦",
@@ -228,6 +268,88 @@
     "category": "video",
     "en": "In this 89-second LIBERO run, Skydive chose 30 clicks and 8 double-clicks using two camera views and on-screen guidance. The authors visually confirmed that the cheese was inside the middle drawer at the end of this single trial.",
     "zh": "在这段 89 秒的 LIBERO 仿真录像中，Skydive 根据双视角画面和屏幕提示执行了 30 次单击和 8 次双击。作者通过画面确认，这次试验结束时奶油奶酪已放进中层抽屉。"
+  },
+  {
+    "kind": "video",
+    "name": "RoboDojo · Match the first object on a conveyor",
+    "name_zh": "RoboDojo · 在传送带上抓取与首件匹配的物体",
+    "author": "zk-yue",
+    "url": "https://github.com/zk-yue/skydive-robodojo-trials/releases/download/demo/match-and-pick-from-conveyor.mp4",
+    "image": "https://raw.githubusercontent.com/zk-yue/skydive-robodojo-trials/2ee2eab39b9922b31b340a35fcf834eb331d1aea/docs/demos/match-and-pick-from-conveyor.gif",
+    "added": "2026-12-19",
+    "project": "robodojo-trials",
+    "description": {
+      "en": "Skydive had to remember the first item on the belt and pick up a matching one. A wrist camera shows a green object between the gripper fingers. The author reports that the run failed the RoboDojo check.",
+      "zh": "任务要求记住传送带上的首件物体，再抓取与它匹配的物体。腕部画面中，两根夹指之间可见绿色物体。作者报告本次尝试未通过 RoboDojo 判定。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim",
+      "arx-x5"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "tasks": [
+      "grasping"
+    ],
+    "outcome": "failure",
+    "evidence": {
+      "demonstrated": "https://github.com/zk-yue/skydive-robodojo-trials/blob/2ee2eab39b9922b31b340a35fcf834eb331d1aea/README.md#match-and-pick-from-conveyor"
+    },
+    "id": "zk-robodojo-conveyor",
+    "source": "videos/zk-robodojo-conveyor.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Skydive had to remember the first item on the belt and pick up a matching one. A wrist camera shows a green object between the gripper fingers. The author reports that the run failed the RoboDojo check.",
+    "zh": "任务要求记住传送带上的首件物体，再抓取与它匹配的物体。腕部画面中，两根夹指之间可见绿色物体。作者报告本次尝试未通过 RoboDojo 判定。"
+  },
+  {
+    "kind": "video",
+    "name": "RoboDojo · Arrange four digits to make the largest number",
+    "name_zh": "RoboDojo · 把四个数字排成最大数",
+    "author": "zk-yue",
+    "url": "https://github.com/zk-yue/skydive-robodojo-trials/releases/download/demo/arrange-largest-number.mp4",
+    "image": "https://raw.githubusercontent.com/zk-yue/skydive-robodojo-trials/2ee2eab39b9922b31b340a35fcf834eb331d1aea/docs/demos/arrange-largest-number.gif",
+    "added": "2026-12-19",
+    "project": "robodojo-trials",
+    "description": {
+      "en": "Skydive placed the four digits on circular pads. The recording shows the row of digits between the two arms. RoboDojo marked the arrangement correct.",
+      "zh": "Skydive 将四个数字放到圆形底座上。录像中，数字在两台机械臂之间排成一行。RoboDojo 判定排列正确。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim",
+      "arx-x5"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "tasks": [
+      "sorting"
+    ],
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://github.com/zk-yue/skydive-robodojo-trials/blob/2ee2eab39b9922b31b340a35fcf834eb331d1aea/README.md#arrange-largest-number"
+    },
+    "id": "zk-robodojo-digits",
+    "source": "videos/zk-robodojo-digits.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Skydive placed the four digits on circular pads. The recording shows the row of digits between the two arms. RoboDojo marked the arrangement correct.",
+    "zh": "Skydive 将四个数字放到圆形底座上。录像中，数字在两台机械臂之间排成一行。RoboDojo 判定排列正确。"
   },
   {
     "kind": "video",
@@ -1549,8 +1671,8 @@
       "at": "00:09"
     },
     "description": {
-      "en": "The author reports feeding RGB video and local point clouds to Skydive and using MINCO to refine the flight path. The first-person view shows a simulated X500 weaving between trees with no global map supplied, according to the author.",
-      "zh": "作者称将 RGB 视频流和局部点云输入 Skydive，再用 MINCO 在线优化飞行轨迹。第一视角画面展示了仿真 X500 在树木之间穿行的过程。作者称未提供全局地图。"
+      "en": "The author reports feeding RGB video and local point clouds to Skydive and using MINCO to refine the flight path. The author reports flying the simulated X500 through trees at 3 m/s without a global map, with about 500 ms from RGB input to the first control command.",
+      "zh": "作者称将 RGB 视频流和局部点云输入 Skydive，再用 MINCO 在线优化飞行轨迹。第一视角画面展示了仿真 X500 在树木之间穿行的过程。作者称未提供全局地图，飞行速度为每秒 3 米，从 RGB 输入到首条控制指令约需 500 毫秒。"
     },
     "environment": [
       "simulation"
@@ -1571,8 +1693,8 @@
     "source_platform": "小红书",
     "category": "video",
     "outcome": "unknown",
-    "en": "The author reports feeding RGB video and local point clouds to Skydive and using MINCO to refine the flight path. The first-person view shows a simulated X500 weaving between trees with no global map supplied, according to the author.",
-    "zh": "作者称将 RGB 视频流和局部点云输入 Skydive，再用 MINCO 在线优化飞行轨迹。第一视角画面展示了仿真 X500 在树木之间穿行的过程。作者称未提供全局地图。"
+    "en": "The author reports feeding RGB video and local point clouds to Skydive and using MINCO to refine the flight path. The author reports flying the simulated X500 through trees at 3 m/s without a global map, with about 500 ms from RGB input to the first control command.",
+    "zh": "作者称将 RGB 视频流和局部点云输入 Skydive，再用 MINCO 在线优化飞行轨迹。第一视角画面展示了仿真 X500 在树木之间穿行的过程。作者称未提供全局地图，飞行速度为每秒 3 米，从 RGB 输入到首条控制指令约需 500 毫秒。"
   },
   {
     "kind": "video",

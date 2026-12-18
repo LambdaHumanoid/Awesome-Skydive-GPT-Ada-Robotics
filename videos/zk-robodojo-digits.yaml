@@ -1,0 +1,19 @@
+kind: video
+name: RoboDojo · Arrange four digits to make the largest number
+name_zh: RoboDojo · 把四个数字排成最大数
+author: zk-yue
+url: https://github.com/zk-yue/skydive-robodojo-trials/releases/download/demo/arrange-largest-number.mp4
+image: https://raw.githubusercontent.com/zk-yue/skydive-robodojo-trials/2ee2eab39b9922b31b340a35fcf834eb331d1aea/docs/demos/arrange-largest-number.gif
+added: 2026-12-19
+project: robodojo-trials
+description:
+  en: Skydive placed the four digits on circular pads. The recording shows the row of digits between the two arms. RoboDojo marked the arrangement correct.
+  zh: Skydive 将四个数字放到圆形底座上。录像中，数字在两台机械臂之间排成一行。RoboDojo 判定排列正确。
+environment: [simulation]
+embodiment: [dual-arm]
+platforms: [robodojo, isaac-sim, arx-x5]
+controls: [gui]
+tasks: [sorting]
+outcome: success
+evidence:
+  demonstrated: https://github.com/zk-yue/skydive-robodojo-trials/blob/2ee2eab39b9922b31b340a35fcf834eb331d1aea/README.md#arrange-largest-number

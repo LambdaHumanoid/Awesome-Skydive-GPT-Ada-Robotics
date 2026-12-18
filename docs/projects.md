@@ -2,6 +2,18 @@
 
 [Back to Top 10](../README.md) · [返回中文榜单](../README.zh-CN.md) · [Setup / 环境准备](start.md)
 
+## robodojo-trials
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Skydive RoboDojo Trials · Three views of two ARX X5 arms](https://github.com/zk-yue/skydive-robodojo-trials)
+
+Skydive uses three camera feeds in a browser to control two ARX X5 arms in Isaac Sim. The repository includes the console, a fixed starting layout for conveyor trials and recordings of two tasks scored by RoboDojo. / Skydive 通过浏览器中的三路相机画面操控 Isaac Sim 里的两台 ARX X5 机械臂。仓库提供控制台、传送带任务的固定初始布局，以及两段由 RoboDojo 判定结果的录像。
+
+[Controls / 操作说明](https://github.com/zk-yue/skydive-robodojo-trials/blob/2ee2eab39b9922b31b340a35fcf834eb331d1aea/README.md)
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [RoboDojo · Match the first object on a conveyor](https://github.com/zk-yue/skydive-robodojo-trials/releases/download/demo/match-and-pick-from-conveyor.mp4) / 任务要求记住传送带上的首件物体，再抓取与它匹配的物体。腕部画面中，两根夹指之间可见绿色物体。作者报告本次尝试未通过 RoboDojo 判定。
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [RoboDojo · Arrange four digits to make the largest number](https://github.com/zk-yue/skydive-robodojo-trials/releases/download/demo/arrange-largest-number.mp4) / Skydive 将四个数字放到圆形底座上。录像中，数字在两台机械臂之间排成一行。RoboDojo 判定排列正确。
+
 ## solved-dive
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Solved-Dive · Guide a simulated arm from two camera views](https://github.com/RoboXYZ/Solved-Dive)

@@ -7,8 +7,8 @@ added: 2026-12-18
 indexed_at: "2026-12-18T23:09:19+08:00"
 frame: {at: "00:09"}
 description:
-  en: The author reports feeding RGB video and local point clouds to Skydive and using MINCO to refine the flight path. The first-person view shows a simulated X500 weaving between trees with no global map supplied, according to the author.
-  zh: 作者称将 RGB 视频流和局部点云输入 Skydive，再用 MINCO 在线优化飞行轨迹。第一视角画面展示了仿真 X500 在树木之间穿行的过程。作者称未提供全局地图。
+  en: The author reports feeding RGB video and local point clouds to Skydive and using MINCO to refine the flight path. The author reports flying the simulated X500 through trees at 3 m/s without a global map, with about 500 ms from RGB input to the first control command.
+  zh: 作者称将 RGB 视频流和局部点云输入 Skydive，再用 MINCO 在线优化飞行轨迹。第一视角画面展示了仿真 X500 在树木之间穿行的过程。作者称未提供全局地图，飞行速度为每秒 3 米，从 RGB 输入到首条控制指令约需 500 毫秒。
 environment: [simulation]
 embodiment: [drone]
 tasks: [navigation]

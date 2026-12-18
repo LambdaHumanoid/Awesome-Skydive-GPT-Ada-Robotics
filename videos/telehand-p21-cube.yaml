@@ -1,0 +1,17 @@
+kind: video
+name: TeleHand Pro P21 · Two simulated hands turn a puzzle cube
+name_zh: TeleHand Pro P21 · 两只仿真灵巧手协作拧魔方
+author: Sean 雷雄
+url: https://www.xiaohongshu.com/explore/6b251daa00000000290137bf
+added: 2026-12-18
+indexed_at: "2026-12-18T20:05:04+08:00"
+frame: {at: "00:52"}
+description:
+  en: Skydive operates two simulated TeleHand Pro P21 hands through an on-screen panel. One hand lifts and supports the cube while the other grips the top layer to turn it. The author reports using low-level hand skills.
+  zh: Skydive 通过屏幕上的控制面板操控两只仿真 TeleHand Pro P21 灵巧手。一只手拿起并托住魔方，另一只手抓住顶层尝试旋转。作者说明演示使用了底层操作技能。
+environment: [simulation]
+embodiment: [dual-arm, dexterous-hand]
+tasks: [manipulation, grasping]
+controls: [gui]
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b251daa00000000290137bf

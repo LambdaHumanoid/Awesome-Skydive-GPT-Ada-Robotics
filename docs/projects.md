@@ -332,6 +332,8 @@ A browser shows RoboDojo camera views and a Python editor for controlling two ar
 
 [Original post / 原帖](https://www.xiaohongshu.com/explore/6b212c73000000002a005eb8) · [Controls / 操作说明](https://github.com/HexaFuture/SkyRUA) · [Preview / 原图](https://github.com/HexaFuture/SkyRUA/blob/main/docs/skyrua_demo1.webp)
 
+<img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> [SkyRUA · Play tic-tac-toe and the xylophone side by side](https://www.xiaohongshu.com/explore/6b249aa9000000000b0077d1) / Skydive 在 SkyRUA 中为两个 RoboDojo 场景编写 Python 代码，一组双臂在井字棋盘上放圆环，另一组敲木琴。01:18 和 01:22，木琴和井字棋任务先后获得 100 分。
+
 <img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> [Run two RoboDojo tasks side by side](https://www.xiaohongshu.com/explore/6b215b36000000000401c17b) / Skydive 在同一网页为两个仿真场景编写 Python，按红、绿、蓝顺序揭杯，并把数字排成最大数。RoboDojo 两项均给出 100 分。
 
 <img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> [Pass a broom between arms to sweep blocks](https://www.xiaohongshu.com/explore/6b224144000000000202d4c6) / Skydive 在 SkyRUA 中编写 Python 指令，让左臂夹起扫帚，再交给右臂。RoboDojo 的任务目标是把彩色积木扫进簸箕。

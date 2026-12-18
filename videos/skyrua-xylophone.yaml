@@ -1,0 +1,23 @@
+kind: video
+name: SkyRUA · Play tic-tac-toe and the xylophone side by side
+name_zh: SkyRUA · 双臂并行下井字棋、敲木琴
+author: 樱花雪
+url: https://www.xiaohongshu.com/explore/6b249aa9000000000b0077d1
+project: skyrua
+added: 2026-12-18
+indexed_at: "2026-12-18T10:45:31+08:00"
+frame: {at: "01:14"}
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [manipulation, pick-and-place]
+platforms: [robodojo, browser]
+controls: [gui, python]
+description:
+  en: Skydive writes Python for two RoboDojo scenes in SkyRUA. One pair of arms places rings on a tic-tac-toe board while another plays the xylophone. RoboDojo awards 100 points for each task at 01:18 and 01:22.
+  zh: Skydive 在 SkyRUA 中为两个 RoboDojo 场景编写 Python 代码，一组双臂在井字棋盘上放圆环，另一组敲木琴。01:18 和 01:22，木琴和井字棋任务先后获得 100 分。
+incident:
+  en: The third strike misses when the mallet shaft hits the frame. Skydive changes the angle and retries keys three through eight.
+  zh: 01:08，槌杆先撞到琴框，第三下未计分。随后 Skydive 调整槌头角度，从第三个音重敲到第八个音。
+outcome: success
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b249aa9000000000b0077d1

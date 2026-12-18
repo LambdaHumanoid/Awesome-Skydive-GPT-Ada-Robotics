@@ -1,0 +1,16 @@
+kind: tool
+name: RUA Sim Cockpit for Franka Panda
+name_zh: RUA Sim Cockpit 机械臂仿真控制台
+author: Yizhizhii
+url: https://github.com/Yizhizhii/rua-sim-cockpit
+added: 2026-12-18
+description:
+  en: The browser interface gives Skydive camera views and keyboard controls for carrying water or grasping a lunchbox in MuJoCo. A person can take over from a separate panel. The bundled demo uses a simulated agent.
+  zh: 网页控制台为 Skydive 提供相机画面和按键控制，可在 MuJoCo 中操控 Franka Panda 端水或抓取饭盒。人可以通过独立面板接管。随附演示使用模拟智能体。
+environment: [simulation]
+embodiment: [single-arm]
+tasks: [manipulation, grasping]
+platforms: [mujoco, browser]
+controls: [keyboard, gui]
+evidence:
+  related: https://github.com/Yizhizhii/rua-sim-cockpit/blob/4875aab3d136242c0ef09633420d475500679727/README.md

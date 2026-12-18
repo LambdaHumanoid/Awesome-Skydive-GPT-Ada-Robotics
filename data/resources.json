@@ -606,6 +606,45 @@
     "zh": "Xynova Robotics 通过语音让 Skydive 编排一组手势，并在 Prima 1 灵巧手真机上执行。01:04，控制台并排显示手部模型和真机画面，可以对照各手指的姿态。"
   },
   {
+    "kind": "tool",
+    "name": "RUA Sim Cockpit for Franka Panda",
+    "name_zh": "RUA Sim Cockpit 机械臂仿真控制台",
+    "author": "Yizhizhii",
+    "url": "https://github.com/Yizhizhii/rua-sim-cockpit",
+    "added": "2026-12-18",
+    "description": {
+      "en": "The browser interface gives Skydive camera views and keyboard controls for carrying water or grasping a lunchbox in MuJoCo. A person can take over from a separate panel. The bundled demo uses a simulated agent.",
+      "zh": "网页控制台为 Skydive 提供相机画面和按键控制，可在 MuJoCo 中操控 Franka Panda 端水或抓取饭盒。人可以通过独立面板接管。随附演示使用模拟智能体。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "manipulation",
+      "grasping"
+    ],
+    "platforms": [
+      "mujoco",
+      "browser"
+    ],
+    "controls": [
+      "keyboard",
+      "gui"
+    ],
+    "evidence": {
+      "related": "https://github.com/Yizhizhii/rua-sim-cockpit/blob/4875aab3d136242c0ef09633420d475500679727/README.md"
+    },
+    "id": "rua-sim-cockpit",
+    "source": "resources/rua-sim-cockpit.yaml",
+    "source_platform": "GitHub",
+    "category": "building",
+    "en": "The browser interface gives Skydive camera views and keyboard controls for carrying water or grasping a lunchbox in MuJoCo. A person can take over from a separate panel. The bundled demo uses a simulated agent.",
+    "zh": "网页控制台为 Skydive 提供相机画面和按键控制，可在 MuJoCo 中操控 Franka Panda 端水或抓取饭盒。人可以通过独立面板接管。随附演示使用模拟智能体。"
+  },
+  {
     "kind": "guide",
     "name": "Skydive prompts for an RM65 arm and SG100 hand",
     "name_zh": "RM65 机械臂与 SG100 灵巧手的 Skydive 操作提示词",

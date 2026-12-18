@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b24a4ef00000000130089b5"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797580824/elapsed.svg" alt="上次巡检 2026-12-18 16:00:24 UTC+8" title="2026-12-18 16:00:24 UTC+8" width="440"></a>
+<a href="https://www.xiaohongshu.com/explore/6b24a4ef00000000130089b5"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797584714/elapsed.svg" alt="上次巡检 2026-12-18 17:05:14 UTC+8" title="2026-12-18 17:05:14 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b24a4ef00000000130089b5">DexSkydive · 一笔画出曲线，控制仿真灵巧手的 16 个关节</a></b>
@@ -500,6 +500,9 @@
 
 - **[将 Skydive 接入宇树 G1-D 控制台](https://github.com/SII-ESILab/g1d-skydive)**　`GitHub`<br>
   上海创智学院 ESI LAB 介绍如何离线预览控制台并接入已有的 G1-D 控制系统。在红球入杯实验中，Skydive 通过屏幕选择技能，最终由操作员回看高清录像确认成功。
+
+- **[RUA Sim Cockpit 机械臂仿真控制台](https://github.com/Yizhizhii/rua-sim-cockpit)**　`GitHub`<br>
+  网页控制台为 Skydive 提供相机画面和按键控制，可在 MuJoCo 中操控 Franka Panda 端水或抓取饭盒。人可以通过独立面板接管。随附演示使用模拟智能体。
 
 - **[RM65 机械臂与 SG100 灵巧手的 Skydive 操作提示词](https://github.com/voltyyyyyy/RUAinterfacesg100)**　`GitHub`<br>
   该项目在 jimmy-h16 的控制台基础上适配 RM65 与 SG100，分别提供仿真和真机提示词，说明如何核对运行模式、相机画面和指令回执。

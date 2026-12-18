@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b24a4ef00000000130089b5"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797580824/elapsed.svg" alt="Last check 2026-12-18 16:00:24 UTC+8" title="2026-12-18 16:00:24 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b24a4ef00000000130089b5"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797584714/elapsed.svg" alt="Last check 2026-12-18 17:05:14 UTC+8" title="2026-12-18 17:05:14 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b24a4ef00000000130089b5">DexSkydive · Draw one curve to pose a simulated hand</a></b>
 
 **215 Skydive projects and demos**　·　Currently checking for new posts **every 60 minutes**
@@ -497,6 +497,9 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
 
 - **[Connect Skydive to a Unitree G1-D console](https://github.com/SII-ESILab/g1d-skydive)**　`GitHub`<br>
   ESI LAB explains how to preview the console offline and connect an existing G1-D backend. In the recorded cup-and-ball trial, Skydive selected skills on screen and an operator confirmed success from the full-resolution video.
+
+- **[RUA Sim Cockpit for Franka Panda](https://github.com/Yizhizhii/rua-sim-cockpit)**　`GitHub`<br>
+  The browser interface gives Skydive camera views and keyboard controls for carrying water or grasping a lunchbox in MuJoCo. A person can take over from a separate panel. The bundled demo uses a simulated agent.
 
 - **[Skydive prompts for an RM65 arm and SG100 hand](https://github.com/voltyyyyyy/RUAinterfacesg100)**　`GitHub`<br>
   This adaptation of jimmy-h16’s dashboard provides separate prompts for simulation and hardware. It explains how to check the active mode and compare camera views with command feedback.

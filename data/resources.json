@@ -303,6 +303,7 @@
     "evidence": {
       "demonstrated": "https://github.com/zk-yue/skydive-robodojo-trials/blob/2ee2eab39b9922b31b340a35fcf834eb331d1aea/README.md#match-and-pick-from-conveyor"
     },
+    "thumbnail": "assets/thumbnails/zk-robodojo-conveyor.jpg",
     "id": "zk-robodojo-conveyor",
     "source": "videos/zk-robodojo-conveyor.yaml",
     "source_platform": "GitHub",
@@ -344,6 +345,7 @@
     "evidence": {
       "demonstrated": "https://github.com/zk-yue/skydive-robodojo-trials/blob/2ee2eab39b9922b31b340a35fcf834eb331d1aea/README.md#arrange-largest-number"
     },
+    "thumbnail": "assets/thumbnails/zk-robodojo-digits.jpg",
     "id": "zk-robodojo-digits",
     "source": "videos/zk-robodojo-digits.yaml",
     "source_platform": "GitHub",

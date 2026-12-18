@@ -25,26 +25,38 @@ class PatrolTests(unittest.TestCase):
     def test_first_failure_and_stale_results(self):
         now = datetime(2026, 12, 16, 12, tzinfo=CN)
         data = {}
+        since = (now - timedelta(days=1)).isoformat()
+        self.assertEqual(plan(data, now)["sources"]["github"]["since"], since)
         record(data, "github", "network", now, now)
         self.assertNotIn("last_discovery", data["github"])
         later = plan(data, now + timedelta(days=1))
-        self.assertEqual(later["sources"]["github"]["since"], (now - timedelta(hours=2)).isoformat())
+        self.assertEqual(later["sources"]["github"]["since"], since)
         for bad in (now, now - timedelta(hours=1), now + timedelta(hours=1), now.replace(tzinfo=None)):
             with self.assertRaises(ValueError):
                 record(data, "github", "ok", bad, now)
 
-    def test_stamp_requires_full_coverage_and_monotonic_time(self):
+    def test_stamp_requires_outcomes_and_monotonic_time(self):
         now = datetime(2026, 12, 16, 13, tzinfo=CN)
         ok = dict(x="ok", rednote="ok", github="ok")
         with TemporaryDirectory() as root:
             path = Path(root) / "last-check.json"
             self.assertEqual(stamp(now, ok, now, path), {"last_check": now.isoformat()})
             before = path.read_bytes()
-            for states in (dict(x="ok"), dict(ok, x="offline"), dict(ok, rednote="login"),
-                           dict(ok, github="partial")):
+            for states in (dict(x="ok"), dict(ok, x="unknown"), dict(ok, extra="ok")):
                 with self.assertRaises(ValueError):
                     stamp(now, states, now, path)
             for wrong in (now + timedelta(hours=1), now - timedelta(hours=1), now.replace(tzinfo=None)):
                 with self.assertRaises(ValueError):
                     stamp(wrong, ok, now, path)
             self.assertEqual(before, path.read_bytes())
+
+    def test_partial_patrol_stamps_completion_without_publishing_private_details(self):
+        start = datetime(2026, 12, 16, 13, tzinfo=CN)
+        end = start + timedelta(minutes=8)
+        states = dict(x="limited", rednote="login", github="ok")
+        with TemporaryDirectory() as root:
+            path = Path(root) / "last-check.json"
+            self.assertEqual(stamp(start, states, end, path), {"last_check": end.isoformat()})
+            self.assertNotIn("login", path.read_text())
+            with self.assertRaises(ValueError):
+                stamp(start, states, end + timedelta(minutes=1), path)

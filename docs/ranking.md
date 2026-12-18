@@ -86,15 +86,15 @@ For a newly accepted X or rednote recording or trial, set `indexed_at` once, for
 
 新收录的 X 或 rednote 演示与实验在 YAML 里填写一次 `indexed_at`，采用首次收录的北京时间，与 `added` 同日。空巡检、修订、单独新增 GitHub 项目及热度刷新均不改动新帖时间。
 
-The clock shows the coverage time of the last successful X, rednote and GitHub check. Use the exact `started` from `python -m scripts.patrol plan`. After all three searches succeed, run `python -m scripts.patrol stamp "$started" --x ok --rednote ok --github ok` before generating the pages. Publish `data/last-check.json` and both READMEs even on an empty pass. Keep the previous clock on partial coverage, login failure or a heat refresh. The featured link follows the newest original post.
+The clock shows when the latest hourly patrol finished. Save the start time from `python -m scripts.patrol plan`. After attempting all three sources, run `python -m scripts.patrol stamp "$started" --x "$x" --rednote "$rednote" --github "$github"` with each source's actual status. Publish `data/last-check.json` and regenerate both homepages even when no posts qualify or a source is unavailable. Keep separate coverage times and errors in the private cloud run log. Standalone heat updates leave the clock unchanged.
 
-计时牌显示距上次成功巡检的时间。三平台均查完后，用本轮开始时间作为已覆盖到的时间，写入独立文件。即使没有新帖，也更新两版首页。登录失效、覆盖不全或单独刷新热度时不重置。下方链接仍指向最近收录的原帖，分平台断点保存在仓库外。
+计时牌显示最近一轮巡检完成的时间。每小时分别尝试 X、小红书和 GitHub，按实际状态记录结果。即使没有新增或某个平台受限，也要在巡检完成时更新计时牌和两版首页。云端任务私有记录按平台保留失败原因和最近成功覆盖时间，恢复后补查缺口。单独刷新热度不重置巡检时间。
 
 ## Refresh · 维护
 
-Refresh public engagement once a day at 10:00 Beijing time. Cloud jobs collect public leads. The maintainer’s device checks signed-in sources and coordinates publication. GitHub Actions validates the resulting catalog. Keep browser sessions and any temporary readings outside the repository.
+Cloud tasks check public engagement daily at 10:00 Beijing time and publish verified changes directly to main after validation. Use `[skip ci]` on automated commits. Keep credentials and temporary readings out of the repository.
 
-每天北京时间 10 点集中核对一次互动量。云端收集公开线索，维护者设备核对登录来源并统一发布，GitHub Actions 负责校验目录。临时数据和登录信息不入库。
+每天北京时间 10 点在云端核对互动量，校验后直接发布到 main，自动提交带 `[skip ci]`。临时数据和登录信息不入库。
 
 1. Run `python -m scripts.refresh plan` to list eligible IDs and canonical URLs. 生成分平台核对清单。
 2. Pipe the plan to `python -m scripts.refresh github` for public GitHub stars. Review missing release records first. Use the exact catalog URL and supply only `stars` for GitHub. 对新项目先补核发布时间记录，按目录原链接提交 Star 数，发布时刻由记录提供。

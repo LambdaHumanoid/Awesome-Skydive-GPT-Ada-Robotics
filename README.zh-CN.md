@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b24a4ef00000000130089b5"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797565341/elapsed.svg" alt="上次巡检 2026-12-18 11:42:21 UTC+8" title="2026-12-18 11:42:21 UTC+8" width="440"></a>
+<a href="https://www.xiaohongshu.com/explore/6b24a4ef00000000130089b5"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797569625/elapsed.svg" alt="上次巡检 2026-12-18 12:53:45 UTC+8" title="2026-12-18 12:53:45 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b24a4ef00000000130089b5">DexSkydive · 一笔画出曲线，控制仿真灵巧手的 16 个关节</a></b>

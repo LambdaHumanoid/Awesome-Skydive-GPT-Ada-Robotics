@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b24a4ef00000000130089b5"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797565341/elapsed.svg" alt="Last check 2026-12-18 11:42:21 UTC+8" title="2026-12-18 11:42:21 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b24a4ef00000000130089b5"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797569625/elapsed.svg" alt="Last check 2026-12-18 12:53:45 UTC+8" title="2026-12-18 12:53:45 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b24a4ef00000000130089b5">DexSkydive · Draw one curve to pose a simulated hand</a></b>
 
 **214 Skydive projects and demos**　·　Currently checking for new posts **every 60 minutes**

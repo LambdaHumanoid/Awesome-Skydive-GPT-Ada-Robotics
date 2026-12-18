@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b249aa9000000000b0077d1"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797561728/elapsed.svg" alt="Last check 2026-12-18 10:42:08 UTC+8" title="2026-12-18 10:42:08 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b249aa9000000000b0077d1"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797563534/elapsed.svg" alt="Last check 2026-12-18 11:12:14 UTC+8" title="2026-12-18 11:12:14 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b249aa9000000000b0077d1">SkyRUA · Play tic-tac-toe and the xylophone side by side</a></b>
 
 **213 Skydive projects and demos**　·　Currently checking for new posts **every 30 minutes**

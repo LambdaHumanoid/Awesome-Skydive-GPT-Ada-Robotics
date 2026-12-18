@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b25622c000000000c00d5e5"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797628150/elapsed.svg" alt="Last check 2026-12-19 05:09:10 UTC+8" title="2026-12-19 05:09:10 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b25622c000000000c00d5e5"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797631598/elapsed.svg" alt="Last check 2026-12-19 06:06:38 UTC+8" title="2026-12-19 06:06:38 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b25622c000000000c00d5e5">rua · A six-axis arm lifts a blackboard eraser</a></b>
 
 **232 Skydive projects and demos**　·　Currently checking for new posts **every 60 minutes**

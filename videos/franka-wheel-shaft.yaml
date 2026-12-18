@@ -7,8 +7,8 @@ added: 2026-12-18
 indexed_at: "2026-12-18T06:12:36+08:00"
 frame: {at: "01:22"}
 description:
-  en: Skydive watches the simulation and clicks buttons to move the Franka arm and close the gripper. Gehao Zhang reports 58 clicks in two minutes and a final offset of 0.14 mm between the wheel and shaft centers.
-  zh: Skydive 观察仿真画面，点击按钮移动 Franka 机械臂并控制夹爪。作者报告，整个装配过程用时两分钟、点击 58 次，车轮中心与电机轴中心最终相差 0.14 毫米。
+  en: Skydive used 58 clicks in two minutes to align a wheel with a simulated shaft, finishing 0.14 mm off center. The project reports 20/20 passes with a median offset of 0.2 mm. The wheel snaps into place within tolerance, so this tests alignment rather than insertion force.
+  zh: Skydive 用两分钟点击 58 次，将车轮对准仿真电机轴，最终中心偏差为 0.14 毫米。项目报告 20 次试验均通过，偏差中位数为 0.2 毫米。车轮进入容差范围后自动吸附，测试的是对准能力，不涉及力控插入。
 environment: [simulation]
 embodiment: [single-arm]
 tasks: [grasping, assembly]
@@ -21,3 +21,4 @@ evidence:
   demonstrated: https://x.com/gehao_zhang_/status/2133684931205451795
 links:
   post: https://x.com/gehao_zhang_/status/2133685518210920687
+  protocol: https://github.com/GehaoZhang6/skydive-car-assembly/blob/886ab5dc8fac05adb9b5c92f32e9f5b6e9676d37/README.md

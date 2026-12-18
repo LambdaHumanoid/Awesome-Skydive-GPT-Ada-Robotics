@@ -1,6 +1,48 @@
 [
   {
     "kind": "video",
+    "name": "AutoBio · Two simulated arms unscrew a centrifuge tube cap",
+    "name_zh": "AutoBio · 仿真双臂协作旋下离心管盖",
+    "author": "HaochengWang23",
+    "url": "https://github.com/HaochengWang23/SkydivetoLab/blob/f4937529365d27c362297c5eaa0838c41f837fc0/dist/media/skydive-cap-removal-seed101-1x.mp4",
+    "image": "https://raw.githubusercontent.com/HaochengWang23/SkydivetoLab/f4937529365d27c362297c5eaa0838c41f837fc0/dist/media/cap-removal-preview.jpg",
+    "added": "2026-12-19",
+    "project": "skydivelab",
+    "description": {
+      "en": "Skydive used the unofficial Freefall client to select seven preset skills from screenshots. One arm held the tube while the other unscrewed and lifted the cap. All five simulations passed AutoBio’s checks. The recording shows seed 101.",
+      "zh": "Skydive 通过非官方客户端 Freefall 根据截图选择七个预设动作。一只机械臂扶住离心管，另一只旋松并提起管盖。五次仿真均通过 AutoBio 判定，录像展示种子 101 的试验。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "mujoco"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://github.com/HaochengWang23/SkydivetoLab/blob/f4937529365d27c362297c5eaa0838c41f837fc0/dist/media/skydive-cap-removal-seed101-1x.mp4"
+    },
+    "links": {
+      "protocol": "https://github.com/HaochengWang23/SkydivetoLab/blob/f4937529365d27c362297c5eaa0838c41f837fc0/docs/evaluation/CAP_REMOVAL_20261219.md"
+    },
+    "id": "autobio-cap-removal",
+    "source": "videos/autobio-cap-removal.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Skydive used the unofficial Freefall client to select seven preset skills from screenshots. One arm held the tube while the other unscrewed and lifted the cap. All five simulations passed AutoBio’s checks. The recording shows seed 101.",
+    "zh": "Skydive 通过非官方客户端 Freefall 根据截图选择七个预设动作。一只机械臂扶住离心管，另一只旋松并提起管盖。五次仿真均通过 AutoBio 判定，录像展示种子 101 的试验。"
+  },
+  {
+    "kind": "video",
     "name": "rua · A six-axis arm lifts a blackboard eraser",
     "name_zh": "rua · 六轴机械臂抓起黑板擦",
     "author": "代号而已🤔",
@@ -426,8 +468,8 @@
       "at": "01:22"
     },
     "description": {
-      "en": "Skydive watches the simulation and clicks buttons to move the Franka arm and close the gripper. Gehao Zhang reports 58 clicks in two minutes and a final offset of 0.14 mm between the wheel and shaft centers.",
-      "zh": "Skydive 观察仿真画面，点击按钮移动 Franka 机械臂并控制夹爪。作者报告，整个装配过程用时两分钟、点击 58 次，车轮中心与电机轴中心最终相差 0.14 毫米。"
+      "en": "Skydive used 58 clicks in two minutes to align a wheel with a simulated shaft, finishing 0.14 mm off center. The project reports 20/20 passes with a median offset of 0.2 mm. The wheel snaps into place within tolerance, so this tests alignment rather than insertion force.",
+      "zh": "Skydive 用两分钟点击 58 次，将车轮对准仿真电机轴，最终中心偏差为 0.14 毫米。项目报告 20 次试验均通过，偏差中位数为 0.2 毫米。车轮进入容差范围后自动吸附，测试的是对准能力，不涉及力控插入。"
     },
     "environment": [
       "simulation"
@@ -451,7 +493,8 @@
       "demonstrated": "https://x.com/gehao_zhang_/status/2133684931205451795"
     },
     "links": {
-      "post": "https://x.com/gehao_zhang_/status/2133685518210920687"
+      "post": "https://x.com/gehao_zhang_/status/2133685518210920687",
+      "protocol": "https://github.com/GehaoZhang6/skydive-car-assembly/blob/886ab5dc8fac05adb9b5c92f32e9f5b6e9676d37/README.md"
     },
     "image": "assets/frames/franka-wheel-shaft.jpg",
     "thumbnail": "assets/thumbnails/franka-wheel-shaft.jpg",
@@ -469,8 +512,8 @@
       "rank": 65
     },
     "category": "video",
-    "en": "Skydive watches the simulation and clicks buttons to move the Franka arm and close the gripper. Gehao Zhang reports 58 clicks in two minutes and a final offset of 0.14 mm between the wheel and shaft centers.",
-    "zh": "Skydive 观察仿真画面，点击按钮移动 Franka 机械臂并控制夹爪。作者报告，整个装配过程用时两分钟、点击 58 次，车轮中心与电机轴中心最终相差 0.14 毫米。"
+    "en": "Skydive used 58 clicks in two minutes to align a wheel with a simulated shaft, finishing 0.14 mm off center. The project reports 20/20 passes with a median offset of 0.2 mm. The wheel snaps into place within tolerance, so this tests alignment rather than insertion force.",
+    "zh": "Skydive 用两分钟点击 58 次，将车轮对准仿真电机轴，最终中心偏差为 0.14 毫米。项目报告 20 次试验均通过，偏差中位数为 0.2 毫米。车轮进入容差范围后自动吸附，测试的是对准能力，不涉及力控插入。"
   },
   {
     "kind": "video",
@@ -1681,8 +1724,8 @@
     "url": "https://github.com/Admire-ljb/AeroDive",
     "added": "2026-12-17",
     "description": {
-      "en": "AeroDive sends first-person camera views, route instructions and motion feedback from TravelUAV to Skydive through PyRUA. It turns text commands into simulated flight actions. The authors provide evaluation code but no flight results yet.",
-      "zh": "AeroDive 通过 PyRUA 将 TravelUAV 的第一视角画面、导航指令和运动反馈传给 Skydive，再把返回的文本指令转成仿真飞行动作。作者已公开评测代码，尚未发布飞行结果。"
+      "en": "AeroDive uses PyRUA to turn Skydive’s commands into simulated flights in TravelUAV. The authors report 3 successes in 5 tasks across five maps with V3.11 and 11 in the first 19 completed TropicalIsland tasks. The island sample covers only one scene.",
+      "zh": "AeroDive 通过 PyRUA 将 Skydive 的文本指令转为 TravelUAV 仿真飞行动作。作者报告，V3.11 在五张地图各飞一次，成功 3 次。另一个队列只跑完了前 19 项，成功 11 次，均来自 TropicalIsland 单一场景。"
     },
     "environment": [
       "simulation"
@@ -1697,7 +1740,11 @@
       "text"
     ],
     "evidence": {
-      "instructions": "https://github.com/Admire-ljb/AeroDive/blob/246ec90eb698314a75726bde7f1c2bc8635fd571/docs/getting-started.md"
+      "instructions": "https://github.com/Admire-ljb/AeroDive/blob/246ec90eb698314a75726bde7f1c2bc8635fd571/docs/getting-started.md",
+      "benchmarked": "https://github.com/Admire-ljb/AeroDive/blob/440526597e29c87e200a7ecdb4c1a5b918e78466/paper/cvpr/v311-results.csv"
+    },
+    "links": {
+      "protocol": "https://github.com/Admire-ljb/AeroDive/blob/440526597e29c87e200a7ecdb4c1a5b918e78466/paper/cvpr/README.md"
     },
     "id": "aerodive",
     "source": "projects/aerodive/project.yaml",
@@ -1713,8 +1760,8 @@
       "rank": 17
     },
     "category": "simulation",
-    "en": "AeroDive sends first-person camera views, route instructions and motion feedback from TravelUAV to Skydive through PyRUA. It turns text commands into simulated flight actions. The authors provide evaluation code but no flight results yet.",
-    "zh": "AeroDive 通过 PyRUA 将 TravelUAV 的第一视角画面、导航指令和运动反馈传给 Skydive，再把返回的文本指令转成仿真飞行动作。作者已公开评测代码，尚未发布飞行结果。"
+    "en": "AeroDive uses PyRUA to turn Skydive’s commands into simulated flights in TravelUAV. The authors report 3 successes in 5 tasks across five maps with V3.11 and 11 in the first 19 completed TropicalIsland tasks. The island sample covers only one scene.",
+    "zh": "AeroDive 通过 PyRUA 将 Skydive 的文本指令转为 TravelUAV 仿真飞行动作。作者报告，V3.11 在五张地图各飞一次，成功 3 次。另一个队列只跑完了前 19 项，成功 11 次，均来自 TropicalIsland 单一场景。"
   },
   {
     "kind": "video",

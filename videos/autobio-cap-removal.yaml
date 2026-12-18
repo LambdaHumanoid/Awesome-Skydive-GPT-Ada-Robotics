@@ -1,0 +1,21 @@
+kind: video
+name: AutoBio · Two simulated arms unscrew a centrifuge tube cap
+name_zh: AutoBio · 仿真双臂协作旋下离心管盖
+author: HaochengWang23
+url: https://github.com/HaochengWang23/SkydivetoLab/blob/f4937529365d27c362297c5eaa0838c41f837fc0/dist/media/skydive-cap-removal-seed101-1x.mp4
+image: https://raw.githubusercontent.com/HaochengWang23/SkydivetoLab/f4937529365d27c362297c5eaa0838c41f837fc0/dist/media/cap-removal-preview.jpg
+added: 2026-12-19
+project: skydivelab
+description:
+  en: Skydive used the unofficial Freefall client to select seven preset skills from screenshots. One arm held the tube while the other unscrewed and lifted the cap. All five simulations passed AutoBio’s checks. The recording shows seed 101.
+  zh: Skydive 通过非官方客户端 Freefall 根据截图选择七个预设动作。一只机械臂扶住离心管，另一只旋松并提起管盖。五次仿真均通过 AutoBio 判定，录像展示种子 101 的试验。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [manipulation]
+platforms: [mujoco]
+controls: [gui]
+outcome: success
+evidence:
+  demonstrated: https://github.com/HaochengWang23/SkydivetoLab/blob/f4937529365d27c362297c5eaa0838c41f837fc0/dist/media/skydive-cap-removal-seed101-1x.mp4
+links:
+  protocol: https://github.com/HaochengWang23/SkydivetoLab/blob/f4937529365d27c362297c5eaa0838c41f837fc0/docs/evaluation/CAP_REMOVAL_20261219.md

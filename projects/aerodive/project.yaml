@@ -5,11 +5,14 @@ author: Admire-ljb
 url: https://github.com/Admire-ljb/AeroDive
 added: 2026-12-17
 description:
-  en: AeroDive sends first-person camera views, route instructions and motion feedback from TravelUAV to Skydive through PyRUA. It turns text commands into simulated flight actions. The authors provide evaluation code but no flight results yet.
-  zh: AeroDive 通过 PyRUA 将 TravelUAV 的第一视角画面、导航指令和运动反馈传给 Skydive，再把返回的文本指令转成仿真飞行动作。作者已公开评测代码，尚未发布飞行结果。
+  en: AeroDive uses PyRUA to turn Skydive’s commands into simulated flights in TravelUAV. The authors report 3 successes in 5 tasks across five maps with V3.11 and 11 in the first 19 completed TropicalIsland tasks. The island sample covers only one scene.
+  zh: AeroDive 通过 PyRUA 将 Skydive 的文本指令转为 TravelUAV 仿真飞行动作。作者报告，V3.11 在五张地图各飞一次，成功 3 次。另一个队列只跑完了前 19 项，成功 11 次，均来自 TropicalIsland 单一场景。
 environment: [simulation]
 embodiment: [drone]
 tasks: [navigation]
 controls: [text]
 evidence:
   instructions: https://github.com/Admire-ljb/AeroDive/blob/246ec90eb698314a75726bde7f1c2bc8635fd571/docs/getting-started.md
+  benchmarked: https://github.com/Admire-ljb/AeroDive/blob/440526597e29c87e200a7ecdb4c1a5b918e78466/paper/cvpr/v311-results.csv
+links:
+  protocol: https://github.com/Admire-ljb/AeroDive/blob/440526597e29c87e200a7ecdb4c1a5b918e78466/paper/cvpr/README.md

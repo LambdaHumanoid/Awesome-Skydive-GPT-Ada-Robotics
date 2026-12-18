@@ -48,9 +48,9 @@ TacDive gives Skydive two camera views and browser controls for a simulated arm 
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [AeroDive · Navigate a simulated drone with Skydive](https://github.com/Admire-ljb/AeroDive)
 
-AeroDive sends first-person camera views, route instructions and motion feedback from TravelUAV to Skydive through PyRUA. It turns text commands into simulated flight actions. The authors provide evaluation code but no flight results yet. / AeroDive 通过 PyRUA 将 TravelUAV 的第一视角画面、导航指令和运动反馈传给 Skydive，再把返回的文本指令转成仿真飞行动作。作者已公开评测代码，尚未发布飞行结果。
+AeroDive uses PyRUA to turn Skydive’s commands into simulated flights in TravelUAV. The authors report 3 successes in 5 tasks across five maps with V3.11 and 11 in the first 19 completed TropicalIsland tasks. The island sample covers only one scene. / AeroDive 通过 PyRUA 将 Skydive 的文本指令转为 TravelUAV 仿真飞行动作。作者报告，V3.11 在五张地图各飞一次，成功 3 次。另一个队列只跑完了前 19 项，成功 11 次，均来自 TropicalIsland 单一场景。
 
-[Controls / 操作说明](https://github.com/Admire-ljb/AeroDive/blob/246ec90eb698314a75726bde7f1c2bc8635fd571/docs/getting-started.md)
+[Protocol / 评测规则](https://github.com/Admire-ljb/AeroDive/blob/440526597e29c87e200a7ecdb4c1a5b918e78466/paper/cvpr/README.md) · [Controls / 操作说明](https://github.com/Admire-ljb/AeroDive/blob/246ec90eb698314a75726bde7f1c2bc8635fd571/docs/getting-started.md)
 
 ## armature
 
@@ -343,6 +343,8 @@ The author reports that Skydive used the unofficial Freefall client to control a
 [![SkydiveLab · Simulated bottle pickup](../assets/thumbnails/skydivelab.jpg)](https://github.com/HaochengWang23/SkydiveLab)
 
 [Protocol / 评测规则](https://github.com/HaochengWang23/SkydiveLab/blob/60120af7cf6939440f45e6bc030beb1b0ffdddfb/evidence/skydive-direct-pick-seed17.json) · [Controls / 操作说明](https://github.com/HaochengWang23/SkydiveLab/blob/60120af7cf6939440f45e6bc030beb1b0ffdddfb/docs/AGENT_OPTIONS.md)
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [AutoBio · Two simulated arms unscrew a centrifuge tube cap](https://github.com/HaochengWang23/SkydivetoLab/blob/f4937529365d27c362297c5eaa0838c41f837fc0/dist/media/skydive-cap-removal-seed101-1x.mp4) / Skydive 通过非官方客户端 Freefall 根据截图选择七个预设动作。一只机械臂扶住离心管，另一只旋松并提起管盖。五次仿真均通过 AutoBio 判定，录像展示种子 101 的试验。
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [AutoBio · Transfer a test tube between racks](https://github.com/HaochengWang23/SkydivetoLab/blob/6abc93064e3c3a7a6766dc2a067d76d2f99d442a/dist/media/skydive-tube-transfer-seed101-1x.mp4) / Skydive 通过非官方客户端 Freefall 操控仿真机械臂转移试管。视频展示种子 101 的回放。5 次试验中有 4 次通过位置与高度检查，判分未覆盖全部松爪和安全条件。
 

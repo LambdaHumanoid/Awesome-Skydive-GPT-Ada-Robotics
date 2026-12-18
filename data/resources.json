@@ -645,6 +645,34 @@
     "zh": "网页控制台为 Skydive 提供相机画面和按键控制，可在 MuJoCo 中操控 Franka Panda 端水或抓取饭盒。人可以通过独立面板接管。随附演示使用模拟智能体。"
   },
   {
+    "kind": "tool",
+    "name": "RealWorldClaw · SkydiveBridge",
+    "name_zh": "RealWorldClaw · Skydive 桌面控制接口",
+    "author": "brianzhibo-design",
+    "url": "https://github.com/brianzhibo-design/RealWorldClaw/tree/main/software/rust-pilot",
+    "added": "2026-12-18",
+    "description": {
+      "en": "SkydiveBridge maps keyboard commands to the simulated RWC-H1A and displays a grid, reach limits and a status line. The authors report simulation and protocol tests only.",
+      "zh": "SkydiveBridge 将按键映射到 RWC-H1A 的控制指令，并显示网格、可达范围和状态栏。作者仅报告了主机仿真和协议回环测试。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "controls": [
+      "keyboard",
+      "gui"
+    ],
+    "evidence": {
+      "related": "https://github.com/brianzhibo-design/RealWorldClaw/blob/3b7ec16fe96bc2c77f8199c27bead9774498f511/software/rust-pilot/crates/rwc-brain/src/skydive.rs"
+    },
+    "id": "rwc-pilot",
+    "source": "resources/rwc-pilot.yaml",
+    "source_platform": "GitHub",
+    "category": "building",
+    "en": "SkydiveBridge maps keyboard commands to the simulated RWC-H1A and displays a grid, reach limits and a status line. The authors report simulation and protocol tests only.",
+    "zh": "SkydiveBridge 将按键映射到 RWC-H1A 的控制指令，并显示网格、可达范围和状态栏。作者仅报告了主机仿真和协议回环测试。"
+  },
+  {
     "kind": "guide",
     "name": "Skydive prompts for an RM65 arm and SG100 hand",
     "name_zh": "RM65 机械臂与 SG100 灵巧手的 Skydive 操作提示词",
@@ -664,6 +692,46 @@
     "category": "guide",
     "en": "This adaptation of jimmy-h16’s dashboard provides separate prompts for simulation and hardware. It explains how to check the active mode and compare camera views with command feedback.",
     "zh": "该项目在 jimmy-h16 的控制台基础上适配 RM65 与 SG100，分别提供仿真和真机提示词，说明如何核对运行模式、相机画面和指令回执。"
+  },
+  {
+    "kind": "video",
+    "name": "SInfra Roboplay · Stack three blocks",
+    "name_zh": "SInfra Roboplay · 一句话让机械臂堆叠三块积木",
+    "author": "Simate",
+    "url": "https://www.xiaohongshu.com/explore/6b24f82f000000001203fad9",
+    "added": "2026-12-18",
+    "indexed_at": "2026-12-18T18:08:03+08:00",
+    "frame": {
+      "at": "01:31"
+    },
+    "description": {
+      "en": "Simate asks Skydive to “stack three blocks” in a simulated two-arm workspace. The right gripper picks up the dark red cube, aligns it over the stack and releases it. The overhead and wrist views show the placement at 01:31.",
+      "zh": "Simate 在双臂仿真场景中向 Skydive 发出“stack three blocks”指令。右侧夹爪抓起深红色方块，移到积木上方对齐并松开。01:31 可从俯视和腕部画面查看落点。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "pick-and-place"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b24f82f000000001203fad9"
+    },
+    "image": "assets/frames/sinfra-three-blocks.jpg",
+    "thumbnail": "assets/thumbnails/sinfra-three-blocks.jpg",
+    "id": "sinfra-three-blocks",
+    "source": "videos/sinfra-three-blocks.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "en": "Simate asks Skydive to “stack three blocks” in a simulated two-arm workspace. The right gripper picks up the dark red cube, aligns it over the stack and releases it. The overhead and wrist views show the placement at 01:31.",
+    "zh": "Simate 在双臂仿真场景中向 Skydive 发出“stack three blocks”指令。右侧夹爪抓起深红色方块，移到积木上方对齐并松开。01:31 可从俯视和腕部画面查看落点。"
   },
   {
     "kind": "project",
@@ -905,6 +973,48 @@
     "category": "research",
     "en": "Seven MuJoCo scenarios test how quickly a Panda arm controlled through Skydive stops after a spoken correction and whether it can undo a placement. The 42 planned trials have no published Skydive scores yet.",
     "zh": "七个 MuJoCo 场景用于测量 Skydive 控制的 Panda 机械臂听到纠正指令后多久停下，以及能否撤销放置动作。计划中的 42 次试验尚未公布 Skydive 实测成绩。"
+  },
+  {
+    "kind": "video",
+    "name": "A desktop arm places a cube on a triangular block",
+    "name_zh": "桌面机械臂把方块放到三角形积木上",
+    "author": "矽客机器人刘工",
+    "url": "https://www.xiaohongshu.com/explore/6b24e97b000000000b0069db",
+    "added": "2026-12-18",
+    "indexed_at": "2026-12-18T18:08:03+08:00",
+    "frame": {
+      "at": "01:50"
+    },
+    "description": {
+      "en": "The operator asks Skydive by voice to put a cube on a triangular block. A camera feeds the desktop arm’s workspace to a control panel on the Mac. At 01:50 the cube rests on the purple block as the gripper moves clear.",
+      "zh": "作者用语音要求 Skydive 把方块放到三角形积木上。摄像头将桌面画面传到 Mac 上的机械臂控制台。01:50 可见夹爪移开，方块留在紫色积木上。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "pick-and-place"
+    ],
+    "controls": [
+      "voice",
+      "gui"
+    ],
+    "supervision": "The operator gives a spoken task instruction at 01:31.",
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b24e97b000000000b0069db"
+    },
+    "image": "assets/frames/xike-block-stack.jpg",
+    "thumbnail": "assets/thumbnails/xike-block-stack.jpg",
+    "id": "xike-block-stack",
+    "source": "videos/xike-block-stack.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "en": "The operator asks Skydive by voice to put a cube on a triangular block. A camera feeds the desktop arm’s workspace to a control panel on the Mac. At 01:50 the cube rests on the purple block as the gripper moves clear.",
+    "zh": "作者用语音要求 Skydive 把方块放到三角形积木上。摄像头将桌面画面传到 Mac 上的机械臂控制台。01:50 可见夹爪移开，方块留在紫色积木上。"
   },
   {
     "kind": "video",

@@ -1,0 +1,19 @@
+kind: video
+name: A desktop arm places a cube on a triangular block
+name_zh: 桌面机械臂把方块放到三角形积木上
+author: 矽客机器人刘工
+url: https://www.xiaohongshu.com/explore/6b24e97b000000000b0069db
+added: 2026-12-18
+indexed_at: "2026-12-18T18:08:03+08:00"
+frame: {at: "01:50"}
+description:
+  en: The operator asks Skydive by voice to put a cube on a triangular block. A camera feeds the desktop arm’s workspace to a control panel on the Mac. At 01:50 the cube rests on the purple block as the gripper moves clear.
+  zh: 作者用语音要求 Skydive 把方块放到三角形积木上。摄像头将桌面画面传到 Mac 上的机械臂控制台。01:50 可见夹爪移开，方块留在紫色积木上。
+environment: [hardware]
+embodiment: [single-arm]
+tasks: [pick-and-place]
+controls: [voice, gui]
+supervision: The operator gives a spoken task instruction at 01:31.
+outcome: success
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b24e97b000000000b0069db

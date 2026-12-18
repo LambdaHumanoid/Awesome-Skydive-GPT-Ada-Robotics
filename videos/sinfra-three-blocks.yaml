@@ -1,0 +1,18 @@
+kind: video
+name: SInfra Roboplay · Stack three blocks
+name_zh: SInfra Roboplay · 一句话让机械臂堆叠三块积木
+author: Simate
+url: https://www.xiaohongshu.com/explore/6b24f82f000000001203fad9
+added: 2026-12-18
+indexed_at: "2026-12-18T18:08:03+08:00"
+frame: {at: "01:31"}
+description:
+  en: Simate asks Skydive to “stack three blocks” in a simulated two-arm workspace. The right gripper picks up the dark red cube, aligns it over the stack and releases it. The overhead and wrist views show the placement at 01:31.
+  zh: Simate 在双臂仿真场景中向 Skydive 发出“stack three blocks”指令。右侧夹爪抓起深红色方块，移到积木上方对齐并松开。01:31 可从俯视和腕部画面查看落点。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [pick-and-place]
+controls: [gui]
+outcome: success
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b24f82f000000001203fad9

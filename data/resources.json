@@ -556,6 +556,52 @@
   },
   {
     "kind": "video",
+    "name": "Two PiPER arms unscrew a bottle cap with voice guidance",
+    "name_zh": "两台 PiPER 机械臂在持续语音指导下拧开瓶盖",
+    "author": "puky?pudding",
+    "url": "https://www.xiaohongshu.com/explore/6b250c8c000000000c00dbbc",
+    "added": "2026-12-18",
+    "indexed_at": "2026-12-18T19:09:52+08:00",
+    "frame": {
+      "at": "01:40"
+    },
+    "description": {
+      "en": "Skydive uses a front camera and two wrist views to control two PiPER arms through a web panel. One gripper holds the bottle while the other repeatedly twists and releases the cap. At 01:40 the cap and bottle are apart.",
+      "zh": "Skydive 通过前置和双腕相机画面操作网页控制台，一只夹爪固定瓶身，另一只反复夹紧、旋转、松开瓶盖。01:40 可见瓶盖与瓶身分离。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "controls": [
+      "voice",
+      "gui"
+    ],
+    "supervision": "The operator reports giving voice guidance throughout the 70-minute trial and pointing out when the cap was off.",
+    "incident": {
+      "en": "The horizontal grip slips. The operator guides a switch to an upright grip and asks the arms to separate after noticing the cap is free.",
+      "zh": "水平拧盖时容易打滑，随后改为竖直抓握。操作者发现瓶盖已松脱，提示两臂分开。"
+    },
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b250c8c000000000c00dbbc"
+    },
+    "image": "assets/frames/piper-uncap.jpg",
+    "thumbnail": "assets/thumbnails/piper-uncap.jpg",
+    "id": "piper-uncap",
+    "source": "videos/piper-uncap.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "en": "Skydive uses a front camera and two wrist views to control two PiPER arms through a web panel. One gripper holds the bottle while the other repeatedly twists and releases the cap. At 01:40 the cap and bottle are apart.",
+    "zh": "Skydive 通过前置和双腕相机画面操作网页控制台，一只夹爪固定瓶身，另一只反复夹紧、旋转、松开瓶盖。01:40 可见瓶盖与瓶身分离。"
+  },
+  {
+    "kind": "video",
     "name": "Skydive choreographs gestures for the Prima 1 robotic hand",
     "name_zh": "Skydive 为 Prima 1 灵巧手编排手势",
     "author": "Xynova Robotics (@XynovaRobotics)",
@@ -604,6 +650,34 @@
     "outcome": "unknown",
     "en": "Xynova Robotics used voice commands to have Skydive arrange a sequence of hand gestures and run it on a physical Prima 1. At 01:04 the console shows the hand model and live camera view side by side.",
     "zh": "Xynova Robotics 通过语音让 Skydive 编排一组手势，并在 Prima 1 灵巧手真机上执行。01:04，控制台并排显示手部模型和真机画面，可以对照各手指的姿态。"
+  },
+  {
+    "kind": "benchmark",
+    "name": "Robot Daily Exam · Skydive in Home",
+    "name_zh": "Robot Daily Exam · Skydive 家庭场景测试",
+    "author": "Jiaji Deng et al.",
+    "url": "https://www.robot-daily-exam.com/",
+    "added": "2026-12-18",
+    "description": {
+      "en": "In a test reported by banana, the team ran Skydive on the same ten household requests in Motors and Nav modes. Neither mode completed a request. In Nav, four submissions failed verification and six attempts timed out.",
+      "zh": "小红书作者 banana 用 Motors 和 Nav 两种控制模式分别测试了相同的 10 个家庭任务。两组均无任务完整通过。Nav 模式下 4 次提交未通过验收，另有 6 次超时。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "tasks": [
+      "navigation",
+      "manipulation"
+    ],
+    "evidence": {
+      "related": "https://www.xiaohongshu.com/explore/6b2512e2000000000f033b31"
+    },
+    "id": "robot-daily-exam",
+    "source": "resources/robot-daily-exam.yaml",
+    "source_platform": "Others",
+    "category": "research",
+    "en": "In a test reported by banana, the team ran Skydive on the same ten household requests in Motors and Nav modes. Neither mode completed a request. In Nav, four submissions failed verification and six attempts timed out.",
+    "zh": "小红书作者 banana 用 Motors 和 Nav 两种控制模式分别测试了相同的 10 个家庭任务。两组均无任务完整通过。Nav 模式下 4 次提交未通过验收，另有 6 次超时。"
   },
   {
     "kind": "tool",
@@ -914,6 +988,48 @@
     "category": "research",
     "en": "The suite offers 100 kitchen tasks and 26 tabletop tasks for a simulated Stretch 3. Skydive can submit one action at a time through a browser while a separate evaluator checks contacts, poses and action order.",
     "zh": "仿真 Stretch 3 可在 100 个厨房任务和 26 个桌面任务中接受评测。Skydive 通过浏览器逐步提交动作，独立判分程序检查接触、位姿与操作顺序。"
+  },
+  {
+    "kind": "video",
+    "name": "Tianji arms and Revo 3 hands pass a cube from left to right",
+    "name_zh": "Tianji 双臂与 Revo 3 灵巧手传递魔方",
+    "author": "多诺万",
+    "url": "https://www.xiaohongshu.com/explore/6b23ceb9000000002903e0c9",
+    "added": "2026-12-18",
+    "indexed_at": "2026-12-18T19:10:36+08:00",
+    "frame": {
+      "at": "03:10"
+    },
+    "description": {
+      "en": "In a simulated workspace, Skydive adjusts the position and orientation of each wrist and selects preset Revo 3 hand actions. The left hand lifts a cube and the right turns palm up to receive it. At 03:10 the right hand alone holds the cube.",
+      "zh": "在双臂仿真环境中，Skydive 调整两侧末端的位置和朝向，并调用 Revo 3 灵巧手的预设动作。左手提起魔方，右手翻转至掌心向上，移动到魔方下方接取。03:10 可见右手已独立托住魔方。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm",
+      "dexterous-hand"
+    ],
+    "tasks": [
+      "grasping",
+      "manipulation"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b23ceb9000000002903e0c9"
+    },
+    "image": "assets/frames/tianji-cube-handoff.jpg",
+    "thumbnail": "assets/thumbnails/tianji-cube-handoff.jpg",
+    "id": "tianji-cube-handoff",
+    "source": "videos/tianji-cube-handoff.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "en": "In a simulated workspace, Skydive adjusts the position and orientation of each wrist and selects preset Revo 3 hand actions. The left hand lifts a cube and the right turns palm up to receive it. At 03:10 the right hand alone holds the cube.",
+    "zh": "在双臂仿真环境中，Skydive 调整两侧末端的位置和朝向，并调用 Revo 3 灵巧手的预设动作。左手提起魔方，右手翻转至掌心向上，移动到魔方下方接取。03:10 可见右手已独立托住魔方。"
   },
   {
     "kind": "guide",

@@ -1,0 +1,13 @@
+kind: benchmark
+name: Robot Daily Exam · Skydive in Home
+name_zh: Robot Daily Exam · Skydive 家庭场景测试
+author: Jiaji Deng et al.
+url: https://www.robot-daily-exam.com/
+added: 2026-12-18
+description:
+  en: In a test reported by banana, the team ran Skydive on the same ten household requests in Motors and Nav modes. Neither mode completed a request. In Nav, four submissions failed verification and six attempts timed out.
+  zh: 小红书作者 banana 用 Motors 和 Nav 两种控制模式分别测试了相同的 10 个家庭任务。两组均无任务完整通过。Nav 模式下 4 次提交未通过验收，另有 6 次超时。
+environment: [simulation]
+tasks: [navigation, manipulation]
+evidence:
+  related: https://www.xiaohongshu.com/explore/6b2512e2000000000f033b31

@@ -1,0 +1,22 @@
+kind: video
+name: Two PiPER arms unscrew a bottle cap with voice guidance
+name_zh: 两台 PiPER 机械臂在持续语音指导下拧开瓶盖
+author: puky?pudding
+url: https://www.xiaohongshu.com/explore/6b250c8c000000000c00dbbc
+added: 2026-12-18
+indexed_at: "2026-12-18T19:09:52+08:00"
+frame: {at: "01:40"}
+description:
+  en: Skydive uses a front camera and two wrist views to control two PiPER arms through a web panel. One gripper holds the bottle while the other repeatedly twists and releases the cap. At 01:40 the cap and bottle are apart.
+  zh: Skydive 通过前置和双腕相机画面操作网页控制台，一只夹爪固定瓶身，另一只反复夹紧、旋转、松开瓶盖。01:40 可见瓶盖与瓶身分离。
+environment: [hardware]
+embodiment: [dual-arm]
+tasks: [manipulation]
+controls: [voice, gui]
+supervision: The operator reports giving voice guidance throughout the 70-minute trial and pointing out when the cap was off.
+incident:
+  en: The horizontal grip slips. The operator guides a switch to an upright grip and asks the arms to separate after noticing the cap is free.
+  zh: 水平拧盖时容易打滑，随后改为竖直抓握。操作者发现瓶盖已松脱，提示两臂分开。
+outcome: success
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b250c8c000000000c00dbbc

@@ -1,0 +1,18 @@
+kind: video
+name: Tianji arms and Revo 3 hands pass a cube from left to right
+name_zh: Tianji 双臂与 Revo 3 灵巧手传递魔方
+author: 多诺万
+url: https://www.xiaohongshu.com/explore/6b23ceb9000000002903e0c9
+added: 2026-12-18
+indexed_at: "2026-12-18T19:10:36+08:00"
+frame: {at: "03:10"}
+description:
+  en: In a simulated workspace, Skydive adjusts the position and orientation of each wrist and selects preset Revo 3 hand actions. The left hand lifts a cube and the right turns palm up to receive it. At 03:10 the right hand alone holds the cube.
+  zh: 在双臂仿真环境中，Skydive 调整两侧末端的位置和朝向，并调用 Revo 3 灵巧手的预设动作。左手提起魔方，右手翻转至掌心向上，移动到魔方下方接取。03:10 可见右手已独立托住魔方。
+environment: [simulation]
+embodiment: [dual-arm, dexterous-hand]
+tasks: [grasping, manipulation]
+controls: [gui]
+outcome: success
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b23ceb9000000002903e0c9

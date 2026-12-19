@@ -1,0 +1,17 @@
+kind: video
+name: Flex 2 picks up a banana and places it in a basket
+name_zh: Flex 2 灵巧手抓起香蕉放入篮中
+author: Xynova曦诺未来
+url: https://www.xiaohongshu.com/explore/6b2652dc000000001b02a385
+added: 2026-12-19
+indexed_at: "2026-12-19T18:09:03+08:00"
+description:
+  en: Xynova reports that Skydive calls existing motion skills in response to voice commands. In simulation, the right Flex 2 hand lifts a banana. At 01:41 the wrist camera shows the open hand and the banana inside the basket.
+  zh: 据曦诺未来介绍，Skydive 根据语音指令调用已有的动作技能。仿真中，Flex 2 右手抓起香蕉。01:41 的腕部相机画面显示右手已经张开，香蕉已在篮内。
+environment: [simulation]
+embodiment: [dual-arm, dexterous-hand]
+tasks: [grasping, pick-and-place]
+controls: [voice]
+outcome: success
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b2652dc000000001b02a385

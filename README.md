@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b22ac84000000001203804c"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797653360/elapsed.svg" alt="Last check 2026-12-19 12:09:20 UTC+8" title="2026-12-19 12:09:20 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b22ac84000000001203804c"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797656746/elapsed.svg" alt="Last check 2026-12-19 13:05:46 UTC+8" title="2026-12-19 13:05:46 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b22ac84000000001203804c">Skydive asks which tray to use during a single-arm transfer</a></b>
 
 **239 Skydive projects and demos**　·　Currently checking for new posts **every 60 minutes**

@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://x.com/AngchenXie/status/2133955457114947918"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797656746/elapsed.svg" alt="Last check 2026-12-19 13:05:46 UTC+8" title="2026-12-19 13:05:46 UTC+8" width="440"></a><br>
+<a href="https://x.com/AngchenXie/status/2133955457114947918"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797660052/elapsed.svg" alt="Last check 2026-12-19 14:00:52 UTC+8" title="2026-12-19 14:00:52 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/x.svg" alt="X" height="19" align="absmiddle"> <b><a href="https://x.com/AngchenXie/status/2133955457114947918">Two Skydive agents play table football on real robot arms</a></b>
 
 **241 Skydive projects and demos**　·　Currently checking for new posts **every 60 minutes**

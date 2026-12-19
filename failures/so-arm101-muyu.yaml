@@ -1,0 +1,22 @@
+kind: failure
+name: SO-ARM101 · Wooden fish trial 10
+name_zh: SO-ARM101 敲木鱼第 10 号任务
+author: oopslink
+url: https://github.com/oopslink/so-arm101/blob/main/docs/08-skydive-log.md
+added: 2026-12-19
+description:
+  en: Skydive used a browser console with side and wrist cameras to control an SO-ARM101. The operator asked it to strike a wooden fish three times and return the mallet. The video feed expired and control stopped before the first strike.
+  zh: Skydive 通过浏览器控制台查看侧视和腕部画面，操控 SO-ARM101 敲三下木鱼并放回木槌。第 10 号任务中，视频流过期，控制自动退出，未敲响木鱼。
+environment: [hardware]
+controls: [gui]
+embodiment: [single-arm]
+tasks: [manipulation]
+supervision: The operator opened the console and twice prompted Skydive to continue, as documented in follow-ups 11 and 12.
+evidence:
+  demonstrated: https://github.com/oopslink/so-arm101/blob/0a317d0c6af24c85641fa35352b8181ce76bb134/docs/08-skydive-log.md
+trial:
+  version: Skydive, December 16, 2026 session (model version undisclosed)
+  task: Strike the wooden fish three times and return the mallet.
+  outcome: interrupted
+  interventions: 2
+  observation: The gripper was still short of the handle eight seconds into the last clip. The console reported expired video at 10.4 seconds and exited control. The operator recorded no strike.

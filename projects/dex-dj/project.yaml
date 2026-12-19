@@ -1,0 +1,17 @@
+kind: project
+name: Dex · Mix tracks with a simulated two-armed DJ
+name_zh: Dex · 仿真双臂机器人打碟
+author: ryanrahman27
+url: https://github.com/ryanrahman27/dex
+added: 2026-12-20
+image: https://raw.githubusercontent.com/ryanrahman27/dex/3d9ec9417d6531869a0d5f7ef17dad92bd2ed56c/docs/media/bass-swap.jpg
+description:
+  en: Dex provides a browser dashboard for Skydive to direct a two-armed DJ in Isaac Sim. The agent reads deck meters and camera views, then selects one gesture at a time to mix two tracks. The author credits Astra 6.3 with choosing the gestures in the published recording.
+  zh: Dex 提供浏览器控制台，供 Skydive 根据电平表和相机画面逐次选择动作，指挥 Isaac Sim 中的双臂机器人混合两首曲目。作者注明，公开视频中的动作由 Astra 6.3 选择。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [manipulation]
+platforms: [isaac-sim, browser]
+controls: [mouse, gui]
+evidence:
+  instructions: https://github.com/ryanrahman27/dex/blob/3d9ec9417d6531869a0d5f7ef17dad92bd2ed56c/docs/skydive.md

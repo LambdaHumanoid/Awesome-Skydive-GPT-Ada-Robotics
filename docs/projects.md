@@ -2,6 +2,16 @@
 
 [Back to Top 10](../README.md) · [返回中文榜单](../README.zh-CN.md) · [Setup / 环境准备](start.md)
 
+## dex-dj
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Dex · Mix tracks with a simulated two-armed DJ](https://github.com/ryanrahman27/dex)
+
+Dex provides a browser dashboard for Skydive to direct a two-armed DJ in Isaac Sim. The agent reads deck meters and camera views, then selects one gesture at a time to mix two tracks. The author credits Astra 6.3 with choosing the gestures in the published recording. / Dex 提供浏览器控制台，供 Skydive 根据电平表和相机画面逐次选择动作，指挥 Isaac Sim 中的双臂机器人混合两首曲目。作者注明，公开视频中的动作由 Astra 6.3 选择。
+
+[![Dex · Mix tracks with a simulated two-armed DJ](https://raw.githubusercontent.com/ryanrahman27/dex/3d9ec9417d6531869a0d5f7ef17dad92bd2ed56c/docs/media/bass-swap.jpg)](https://github.com/ryanrahman27/dex)
+
+[Controls / 操作说明](https://github.com/ryanrahman27/dex/blob/3d9ec9417d6531869a0d5f7ef17dad92bd2ed56c/docs/skydive.md)
+
 ## skydive-webrtc
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Skydive WebRTC client for Sawyer and SO-101](https://github.com/kevinjosethomas/skydive)

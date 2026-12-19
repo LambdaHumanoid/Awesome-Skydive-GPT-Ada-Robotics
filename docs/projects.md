@@ -6,13 +6,13 @@
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Dex · Mix tracks with a simulated two-armed DJ](https://github.com/ryanrahman27/dex)
 
-Dex provides a browser dashboard for Skydive to direct a two-armed DJ in Isaac Sim. The agent reads deck meters and camera views, then selects one gesture at a time to mix two tracks. The author credits Astra 6.3 with choosing the gestures in the published recording. / Dex 提供浏览器控制台，供 Skydive 根据电平表和相机画面逐次选择动作，指挥 Isaac Sim 中的双臂机器人混合两首曲目。作者注明，公开视频中的动作由 Astra 6.3 选择。
+Dex provides a browser dashboard for Skydive to direct a two-armed DJ in Isaac Sim. The agent reads deck meters and camera views, then selects one gesture at a time to mix two tracks. The author reports separate sessions with Astra 6.3 and Skydive. Dex handles beatmatching locally. / Dex 提供浏览器控制台，供 Skydive 根据电平表和相机画面逐次选择动作，指挥 Isaac Sim 中的双臂机器人混合两首曲目。作者分别记录了 Astra 6.3 和 Skydive 两场实验，均由 Dex 在本地对拍。
 
 [![Dex · Mix tracks with a simulated two-armed DJ](https://raw.githubusercontent.com/ryanrahman27/dex/3d9ec9417d6531869a0d5f7ef17dad92bd2ed56c/docs/media/bass-swap.jpg)](https://github.com/ryanrahman27/dex)
 
-[Controls / 操作说明](https://github.com/ryanrahman27/dex/blob/3d9ec9417d6531869a0d5f7ef17dad92bd2ed56c/docs/skydive.md)
+[Controls / 操作说明](https://github.com/ryanrahman27/dex/blob/e909b65faa9dd59a2dbfdc915fe0ce47335f4272/docs/skydive.md)
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Dex swaps the bass between two tracks in nine Skydive actions](https://github.com/ryanrahman27/dex/blob/e909b65faa9dd59a2dbfdc915fe0ce47335f4272/docs/media/skydive.mp4) / 在这段 127 秒的 Isaac Sim 实验中，Skydive 收到一次提示后，通过控制台选择了九个动作，Dex 在本地完成对拍。01:01 时，一只手调低 A 盘低音，另一只手同时调高 B 盘低音。公开视频用记录的动作配合合成曲目回放。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Dex swaps the bass between two tracks in nine Skydive actions](https://github.com/ryanrahman27/dex/blob/e909b65faa9dd59a2dbfdc915fe0ce47335f4272/docs/media/skydive.mp4) / 据作者介绍，在 127 秒的 Isaac Sim 实验中，Skydive 收到一次提示后选择了九个动作，Dex 在本地完成对拍。控制台无法区分智能体点击和人工点击。01:01 时，一只手调低 A 盘低音，另一只手同时调高 B 盘低音。公开视频用记录的动作配合合成曲目回放。
 
 ## skydive-webrtc
 

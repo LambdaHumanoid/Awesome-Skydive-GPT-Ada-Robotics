@@ -7,8 +7,8 @@ image: https://raw.githubusercontent.com/ryanrahman27/dex/e909b65faa9dd59a2dbfdc
 added: 2026-12-20
 project: dex-dj
 description:
-  en: In the 127-second Isaac Sim session, Skydive chose nine actions from the dashboard after one prompt. Dex handled beatmatching locally. At 01:01 one hand lowers the bass on deck A as the other raises it on B. The public replay uses the recorded motions and synthesized tracks.
-  zh: 在这段 127 秒的 Isaac Sim 实验中，Skydive 收到一次提示后，通过控制台选择了九个动作，Dex 在本地完成对拍。01:01 时，一只手调低 A 盘低音，另一只手同时调高 B 盘低音。公开视频用记录的动作配合合成曲目回放。
+  en: The author reports that Skydive chose nine actions after one prompt in a 127-second Isaac Sim session. The dashboard cannot distinguish agent clicks from human clicks. Dex handled beatmatching locally. At 01:01 one hand lowers the bass on deck A as the other raises it on B. The public replay uses the recorded motions and synthesized tracks.
+  zh: 据作者介绍，在 127 秒的 Isaac Sim 实验中，Skydive 收到一次提示后选择了九个动作，Dex 在本地完成对拍。控制台无法区分智能体点击和人工点击。01:01 时，一只手调低 A 盘低音，另一只手同时调高 B 盘低音。公开视频用记录的动作配合合成曲目回放。
 environment: [simulation]
 embodiment: [dual-arm]
 tasks: [manipulation]

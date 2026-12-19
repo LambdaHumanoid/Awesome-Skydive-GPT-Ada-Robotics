@@ -126,6 +126,46 @@
     "zh": "KG 展示 Skydive 操控双臂真机，将桌上的彩色玩具夹进小锅。录像以 10 倍速播放，同时展示俯视画面、两路夹爪视角和双臂三维模型。"
   },
   {
+    "kind": "video",
+    "name": "Place a salad dressing bottle in a basket",
+    "name_zh": "在 LIBERO 中将沙拉酱瓶放入篮子",
+    "author": "ll",
+    "url": "https://www.xiaohongshu.com/explore/6b23da8d000000001100d648",
+    "added": "2026-12-19",
+    "indexed_at": "2026-12-19T16:03:49+08:00",
+    "description": {
+      "en": "Skydive clicks the position and gripper controls for a simulated Franka Panda in LIBERO-Object. At 01:32 the wrist camera shows the salad dressing bottle inside the basket with the gripper open above it.",
+      "zh": "Skydive 在 LIBERO-Object 中点击位置和夹爪控件，操纵仿真的 Franka Panda 机械臂。01:32 的腕部相机画面显示沙拉酱瓶已在篮内，夹爪在上方张开。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "grasping",
+      "pick-and-place"
+    ],
+    "platforms": [
+      "libero"
+    ],
+    "controls": [
+      "gui",
+      "mouse"
+    ],
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b23da8d000000001100d648"
+    },
+    "id": "libero-salad-dressing",
+    "source": "videos/libero-salad-dressing.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "en": "Skydive clicks the position and gripper controls for a simulated Franka Panda in LIBERO-Object. At 01:32 the wrist camera shows the salad dressing bottle inside the basket with the gripper open above it.",
+    "zh": "Skydive 在 LIBERO-Object 中点击位置和夹爪控件，操纵仿真的 Franka Panda 机械臂。01:32 的腕部相机画面显示沙拉酱瓶已在篮内，夹爪在上方张开。"
+  },
+  {
     "kind": "project",
     "name": "Skydive RoboDojo Trials · Three views of two ARX X5 arms",
     "name_zh": "Skydive RoboDojo Trials · 三视角控制双 ARX X5 机械臂",
@@ -195,6 +235,43 @@
     "category": "guide",
     "en": "Drawing on experience controlling robots with Skydive, XiaohanLei explains how to test small changes, reuse existing tools and retain required safety checks. The guide distinguishes permission to run a simulation from permission to move hardware.",
     "zh": "XiaohanLei 结合用 Skydive 控制机器人的经历，介绍如何用现有工具逐项测试小改动，并保留必要的安全检查。指南强调，获准运行仿真并不代表可以启动真机。"
+  },
+  {
+    "kind": "video",
+    "name": "Guide two arms past barriers with motion commands",
+    "name_zh": "用运动指令控制双臂越过挡板搬方块",
+    "author": "萌睿",
+    "url": "https://www.xiaohongshu.com/explore/6b22633a000000000c00c82e",
+    "added": "2026-12-19",
+    "indexed_at": "2026-12-19T16:03:49+08:00",
+    "description": {
+      "en": "Skydive types motion and gripper commands into RobotLab’s dual-arm simulator. At 03:03 the yellow block rests on the right tray while the left gripper holds the red block above the other tray.",
+      "zh": "Skydive 在 RobotLab 双臂仿真界面中输入位移和抓取指令。03:03 时，黄色方块已放在右侧托盘上，左夹爪仍夹着红色方块，悬在另一托盘上方。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "grasping",
+      "pick-and-place"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b22633a000000000c00c82e"
+    },
+    "id": "robotlab-dual-blocks",
+    "source": "videos/robotlab-dual-blocks.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "Skydive types motion and gripper commands into RobotLab’s dual-arm simulator. At 03:03 the yellow block rests on the right tray while the left gripper holds the red block above the other tray.",
+    "zh": "Skydive 在 RobotLab 双臂仿真界面中输入位移和抓取指令。03:03 时，黄色方块已放在右侧托盘上，左夹爪仍夹着红色方块，悬在另一托盘上方。"
   },
   {
     "kind": "video",

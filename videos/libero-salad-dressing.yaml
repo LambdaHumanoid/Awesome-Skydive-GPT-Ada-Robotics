@@ -1,0 +1,18 @@
+kind: video
+name: Place a salad dressing bottle in a basket
+name_zh: 在 LIBERO 中将沙拉酱瓶放入篮子
+author: ll
+url: https://www.xiaohongshu.com/explore/6b23da8d000000001100d648
+added: 2026-12-19
+indexed_at: "2026-12-19T16:03:49+08:00"
+description:
+  en: Skydive clicks the position and gripper controls for a simulated Franka Panda in LIBERO-Object. At 01:32 the wrist camera shows the salad dressing bottle inside the basket with the gripper open above it.
+  zh: Skydive 在 LIBERO-Object 中点击位置和夹爪控件，操纵仿真的 Franka Panda 机械臂。01:32 的腕部相机画面显示沙拉酱瓶已在篮内，夹爪在上方张开。
+environment: [simulation]
+embodiment: [single-arm]
+tasks: [grasping, pick-and-place]
+platforms: [libero]
+controls: [gui, mouse]
+outcome: success
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b23da8d000000001100d648

@@ -1,0 +1,16 @@
+kind: video
+name: Guide two arms past barriers with motion commands
+name_zh: 用运动指令控制双臂越过挡板搬方块
+author: 萌睿
+url: https://www.xiaohongshu.com/explore/6b22633a000000000c00c82e
+added: 2026-12-19
+indexed_at: "2026-12-19T16:03:49+08:00"
+description:
+  en: Skydive types motion and gripper commands into RobotLab’s dual-arm simulator. At 03:03 the yellow block rests on the right tray while the left gripper holds the red block above the other tray.
+  zh: Skydive 在 RobotLab 双臂仿真界面中输入位移和抓取指令。03:03 时，黄色方块已放在右侧托盘上，左夹爪仍夹着红色方块，悬在另一托盘上方。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [grasping, pick-and-place]
+controls: [gui, keyboard]
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b22633a000000000c00c82e

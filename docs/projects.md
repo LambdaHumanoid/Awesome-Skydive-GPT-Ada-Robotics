@@ -2,6 +2,14 @@
 
 [Back to Top 10](../README.md) · [返回中文榜单](../README.zh-CN.md) · [Setup / 环境准备](start.md)
 
+## skydive-webrtc
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Skydive WebRTC client for Sawyer and SO-101](https://github.com/kevinjosethomas/skydive)
+
+This unofficial Python client streams simulator frames to Skydive over WebRTC. In Meta-World, Sawyer opens a drawer and presses a coffee machine button. In the SO-101 example, Skydive selects preset motions and a controller uses simulator coordinates to move a cube onto a target. / 这个非官方 Python 客户端通过 WebRTC 把仿真画面传给 Skydive。Sawyer 在 Meta-World 中拉开抽屉、按下咖啡机按钮。SO-101 搬运方块时，Skydive 选择预设动作，底层控制器利用仿真坐标把方块放到目标位置。
+
+[![Skydive WebRTC client for Sawyer and SO-101](../assets/thumbnails/skydive-webrtc.jpg)](https://github.com/kevinjosethomas/skydive)
+
 ## robodojo-trials
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Skydive RoboDojo Trials · Three views of two ARX X5 arms](https://github.com/zk-yue/skydive-robodojo-trials)

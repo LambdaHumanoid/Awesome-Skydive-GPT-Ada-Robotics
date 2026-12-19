@@ -1,5 +1,44 @@
 [
   {
+    "kind": "project",
+    "name": "Skydive WebRTC client for Sawyer and SO-101",
+    "name_zh": "用 Skydive WebRTC 客户端控制 Sawyer 和 SO-101 仿真机械臂",
+    "author": "kevinjosethomas",
+    "url": "https://github.com/kevinjosethomas/skydive",
+    "added": "2026-12-20",
+    "image": "https://raw.githubusercontent.com/kevinjosethomas/skydive/acd4b1be48eaf07b4cf936ea621e6864f4946ad3/assets/demos/sawyer-drawer-open.gif",
+    "description": {
+      "en": "This unofficial Python client streams simulator frames to Skydive over WebRTC. In Meta-World, Sawyer opens a drawer and presses a coffee machine button. In the SO-101 example, Skydive selects preset motions and a controller uses simulator coordinates to move a cube onto a target.",
+      "zh": "这个非官方 Python 客户端通过 WebRTC 把仿真画面传给 Skydive。Sawyer 在 Meta-World 中拉开抽屉、按下咖啡机按钮。SO-101 搬运方块时，Skydive 选择预设动作，底层控制器利用仿真坐标把方块放到目标位置。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "manipulation",
+      "pick-and-place"
+    ],
+    "platforms": [
+      "mujoco"
+    ],
+    "controls": [
+      "keyboard"
+    ],
+    "evidence": {
+      "demonstrated": "https://github.com/kevinjosethomas/skydive/blob/acd4b1be48eaf07b4cf936ea621e6864f4946ad3/README.md"
+    },
+    "thumbnail": "assets/thumbnails/skydive-webrtc.jpg",
+    "id": "skydive-webrtc",
+    "source": "projects/skydive-webrtc/project.yaml",
+    "source_platform": "GitHub",
+    "category": "simulation",
+    "en": "This unofficial Python client streams simulator frames to Skydive over WebRTC. In Meta-World, Sawyer opens a drawer and presses a coffee machine button. In the SO-101 example, Skydive selects preset motions and a controller uses simulator coordinates to move a cube onto a target.",
+    "zh": "这个非官方 Python 客户端通过 WebRTC 把仿真画面传给 Skydive。Sawyer 在 Meta-World 中拉开抽屉、按下咖啡机按钮。SO-101 搬运方块时，Skydive 选择预设动作，底层控制器利用仿真坐标把方块放到目标位置。"
+  },
+  {
     "kind": "video",
     "name": "AutoBio · Two simulated arms unscrew a centrifuge tube cap",
     "name_zh": "AutoBio · 仿真双臂协作旋下离心管盖",

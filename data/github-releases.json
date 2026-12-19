@@ -71,6 +71,15 @@
     "event": "push",
     "published_at": "2026-12-17T02:27:44+08:00"
   },
+  "lunarbot-console": {
+    "url": "https://github.com/Bingqi-Huang/skydive-lunarbot-console",
+    "commit": "https://github.com/Bingqi-Huang/skydive-lunarbot-console/commit/0b852564204723c680d4cab490f6ba62a08ab86e",
+    "basis": "Initial public dual-arm console and Skydive browser workflow with selectable motion steps and status feedback.",
+    "activity_id": 55316585352,
+    "ref": "refs/heads/main",
+    "event": "branch_creation",
+    "published_at": "2026-12-18T15:58:46+08:00"
+  },
   "pyrua-skydive": {
     "url": "https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Skydive",
     "commit": "https://github.com/DAGroup-PKU/PyRUA-Lean/commit/4d51df18d05e4916d4dba07cc2d7877f835dc449",
@@ -88,6 +97,15 @@
     "ref": "refs/heads/main",
     "event": "push",
     "published_at": "2026-12-15T16:22:02+08:00"
+  },
+  "robodojo-trials": {
+    "url": "https://github.com/zk-yue/skydive-robodojo-trials",
+    "commit": "https://github.com/zk-yue/skydive-robodojo-trials/commit/77671d01a4164fff50c1a6f6a73d4d562871a64e",
+    "basis": "The initial main branch already documented a working three-camera RoboDojo console and Skydive controls. This predates the rewritten release commit.",
+    "activity_id": 55405656961,
+    "ref": "refs/heads/main",
+    "event": "branch_creation",
+    "published_at": "2026-12-19T03:46:41+08:00"
   },
   "roboparty-six-lifts": {
     "url": "https://github.com/Roboparty/skydive-RUA/blob/16b1391e07fe1205379e2750879d69c11cd0a488/docs/robodojo/six-lifts.mp4",
@@ -232,6 +250,24 @@
     "ref": "refs/heads/main",
     "event": "push",
     "published_at": "2026-12-16T01:27:49+08:00"
+  },
+  "solved-dive": {
+    "url": "https://github.com/RoboXYZ/Solved-Dive",
+    "commit": "https://github.com/RoboXYZ/Solved-Dive/commit/e7dc15dbe10194acc7039f8eacb4adcca3355322",
+    "basis": "The first main tree includes the two-view LIBERO console and docs/development.md with the optional Skydive RUA workflow. The later live recording is separate.",
+    "activity_id": 55388117796,
+    "ref": "refs/heads/main",
+    "event": "branch_creation",
+    "published_at": "2026-12-19T01:24:11+08:00"
+  },
+  "tacdive": {
+    "url": "https://github.com/flyingc2004/tacdive",
+    "commit": "https://github.com/flyingc2004/tacdive/commit/839ccfd06d6f7beb8a6bde6bec5b867cea28108e",
+    "basis": "Initial Isaac Sim weight classification interface, paired tactile conditions and docs/skydive-weight-classify.txt prompt.",
+    "activity_id": 55357996261,
+    "ref": "refs/heads/main",
+    "event": "branch_creation",
+    "published_at": "2026-12-18T21:39:44+08:00"
   },
   "taku-live": {
     "url": "https://github.com/ryanrahman27/taku-live",

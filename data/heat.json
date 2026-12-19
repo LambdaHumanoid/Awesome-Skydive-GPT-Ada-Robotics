@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-19",
-  "updated_at": "2026-12-19T10:08:13+08:00",
+  "updated_at": "2026-12-19T10:12:22+08:00",
   "observations": {
     "drawer-block": {
       "url": "https://www.xiaohongshu.com/explore/6b210103000000002503bf82",
@@ -33,7 +33,7 @@
     "robotwin-cabinet": {
       "url": "https://www.xiaohongshu.com/explore/6b21044e000000002a0101fe",
       "published": "2026-12-15",
-      "checked": "2026-12-18",
+      "checked": "2026-12-19",
       "likes": 5,
       "published_at": "2026-12-15T17:11:00+08:00"
     },
@@ -83,7 +83,7 @@
       "url": "https://www.xiaohongshu.com/explore/6b20ea2f000000000b0396fa",
       "published": "2026-12-15",
       "checked": "2026-12-19",
-      "likes": 43,
+      "likes": 44,
       "published_at": "2026-12-15T15:20:00+08:00"
     },
     "server-assembly": {
@@ -97,13 +97,13 @@
       "url": "https://x.com/nikhilabm/status/2132725993974743377",
       "published": "2026-12-15",
       "checked": "2026-12-19",
-      "likes": 1150,
+      "likes": 1149,
       "published_at": "2026-12-15T14:34:35+08:00"
     },
     "fr3-docking": {
       "url": "https://www.xiaohongshu.com/explore/6b20b3c3000000002a010c14",
       "published": "2026-12-15",
-      "checked": "2026-12-18",
+      "checked": "2026-12-19",
       "likes": 40,
       "estimated_at": "2026-12-15T08:32:01+08:00"
     },
@@ -117,22 +117,22 @@
     "sonny-block": {
       "url": "https://x.com/joshgruenstein/status/2132690652102037679",
       "published": "2026-12-15",
-      "checked": "2026-12-18",
-      "likes": 1231,
+      "checked": "2026-12-19",
+      "likes": 1240,
       "published_at": "2026-12-15T04:14:00+08:00"
     },
     "panda-color": {
       "url": "https://www.xiaohongshu.com/explore/6b20af66000000000c00c488",
       "published": "2026-12-15",
-      "checked": "2026-12-18",
-      "likes": 153,
+      "checked": "2026-12-19",
+      "likes": 154,
       "estimated_at": "2026-12-15T08:32:01+08:00"
     },
     "panda-redirect": {
       "url": "https://x.com/aravindr93/status/2132662449820336511",
       "published": "2026-12-15",
       "checked": "2026-12-19",
-      "likes": 211,
+      "likes": 212,
       "published_at": "2026-12-15T10:22:05+08:00"
     },
     "robo-panda": {
@@ -152,7 +152,7 @@
     "tangram-rizon": {
       "url": "https://www.xiaohongshu.com/explore/6b210df5000000000202ea02",
       "published": "2026-12-15",
-      "checked": "2026-12-18",
+      "checked": "2026-12-19",
       "likes": 7,
       "published_at": "2026-12-15T17:52:00+08:00"
     },
@@ -208,7 +208,7 @@
     "piperx-visual-cues": {
       "url": "https://www.xiaohongshu.com/explore/6b21169600000000040196a3",
       "published": "2026-12-15",
-      "checked": "2026-12-18",
+      "checked": "2026-12-19",
       "likes": 24,
       "estimated_at": "2026-12-15T09:47:31+08:00"
     },
@@ -243,7 +243,7 @@
     "bigym-teleop": {
       "url": "https://github.com/swirl-uk/BiGym2",
       "checked": "2026-12-19",
-      "stars": 100,
+      "stars": 101,
       "published": "2026-12-16",
       "published_at": "2026-12-16T08:22:49+08:00"
     },
@@ -257,7 +257,7 @@
     "skydive-humanoid": {
       "url": "https://github.com/ShengqianChen/Skydive-Humanoid",
       "checked": "2026-12-19",
-      "stars": 32,
+      "stars": 33,
       "published": "2026-12-16",
       "published_at": "2026-12-16T02:15:48+08:00"
     },
@@ -285,7 +285,7 @@
     "arm-parts-transfer": {
       "url": "https://www.xiaohongshu.com/explore/6b216a3e000000001201c867",
       "published": "2026-12-16",
-      "checked": "2026-12-18",
+      "checked": "2026-12-19",
       "likes": 4,
       "estimated_at": "2026-12-16T00:35:00+08:00"
     },
@@ -403,8 +403,8 @@
     "mobile-dual-arm": {
       "url": "https://www.xiaohongshu.com/explore/6b215b53000000000401aeea",
       "published": "2026-12-15",
-      "checked": "2026-12-18",
-      "likes": 1010,
+      "checked": "2026-12-19",
+      "likes": 1046,
       "published_at": "2026-12-15T23:22:00+08:00"
     },
     "openarmx-stack": {
@@ -424,8 +424,8 @@
     "ruabench-timing": {
       "url": "https://www.xiaohongshu.com/explore/6b212a42000000000f02bc48",
       "published": "2026-12-15",
-      "checked": "2026-12-18",
-      "likes": 325
+      "checked": "2026-12-19",
+      "likes": 338
     },
     "shaowei-mujoco-prism": {
       "url": "https://www.xiaohongshu.com/explore/6b21deca000000001401b1e4",
@@ -437,7 +437,7 @@
     "skyrua-parallel": {
       "url": "https://www.xiaohongshu.com/explore/6b215b36000000000401c17b",
       "published": "2026-12-15",
-      "checked": "2026-12-18",
+      "checked": "2026-12-19",
       "likes": 30
     },
     "so101-paper-transfer": {
@@ -484,7 +484,7 @@
     "pyrua-skydive": {
       "url": "https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Skydive",
       "checked": "2026-12-19",
-      "stars": 553,
+      "stars": 554,
       "published": "2026-12-16",
       "published_at": "2026-12-16T11:12:30+08:00"
     },
@@ -520,7 +520,7 @@
       "url": "https://x.com/ARXrobotics/status/2132931639974273124",
       "published": "2026-12-16",
       "checked": "2026-12-19",
-      "likes": 264,
+      "likes": 263,
       "published_at": "2026-12-16T04:11:45+08:00"
     },
     "ashwin-pickup": {
@@ -569,7 +569,7 @@
       "url": "https://x.com/taylorhou/status/2132929720824041853",
       "published": "2026-12-16",
       "checked": "2026-12-19",
-      "likes": 2,
+      "likes": 3,
       "published_at": "2026-12-16T04:04:08+08:00"
     },
     "beni-office": {
@@ -596,15 +596,15 @@
     "franka-grasp-stop": {
       "url": "https://www.xiaohongshu.com/explore/6b22509f000000000402442b",
       "published": "2026-12-16",
-      "checked": "2026-12-18",
-      "likes": 6,
+      "checked": "2026-12-19",
+      "likes": 7,
       "estimated_at": "2026-12-16T16:35:00+08:00"
     },
     "henry-red-cube": {
       "url": "https://www.xiaohongshu.com/explore/6b224c2c0000000029010e85",
       "published": "2026-12-16",
-      "checked": "2026-12-18",
-      "likes": 20,
+      "checked": "2026-12-19",
+      "likes": 24,
       "estimated_at": "2026-12-16T16:35:00+08:00"
     },
     "pyrua-pen-holder": {
@@ -617,7 +617,7 @@
     "skyrua-sweep": {
       "url": "https://www.xiaohongshu.com/explore/6b224144000000000202d4c6",
       "published": "2026-12-16",
-      "checked": "2026-12-18",
+      "checked": "2026-12-19",
       "likes": 4,
       "estimated_at": "2026-12-16T15:35:00+08:00"
     },
@@ -727,8 +727,8 @@
     "mesh-basket-tilt": {
       "url": "https://www.xiaohongshu.com/explore/6b22cee7000000001203cbd4",
       "published": "2026-12-17",
-      "checked": "2026-12-18",
-      "likes": 23
+      "checked": "2026-12-19",
+      "likes": 24
     },
     "piper-joint-web": {
       "url": "https://www.xiaohongshu.com/explore/6b22b2b2000000001100cd9c",
@@ -759,8 +759,8 @@
     "piper-yellow-ball": {
       "url": "https://www.xiaohongshu.com/explore/6b22873200000000090182c0",
       "published": "2026-12-16",
-      "checked": "2026-12-18",
-      "likes": 9,
+      "checked": "2026-12-19",
+      "likes": 11,
       "published_at": "2026-12-16T20:42:00+08:00"
     },
     "s0-bulb": {
@@ -805,14 +805,14 @@
     "aerodive": {
       "url": "https://github.com/Admire-ljb/AeroDive",
       "checked": "2026-12-19",
-      "stars": 10,
+      "stars": 11,
       "published": "2026-12-17",
       "published_at": "2026-12-17T10:37:54+08:00"
     },
     "armature": {
       "url": "https://github.com/arpitg1304/armature",
       "checked": "2026-12-19",
-      "stars": 2,
+      "stars": 3,
       "published": "2026-12-17",
       "published_at": "2026-12-17T14:35:33+08:00"
     },
@@ -855,7 +855,7 @@
       "url": "https://x.com/XynovaRobotics/status/2133646410855895121",
       "published": "2026-12-18",
       "checked": "2026-12-19",
-      "likes": 7,
+      "likes": 8,
       "published_at": "2026-12-18T03:32:00+08:00"
     },
     "xlerobot-cup": {
@@ -876,7 +876,7 @@
       "url": "https://x.com/SharpaRobotics/status/2133430460466463146",
       "published": "2026-12-17",
       "checked": "2026-12-19",
-      "likes": 306,
+      "likes": 311,
       "published_at": "2026-12-17T13:13:53+08:00"
     },
     "skyexplore": {
@@ -890,8 +890,8 @@
       "url": "https://www.xiaohongshu.com/explore/6b242405000000001600a5f6",
       "published": "2026-12-18",
       "checked": "2026-12-19",
-      "likes": 54,
-      "estimated_at": "2026-12-18T01:33:00+08:00"
+      "likes": 55,
+      "published_at": "2026-12-18T02:03:00+08:00"
     },
     "g1d-ball-cup": {
       "url": "https://www.xiaohongshu.com/explore/6b24381a000000001203e8ff",
@@ -946,7 +946,7 @@
       "url": "https://www.xiaohongshu.com/explore/6b238e02000000000f03056f",
       "published": "2026-12-17",
       "checked": "2026-12-19",
-      "likes": 425,
+      "likes": 427,
       "published_at": "2026-12-17T15:23:00+08:00"
     },
     "rimbot-workstation": {
@@ -1081,6 +1081,34 @@
       "checked": "2026-12-19",
       "likes": 2,
       "estimated_at": "2026-12-16T22:02:00+08:00"
+    },
+    "robodojo-trials": {
+      "url": "https://github.com/zk-yue/skydive-robodojo-trials",
+      "checked": "2026-12-19",
+      "stars": 0,
+      "published": "2026-12-19",
+      "published_at": "2026-12-19T03:46:41+08:00"
+    },
+    "solved-dive": {
+      "url": "https://github.com/RoboXYZ/Solved-Dive",
+      "checked": "2026-12-19",
+      "stars": 1,
+      "published": "2026-12-19",
+      "published_at": "2026-12-19T01:24:11+08:00"
+    },
+    "lunarbot-console": {
+      "url": "https://github.com/Bingqi-Huang/skydive-lunarbot-console",
+      "checked": "2026-12-19",
+      "stars": 0,
+      "published": "2026-12-18",
+      "published_at": "2026-12-18T15:58:46+08:00"
+    },
+    "tacdive": {
+      "url": "https://github.com/flyingc2004/tacdive",
+      "checked": "2026-12-19",
+      "stars": 0,
+      "published": "2026-12-18",
+      "published_at": "2026-12-18T21:39:44+08:00"
     }
   }
 }

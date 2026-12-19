@@ -39,6 +39,51 @@
     "zh": "Dex 提供浏览器控制台，供 Skydive 根据电平表和相机画面逐次选择动作，指挥 Isaac Sim 中的双臂机器人混合两首曲目。作者注明，公开视频中的动作由 Astra 6.3 选择。"
   },
   {
+    "kind": "video",
+    "name": "Dex swaps the bass between two tracks in nine Skydive actions",
+    "name_zh": "Skydive 用九个动作指挥 Dex 混音，双手交替切换低音",
+    "author": "ryanrahman27",
+    "url": "https://github.com/ryanrahman27/dex/blob/e909b65faa9dd59a2dbfdc915fe0ce47335f4272/docs/media/skydive.mp4",
+    "image": "https://raw.githubusercontent.com/ryanrahman27/dex/e909b65faa9dd59a2dbfdc915fe0ce47335f4272/docs/media/skydive.jpg",
+    "added": "2026-12-20",
+    "project": "dex-dj",
+    "description": {
+      "en": "In the 127-second Isaac Sim session, Skydive chose nine actions from the dashboard after one prompt. Dex handled beatmatching locally. At 01:01 one hand lowers the bass on deck A as the other raises it on B. The public replay uses the recorded motions and synthesized tracks.",
+      "zh": "在这段 127 秒的 Isaac Sim 实验中，Skydive 收到一次提示后，通过控制台选择了九个动作，Dex 在本地完成对拍。01:01 时，一只手调低 A 盘低音，另一只手同时调高 B 盘低音。公开视频用记录的动作配合合成曲目回放。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "isaac-sim",
+      "browser"
+    ],
+    "controls": [
+      "mouse",
+      "gui"
+    ],
+    "evidence": {
+      "demonstrated": "https://github.com/ryanrahman27/dex/blob/e909b65faa9dd59a2dbfdc915fe0ce47335f4272/docs/media/skydive.mp4"
+    },
+    "links": {
+      "protocol": "https://github.com/ryanrahman27/dex/blob/e909b65faa9dd59a2dbfdc915fe0ce47335f4272/benchmarks/skydive/README.md"
+    },
+    "thumbnail": "assets/thumbnails/dex-skydive-set.jpg",
+    "id": "dex-skydive-set",
+    "source": "videos/dex-skydive-set.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "In the 127-second Isaac Sim session, Skydive chose nine actions from the dashboard after one prompt. Dex handled beatmatching locally. At 01:01 one hand lowers the bass on deck A as the other raises it on B. The public replay uses the recorded motions and synthesized tracks.",
+    "zh": "在这段 127 秒的 Isaac Sim 实验中，Skydive 收到一次提示后，通过控制台选择了九个动作，Dex 在本地完成对拍。01:01 时，一只手调低 A 盘低音，另一只手同时调高 B 盘低音。公开视频用记录的动作配合合成曲目回放。"
+  },
+  {
     "kind": "project",
     "name": "Skydive WebRTC client for Sawyer and SO-101",
     "name_zh": "用 Skydive WebRTC 客户端控制 Sawyer 和 SO-101 仿真机械臂",

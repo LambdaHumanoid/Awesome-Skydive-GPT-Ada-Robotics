@@ -12,6 +12,8 @@ Dex provides a browser dashboard for Skydive to direct a two-armed DJ in Isaac S
 
 [Controls / 操作说明](https://github.com/ryanrahman27/dex/blob/3d9ec9417d6531869a0d5f7ef17dad92bd2ed56c/docs/skydive.md)
 
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Dex swaps the bass between two tracks in nine Skydive actions](https://github.com/ryanrahman27/dex/blob/e909b65faa9dd59a2dbfdc915fe0ce47335f4272/docs/media/skydive.mp4) / 在这段 127 秒的 Isaac Sim 实验中，Skydive 收到一次提示后，通过控制台选择了九个动作，Dex 在本地完成对拍。01:01 时，一只手调低 A 盘低音，另一只手同时调高 B 盘低音。公开视频用记录的动作配合合成曲目回放。
+
 ## skydive-webrtc
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Skydive WebRTC client for Sawyer and SO-101](https://github.com/kevinjosethomas/skydive)

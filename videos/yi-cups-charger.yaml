@@ -1,0 +1,19 @@
+kind: video
+name: Early releases in a cup tower trial and a failed charger insertion
+name_zh: 真机叠杯提前松爪，充电头插接也未完成
+author: 藝
+url: https://www.xiaohongshu.com/explore/6b22c4040000000013023129
+added: 2026-12-19
+indexed_at: "2026-12-19T08:00:23+08:00"
+description:
+  en: 藝 reports that Skydive completed neither the three-cup tower nor the charger insertion on real hardware. The 2-minute 21-second recording covers both tasks.
+  zh: 藝在 2 分 21 秒的真机实测视频中记录了两项任务。作者称，Skydive 未能用三只杯子搭成杯塔，也未能把充电头插入插座。
+environment: [hardware]
+tasks: [stacking, manipulation]
+supervision: Skydive asked the operator to return a fallen cup to the table. The author did not report whether the operator did so.
+incident:
+  en: The author reports that the gripper released one cup in midair and another without support below it. Skydive then asked for help retrieving a fallen cup.
+  zh: 作者称，夹爪一次在半空中松开，另一次在杯子下方没有支撑时松开。杯子掉落后，Skydive 请求人把杯子放回桌上。
+outcome: failure
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b22c4040000000013023129

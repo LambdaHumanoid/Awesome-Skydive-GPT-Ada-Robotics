@@ -1,0 +1,18 @@
+kind: video
+name: SuperServo · Move a flower and restore a block layout
+name_zh: SuperServo 真机移花、叠积木与复位
+author: 濯远Rebooting
+url: https://www.xiaohongshu.com/explore/6b25e483000000000202df40
+added: 2026-12-19
+indexed_at: "2026-12-19T10:17:17+08:00"
+frame: {at: "00:00", clip: 1}
+description:
+  en: Skydive directs a physical arm through SuperServo to move a flower from a brown vase into a glass. The arm then stacks three blocks and returns them to their original positions on a follow-up instruction. The team reports no task-specific training.
+  zh: Skydive 通过 SuperServo 控制真机机械臂，将花从棕色花瓶移到透明玻璃杯中。机械臂还按指令叠起三块积木，再根据追加指令逐一放回原位。作者称三个任务均未进行专项训练。
+environment: [hardware]
+embodiment: [single-arm]
+tasks: [pick-and-place, stacking]
+supervision: The operator typed instructions live, including a separate request to restore the blocks. No other intervention details were reported.
+outcome: success
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b25e483000000000202df40

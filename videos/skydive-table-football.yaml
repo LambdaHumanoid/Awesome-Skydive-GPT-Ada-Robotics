@@ -1,0 +1,21 @@
+kind: video
+name: Two Skydive agents play table football on real robot arms
+name_zh: 两个 Skydive 智能体操控真机机械臂对战桌上足球
+author: Angchen Xie
+url: https://x.com/AngchenXie/status/2133955457114947918
+added: 2026-12-19
+indexed_at: "2026-12-19T13:19:06+08:00"
+image: https://pbs.twimg.com/amplify_video_thumb/2133840612105289728/img/427GuzOXsQu5BmX-?format=jpg&name=medium
+description:
+  en: Each agent clicks a target on a digital twin updated by three cameras and joint readings. A 200 Hz controller moves each arm. The team reports shots over 1 m/s and rallies of more than 20 passes during an hour of play.
+  zh: 三路相机和关节读数实时更新球桌的数字孪生。两边的 Skydive 各自点击目标位置，由 200 Hz 控制器驱动机械臂。团队报告，一小时对战中球速超过每秒 1 米，单回合传球超过 20 次。
+environment: [hardware]
+embodiment: [single-arm]
+tasks: [manipulation, reaching]
+controls: [gui, mouse]
+supervision: The team reports that each agent selected its own targets without a script and no person touched the robots during play.
+evidence:
+  demonstrated: https://x.com/AngchenXie/status/2133955457114947918
+  instructions: https://x.com/AngchenXie/status/2133955457718821203
+links:
+  video: https://x.com/AngchenXie/status/2133955459694403615

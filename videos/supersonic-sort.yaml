@@ -1,0 +1,20 @@
+kind: video
+name: SuperSONIC · A G1 sorts six objects with Skydive
+name_zh: SuperSONIC · Skydive 指挥 G1 真机分类收拾六件物品
+author: NVIDIA GEAR
+url: https://nvlabs.github.io/SuperSONIC/#agentic
+added: 2026-12-19
+frame: {at: "00:42"}
+description:
+  en: In the Skydive (GUI) demo, Skydive selects a skill and marks the target in the camera view. SuperSONIC handles walking and manipulation. In one 7.7-minute run, the G1 put toys on the bed, fruit on the round table and trash in the bin.
+  zh: 在项目页选择 Skydive (GUI) 可查看演示。Skydive 在相机画面中标记目标、选择技能，SuperSONIC 负责行走与操作。G1 用 7.7 分钟把六件物品分好，玩具放床上，水果放圆桌，垃圾丢进桶里。
+environment: [hardware]
+embodiment: [humanoid]
+tasks: [locomotion, sorting, pick-and-place]
+controls: [gui]
+supervision: The team describes a single instruction with three destinations and labels the Skydive run autonomous.
+outcome: success
+evidence:
+  demonstrated: https://research.nvidia.com/labs/gear/supersonic/videos/hq/gui-sort-5bccefdb4f2aeeb9.mp4
+links:
+  video: https://research.nvidia.com/labs/gear/supersonic/videos/hq/gui-sort-5bccefdb4f2aeeb9.mp4

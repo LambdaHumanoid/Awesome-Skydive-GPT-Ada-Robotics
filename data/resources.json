@@ -253,6 +253,50 @@
   },
   {
     "kind": "video",
+    "name": "Two Skydive agents play table football on real robot arms",
+    "name_zh": "两个 Skydive 智能体操控真机机械臂对战桌上足球",
+    "author": "Angchen Xie",
+    "url": "https://x.com/AngchenXie/status/2133955457114947918",
+    "added": "2026-12-19",
+    "indexed_at": "2026-12-19T13:19:06+08:00",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2133840612105289728/img/427GuzOXsQu5BmX-?format=jpg&name=medium",
+    "description": {
+      "en": "Each agent clicks a target on a digital twin updated by three cameras and joint readings. A 200 Hz controller moves each arm. The team reports shots over 1 m/s and rallies of more than 20 passes during an hour of play.",
+      "zh": "三路相机和关节读数实时更新球桌的数字孪生。两边的 Skydive 各自点击目标位置，由 200 Hz 控制器驱动机械臂。团队报告，一小时对战中球速超过每秒 1 米，单回合传球超过 20 次。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "manipulation",
+      "reaching"
+    ],
+    "controls": [
+      "gui",
+      "mouse"
+    ],
+    "supervision": "The team reports that each agent selected its own targets without a script and no person touched the robots during play.",
+    "evidence": {
+      "demonstrated": "https://x.com/AngchenXie/status/2133955457114947918",
+      "instructions": "https://x.com/AngchenXie/status/2133955457718821203"
+    },
+    "links": {
+      "video": "https://x.com/AngchenXie/status/2133955459694403615"
+    },
+    "thumbnail": "assets/thumbnails/skydive-table-football.jpg",
+    "id": "skydive-table-football",
+    "source": "videos/skydive-table-football.yaml",
+    "source_platform": "X",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "Each agent clicks a target on a digital twin updated by three cameras and joint readings. A 200 Hz controller moves each arm. The team reports shots over 1 m/s and rallies of more than 20 passes during an hour of play.",
+    "zh": "三路相机和关节读数实时更新球桌的数字孪生。两边的 Skydive 各自点击目标位置，由 200 Hz 控制器驱动机械臂。团队报告，一小时对战中球速超过每秒 1 米，单回合传球超过 20 次。"
+  },
+  {
+    "kind": "video",
     "name": "AutoBio · Transfer a test tube between racks",
     "name_zh": "AutoBio · 在两个试管架之间转移试管",
     "author": "HaochengWang23",
@@ -526,6 +570,51 @@
     "category": "video",
     "en": "Skydive directs a physical arm through SuperServo to move a flower from a brown vase into a glass. The arm then stacks three blocks and returns them to their original positions on a follow-up instruction. The team reports no task-specific training.",
     "zh": "Skydive 通过 SuperServo 控制真机机械臂，将花从棕色花瓶移到透明玻璃杯中。机械臂还按指令叠起三块积木，再根据追加指令逐一放回原位。作者称三个任务均未进行专项训练。"
+  },
+  {
+    "kind": "video",
+    "name": "SuperSONIC · A G1 sorts six objects with Skydive",
+    "name_zh": "SuperSONIC · Skydive 指挥 G1 真机分类收拾六件物品",
+    "author": "NVIDIA GEAR",
+    "url": "https://nvlabs.github.io/SuperSONIC/#agentic",
+    "added": "2026-12-19",
+    "frame": {
+      "at": "00:42"
+    },
+    "description": {
+      "en": "In the Skydive (GUI) demo, Skydive selects a skill and marks the target in the camera view. SuperSONIC handles walking and manipulation. In one 7.7-minute run, the G1 put toys on the bed, fruit on the round table and trash in the bin.",
+      "zh": "在项目页选择 Skydive (GUI) 可查看演示。Skydive 在相机画面中标记目标、选择技能，SuperSONIC 负责行走与操作。G1 用 7.7 分钟把六件物品分好，玩具放床上，水果放圆桌，垃圾丢进桶里。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "humanoid"
+    ],
+    "tasks": [
+      "locomotion",
+      "sorting",
+      "pick-and-place"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "supervision": "The team describes a single instruction with three destinations and labels the Skydive run autonomous.",
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://research.nvidia.com/labs/gear/supersonic/videos/hq/gui-sort-5bccefdb4f2aeeb9.mp4"
+    },
+    "links": {
+      "video": "https://research.nvidia.com/labs/gear/supersonic/videos/hq/gui-sort-5bccefdb4f2aeeb9.mp4"
+    },
+    "image": "assets/frames/supersonic-sort.jpg",
+    "thumbnail": "assets/thumbnails/supersonic-sort.jpg",
+    "id": "supersonic-sort",
+    "source": "videos/supersonic-sort.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "In the Skydive (GUI) demo, Skydive selects a skill and marks the target in the camera view. SuperSONIC handles walking and manipulation. In one 7.7-minute run, the G1 put toys on the bed, fruit on the round table and trash in the bin.",
+    "zh": "在项目页选择 Skydive (GUI) 可查看演示。Skydive 在相机画面中标记目标、选择技能，SuperSONIC 负责行走与操作。G1 用 7.7 分钟把六件物品分好，玩具放床上，水果放圆桌，垃圾丢进桶里。"
   },
   {
     "kind": "video",

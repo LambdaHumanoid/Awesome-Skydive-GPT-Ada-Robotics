@@ -26,6 +26,16 @@ Click in the overhead view to set a target and use the side view to choose its h
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Solved-Dive · Retry a drawer pull and put cream cheese inside](https://github.com/RoboXYZ/Solved-Dive/releases/download/v0.1.0/skydive-drawer.mp4) / 在这段 89 秒的 LIBERO 仿真录像中，Skydive 根据双视角画面和屏幕提示执行了 30 次单击和 8 次双击。作者通过画面确认，这次试验结束时奶油奶酪已放进中层抽屉。
 
+## superservo
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [SuperServo · Track and replay Skydive motion plans](https://github.com/JIAjindou/SuperServo)
+
+SuperServo turns 3D waypoints into smooth trajectories and tracks them at 500 Hz. The team ran the Skydive gate and conveyor trials at 0.08× and 0.25× simulation speed, respectively. The repository includes recorded plans for replay. Live inference requires a separate agent. / SuperServo 将三维路径点转成平滑轨迹，以 500 Hz 跟踪执行。团队在升降门和传送带任务中分别将仿真速度降到 0.08 倍和 0.25 倍。仓库提供已记录的运动计划供回放，实时运行 Skydive 需另接智能体。
+
+[![SuperServo · Track and replay Skydive motion plans](../assets/thumbnails/superservo.jpg)](https://github.com/JIAjindou/SuperServo)
+
+[Controls / 操作说明](https://github.com/JIAjindou/SuperServo/blob/0f41b79bf2f7e301a96771764ea30897a44a7f8c/README.md)
+
 ## lunarbot-console
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [LunarBot Console · A mobile base and two PiperX arms](https://github.com/Bingqi-Huang/skydive-lunarbot-console)

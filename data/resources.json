@@ -42,6 +42,48 @@
     "zh": "Skydive 通过非官方客户端 Freefall 根据截图选择七个预设动作。一只机械臂扶住离心管，另一只旋松并提起管盖。五次仿真均通过 AutoBio 判定，录像展示种子 101 的试验。"
   },
   {
+    "kind": "video",
+    "name": "Dual arms move colorful toys into a pan",
+    "name_zh": "双臂真机将彩色玩具夹进锅中",
+    "author": "KG",
+    "url": "https://www.xiaohongshu.com/explore/6b25a017000000001b02b94d",
+    "added": "2026-12-19",
+    "indexed_at": "2026-12-19T11:17:51+08:00",
+    "frame": {
+      "at": "00:30"
+    },
+    "description": {
+      "en": "KG shows Skydive operating two physical arms around a small pan. The 10× recording pairs an overhead view and two gripper cameras with a 3D model of the arms as they move toys into the pan.",
+      "zh": "KG 展示 Skydive 操控双臂真机，将桌上的彩色玩具夹进小锅。录像以 10 倍速播放，同时展示俯视画面、两路夹爪视角和双臂三维模型。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "grasping",
+      "pick-and-place"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "supervision": "The author did not specify whether an operator intervened.",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b25a017000000001b02b94d"
+    },
+    "image": "assets/frames/kg-dual-arm-pan.jpg",
+    "thumbnail": "assets/thumbnails/kg-dual-arm-pan.jpg",
+    "id": "kg-dual-arm-pan",
+    "source": "videos/kg-dual-arm-pan.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "KG shows Skydive operating two physical arms around a small pan. The 10× recording pairs an overhead view and two gripper cameras with a 3D model of the arms as they move toys into the pan.",
+    "zh": "KG 展示 Skydive 操控双臂真机，将桌上的彩色玩具夹进小锅。录像以 10 倍速播放，同时展示俯视画面、两路夹爪视角和双臂三维模型。"
+  },
+  {
     "kind": "project",
     "name": "Skydive RoboDojo Trials · Three views of two ARX X5 arms",
     "name_zh": "Skydive RoboDojo Trials · 三视角控制双 ARX X5 机械臂",
@@ -360,6 +402,48 @@
     "category": "video",
     "en": "In this 89-second LIBERO run, Skydive chose 30 clicks and 8 double-clicks using two camera views and on-screen guidance. The authors visually confirmed that the cheese was inside the middle drawer at the end of this single trial.",
     "zh": "在这段 89 秒的 LIBERO 仿真录像中，Skydive 根据双视角画面和屏幕提示执行了 30 次单击和 8 次双击。作者通过画面确认，这次试验结束时奶油奶酪已放进中层抽屉。"
+  },
+  {
+    "kind": "project",
+    "name": "SuperServo · Track and replay Skydive motion plans",
+    "name_zh": "SuperServo · 跟踪与回放 Skydive 运动轨迹",
+    "author": "Jindou Jia et al.",
+    "url": "https://github.com/JIAjindou/SuperServo",
+    "added": "2026-12-19",
+    "image": "https://raw.githubusercontent.com/JIAjindou/SuperServo/0f41b79bf2f7e301a96771764ea30897a44a7f8c/docs/tasks.webp",
+    "description": {
+      "en": "SuperServo turns 3D waypoints into smooth trajectories and tracks them at 500 Hz. The team ran the Skydive gate and conveyor trials at 0.08× and 0.25× simulation speed, respectively. The repository includes recorded plans for replay. Live inference requires a separate agent.",
+      "zh": "SuperServo 将三维路径点转成平滑轨迹，以 500 Hz 跟踪执行。团队在升降门和传送带任务中分别将仿真速度降到 0.08 倍和 0.25 倍。仓库提供已记录的运动计划供回放，实时运行 Skydive 需另接智能体。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm",
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation",
+      "pick-and-place",
+      "stacking"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "evidence": {
+      "instructions": "https://github.com/JIAjindou/SuperServo/blob/0f41b79bf2f7e301a96771764ea30897a44a7f8c/README.md",
+      "demonstrated": "https://github.com/JIAjindou/SuperServo/blob/0f41b79bf2f7e301a96771764ea30897a44a7f8c/docs/reproduction.md#dynamic-task-timing"
+    },
+    "links": {
+      "video": "https://jiajindou.com/precise-control/#home"
+    },
+    "thumbnail": "assets/thumbnails/superservo.jpg",
+    "id": "superservo",
+    "source": "projects/superservo/project.yaml",
+    "source_platform": "GitHub",
+    "category": "simulation",
+    "en": "SuperServo turns 3D waypoints into smooth trajectories and tracks them at 500 Hz. The team ran the Skydive gate and conveyor trials at 0.08× and 0.25× simulation speed, respectively. The repository includes recorded plans for replay. Live inference requires a separate agent.",
+    "zh": "SuperServo 将三维路径点转成平滑轨迹，以 500 Hz 跟踪执行。团队在升降门和传送带任务中分别将仿真速度降到 0.08 倍和 0.25 倍。仓库提供已记录的运动计划供回放，实时运行 Skydive 需另接智能体。"
   },
   {
     "kind": "video",

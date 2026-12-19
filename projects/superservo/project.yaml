@@ -1,0 +1,19 @@
+kind: project
+name: SuperServo · Track and replay Skydive motion plans
+name_zh: SuperServo · 跟踪与回放 Skydive 运动轨迹
+author: Jindou Jia et al.
+url: https://github.com/JIAjindou/SuperServo
+added: 2026-12-19
+image: https://raw.githubusercontent.com/JIAjindou/SuperServo/0f41b79bf2f7e301a96771764ea30897a44a7f8c/docs/tasks.webp
+description:
+  en: SuperServo turns 3D waypoints into smooth trajectories and tracks them at 500 Hz. The team ran the Skydive gate and conveyor trials at 0.08× and 0.25× simulation speed, respectively. The repository includes recorded plans for replay. Live inference requires a separate agent.
+  zh: SuperServo 将三维路径点转成平滑轨迹，以 500 Hz 跟踪执行。团队在升降门和传送带任务中分别将仿真速度降到 0.08 倍和 0.25 倍。仓库提供已记录的运动计划供回放，实时运行 Skydive 需另接智能体。
+environment: [simulation]
+embodiment: [single-arm, dual-arm]
+tasks: [manipulation, pick-and-place, stacking]
+controls: [gui]
+evidence:
+  instructions: https://github.com/JIAjindou/SuperServo/blob/0f41b79bf2f7e301a96771764ea30897a44a7f8c/README.md
+  demonstrated: https://github.com/JIAjindou/SuperServo/blob/0f41b79bf2f7e301a96771764ea30897a44a7f8c/docs/reproduction.md#dynamic-task-timing
+links:
+  video: https://jiajindou.com/precise-control/#home

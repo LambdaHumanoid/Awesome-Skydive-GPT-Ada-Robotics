@@ -1,0 +1,18 @@
+kind: video
+name: Dual arms move colorful toys into a pan
+name_zh: 双臂真机将彩色玩具夹进锅中
+author: KG
+url: https://www.xiaohongshu.com/explore/6b25a017000000001b02b94d
+added: 2026-12-19
+indexed_at: "2026-12-19T11:17:51+08:00"
+frame: {at: "00:30"}
+description:
+  en: KG shows Skydive operating two physical arms around a small pan. The 10× recording pairs an overhead view and two gripper cameras with a 3D model of the arms as they move toys into the pan.
+  zh: KG 展示 Skydive 操控双臂真机，将桌上的彩色玩具夹进小锅。录像以 10 倍速播放，同时展示俯视画面、两路夹爪视角和双臂三维模型。
+environment: [hardware]
+embodiment: [dual-arm]
+tasks: [grasping, pick-and-place]
+controls: [gui]
+supervision: The author did not specify whether an operator intervened.
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b25a017000000001b02b94d

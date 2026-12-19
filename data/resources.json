@@ -298,6 +298,9 @@
     "url": "https://www.xiaohongshu.com/explore/6b25c6df00000000130049b6",
     "added": "2026-12-19",
     "indexed_at": "2026-12-19T08:00:23+08:00",
+    "frame": {
+      "at": "00:12"
+    },
     "description": {
       "en": "卧牛 reports that a single English instruction prompted Skydive to stack four plates in the order pink, green, blue, green. The author reports a run time of 7 minutes 14 seconds. The published clip lasts 1 minute 20 seconds.",
       "zh": "卧牛称，给出一句英文指令后，Skydive 操控两条真机机械臂，按粉、绿、蓝、绿的顺序叠好四只盘子。作者报告整次运行耗时 7 分 14 秒，发布的片段长 1 分 20 秒。"
@@ -321,6 +324,8 @@
     "evidence": {
       "demonstrated": "https://www.xiaohongshu.com/explore/6b25c6df00000000130049b6"
     },
+    "image": "assets/frames/woniu-four-plates.jpg",
+    "thumbnail": "assets/thumbnails/woniu-four-plates.jpg",
     "id": "woniu-four-plates",
     "source": "videos/woniu-four-plates.yaml",
     "source_platform": "小红书",
@@ -336,6 +341,9 @@
     "url": "https://www.xiaohongshu.com/explore/6b22c4040000000013023129",
     "added": "2026-12-19",
     "indexed_at": "2026-12-19T08:00:23+08:00",
+    "frame": {
+      "at": "00:13"
+    },
     "description": {
       "en": "藝 reports that Skydive completed neither the three-cup tower nor the charger insertion on real hardware. The 2-minute 21-second recording covers both tasks.",
       "zh": "藝在 2 分 21 秒的真机实测视频中记录了两项任务。作者称，Skydive 未能用三只杯子搭成杯塔，也未能把充电头插入插座。"
@@ -356,6 +364,8 @@
     "evidence": {
       "demonstrated": "https://www.xiaohongshu.com/explore/6b22c4040000000013023129"
     },
+    "image": "assets/frames/yi-cups-charger.jpg",
+    "thumbnail": "assets/thumbnails/yi-cups-charger.jpg",
     "id": "yi-cups-charger",
     "source": "videos/yi-cups-charger.yaml",
     "source_platform": "小红书",

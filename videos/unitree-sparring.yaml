@@ -1,0 +1,17 @@
+kind: video
+name: Two Unitree humanoids spar in a ring
+name_zh: 宇树人形机器人在围栏内对练
+author: 宇树机器人训练日常
+url: https://www.xiaohongshu.com/explore/6b26487b000000002903d2b0
+added: 2026-12-19
+indexed_at: "2026-12-19T17:06:53+08:00"
+description:
+  en: The author tests Skydive with Unitree’s motion controller. The boxing console shows a head camera, a depth map and a ringside view of two humanoids. At 00:49 the console reports sending a sliding uppercut command.
+  zh: 作者将 Skydive 接入宇树运动控制系统，拳击控制台同时显示头部相机画面、深度图和场边视角下的两台人形机器人。00:49 时，控制台显示已发送滑步上勾指令。
+environment: [hardware]
+embodiment: [humanoid]
+tasks: [locomotion, sparring]
+controls: [gui, mouse]
+supervision: The author does not specify whether a human operator intervened during the test.
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b26487b000000002903d2b0

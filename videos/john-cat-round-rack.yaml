@@ -1,0 +1,18 @@
+kind: video
+name: Skydive asks which tray to use during a single-arm transfer
+name_zh: 单臂真机从蓝盘夹起物体后，Skydive 询问烤盘位置
+author: John Cat
+url: https://www.xiaohongshu.com/explore/6b22ac84000000001203804c
+added: 2026-12-19
+indexed_at: "2026-12-19T12:09:20+08:00"
+description:
+  en: A physical arm lifts a white object from a blue plate. At 01:15, Skydive asks which object is the baking tray and labels the round wire rack as option B. The arm lowers the object onto the rack. The final frames do not clearly show a full release.
+  zh: 真机机械臂从蓝盘中夹起一个白色物体。视频 01:15 处，Skydive 询问“烤盘是哪一个？”，并将圆形金属架标为选项 B。随后机械臂将物体降到架上，片尾看不清夹爪是否完全松开。
+environment: [hardware]
+embodiment: [single-arm]
+tasks: [grasping, pick-and-place]
+controls: [gui]
+supervision: The operator reports that Skydive asked for clarification before continuing. The recording shows the question but does not establish the full intervention count.
+outcome: unknown
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b22ac84000000001203804c

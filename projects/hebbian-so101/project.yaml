@@ -1,0 +1,17 @@
+kind: project
+name: Robot Hackathon · SO-101 cup stacking controls for Skydive
+name_zh: Robot Hackathon · 供 Skydive 操作 SO-101 叠杯的网页控制台
+author: Ranvir13
+url: https://github.com/Ranvir13/robot-hackathon
+added: 2026-12-20
+description:
+  en: The console shows side and wrist camera views. Skydive can click a button to pick up a cup, place it or start a stacking sequence. The repository documents the controls but shows no recording of a Skydive trial.
+  zh: 控制台显示侧面和腕部相机画面，Skydive 可点击按钮让机械臂取杯、放杯或启动整套叠杯动作。仓库提供操作说明，尚未附上 Skydive 实测录像。
+environment: [hardware]
+embodiment: [single-arm]
+tasks: [grasping, stacking]
+platforms: [browser]
+controls: [gui, mouse]
+supervision: A local operator must enable physical motion for a limited time. The console also supports rehearsal without a connected arm.
+evidence:
+  instructions: https://github.com/Ranvir13/robot-hackathon/blob/d764595bb4847e03fef2d27d1b677179cb3d640d/README.md#skydive--voice-control-docsplan_skydivemd

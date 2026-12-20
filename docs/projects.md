@@ -14,6 +14,14 @@ Dex provides a browser dashboard for Skydive to direct a two-armed DJ in Isaac S
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Dex swaps the bass between two tracks in nine Skydive actions](https://github.com/ryanrahman27/dex/blob/e909b65faa9dd59a2dbfdc915fe0ce47335f4272/docs/media/skydive.mp4) / 据作者介绍，在 127 秒的 Isaac Sim 实验中，Skydive 收到一次提示后选择了九个动作，Dex 在本地完成对拍。控制台无法区分智能体点击和人工点击。01:01 时，一只手调低 A 盘低音，另一只手同时调高 B 盘低音。公开视频用记录的动作配合合成曲目回放。
 
+## hebbian-so101
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Robot Hackathon · SO-101 cup stacking controls for Skydive](https://github.com/Ranvir13/robot-hackathon)
+
+The console shows side and wrist camera views. Skydive can click a button to pick up a cup, place it or start a stacking sequence. The repository documents the controls but shows no recording of a Skydive trial. / 控制台显示侧面和腕部相机画面，Skydive 可点击按钮让机械臂取杯、放杯或启动整套叠杯动作。仓库提供操作说明，尚未附上 Skydive 实测录像。
+
+[Controls / 操作说明](https://github.com/Ranvir13/robot-hackathon/blob/d764595bb4847e03fef2d27d1b677179cb3d640d/README.md#skydive--voice-control-docsplan_skydivemd)
+
 ## microquack
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Microquack · Guide a simulated robot duck to a colored marker](https://github.com/kaifanyu/microquack)

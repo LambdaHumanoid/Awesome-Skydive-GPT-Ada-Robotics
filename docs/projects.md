@@ -14,6 +14,14 @@ Dex provides a browser dashboard for Skydive to direct a two-armed DJ in Isaac S
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Dex swaps the bass between two tracks in nine Skydive actions](https://github.com/ryanrahman27/dex/blob/e909b65faa9dd59a2dbfdc915fe0ce47335f4272/docs/media/skydive.mp4) / 据作者介绍，在 127 秒的 Isaac Sim 实验中，Skydive 收到一次提示后选择了九个动作，Dex 在本地完成对拍。控制台无法区分智能体点击和人工点击。01:01 时，一只手调低 A 盘低音，另一只手同时调高 B 盘低音。公开视频用记录的动作配合合成曲目回放。
 
+## mindive
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Mindive · Four camera views for stacking blocks with two ARX X5 arms](https://github.com/XuhuaX/Mindive)
+
+Mindive adapts SuperServo waypoint controls to RoboDojo in Isaac Sim. Its Skydive guide explains how to use a head camera, two wrist cameras and a side view to stack three blocks. The repository provides instructions but no recording of a Skydive trial. / Mindive 将 SuperServo 航点控制接入 Isaac Sim 中的 RoboDojo。Skydive 操作指南介绍如何结合头部、双腕和侧面四路画面，将三块积木叠成塔。仓库提供操作说明，尚未附上 Skydive 实测录像。
+
+[Controls / 操作说明](https://github.com/XuhuaX/Mindive/blob/4ec2c7bddabe8a5a2845aca5bb89b62cce59e45c/SKYDIVE.md)
+
 ## skydive-webrtc
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Skydive WebRTC client for Sawyer and SO-101](https://github.com/kevinjosethomas/skydive)

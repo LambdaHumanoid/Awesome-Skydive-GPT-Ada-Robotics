@@ -86,6 +86,47 @@
   },
   {
     "kind": "project",
+    "name": "Mindive · Four camera views for stacking blocks with two ARX X5 arms",
+    "name_zh": "Mindive · 四视角操控双 ARX X5 机械臂叠积木",
+    "author": "XuhuaX",
+    "url": "https://github.com/XuhuaX/Mindive",
+    "added": "2026-12-20",
+    "description": {
+      "en": "Mindive adapts SuperServo waypoint controls to RoboDojo in Isaac Sim. Its Skydive guide explains how to use a head camera, two wrist cameras and a side view to stack three blocks. The repository provides instructions but no recording of a Skydive trial.",
+      "zh": "Mindive 将 SuperServo 航点控制接入 Isaac Sim 中的 RoboDojo。Skydive 操作指南介绍如何结合头部、双腕和侧面四路画面，将三块积木叠成塔。仓库提供操作说明，尚未附上 Skydive 实测录像。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "grasping",
+      "stacking"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim",
+      "arx-x5",
+      "browser"
+    ],
+    "controls": [
+      "gui",
+      "mouse"
+    ],
+    "evidence": {
+      "instructions": "https://github.com/XuhuaX/Mindive/blob/4ec2c7bddabe8a5a2845aca5bb89b62cce59e45c/SKYDIVE.md"
+    },
+    "id": "mindive",
+    "source": "projects/mindive/project.yaml",
+    "source_platform": "GitHub",
+    "category": "simulation",
+    "en": "Mindive adapts SuperServo waypoint controls to RoboDojo in Isaac Sim. Its Skydive guide explains how to use a head camera, two wrist cameras and a side view to stack three blocks. The repository provides instructions but no recording of a Skydive trial.",
+    "zh": "Mindive 将 SuperServo 航点控制接入 Isaac Sim 中的 RoboDojo。Skydive 操作指南介绍如何结合头部、双腕和侧面四路画面，将三块积木叠成塔。仓库提供操作说明，尚未附上 Skydive 实测录像。"
+  },
+  {
+    "kind": "project",
     "name": "Skydive WebRTC client for Sawyer and SO-101",
     "name_zh": "用 Skydive WebRTC 客户端控制 Sawyer 和 SO-101 仿真机械臂",
     "author": "kevinjosethomas",

@@ -80,6 +80,24 @@
     "event": "branch_creation",
     "published_at": "2026-12-18T15:58:46+08:00"
   },
+  "microquack": {
+    "url": "https://github.com/kaifanyu/microquack",
+    "commit": "https://github.com/kaifanyu/microquack/commit/2f520ec5b8e650ee59fb2972ad580c94d5aa681e",
+    "basis": "The first public push containing the Chinese command console and README instructions for Skydive to steer the simulated duck also included the dedicated agent/skydive guide.",
+    "activity_id": 55562262294,
+    "ref": "refs/heads/main",
+    "event": "push",
+    "published_at": "2026-12-20T09:06:10+08:00"
+  },
+  "mindive": {
+    "url": "https://github.com/XuhuaX/Mindive",
+    "commit": "https://github.com/XuhuaX/Mindive/commit/4ec2c7bddabe8a5a2845aca5bb89b62cce59e45c",
+    "basis": "The first push after the license added SKYDIVE.md and the dual-arm block stacking console.",
+    "activity_id": 55508787201,
+    "ref": "refs/heads/main",
+    "event": "push",
+    "published_at": "2026-12-19T23:15:28+08:00"
+  },
   "pyrua-skydive": {
     "url": "https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Skydive",
     "commit": "https://github.com/DAGroup-PKU/PyRUA-Lean/commit/4d51df18d05e4916d4dba07cc2d7877f835dc449",
@@ -197,6 +215,15 @@
     "event": "push",
     "published_at": "2026-12-15T12:15:25+08:00"
   },
+  "skydive-webrtc": {
+    "url": "https://github.com/kevinjosethomas/skydive",
+    "commit": "https://github.com/kevinjosethomas/skydive/commit/ed0f152d948778378121a0183182298f6fea6fff",
+    "basis": "The first robot example, examples/so101.py, connected the WebRTC client to SO-101 simulation before the Sawyer tasks.",
+    "activity_id": 55266506614,
+    "ref": "refs/heads/main",
+    "event": "push",
+    "published_at": "2026-12-18T07:32:08+08:00"
+  },
   "skydive2car": {
     "url": "https://github.com/yijianyi/skydive2car",
     "commit": "https://github.com/yijianyi/skydive2car/commit/ce73e9ebe3bcadc4e9bfc086e05c571a01676676",
@@ -251,6 +278,15 @@
     "event": "push",
     "published_at": "2026-12-16T01:27:49+08:00"
   },
+  "so-arm101-muyu": {
+    "url": "https://github.com/oopslink/so-arm101/blob/main/docs/08-skydive-log.md",
+    "commit": "https://github.com/oopslink/so-arm101/commit/2739ac422d4b17e45448669e3bb4cbc2a01f12d2",
+    "basis": "The experiment branch published the fourteen Skydive requests and the matching CSV before the main branch merge.",
+    "activity_id": 55444561329,
+    "ref": "refs/heads/codex/muyu-models-20261218",
+    "event": "branch_creation",
+    "published_at": "2026-12-19T10:24:36+08:00"
+  },
   "solved-dive": {
     "url": "https://github.com/RoboXYZ/Solved-Dive",
     "commit": "https://github.com/RoboXYZ/Solved-Dive/commit/e7dc15dbe10194acc7039f8eacb4adcca3355322",
@@ -259,6 +295,15 @@
     "ref": "refs/heads/main",
     "event": "branch_creation",
     "published_at": "2026-12-19T01:24:11+08:00"
+  },
+  "superservo": {
+    "url": "https://github.com/JIAjindou/SuperServo",
+    "commit": "https://github.com/JIAjindou/SuperServo/commit/564aa7c7802b5e778447dbff1387c023d0076db6",
+    "basis": "The initial main branch included Panda Skydive prompts, click logs and the timing experiments in panda/experiments/skydive-2026-12-16.",
+    "activity_id": 55128128725,
+    "ref": "refs/heads/main",
+    "event": "branch_creation",
+    "published_at": "2026-12-17T13:43:02+08:00"
   },
   "tacdive": {
     "url": "https://github.com/flyingc2004/tacdive",

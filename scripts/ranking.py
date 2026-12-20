@@ -77,7 +77,26 @@ def verified_works(items, reviews):
     return works
 
 
-def rank(items, snapshot, *, reviews=None):
+def board_entries(records, holds=None):
+    """Select eligible representatives in score order, before numbering cards."""
+    if holds is None:
+        holds = json.loads(REVIEWS.with_name("board-holds.json").read_text(encoding="utf-8"))
+    if not isinstance(holds, dict) or any(reason not in ("deleted", "private", "missing",
+                                                         "broken-preview") for reason in holds.values()):
+        raise ValueError("Invalid board hold reason")
+    cards = []
+    for item in records:
+        heat = item.get("heat", {})
+        if "rank" not in heat or not item.get("image") or item["url"] in holds:
+            continue
+        if (day(heat["as_of"]) - day(heat["checked"])).days <= 2:
+            cards.append(item)
+            if len(cards) == TOP_N:
+                break
+    return cards
+
+
+def rank(items, snapshot, *, reviews=None, holds=None):
     if reviews is None:
         reviews = json.loads(REVIEWS.read_text(encoding="utf-8"))
     items = list(items)
@@ -136,9 +155,16 @@ def rank(items, snapshot, *, reviews=None):
         ordered.append((-points, age, record["id"], record))
     # A project's best recording can represent it. Never sum reposts or trials.
     seen = set()
+    representatives = []
     for _, _, _, record in sorted(ordered):
         work = record.get("project", record["id"])
         if work not in seen:
             seen.add(work)
             record["heat"]["rank"] = len(seen)
+            representatives.append(record)
+    cards = board_entries(representatives, holds)
+    promoted = {item["id"] for item in cards}
+    rest = [item for item in representatives if item["id"] not in promoted]
+    for position, record in enumerate(cards + rest, 1):
+        record["heat"]["rank"] = position
     return enriched

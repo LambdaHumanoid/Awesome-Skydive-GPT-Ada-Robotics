@@ -980,7 +980,7 @@
       "as_of": "2026-12-20",
       "published_at": "2026-12-19T00:00:00+08:00",
       "score": 61.9,
-      "rank": 10
+      "rank": 9
     },
     "category": "video",
     "outcome": "unknown",
@@ -1379,7 +1379,7 @@
       "as_of": "2026-12-20",
       "published_at": "2026-12-19T17:03:00+08:00",
       "score": 76.1,
-      "rank": 1
+      "rank": 11
     },
     "category": "video",
     "outcome": "unknown",
@@ -3641,7 +3641,7 @@
       "as_of": "2026-12-20",
       "published_at": "2026-12-17T02:27:44+08:00",
       "score": 66.3,
-      "rank": 4
+      "rank": 3
     },
     "category": "simulation",
     "en": "HUA provides a browser console and a prompt for Skydive to guide a simulated G1 with the keyboard and mouse. The preview shows G1 carrying a red can in HUA’s kitchen simulation. The authors tested the console with browser automation and have yet to report a Skydive run.",
@@ -4188,7 +4188,7 @@
       "as_of": "2026-12-20",
       "published_at": "2026-12-17T15:23:00+08:00",
       "score": 65.9,
-      "rank": 6
+      "rank": 5
     },
     "category": "video",
     "outcome": "unknown",
@@ -4384,7 +4384,7 @@
       "as_of": "2026-12-20",
       "published_at": "2026-12-17T13:13:53+08:00",
       "score": 65.6,
-      "rank": 8
+      "rank": 7
     },
     "category": "video",
     "outcome": "unknown",
@@ -5367,7 +5367,7 @@
       "published_at": "2026-12-16T08:22:49+08:00",
       "open_source_factor": 1.1,
       "score": 70.7,
-      "rank": 3
+      "rank": 2
     },
     "category": "simulation",
     "en": "BiGym provides a Skydive prompt for closing a kitchen drawer with a simulated G1. The browser shows camera views and controls for walking, arms and grippers. A script drives the mouse in the 3× preview.",
@@ -8901,7 +8901,7 @@
       "as_of": "2026-12-20",
       "published_at": "2026-12-15T23:22:00+08:00",
       "score": 60.1,
-      "rank": 11
+      "rank": 10
     },
     "category": "video",
     "outcome": "unknown",
@@ -9267,7 +9267,7 @@
       "published_at": "2026-12-16T11:12:30+08:00",
       "open_source_factor": 1.1,
       "score": 73.5,
-      "rank": 2
+      "rank": 1
     },
     "category": "simulation",
     "en": "PyRUA streams multiple camera views to Skydive at 15 Hz. It uses depth to map clicks to 3D positions and turns text and hotkeys into robot commands in LIBERO, RoboDojo and RoboCasa365. The preview shows the project’s RoboDojo environment.",
@@ -9447,7 +9447,7 @@
       "published_at": "2026-12-16T16:02:04+08:00",
       "open_source_factor": 1.1,
       "score": 65.7,
-      "rank": 7
+      "rank": 6
     },
     "category": "video",
     "en": "The 4× replay compares six Skydive JSON trials. Only the race car and alarm clock clear 100 mm. Skydive stops early on four objects, missing the scissors target by 0.17 mm. Button control passes one of six trials.",
@@ -10016,7 +10016,7 @@
       "published_at": "2026-12-16T02:15:48+08:00",
       "open_source_factor": 1.1,
       "score": 66.0,
-      "rank": 5
+      "rank": 4
     },
     "category": "simulation",
     "en": "Skydive uses a browser console to guide a simulated Unitree G1 as it picks up a soda can and moves it to an open drawer or a blue plate. After five attempts, the team reports that G1 placed the can in the drawer in 37 seconds but could not close it in the next 118 seconds.",
@@ -10232,7 +10232,7 @@
       "published_at": "2026-12-16T01:27:49+08:00",
       "open_source_factor": 1.1,
       "score": 63.5,
-      "rank": 9
+      "rank": 8
     },
     "category": "simulation",
     "en": "A browser shows RoboDojo camera views and a Python editor for controlling two arms. The simulation pauses between commands while the operator inspects the scene.",

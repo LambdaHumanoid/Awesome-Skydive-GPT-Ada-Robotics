@@ -8,9 +8,19 @@ The homepage total adds the cards in **Top 10** and the rows in **More projects 
 
 首页总数等于「热度前十」的卡片数加上「更多项目与演示」的列表行数。同一项目的不同演示只要单独展示就分别计数，未上榜的条目也计入总数。任务索引等其他版块的链接不重复计数。
 
-Display numbers run continuously across both sections. Ranked entries come first in heat order. Entries without their own rank follow, newest first by initial catalog time (`indexed_at`) or date (`added`). Ties use descending entry ID. A display number alone does not give a recording a heat score.
+Display numbers run continuously across both sections. Eligible Top 10 cards come first, followed by the remaining ranked entries in heat order. Entries without their own rank follow, newest first by initial catalog time (`indexed_at`) or date (`added`). Ties use descending entry ID. A display number alone does not give a recording a heat score.
 
-两个版块连续编号。已有热度排名的条目按排名展示，其余条目排在后面，按首次收录时间（`indexed_at`）从新到旧排列。没有精确时间时用收录日期（`added`），时间相同时按条目 ID 降序排列。展示序号不参与热度计算。
+两个版块连续编号。先展示符合条件的前十名，再按热度展示其余已评分条目，其余条目排在后面，按首次收录时间（`indexed_at`）从新到旧排列。没有精确时间时用收录日期（`added`），时间相同时按条目 ID 降序排列。展示序号不参与热度计算。
+
+## Top 10 eligibility · 热榜准入
+
+After scoring and deduplicating, fill up to ten slots in score order. Each card needs a genuine preview of that entry and a verified count within two days of the snapshot date. Skip held URLs. Keep skipped entries in the compact list. The exported rank follows display order and the score stays unchanged. If fewer than ten qualify, show fewer cards.
+
+按原公式计分、去重后，按分数依次选取最多十条。每条必须有该作品的真实预览图，最近一次核实互动数距热度快照日不超过两天。缺图、超过两天未核实或暂停展示的条目保留在普通列表，后续合格条目依次递补。导出的 rank 对应展示顺序，原分数不变。合格条目不足十条时不凑数。
+
+Maintain [board holds](../data/board-holds.json) as a JSON object keyed by the exact catalog URL. Use `deleted` or `private` only on explicit confirmation, `missing` after repeated independent checks specific to the post, and `broken-preview` for a confirmed unusable preview. Login walls, QR prompts, rate limits and outages do not prove deletion. Remove the hold after verification and regenerate both pages. Never store credentials.
+
+[暂停展示清单](../data/board-holds.json)以目录中的原始网址为键。明确删除或转私密时立即写入 `deleted` 或 `private`，多次独立核实仅该条失效时用 `missing`，预览图确认损坏时用 `broken-preview`。登录、扫码、限流或平台故障不算删帖。恢复核实后移除对应记录并重新生成双语首页。
 
 ## What the score measures · 分数含义
 

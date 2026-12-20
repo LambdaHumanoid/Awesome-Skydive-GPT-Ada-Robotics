@@ -5,7 +5,7 @@ import re
 from datetime import datetime
 from itertools import groupby
 from string import Template
-from .ranking import TOP_N, rank, source
+from .ranking import board_entries, rank, source
 
 from .catalog import ROOT, RUNS
 from .discovery import CAPABILITIES, FAILURES, outcome, task_groups, with_replications
@@ -192,7 +192,7 @@ def card(item, lang):
 
 
 def leaderboard(top, lang):
-    """Keep the same two-column gallery even when a new entry lacks a still."""
+    """Render qualifying cards in the existing two-column gallery."""
     if not top:
         return ""
     return grid([thumb(x, lang, align="bottom") + card(x, lang) for x in top])
@@ -387,7 +387,7 @@ def render(items, lang, as_of, checked):
     items = with_replications(items)
     ranked = sorted((x for x in items if "rank" in x.get("heat", {})),
                     key=lambda x: x["heat"]["rank"])
-    top = ranked[:TOP_N]
+    top = board_entries(ranked)
     board = leaderboard(top, lang)
     # Count each displayed card or compact listing, including unranked recordings.
     work_count = len(top)
@@ -410,7 +410,7 @@ def render(items, lang, as_of, checked):
             unranked = [x for x in records if "rank" not in x.get("heat", {})]
             unranked.sort(key=lambda x: (x.get("indexed_at") or x.get("added", ""), x["id"]),
                           reverse=True)
-            records = ranked[TOP_N:] + unranked
+            records = ranked[len(top):] + unranked
         if previews:
             rows = [compact_row(x, lang, projects, i if numbered else None)
                     for i, x in enumerate(records, start=len(top) + 1)]

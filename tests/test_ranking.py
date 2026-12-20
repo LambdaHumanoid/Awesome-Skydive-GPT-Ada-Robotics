@@ -186,38 +186,37 @@ class RankingTests(unittest.TestCase):
                 self.assertIn(f'[{item["name"]}]({item["url"]})', text)
                 self.assertIn("<br>\n  " + desc.format(item["kind"]), text)
 
-    def test_mixed_board_preserves_each_rank_and_original_link(self):
+    def test_only_fresh_cards_with_previews_enter_board(self):
+        items, snapshot = fixture()
+        for item in items:
+            item["image"] = f'assets/frames/{item["id"]}.jpg'
+        items[11].pop("image")
+        snapshot["observations"][items[10]["id"]]["checked"] = "2026-12-12"
+        snapshot["observations"][items[9]["id"]]["checked"] = "2026-12-13"
+        views = outputs(items, snapshot)
+        check_homepage_layout(views)
+        for page in ("README.md", "README.zh-CN.md"):
+            board, rest = views[page].split("</table>", 1)
+            self.assertEqual(board.count('width="100%"'), 10)
+            self.assertIn(items[9]["url"], board)
+            for i in (10, 11):
+                self.assertNotIn(items[i]["url"], board)
+                self.assertIn(items[i]["url"], rest)
+            self.assertIn("#11", rest)
+            self.assertIn("#12", rest)
+
+    def test_short_board_and_reversible_holds(self):
         items, snapshot = fixture(2)
         items[0]["image"] = "assets/frames/fixture-00.jpg"
-        text = outputs(items, snapshot)["README.md"]
-        self.assertEqual(text.count('width="100%"'), 1)
-        self.assertIn('<td width="50%" valign="top"><b>#01', text)
-        self.assertIn('href="https://x.com/author/status/101"', text)
-        self.assertLess(text.index("#01"), text.index("#02"))
-
-    def test_top_ten_layout_is_independent_of_preview_coverage(self):
-        items, snapshot = fixture()
-        for missing in (set(), {11}, {2, 4, 6, 9, 11}, set(range(12))):
-            for i, item in enumerate(items):
-                item.pop("image", None)
-                if i not in missing:
-                    item["image"] = f'assets/frames/{item["id"]}.jpg'
-            views = outputs(items, snapshot)
-            check_homepage_layout(views)
-            for page in ("README.md", "README.zh-CN.md"):
-                with self.subTest(page=page, missing=missing):
-                    board = views[page].split("<table>", 1)[1].split("</table>", 1)[0]
-                    rows = board.strip().split("<tr>")[1:]
-                    self.assertEqual(len(rows), 5)
-                    for i, row in enumerate(rows):
-                        cells = row.split('<td width="50%" valign="top">')[1:]
-                        self.assertEqual(len(cells), 2)
-                        for j, cell in enumerate(cells):
-                            rank = 2 * i + j + 1
-                            idx = len(items) - rank
-                            self.assertIn(f"#{rank:02}", cell)
-                            self.assertIn(items[idx]["url"], cell)
-                            self.assertEqual(cell.count('width="100%"'), int(idx not in missing))
+        views = outputs(items, snapshot)
+        check_homepage_layout(views)
+        self.assertEqual(views["README.md"].count('valign="top"'), 1)
+        items[1]["image"] = "assets/frames/fixture-01.jpg"
+        for reason in ("deleted", "private", "missing", "broken-preview"):
+            held = rank(items, snapshot, holds={items[1]["url"]: reason})
+            self.assertEqual(held[0]["heat"]["rank"], 1)
+            self.assertEqual(held[1]["heat"]["count"], 1)
+        self.assertEqual(rank(items, snapshot, holds={})[1]["heat"]["rank"], 1)
 
     def test_more_expands_in_batches_without_hiding_other_sections(self):
         for total, sizes in [(11, [1]), (30, [20]), (31, [20, 1]), (50, [20, 20]),
@@ -247,7 +246,10 @@ class RankingTests(unittest.TestCase):
                         self.assertIn(f"<summary><b>{label}</b></summary>", section)
 
     def test_publish_check_rejects_a_single_column_regression(self):
-        views = outputs(*fixture())
+        items, snapshot = fixture()
+        for item in items:
+            item["image"] = f'assets/frames/{item["id"]}.jpg'
+        views = outputs(items, snapshot)
         for page in ("README.md", "README.zh-CN.md"):
             broken = dict(views)
             broken[page] = views[page].replace('width="50%"', 'colspan="2"', 1)

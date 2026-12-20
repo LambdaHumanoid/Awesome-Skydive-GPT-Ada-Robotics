@@ -10,6 +10,7 @@ from xml.etree import ElementTree
 
 from scripts.catalog import ROOT, load
 from scripts.generate import outputs
+from scripts.ranking import board_entries
 from scripts.releases import check_releases
 
 
@@ -17,19 +18,19 @@ def check_homepage_layout(rendered):
     """Prevent data-only refreshes from changing the bilingual Top 10 layout."""
     records = json.loads(rendered["data/resources.json"])
     ranked = sorted((r for r in records if r.get("heat", {}).get("rank")),
-                    key=lambda r: r["heat"]["rank"])[:10]
-    if len(ranked) < 10:
-        return
+                    key=lambda r: r["heat"]["rank"])
+    ranked = board_entries(ranked)
     for page in ("README.md", "README.zh-CN.md"):
-        board = rendered[page].partition("## 🔥 ")[2].partition("</table>")[0]
+        board = rendered[page].partition("## 🔥 ")[2].partition("\n## ")[0].partition("</table>")[0]
         rows = re.findall(r"<tr>(.*?)</tr>", board, re.S)
-        if len(rows) != 5 or any(row.count('<td width="50%" valign="top">') != 2 for row in rows):
+        if len(ranked) == 10 and (len(rows) != 5 or any(
+                row.count('<td width="50%" valign="top">') != 2 for row in rows)):
             raise ValueError(f"{page}: Top 10 must contain five rows of two equal-width cards")
         cells = re.findall(r"<td [^>]+>(.*?)</td>", board, re.S)
         for i, (cell, entry) in enumerate(zip(cells, ranked, strict=True), 1):
             if f"#{i:02d}" not in cell or f'href="{html.escape(entry["url"])}"' not in cell:
                 raise ValueError(f"{page}: misplaced Top 10 card #{i:02d}")
-            if entry.get("image") and 'width="100%"' not in cell:
+            if 'width="100%"' not in cell:
                 raise ValueError(f"{page}: missing full-width preview for {entry['id']}")
 
 

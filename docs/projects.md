@@ -108,6 +108,8 @@ SuperServo turns 3D waypoints into smooth trajectories and tracks them at 500 Hz
 
 [Controls / 操作说明](https://github.com/JIAjindou/SuperServo/blob/0f41b79bf2f7e301a96771764ea30897a44a7f8c/README.md)
 
+<img src="../assets/labels/others.svg" alt="Others" height="19" align="absmiddle"> [SuperServo: How Can Precise System 0 Empower System 2 for Robotics?](https://arxiv.org/abs/2612.28275) / 作者报告，在仿真中，Skydive 只规划一次就完成了插座放置，比逐步控制方向用时少 75%。在另一项施加 10 N 侧向推力的测试中，SuperServo 跟踪同一条轨迹的均方根误差比计算力矩控制低 94%。
+
 ## lunarbot-console
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [LunarBot Console · A mobile base and two PiperX arms](https://github.com/Bingqi-Huang/skydive-lunarbot-console)

@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b27855a0000000028012632"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797750457/elapsed.svg" alt="上次巡检 2026-12-20 15:07:37 UTC+8" title="2026-12-20 15:07:37 UTC+8" width="440"></a>
+<a href="https://www.xiaohongshu.com/explore/6b27855a0000000028012632"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797754065/elapsed.svg" alt="上次巡检 2026-12-20 16:07:45 UTC+8" title="2026-12-20 16:07:45 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b27855a0000000028012632">Skydive 用相机准星引导双臂真机将蓝白罐放到托盘上</a></b>
@@ -532,6 +532,9 @@
 </table>
 
 ## 论文与评测
+
+- **[SuperServo · 精准底层控制如何影响 Skydive 的操作表现](https://arxiv.org/abs/2612.28275)**　`Others`<br>
+  作者报告，在仿真中，Skydive 只规划一次就完成了插座放置，比逐步控制方向用时少 75%。在另一项施加 10 N 侧向推力的测试中，SuperServo 跟踪同一条轨迹的均方根误差比计算力矩控制低 94%。
 
 - **[Robot Daily Exam · Skydive 家庭场景测试](https://www.robot-daily-exam.com/)**　`Others`<br>
   小红书作者 banana 用 Motors 和 Nav 两种控制模式分别测试了相同的 10 个家庭任务。两组均无任务完整通过。Nav 模式下 4 次提交未通过验收，另有 6 次超时。

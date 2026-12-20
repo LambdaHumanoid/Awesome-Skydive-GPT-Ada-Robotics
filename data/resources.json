@@ -444,6 +444,37 @@
     "zh": "这个非官方 Python 客户端通过 WebRTC 把仿真画面传给 Skydive。Sawyer 在 Meta-World 中拉开抽屉、按下咖啡机按钮。SO-101 搬运方块时，Skydive 选择预设动作，底层控制器利用仿真坐标把方块放到目标位置。"
   },
   {
+    "kind": "paper",
+    "name": "SuperServo: How Can Precise System 0 Empower System 2 for Robotics?",
+    "name_zh": "SuperServo · 精准底层控制如何影响 Skydive 的操作表现",
+    "author": "Jindou Jia et al.",
+    "url": "https://arxiv.org/abs/2612.28275",
+    "project": "superservo",
+    "added": "2026-12-20",
+    "description": {
+      "en": "In simulation, the authors report that Skydive placed a socket with a single plan in 75% less time than with directional controls. In a separate test with a 10 N lateral push, SuperServo reduced RMS tracking error by 94% compared with computed torque control on the same trajectory.",
+      "zh": "作者报告，在仿真中，Skydive 只规划一次就完成了插座放置，比逐步控制方向用时少 75%。在另一项施加 10 N 侧向推力的测试中，SuperServo 跟踪同一条轨迹的均方根误差比计算力矩控制低 94%。"
+    },
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "mujoco"
+    ],
+    "links": {
+      "post": "https://www.xiaohongshu.com/explore/6b278b08000000000a03e53a"
+    },
+    "evidence": {
+      "related": "https://arxiv.org/abs/2612.28275"
+    },
+    "id": "superservo-control",
+    "source": "papers/superservo-control.yaml",
+    "source_platform": "Others",
+    "category": "research",
+    "en": "In simulation, the authors report that Skydive placed a socket with a single plan in 75% less time than with directional controls. In a separate test with a 10 N lateral push, SuperServo reduced RMS tracking error by 94% compared with computed torque control on the same trajectory.",
+    "zh": "作者报告，在仿真中，Skydive 只规划一次就完成了插座放置，比逐步控制方向用时少 75%。在另一项施加 10 N 侧向推力的测试中，SuperServo 跟踪同一条轨迹的均方根误差比计算力矩控制低 94%。"
+  },
+  {
     "kind": "video",
     "name": "Skydive uses camera crosshairs to move a container onto a tray",
     "name_zh": "Skydive 用相机准星引导双臂真机将蓝白罐放到托盘上",

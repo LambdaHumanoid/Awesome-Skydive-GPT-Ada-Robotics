@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b27855a0000000028012632"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797750457/elapsed.svg" alt="Last check 2026-12-20 15:07:37 UTC+8" title="2026-12-20 15:07:37 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b27855a0000000028012632"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797754065/elapsed.svg" alt="Last check 2026-12-20 16:07:45 UTC+8" title="2026-12-20 16:07:45 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b27855a0000000028012632">Skydive uses camera crosshairs to move a container onto a tray</a></b>
 
 **256 Skydive projects and demos**　·　Currently checking for new posts **every 60 minutes**
@@ -529,6 +529,9 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
 </table>
 
 ## Papers and benchmarks
+
+- **[SuperServo: How Can Precise System 0 Empower System 2 for Robotics?](https://arxiv.org/abs/2612.28275)**　`Others`<br>
+  In simulation, the authors report that Skydive placed a socket with a single plan in 75% less time than with directional controls. In a separate test with a 10 N lateral push, SuperServo reduced RMS tracking error by 94% compared with computed torque control on the same trajectory.
 
 - **[Robot Daily Exam · Skydive in Home](https://www.robot-daily-exam.com/)**　`Others`<br>
   In a test reported by banana, the team ran Skydive on the same ten household requests in Motors and Nav modes. Neither mode completed a request. In Nav, four submissions failed verification and six attempts timed out.

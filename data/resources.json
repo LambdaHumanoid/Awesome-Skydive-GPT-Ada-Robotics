@@ -2178,11 +2178,12 @@
     "added": "2026-12-18",
     "image": "https://raw.githubusercontent.com/Bingqi-Huang/skydive-lunarbot-console/0b852564204723c680d4cab490f6ba62a08ab86e/docs/images/manipulation.png",
     "description": {
-      "en": "This browser console gives Skydive three camera views and buttons for steering a Ranger Mini base and moving two PiperX arms. The published simulator generates the camera feeds. Physical robot adapters are still placeholders.",
-      "zh": "控制台为 Skydive 提供三路画面和操作按钮，可控制 Ranger Mini 底盘和两台 PiperX 机械臂。当前版本用模拟后端生成相机画面，真机适配器尚未实现。"
+      "en": "Skydive can use the console’s camera views and buttons to steer a Ranger Mini base and move two PiperX arms. Alongside simulation, the project now supports ROS 2 hardware. The author reports testing the console on lunarbot-mini but does not document a Skydive run on the robot.",
+      "zh": "Skydive 可通过控制台的相机画面和按钮操控 Ranger Mini 底盘与 PiperX 双臂。项目在仿真之外新增了 ROS 2 真机支持。作者报告已在 lunarbot-mini 上测试控制台，尚未展示 Skydive 操控真机的过程。"
     },
     "environment": [
-      "simulation"
+      "simulation",
+      "hardware"
     ],
     "embodiment": [
       "mobile-robot",
@@ -2193,13 +2194,15 @@
       "manipulation"
     ],
     "platforms": [
-      "browser"
+      "browser",
+      "ros2"
     ],
     "controls": [
       "gui"
     ],
+    "supervision": "The author documents operator control but does not report the level of human intervention in a Skydive hardware trial.",
     "evidence": {
-      "instructions": "https://github.com/Bingqi-Huang/skydive-lunarbot-console/blob/0b852564204723c680d4cab490f6ba62a08ab86e/README.md"
+      "instructions": "https://github.com/Bingqi-Huang/skydive-lunarbot-console/blob/0386eb12452c03af19d96a1918bc7ce10ceb0f5a/README.md"
     },
     "thumbnail": "assets/thumbnails/lunarbot-console.jpg",
     "id": "lunarbot-console",
@@ -2216,8 +2219,8 @@
       "rank": 149
     },
     "category": "simulation",
-    "en": "This browser console gives Skydive three camera views and buttons for steering a Ranger Mini base and moving two PiperX arms. The published simulator generates the camera feeds. Physical robot adapters are still placeholders.",
-    "zh": "控制台为 Skydive 提供三路画面和操作按钮，可控制 Ranger Mini 底盘和两台 PiperX 机械臂。当前版本用模拟后端生成相机画面，真机适配器尚未实现。"
+    "en": "Skydive can use the console’s camera views and buttons to steer a Ranger Mini base and move two PiperX arms. Alongside simulation, the project now supports ROS 2 hardware. The author reports testing the console on lunarbot-mini but does not document a Skydive run on the robot.",
+    "zh": "Skydive 可通过控制台的相机画面和按钮操控 Ranger Mini 底盘与 PiperX 双臂。项目在仿真之外新增了 ROS 2 真机支持。作者报告已在 lunarbot-mini 上测试控制台，尚未展示 Skydive 操控真机的过程。"
   },
   {
     "kind": "video",

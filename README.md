@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b2652dc000000001b02a385"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797724967/elapsed.svg" alt="Last check 2026-12-20 08:02:47 UTC+8" title="2026-12-20 08:02:47 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b2652dc000000001b02a385"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797728909/elapsed.svg" alt="Last check 2026-12-20 09:08:29 UTC+8" title="2026-12-20 09:08:29 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b2652dc000000001b02a385">Flex 2 picks up a banana and places it in a basket</a></b>
 
 **249 Skydive projects and demos**　·　Currently checking for new posts **every 60 minutes**

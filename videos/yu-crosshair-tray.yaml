@@ -1,0 +1,19 @@
+kind: video
+name: Skydive uses camera crosshairs to move a container onto a tray
+name_zh: Skydive 用相机准星引导双臂真机将蓝白罐放到托盘上
+author: yu
+url: https://www.xiaohongshu.com/explore/6b27855a0000000028012632
+added: 2026-12-20
+indexed_at: "2026-12-20T15:49:31+08:00"
+frame: {at: "01:10"}
+description:
+  en: Skydive selects targets directly in RGB camera views. The robot’s right gripper lifts a blue-and-white container from a white stand and sets it upright on the brown tray beside two drinks.
+  zh: Skydive 直接在多路 RGB 相机画面中点击目标，利用准星对齐。机器人用右爪从白色底座上夹起蓝白罐，将它直立放在棕色托盘里的两款饮料旁。
+environment: [hardware]
+embodiment: [dual-arm, humanoid]
+tasks: [grasping, pick-and-place]
+controls: [gui, mouse]
+supervision: The author describes a continuous recording at normal speed and does not specify whether a person intervened.
+outcome: success
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b27855a0000000028012632

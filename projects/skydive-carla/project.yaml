@@ -1,0 +1,19 @@
+kind: project
+name: Skydive-CARLA · Two right turns and a stop in Town10
+name_zh: Skydive-CARLA · 在 Town10 连续右转两次并停车
+author: SimonTao0831
+url: https://github.com/SimonTao0831/Skydive-CARLA
+added: 2026-12-20
+image: https://raw.githubusercontent.com/SimonTao0831/Skydive-CARLA/de2282994cad82e8efa51d94ce49909607816764/docs/media/demo.webp
+description:
+  en: Skydive reads six camera views and a route map, then steers and brakes with the keyboard. In trial 45 it made two right turns and stopped within three metres of the destination, according to the author.
+  zh: Skydive 观察六路相机画面和路线图，用键盘控制转向和制动。据作者记录，第 45 次试验中，车辆两次右转后停在距目的地 3 米以内。
+environment: [simulation]
+embodiment: [wheeled]
+tasks: [navigation]
+platforms: [carla, browser]
+controls: [keyboard]
+evidence:
+  demonstrated: https://github.com/SimonTao0831/Skydive-CARLA/blob/de2282994cad82e8efa51d94ce49909607816764/README.md#demo
+links:
+  video: https://github.com/SimonTao0831/Skydive-CARLA/blob/de2282994cad82e8efa51d94ce49909607816764/docs/media/two-right-turns.mp4

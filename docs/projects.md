@@ -40,6 +40,22 @@ Mindive adapts SuperServo waypoint controls to RoboDojo in Isaac Sim. Its Skydiv
 
 [Controls / 操作说明](https://github.com/XuhuaX/Mindive/blob/4ec2c7bddabe8a5a2845aca5bb89b62cce59e45c/SKYDIVE.md)
 
+## rt-agentbench
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [RT-AgentBench · Skydive supervises Fast-RUA in LIBERO-PRO](https://github.com/ErinYu/rt-agentbench)
+
+Fast-RUA drives a simulated Panda arm. The guide shows how Skydive can use scene and wrist views to interrupt a move, mark a target pixel or request a new plan within the same trial. / Fast-RUA 控制仿真 Panda 机械臂。接入指南介绍如何让 Skydive 观察场景和腕部画面，在同一轮任务中中断动作、标记目标像素或请求重新规划。
+
+[Controls / 操作说明](https://github.com/ErinYu/rt-agentbench/blob/3b6c6c0774ac30f968a008495e15d6d389c18a81/docs/skydive.md)
+
+## skydive-carla
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Skydive-CARLA · Two right turns and a stop in Town10](https://github.com/SimonTao0831/Skydive-CARLA)
+
+Skydive reads six camera views and a route map, then steers and brakes with the keyboard. In trial 45 it made two right turns and stopped within three metres of the destination, according to the author. / Skydive 观察六路相机画面和路线图，用键盘控制转向和制动。据作者记录，第 45 次试验中，车辆两次右转后停在距目的地 3 米以内。
+
+[![Skydive-CARLA · Two right turns and a stop in Town10](../assets/thumbnails/skydive-carla.jpg)](https://github.com/SimonTao0831/Skydive-CARLA)
+
 ## skydive-webrtc
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Skydive WebRTC client for Sawyer and SO-101](https://github.com/kevinjosethomas/skydive)

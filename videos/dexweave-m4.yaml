@@ -1,0 +1,18 @@
+kind: video
+name: DexWeave R1 tightens an M4 screw in simulation
+name_zh: 灵脉天工 DexWeave R1 仿真抓取电批并锁紧 M4 螺钉
+author: 灵脉天工
+url: https://www.xiaohongshu.com/explore/6b275e65000000000b00422e
+added: 2026-12-20
+indexed_at: "2026-12-20T13:48:46+08:00"
+frame: {at: "00:13"}
+description:
+  en: The team gave Skydive a spoken task and used existing robot skills to grip a powered screwdriver, pick up an M4 screw and align it with hole P1. At 01:13 the simulator reports a fastening depth of 8 mm.
+  zh: 团队向 Skydive 下达语音指令，结合已有机器人技能握持电批、吸取 M4 螺钉并对准 P1 孔位。视频 01:13 处，仿真界面显示锁付完成，深度为 8 毫米。
+environment: [simulation]
+embodiment: [humanoid, dexterous-hand]
+tasks: [grasping, assembly]
+controls: [voice, gui]
+outcome: success
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b275e65000000000b00422e

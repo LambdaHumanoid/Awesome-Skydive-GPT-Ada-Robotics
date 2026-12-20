@@ -85,6 +85,49 @@
     "zh": "据作者介绍，在 127 秒的 Isaac Sim 实验中，Skydive 收到一次提示后选择了九个动作，Dex 在本地完成对拍。控制台无法区分智能体点击和人工点击。01:01 时，一只手调低 A 盘低音，另一只手同时调高 B 盘低音。公开视频用记录的动作配合合成曲目回放。"
   },
   {
+    "kind": "video",
+    "name": "DexWeave R1 tightens an M4 screw in simulation",
+    "name_zh": "灵脉天工 DexWeave R1 仿真抓取电批并锁紧 M4 螺钉",
+    "author": "灵脉天工",
+    "url": "https://www.xiaohongshu.com/explore/6b275e65000000000b00422e",
+    "added": "2026-12-20",
+    "indexed_at": "2026-12-20T13:48:46+08:00",
+    "frame": {
+      "at": "00:13"
+    },
+    "description": {
+      "en": "The team gave Skydive a spoken task and used existing robot skills to grip a powered screwdriver, pick up an M4 screw and align it with hole P1. At 01:13 the simulator reports a fastening depth of 8 mm.",
+      "zh": "团队向 Skydive 下达语音指令，结合已有机器人技能握持电批、吸取 M4 螺钉并对准 P1 孔位。视频 01:13 处，仿真界面显示锁付完成，深度为 8 毫米。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "humanoid",
+      "dexterous-hand"
+    ],
+    "tasks": [
+      "grasping",
+      "assembly"
+    ],
+    "controls": [
+      "voice",
+      "gui"
+    ],
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b275e65000000000b00422e"
+    },
+    "image": "assets/frames/dexweave-m4.jpg",
+    "thumbnail": "assets/thumbnails/dexweave-m4.jpg",
+    "id": "dexweave-m4",
+    "source": "videos/dexweave-m4.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "en": "The team gave Skydive a spoken task and used existing robot skills to grip a powered screwdriver, pick up an M4 screw and align it with hole P1. At 01:13 the simulator reports a fastening depth of 8 mm.",
+    "zh": "团队向 Skydive 下达语音指令，结合已有机器人技能握持电批、吸取 M4 螺钉并对准 P1 孔位。视频 01:13 处，仿真界面显示锁付完成，深度为 8 毫米。"
+  },
+  {
     "kind": "project",
     "name": "Robot Hackathon · SO-101 cup stacking controls for Skydive",
     "name_zh": "Robot Hackathon · 供 Skydive 操作 SO-101 叠杯的网页控制台",
@@ -225,6 +268,86 @@
     "category": "simulation",
     "en": "Mindive adapts SuperServo waypoint controls to RoboDojo in Isaac Sim. Its Skydive guide explains how to use a head camera, two wrist cameras and a side view to stack three blocks. The repository provides instructions but no recording of a Skydive trial.",
     "zh": "Mindive 将 SuperServo 航点控制接入 Isaac Sim 中的 RoboDojo。Skydive 操作指南介绍如何结合头部、双腕和侧面四路画面，将三块积木叠成塔。仓库提供操作说明，尚未附上 Skydive 实测录像。"
+  },
+  {
+    "kind": "project",
+    "name": "RT-AgentBench · Skydive supervises Fast-RUA in LIBERO-PRO",
+    "name_zh": "RT-AgentBench · 用 Skydive 监督 Fast-RUA 操作仿真机械臂",
+    "author": "ErinYu",
+    "url": "https://github.com/ErinYu/rt-agentbench",
+    "added": "2026-12-20",
+    "description": {
+      "en": "Fast-RUA drives a simulated Panda arm. The guide shows how Skydive can use scene and wrist views to interrupt a move, mark a target pixel or request a new plan within the same trial.",
+      "zh": "Fast-RUA 控制仿真 Panda 机械臂。接入指南介绍如何让 Skydive 观察场景和腕部画面，在同一轮任务中中断动作、标记目标像素或请求重新规划。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "libero",
+      "browser"
+    ],
+    "controls": [
+      "gui",
+      "mouse"
+    ],
+    "evidence": {
+      "instructions": "https://github.com/ErinYu/rt-agentbench/blob/3b6c6c0774ac30f968a008495e15d6d389c18a81/docs/skydive.md"
+    },
+    "id": "rt-agentbench",
+    "source": "projects/rt-agentbench/project.yaml",
+    "source_platform": "GitHub",
+    "category": "simulation",
+    "en": "Fast-RUA drives a simulated Panda arm. The guide shows how Skydive can use scene and wrist views to interrupt a move, mark a target pixel or request a new plan within the same trial.",
+    "zh": "Fast-RUA 控制仿真 Panda 机械臂。接入指南介绍如何让 Skydive 观察场景和腕部画面，在同一轮任务中中断动作、标记目标像素或请求重新规划。"
+  },
+  {
+    "kind": "project",
+    "name": "Skydive-CARLA · Two right turns and a stop in Town10",
+    "name_zh": "Skydive-CARLA · 在 Town10 连续右转两次并停车",
+    "author": "SimonTao0831",
+    "url": "https://github.com/SimonTao0831/Skydive-CARLA",
+    "added": "2026-12-20",
+    "image": "https://raw.githubusercontent.com/SimonTao0831/Skydive-CARLA/de2282994cad82e8efa51d94ce49909607816764/docs/media/demo.webp",
+    "description": {
+      "en": "Skydive reads six camera views and a route map, then steers and brakes with the keyboard. In trial 45 it made two right turns and stopped within three metres of the destination, according to the author.",
+      "zh": "Skydive 观察六路相机画面和路线图，用键盘控制转向和制动。据作者记录，第 45 次试验中，车辆两次右转后停在距目的地 3 米以内。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "wheeled"
+    ],
+    "tasks": [
+      "navigation"
+    ],
+    "platforms": [
+      "carla",
+      "browser"
+    ],
+    "controls": [
+      "keyboard"
+    ],
+    "evidence": {
+      "demonstrated": "https://github.com/SimonTao0831/Skydive-CARLA/blob/de2282994cad82e8efa51d94ce49909607816764/README.md#demo"
+    },
+    "links": {
+      "video": "https://github.com/SimonTao0831/Skydive-CARLA/blob/de2282994cad82e8efa51d94ce49909607816764/docs/media/two-right-turns.mp4"
+    },
+    "thumbnail": "assets/thumbnails/skydive-carla.jpg",
+    "id": "skydive-carla",
+    "source": "projects/skydive-carla/project.yaml",
+    "source_platform": "GitHub",
+    "category": "simulation",
+    "en": "Skydive reads six camera views and a route map, then steers and brakes with the keyboard. In trial 45 it made two right turns and stopped within three metres of the destination, according to the author.",
+    "zh": "Skydive 观察六路相机画面和路线图，用键盘控制转向和制动。据作者记录，第 45 次试验中，车辆两次右转后停在距目的地 3 米以内。"
   },
   {
     "kind": "project",

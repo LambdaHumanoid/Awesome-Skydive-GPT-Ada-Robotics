@@ -1,0 +1,16 @@
+kind: project
+name: RT-AgentBench · Skydive supervises Fast-RUA in LIBERO-PRO
+name_zh: RT-AgentBench · 用 Skydive 监督 Fast-RUA 操作仿真机械臂
+author: ErinYu
+url: https://github.com/ErinYu/rt-agentbench
+added: 2026-12-20
+description:
+  en: Fast-RUA drives a simulated Panda arm. The guide shows how Skydive can use scene and wrist views to interrupt a move, mark a target pixel or request a new plan within the same trial.
+  zh: Fast-RUA 控制仿真 Panda 机械臂。接入指南介绍如何让 Skydive 观察场景和腕部画面，在同一轮任务中中断动作、标记目标像素或请求重新规划。
+environment: [simulation]
+embodiment: [single-arm]
+tasks: [manipulation]
+platforms: [libero, browser]
+controls: [gui, mouse]
+evidence:
+  instructions: https://github.com/ErinYu/rt-agentbench/blob/3b6c6c0774ac30f968a008495e15d6d389c18a81/docs/skydive.md

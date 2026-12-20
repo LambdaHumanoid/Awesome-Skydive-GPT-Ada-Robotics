@@ -14,6 +14,16 @@ Dex provides a browser dashboard for Skydive to direct a two-armed DJ in Isaac S
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Dex swaps the bass between two tracks in nine Skydive actions](https://github.com/ryanrahman27/dex/blob/e909b65faa9dd59a2dbfdc915fe0ce47335f4272/docs/media/skydive.mp4) / 据作者介绍，在 127 秒的 Isaac Sim 实验中，Skydive 收到一次提示后选择了九个动作，Dex 在本地完成对拍。控制台无法区分智能体点击和人工点击。01:01 时，一只手调低 A 盘低音，另一只手同时调高 B 盘低音。公开视频用记录的动作配合合成曲目回放。
 
+## microquack
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Microquack · Guide a simulated robot duck to a colored marker](https://github.com/kaifanyu/microquack)
+
+The guide asks Skydive to use a MuJoCo browser panel to find a colored marker, walk the duck toward it and sit facing it. The head-camera mode hides the outside view and coordinates. The preview shows the author’s robot design. No Skydive trial result is reported. / 作者给出的任务是让 Skydive 操作 MuJoCo 网页面板，找到指定颜色的标记，引导机器鸭走近并面向标记坐下。仅用头部相机时，界面隐藏外部视角和坐标。预览图为作者的机器人设计图，尚未公布 Skydive 实测结果。
+
+[![Microquack · Guide a simulated robot duck to a colored marker](../assets/thumbnails/microquack.jpg)](https://github.com/kaifanyu/microquack)
+
+[Controls / 操作说明](https://github.com/kaifanyu/microquack/blob/f408274cd3fe04e383d4c864fdd3eedf8fa504bf/agent/skydive/README.md)
+
 ## mindive
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Mindive · Four camera views for stacking blocks with two ARX X5 arms](https://github.com/XuhuaX/Mindive)

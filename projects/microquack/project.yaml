@@ -1,0 +1,17 @@
+kind: project
+name: Microquack · Guide a simulated robot duck to a colored marker
+name_zh: Microquack · 引导仿真机器鸭走向指定颜色的标记
+author: kaifanyu
+url: https://github.com/kaifanyu/microquack
+added: 2026-12-20
+image: https://raw.githubusercontent.com/kaifanyu/microquack/f408274cd3fe04e383d4c864fdd3eedf8fa504bf/frontend/assets/og.png
+description:
+  en: The guide asks Skydive to use a MuJoCo browser panel to find a colored marker, walk the duck toward it and sit facing it. The head-camera mode hides the outside view and coordinates. The preview shows the author’s robot design. No Skydive trial result is reported.
+  zh: 作者给出的任务是让 Skydive 操作 MuJoCo 网页面板，找到指定颜色的标记，引导机器鸭走近并面向标记坐下。仅用头部相机时，界面隐藏外部视角和坐标。预览图为作者的机器人设计图，尚未公布 Skydive 实测结果。
+environment: [simulation]
+embodiment: [mobile-robot]
+tasks: [navigation, locomotion]
+platforms: [mujoco, browser]
+controls: [gui, mouse, keyboard]
+evidence:
+  instructions: https://github.com/kaifanyu/microquack/blob/f408274cd3fe04e383d4c864fdd3eedf8fa504bf/agent/skydive/README.md

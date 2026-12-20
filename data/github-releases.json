@@ -107,6 +107,12 @@
     "event": "branch_creation",
     "published_at": "2026-12-16T11:12:30+08:00"
   },
+  "rebot-b601": {
+    "url": "https://github.com/kujak58/skydive-ros2-arm-dashboard",
+    "commit": "https://github.com/kujak58/skydive-ros2-arm-dashboard/commit/7b32c67a65cf9bd7e48900aab7d3452cb8f0fe7a",
+    "basis": "The initial commit includes the ROS 2 dashboard, arm driver and Skydive movement cue. It predates repository creation, so the estimate uses the GitHub creation time as a lower bound.",
+    "estimated_at": "2026-12-20T13:38:01+08:00"
+  },
   "robo-panda": {
     "url": "https://github.com/vegetabledogzy/robo-panda",
     "commit": "https://github.com/vegetabledogzy/robo-panda/commit/167a1ef1e65f28f3f599e68c168f3c399fe06be0",

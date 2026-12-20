@@ -40,6 +40,16 @@ Mindive adapts SuperServo waypoint controls to RoboDojo in Isaac Sim. Its Skydiv
 
 [Controls / 操作说明](https://github.com/XuhuaX/Mindive/blob/4ec2c7bddabe8a5a2845aca5bb89b62cce59e45c/SKYDIVE.md)
 
+## rebot-b601
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Skydive ROS 2 dashboard for the Seeed reBot Arm B601-DM](https://github.com/kujak58/skydive-ros2-arm-dashboard)
+
+Skydive reads the task and camera views in a browser and clicks buttons to move the arm and gripper. The recording shows the arm lifting a banana and moving it toward a taped rectangle. The author reports placing it inside. / Skydive 在浏览器中读取任务、观察相机画面，点击按钮操控机械臂和夹爪。录像中，机械臂抓起香蕉并移向胶带框。作者称香蕉最终放入框内。
+
+[![Skydive ROS 2 dashboard for the Seeed reBot Arm B601-DM](https://raw.githubusercontent.com/kujak58/skydive-ros2-arm-dashboard/a50146f7ec082b8c821d77d460fdf1df7a350703/docs/demo.gif)](https://github.com/kujak58/skydive-ros2-arm-dashboard)
+
+[Controls / 操作说明](https://github.com/kujak58/skydive-ros2-arm-dashboard/blob/a50146f7ec082b8c821d77d460fdf1df7a350703/docs/AGENT.md)
+
 ## rt-agentbench
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [RT-AgentBench · Skydive supervises Fast-RUA in LIBERO-PRO](https://github.com/ErinYu/rt-agentbench)

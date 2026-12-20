@@ -1,0 +1,21 @@
+kind: project
+name: Skydive ROS 2 dashboard for the Seeed reBot Arm B601-DM
+name_zh: Seeed reBot Arm B601-DM 的 Skydive ROS 2 控制台
+author: kujak58
+url: https://github.com/kujak58/skydive-ros2-arm-dashboard
+added: 2026-12-20
+image: https://raw.githubusercontent.com/kujak58/skydive-ros2-arm-dashboard/a50146f7ec082b8c821d77d460fdf1df7a350703/docs/demo.gif
+description:
+  en: Skydive reads the task and camera views in a browser and clicks buttons to move the arm and gripper. The recording shows the arm lifting a banana and moving it toward a taped rectangle. The author reports placing it inside.
+  zh: Skydive 在浏览器中读取任务、观察相机画面，点击按钮操控机械臂和夹爪。录像中，机械臂抓起香蕉并移向胶带框。作者称香蕉最终放入框内。
+environment: [hardware]
+embodiment: [single-arm]
+tasks: [grasping, manipulation]
+platforms: [ros2, browser]
+controls: [gui, mouse]
+supervision: The guide calls for a person beside the arm. The on-screen WAIT sign does not stop the hardware.
+evidence:
+  instructions: https://github.com/kujak58/skydive-ros2-arm-dashboard/blob/a50146f7ec082b8c821d77d460fdf1df7a350703/docs/AGENT.md
+  demonstrated: https://github.com/kujak58/skydive-ros2-arm-dashboard/blob/a50146f7ec082b8c821d77d460fdf1df7a350703/README.md
+links:
+  video: https://github.com/user-attachments/assets/cef651a9-63ae-4088-b327-710aee3830f1

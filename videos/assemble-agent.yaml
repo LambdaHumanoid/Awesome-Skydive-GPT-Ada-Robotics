@@ -1,0 +1,16 @@
+kind: video
+name: Assemble-Agent · A simulated arm reaches for red bricks
+name_zh: Assemble-Agent · 仿真机械臂靠近红色积木
+author: 陈思丞
+url: https://github.com/Sicheng-Chen25/Sicheng-Chen25.github.io/blob/3f0e6e2522c030738e873f0cbabff5659bc7b6ba/assets/skydive-arm-demo.mp4
+image: https://raw.githubusercontent.com/Sicheng-Chen25/Sicheng-Chen25.github.io/3f0e6e2522c030738e873f0cbabff5659bc7b6ba/assets/skydive-arm-poster.jpg
+added: 2026-12-22
+description:
+  en: In this 10× recording of a Skydive trial, the left gripper descends toward red bricks along the edge of the work surface. The console shows both simulated arms and two wrist camera views. The clip ends before a completed assembly is visible.
+  zh: 陈思丞以 10 倍速展示 Skydive 操控仿真机械臂的过程。左侧夹爪下降，靠近工作台边缘的红色积木。控制台同时显示双臂全景和两路腕部相机画面，片段未展示拼装完成的结果。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [manipulation]
+controls: [gui]
+evidence:
+  demonstrated: https://github.com/Sicheng-Chen25/Sicheng-Chen25.github.io/blob/3f0e6e2522c030738e873f0cbabff5659bc7b6ba/index.html

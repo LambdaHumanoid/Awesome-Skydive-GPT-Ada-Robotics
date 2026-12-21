@@ -3298,8 +3298,8 @@
     "added": "2026-12-18",
     "image": "https://raw.githubusercontent.com/flyingc2004/tacdive/839ccfd06d6f7beb8a6bde6bec5b867cea28108e/docs/tactile-features.png",
     "description": {
-      "en": "TacDive gives Skydive two camera views and browser controls for a simulated arm in Isaac Sim. The experiment compares raw fingertip images and depth readings with a panel that also shows contact and shear. The repository provides a test protocol.",
-      "zh": "TacDive 让 Skydive 通过双路相机画面和网页面板操控 Isaac Sim 仿真机械臂。按重量分拣时，一组显示指尖触觉图和深度读数，另一组额外显示接触和剪切信息。仓库提供了对照实验流程。"
+      "en": "The browser panel switches between seven Isaac Sim tasks, including sorting by texture and tightening a light bulb. In the weight sorting protocol, Skydive controls the arm using two camera views. One setup shows fingertip images and depth readings. The other adds contact and shear data.",
+      "zh": "网页面板可切换七项 Isaac Sim 仿真任务，包括按粗糙度分拣和拧紧灯泡。在重量分拣对照实验方案中，Skydive 根据双路相机画面操控机械臂。一组显示指尖触觉图和深度读数，另一组还显示接触和剪切信息。"
     },
     "environment": [
       "simulation"
@@ -3319,7 +3319,7 @@
       "gui"
     ],
     "evidence": {
-      "instructions": "https://github.com/flyingc2004/tacdive/blob/839ccfd06d6f7beb8a6bde6bec5b867cea28108e/README.md"
+      "instructions": "https://github.com/flyingc2004/tacdive/blob/ce6932d8ae82f8362a0752037adffdc00c51a1ca/README.md"
     },
     "thumbnail": "assets/thumbnails/tacdive.jpg",
     "id": "tacdive",
@@ -3336,8 +3336,8 @@
       "rank": 149
     },
     "category": "simulation",
-    "en": "TacDive gives Skydive two camera views and browser controls for a simulated arm in Isaac Sim. The experiment compares raw fingertip images and depth readings with a panel that also shows contact and shear. The repository provides a test protocol.",
-    "zh": "TacDive 让 Skydive 通过双路相机画面和网页面板操控 Isaac Sim 仿真机械臂。按重量分拣时，一组显示指尖触觉图和深度读数，另一组额外显示接触和剪切信息。仓库提供了对照实验流程。"
+    "en": "The browser panel switches between seven Isaac Sim tasks, including sorting by texture and tightening a light bulb. In the weight sorting protocol, Skydive controls the arm using two camera views. One setup shows fingertip images and depth readings. The other adds contact and shear data.",
+    "zh": "网页面板可切换七项 Isaac Sim 仿真任务，包括按粗糙度分拣和拧紧灯泡。在重量分拣对照实验方案中，Skydive 根据双路相机画面操控机械臂。一组显示指尖触觉图和深度读数，另一组还显示接触和剪切信息。"
   },
   {
     "kind": "prompt",

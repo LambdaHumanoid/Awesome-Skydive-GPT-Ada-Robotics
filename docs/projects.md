@@ -142,11 +142,11 @@ Skydive steers and brakes by keyboard using four camera views. The author report
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [TacDive · Test tactile feedback in a weight sorting task](https://github.com/flyingc2004/tacdive)
 
-TacDive gives Skydive two camera views and browser controls for a simulated arm in Isaac Sim. The experiment compares raw fingertip images and depth readings with a panel that also shows contact and shear. The repository provides a test protocol. / TacDive 让 Skydive 通过双路相机画面和网页面板操控 Isaac Sim 仿真机械臂。按重量分拣时，一组显示指尖触觉图和深度读数，另一组额外显示接触和剪切信息。仓库提供了对照实验流程。
+The browser panel switches between seven Isaac Sim tasks, including sorting by texture and tightening a light bulb. In the weight sorting protocol, Skydive controls the arm using two camera views. One setup shows fingertip images and depth readings. The other adds contact and shear data. / 网页面板可切换七项 Isaac Sim 仿真任务，包括按粗糙度分拣和拧紧灯泡。在重量分拣对照实验方案中，Skydive 根据双路相机画面操控机械臂。一组显示指尖触觉图和深度读数，另一组还显示接触和剪切信息。
 
 [![TacDive · Test tactile feedback in a weight sorting task](../assets/thumbnails/tacdive.jpg)](https://github.com/flyingc2004/tacdive)
 
-[Controls / 操作说明](https://github.com/flyingc2004/tacdive/blob/839ccfd06d6f7beb8a6bde6bec5b867cea28108e/README.md)
+[Controls / 操作说明](https://github.com/flyingc2004/tacdive/blob/ce6932d8ae82f8362a0752037adffdc00c51a1ca/README.md)
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Test the weight of a block by lifting it](https://github.com/flyingc2004/tacdive/blob/839ccfd06d6f7beb8a6bde6bec5b867cea28108e/docs/skydive-weight-classify.txt) / 让 Skydive 分三次试提黑色方块，每次上升 10 毫米，观察指尖读数判断轻重。轻的直立放到蓝盘，重的直立放到黄盘。
 

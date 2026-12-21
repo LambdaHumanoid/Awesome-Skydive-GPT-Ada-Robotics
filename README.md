@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b28b483000000000f02a20f"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797840196/elapsed.svg" alt="Last check 2026-12-21 16:03:16 UTC+8" title="2026-12-21 16:03:16 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b28b483000000000f02a20f"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797844102/elapsed.svg" alt="Last check 2026-12-21 17:08:22 UTC+8" title="2026-12-21 17:08:22 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b28b483000000000f02a20f">MachEmbodied shows a wheeled robot with both arms raised</a></b>
 
 **261 Skydive projects and demos**　·　Currently checking for new posts **every 60 minutes**
@@ -577,7 +577,7 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
   The Skydive guide covers kitchen sorting in MuJoCo. Dragging in the central camera view moves a gripper horizontally. In each wrist view, vertical drags adjust height and horizontal drags open or close the gripper.
 
 - **[Skydive · Joint panels for two Franka FR3 arms and two Sharpa Wave hands](https://github.com/LearnerSebM/Franka_Sharpa-Wave_WebControl)**　`GitHub`<br>
-  Separate Ubuntu panels control the two FR3 arms and the Sharpa Wave hands. The hand panel shows measured and target angles for 22 joints per hand. A click changes only the selected joint’s target. Both panels support offline simulation. The panel does not plan collision-free motion between the arms.
+  Ubuntu panels control two FR3 arms and two Sharpa Wave hands. Each hand shows measured and target angles for 22 joints. The Skydive console can simulate all devices, use three real cameras and ten fingertip sensors with simulated motion, or control the hardware. The arm panel does not plan collision-free motion between arms.
 
 - **[ToC\_Skydive · XW5800 arm and G3 hand panel](https://github.com/zhangmixian/ToC_Skydive)**　`GitHub`<br>
   The panel supports step-by-step arm and hand control. A six-stage pick-and-place routine can reuse the browser session to keep the camera view between stages. The author reports only a read-only readiness check on hardware.

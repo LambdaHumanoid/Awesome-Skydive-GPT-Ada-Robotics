@@ -5,10 +5,10 @@ author: LearnerSebM
 url: https://github.com/LearnerSebM/Franka_Sharpa-Wave_WebControl
 added: 2026-12-21
 description:
-  en: Separate Ubuntu panels control the two FR3 arms and the Sharpa Wave hands. The hand panel shows measured and target angles for 22 joints per hand. A click changes only the selected joint’s target. Both panels support offline simulation. The panel does not plan collision-free motion between the arms.
-  zh: 两个 Ubuntu 面板分别控制 FR3 双臂和 Sharpa Wave 双手，均支持离线模拟。双手面板显示每只手 22 个关节的实测角和目标角，点击轨道只修改所选关节的目标角。双臂面板不提供双臂互避规划。
+  en: Ubuntu panels control two FR3 arms and two Sharpa Wave hands. Each hand shows measured and target angles for 22 joints. The Skydive console can simulate all devices, use three real cameras and ten fingertip sensors with simulated motion, or control the hardware. The arm panel does not plan collision-free motion between arms.
+  zh: Ubuntu 面板控制 FR3 双臂与 Sharpa Wave 双手，显示每只手 22 个关节的实测角和目标角。Skydive 控制台支持全仿真、接入三路真实相机和十指触觉反馈但仍模拟运动，以及真机控制三种模式。双臂面板不提供双臂互避规划。
 embodiment: [dual-arm, dexterous-hand]
 tasks: [manipulation]
 controls: [gui, mouse]
 evidence:
-  related: https://github.com/LearnerSebM/Franka_Sharpa-Wave_WebControl/blob/7805e5073ad25347cddd7c8afc44d78cdaef8a9a/README.md
+  related: https://github.com/LearnerSebM/Franka_Sharpa-Wave_WebControl/blob/6d96c6ace2264b8b59b31e868d4991dc0645f30e/skydive-gui/README.md

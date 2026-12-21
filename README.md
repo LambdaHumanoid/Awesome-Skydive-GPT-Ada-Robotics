@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b289999000000000a03c634"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797829692/elapsed.svg" alt="Last check 2026-12-21 13:08:12 UTC+8" title="2026-12-21 13:08:12 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b289999000000000a03c634"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797833135/elapsed.svg" alt="Last check 2026-12-21 14:05:35 UTC+8" title="2026-12-21 14:05:35 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b289999000000000a03c634">Skydive guides a Vbot quadruped around a home</a></b>
 
 **260 Skydive projects and demos**　·　Currently checking for new posts **every 60 minutes**

@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b289999000000000a03c634"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797829692/elapsed.svg" alt="上次巡检 2026-12-21 13:08:12 UTC+8" title="2026-12-21 13:08:12 UTC+8" width="440"></a>
+<a href="https://www.xiaohongshu.com/explore/6b289999000000000a03c634"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797833135/elapsed.svg" alt="上次巡检 2026-12-21 14:05:35 UTC+8" title="2026-12-21 14:05:35 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b289999000000000a03c634">Skydive 按指定范围和速度操控大头机器狗在家中行走</a></b>

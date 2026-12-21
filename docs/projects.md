@@ -514,7 +514,7 @@ A browser interface and prompts let Skydive control simulated Allegro hands with
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Embodied RUA Skydive](https://github.com/FBddcz/Embodied-RUA-Skydive)
 
-A browser interface for Skydive with camera views, keyboard controls and per-run logs for Panda, LIBERO and DexJoCo tasks. The author has not tested the official Skydive client yet. / 行知为 Skydive 提供多视角画面、按钮和键盘控制，可在 Panda、LIBERO 和 DexJoCo 任务中记录每轮操作。作者尚未用官方 Skydive 客户端实测。
+The browser console provides camera views, keyboard controls and trial logs for Panda, LIBERO and DexJoCo tasks. In DexJoCo, users can switch between two Allegro hands, move individual fingers and adjust 16 joints per hand to operate a microwave or finish the last two moves of the Tower of Hanoi. The guide does not report an official Skydive client trial. / 行知为 Panda、LIBERO 和 DexJoCo 任务提供相机画面、键盘控制和操作日志。DexJoCo 面板可切换左右两只 Allegro 灵巧手，逐指屈伸或微调每只手的 16 个关节，用于操作微波炉或完成汉诺塔的最后两步。指南未报告官方 Skydive 客户端的实测结果。
 
 [![Embodied RUA Skydive](../assets/thumbnails/embodied-rua-skydive.jpg)](https://github.com/FBddcz/Embodied-RUA-Skydive)
 
@@ -553,7 +553,7 @@ These scripted clips demonstrate the tasks. / 以下为脚本回放，不计入 
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Skydive in Robotics](https://github.com/619lyz/skydive-in-robotics)
 
-Try five MuJoCo tasks in a browser. Compare the main and wrist camera views as you guide a Panda arm with drag handles or buttons. / 浏览器中可选 5 个 MuJoCo 任务。对照主视角和腕部相机，用拖拽或按钮操控 Panda 机械臂，也可以用项目提供的提示词测试 Skydive。
+The browser simulator offers five single-arm MuJoCo tasks and two tasks for a pair of Panda arms, lifting a pot and stacking two blocks. The arms move independently by default. Sync mode sends the same movement or gripper command to both arms. / 网页仿真器提供 5 项单臂任务和 2 项双臂任务。两台 Panda 机械臂可在 MuJoCo 中抬锅或堆叠两块积木。默认分别控制两臂，开启同步后，两臂会收到相同的移动或夹爪指令。
 
 [![Skydive in Robotics](../assets/thumbnails/skydive-in-robotics.jpg)](https://github.com/619lyz/skydive-in-robotics)
 

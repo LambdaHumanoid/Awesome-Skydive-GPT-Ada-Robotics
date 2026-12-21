@@ -5,11 +5,11 @@ author: FBddcz
 url: https://github.com/FBddcz/Embodied-RUA-Skydive
 added: 2026-12-15
 description:
-  en: A browser interface for Skydive with camera views, keyboard controls and per-run logs for Panda, LIBERO and DexJoCo tasks. The author has not tested the official Skydive client yet.
-  zh: 行知为 Skydive 提供多视角画面、按钮和键盘控制，可在 Panda、LIBERO 和 DexJoCo 任务中记录每轮操作。作者尚未用官方 Skydive 客户端实测。
+  en: The browser console provides camera views, keyboard controls and trial logs for Panda, LIBERO and DexJoCo tasks. In DexJoCo, users can switch between two Allegro hands, move individual fingers and adjust 16 joints per hand to operate a microwave or finish the last two moves of the Tower of Hanoi. The guide does not report an official Skydive client trial.
+  zh: 行知为 Panda、LIBERO 和 DexJoCo 任务提供相机画面、键盘控制和操作日志。DexJoCo 面板可切换左右两只 Allegro 灵巧手，逐指屈伸或微调每只手的 16 个关节，用于操作微波炉或完成汉诺塔的最后两步。指南未报告官方 Skydive 客户端的实测结果。
 image: https://raw.githubusercontent.com/FBddcz/Embodied-RUA-Skydive/main/docs/media/panda-desktop.png
 environment: [simulation]
-embodiment: [single-arm, dual-arm]
+embodiment: [single-arm, dual-arm, dexterous-hand]
 tasks: [manipulation, grasping]
 platforms: [mujoco, libero, dexjoco, browser]
 controls: [gui, keyboard]

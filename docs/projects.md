@@ -2,6 +2,16 @@
 
 [Back to Top 10](../README.md) · [返回中文榜单](../README.zh-CN.md) · [Setup / 环境准备](start.md)
 
+## gripdeck
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [GripDeck · Steering simulated arms with buttons or camera clicks](https://github.com/sfliucug-tech/GripDeck)
+
+Four Skydive pilot runs show Sawyer and Fetch moving objects, sliding a window and opening a drawer in MuJoCo. A separate paired study compares axis buttons with the option to point directly in a camera view. / 四段先导实验展示了 Skydive 操控 MuJoCo 中的 Sawyer 和 Fetch 搬运物体、推窗和拉开抽屉。另有配对实验比较两种操作方式，一种只用轴向按钮，另一种还可以直接在相机画面中点选。
+
+[![GripDeck · Steering simulated arms with buttons or camera clicks](../assets/thumbnails/gripdeck.jpg)](https://github.com/sfliucug-tech/GripDeck)
+
+[Controls / 操作说明](https://github.com/sfliucug-tech/GripDeck#quick-start)
+
 ## dex-dj
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Dex · Mix tracks with a simulated two-armed DJ](https://github.com/ryanrahman27/dex)

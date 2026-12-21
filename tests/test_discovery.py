@@ -17,7 +17,7 @@ def demo(key, **fields):
 
 class DiscoveryTests(unittest.TestCase):
     def test_author_notes_and_alternate_video_share_one_rank_and_primary_count(self):
-        item = demo("assembly", outcome="success")
+        item = demo("assembly", outcome="success", image="assets/frames/assembly.jpg")
         item["links"] = {"video": "https://x.com/author/status/123"}
         item["evidence"]["demonstrated"] = "https://example.org/assembly/notes"
         snapshot = {"as_of": item["added"], "observations": {
@@ -35,7 +35,8 @@ class DiscoveryTests(unittest.TestCase):
         self.assertEqual(record["heat"]["rank"], 1)
 
     def test_chinese_cards_and_list_use_body_size_for_metadata(self):
-        entries = [demo(f"clip-{i}", author="Kun Song", embodiment=["single-arm"])
+        entries = [demo(f"clip-{i}", author="Kun Song", embodiment=["single-arm"],
+                        image=f"assets/frames/clip-{i}.jpg")
                    for i in range(11)]
         snapshot = {"as_of": entries[0]["added"], "observations": {
             item["id"]: dict(url=item["url"], likes=185, published=item["added"],

@@ -1,0 +1,18 @@
+kind: video
+name: Skydive steers a small quadruped from a laptop
+name_zh: Skydive 通过笔记本控制面板操控小型机器狗转身
+author: 鱼香茄子
+url: https://www.xiaohongshu.com/explore/6b288a7e000000002a00ce8d
+added: 2026-12-21
+indexed_at: "2026-12-21T10:15:52+08:00"
+frame: {at: "01:36"}
+description:
+  en: The author gives Skydive a control panel with a live view from the robot’s camera. The recording shows the small quadruped turning on the kitchen floor as a person steps back.
+  zh: 作者为 Skydive 搭建了带有机载相机实时画面的控制面板。视频同时拍到笔记本和厨房地面上的小型机器狗，演示者后退后，机器狗迈步转身。
+environment: [hardware]
+embodiment: [quadruped]
+tasks: [locomotion]
+controls: [gui]
+supervision: A person stands near the robot and speaks during the demonstration.
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b288a7e000000002a00ce8d

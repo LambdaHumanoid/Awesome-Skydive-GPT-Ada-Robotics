@@ -1,0 +1,19 @@
+kind: project
+name: GripDeck · Steering simulated arms with buttons or camera clicks
+name_zh: GripDeck · 对比按钮步进和相机画面点选操控仿真机械臂
+author: sfliucug-tech
+url: https://github.com/sfliucug-tech/GripDeck
+added: 2026-12-21
+image: https://raw.githubusercontent.com/sfliucug-tech/GripDeck/769c6d8d62af6c3e6033f75d0d02a673c305238d/docs/demo.gif
+description:
+  en: Four Skydive pilot runs show Sawyer and Fetch moving objects, sliding a window and opening a drawer in MuJoCo. A separate paired study compares axis buttons with the option to point directly in a camera view.
+  zh: 四段先导实验展示了 Skydive 操控 MuJoCo 中的 Sawyer 和 Fetch 搬运物体、推窗和拉开抽屉。另有配对实验比较两种操作方式，一种只用轴向按钮，另一种还可以直接在相机画面中点选。
+environment: [simulation]
+embodiment: [single-arm]
+tasks: [manipulation, pick-and-place]
+platforms: [mujoco, browser]
+controls: [gui, mouse]
+supervision: The authors attribute the four pilot runs to ChatGPT Skydive and do not specify human interventions.
+evidence:
+  demonstrated: https://github.com/sfliucug-tech/GripDeck/blob/769c6d8d62af6c3e6033f75d0d02a673c305238d/README.md
+  instructions: https://github.com/sfliucug-tech/GripDeck#quick-start

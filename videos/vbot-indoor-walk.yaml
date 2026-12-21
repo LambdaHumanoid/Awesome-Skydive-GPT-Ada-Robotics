@@ -1,0 +1,18 @@
+kind: video
+name: Skydive guides a Vbot quadruped around a home
+name_zh: Skydive 按指定范围和速度操控大头机器狗在家中行走
+author: 三三藏
+url: https://www.xiaohongshu.com/explore/6b289999000000000a03c634
+added: 2026-12-21
+indexed_at: "2026-12-21T11:22:26+08:00"
+frame: {at: "00:27"}
+description:
+  en: The author specifies the area, distance and speed for an indoor walk. The Vbot cockpit shows motion commands and front clearance as the robot turns beside a shelf.
+  zh: 作者口头指定活动范围、距离和速度，让 Skydive 带机器狗在室内走动。机器狗在置物架旁转向时，驾驶台同步显示运动指令和前方障碍物距离。
+environment: [hardware]
+embodiment: [quadruped]
+tasks: [navigation, locomotion]
+controls: [gui]
+supervision: The author reports giving spoken instructions about range, distance and speed.
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b289999000000000a03c634

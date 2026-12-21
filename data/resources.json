@@ -1,6 +1,172 @@
 [
   {
     "kind": "project",
+    "name": "GripDeck · Steering simulated arms with buttons or camera clicks",
+    "name_zh": "GripDeck · 对比按钮步进和相机画面点选操控仿真机械臂",
+    "author": "sfliucug-tech",
+    "url": "https://github.com/sfliucug-tech/GripDeck",
+    "added": "2026-12-21",
+    "image": "https://raw.githubusercontent.com/sfliucug-tech/GripDeck/769c6d8d62af6c3e6033f75d0d02a673c305238d/docs/demo.gif",
+    "description": {
+      "en": "Four Skydive pilot runs show Sawyer and Fetch moving objects, sliding a window and opening a drawer in MuJoCo. A separate paired study compares axis buttons with the option to point directly in a camera view.",
+      "zh": "四段先导实验展示了 Skydive 操控 MuJoCo 中的 Sawyer 和 Fetch 搬运物体、推窗和拉开抽屉。另有配对实验比较两种操作方式，一种只用轴向按钮，另一种还可以直接在相机画面中点选。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "manipulation",
+      "pick-and-place"
+    ],
+    "platforms": [
+      "mujoco",
+      "browser"
+    ],
+    "controls": [
+      "gui",
+      "mouse"
+    ],
+    "supervision": "The authors attribute the four pilot runs to ChatGPT Skydive and do not specify human interventions.",
+    "evidence": {
+      "demonstrated": "https://github.com/sfliucug-tech/GripDeck/blob/769c6d8d62af6c3e6033f75d0d02a673c305238d/README.md",
+      "instructions": "https://github.com/sfliucug-tech/GripDeck#quick-start"
+    },
+    "thumbnail": "assets/thumbnails/gripdeck.jpg",
+    "id": "gripdeck",
+    "source": "projects/gripdeck/project.yaml",
+    "source_platform": "GitHub",
+    "category": "simulation",
+    "en": "Four Skydive pilot runs show Sawyer and Fetch moving objects, sliding a window and opening a drawer in MuJoCo. A separate paired study compares axis buttons with the option to point directly in a camera view.",
+    "zh": "四段先导实验展示了 Skydive 操控 MuJoCo 中的 Sawyer 和 Fetch 搬运物体、推窗和拉开抽屉。另有配对实验比较两种操作方式，一种只用轴向按钮，另一种还可以直接在相机画面中点选。"
+  },
+  {
+    "kind": "video",
+    "name": "Skydive steers a small quadruped from a laptop",
+    "name_zh": "Skydive 通过笔记本控制面板操控小型机器狗转身",
+    "author": "鱼香茄子",
+    "url": "https://www.xiaohongshu.com/explore/6b288a7e000000002a00ce8d",
+    "added": "2026-12-21",
+    "indexed_at": "2026-12-21T10:15:52+08:00",
+    "frame": {
+      "at": "01:36"
+    },
+    "description": {
+      "en": "The author gives Skydive a control panel with a live view from the robot’s camera. The recording shows the small quadruped turning on the kitchen floor as a person steps back.",
+      "zh": "作者为 Skydive 搭建了带有机载相机实时画面的控制面板。视频同时拍到笔记本和厨房地面上的小型机器狗，演示者后退后，机器狗迈步转身。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "quadruped"
+    ],
+    "tasks": [
+      "locomotion"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "supervision": "A person stands near the robot and speaks during the demonstration.",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b288a7e000000002a00ce8d"
+    },
+    "image": "assets/frames/mini-quadruped-turn.jpg",
+    "id": "mini-quadruped-turn",
+    "source": "videos/mini-quadruped-turn.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "The author gives Skydive a control panel with a live view from the robot’s camera. The recording shows the small quadruped turning on the kitchen floor as a person steps back.",
+    "zh": "作者为 Skydive 搭建了带有机载相机实时画面的控制面板。视频同时拍到笔记本和厨房地面上的小型机器狗，演示者后退后，机器狗迈步转身。"
+  },
+  {
+    "kind": "video",
+    "name": "Skydive steers a rover beside a railing with spoken guidance",
+    "name_zh": "Skydive 在语音引导下操控小车，在栏杆旁调整方向",
+    "author": "Trony",
+    "url": "https://www.xiaohongshu.com/explore/6b2813b7000000001201fc7b",
+    "added": "2026-12-21",
+    "indexed_at": "2026-12-21T02:00:33+08:00",
+    "frame": {
+      "at": "02:44"
+    },
+    "description": {
+      "en": "Trony shows the rover and its camera feed on a laptop. Skydive tilts the camera to see the path and pauses when it spots a foot. Near the railing, Trony calls out which way to reverse and turn.",
+      "zh": "Trony 同时拍下小车和笔记本上的车载画面。Skydive 转动云台看路，看到脚后停了下来。小车靠近栏杆时，Trony 用语音提示它往左后方倒车，再往右前方转。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "wheeled"
+    ],
+    "tasks": [
+      "navigation"
+    ],
+    "controls": [
+      "gui",
+      "voice"
+    ],
+    "supervision": "Trony gives spoken steering directions during the drive.",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b2813b7000000001201fc7b"
+    },
+    "image": "assets/frames/trony-rover-railing.jpg",
+    "thumbnail": "assets/thumbnails/trony-rover-railing.jpg",
+    "id": "trony-rover-railing",
+    "source": "videos/trony-rover-railing.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "Trony shows the rover and its camera feed on a laptop. Skydive tilts the camera to see the path and pauses when it spots a foot. Near the railing, Trony calls out which way to reverse and turn.",
+    "zh": "Trony 同时拍下小车和笔记本上的车载画面。Skydive 转动云台看路，看到脚后停了下来。小车靠近栏杆时，Trony 用语音提示它往左后方倒车，再往右前方转。"
+  },
+  {
+    "kind": "video",
+    "name": "Skydive guides a Vbot quadruped around a home",
+    "name_zh": "Skydive 按指定范围和速度操控大头机器狗在家中行走",
+    "author": "三三藏",
+    "url": "https://www.xiaohongshu.com/explore/6b289999000000000a03c634",
+    "added": "2026-12-21",
+    "indexed_at": "2026-12-21T11:22:26+08:00",
+    "frame": {
+      "at": "00:27"
+    },
+    "description": {
+      "en": "The author specifies the area, distance and speed for an indoor walk. The Vbot cockpit shows motion commands and front clearance as the robot turns beside a shelf.",
+      "zh": "作者口头指定活动范围、距离和速度，让 Skydive 带机器狗在室内走动。机器狗在置物架旁转向时，驾驶台同步显示运动指令和前方障碍物距离。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "quadruped"
+    ],
+    "tasks": [
+      "navigation",
+      "locomotion"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "supervision": "The author reports giving spoken instructions about range, distance and speed.",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b289999000000000a03c634"
+    },
+    "image": "assets/frames/vbot-indoor-walk.jpg",
+    "id": "vbot-indoor-walk",
+    "source": "videos/vbot-indoor-walk.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "The author specifies the area, distance and speed for an indoor walk. The Vbot cockpit shows motion commands and front clearance as the robot turns beside a shelf.",
+    "zh": "作者口头指定活动范围、距离和速度，让 Skydive 带机器狗在室内走动。机器狗在置物架旁转向时，驾驶台同步显示运动指令和前方障碍物距离。"
+  },
+  {
+    "kind": "project",
     "name": "Dex · Mix tracks with a simulated two-armed DJ",
     "name_zh": "Dex · 仿真双臂机器人打碟",
     "author": "ryanrahman27",

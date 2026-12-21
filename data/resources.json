@@ -185,6 +185,42 @@
   },
   {
     "kind": "video",
+    "name": "MicroDuck moves as its camera feed updates on screen",
+    "name_zh": "MicroDuck 机器鸭转动头部，控制面板同步显示相机画面",
+    "author": "萤火虫创想",
+    "url": "https://www.xiaohongshu.com/explore/6b293445000000000d0070b0",
+    "added": "2026-12-21",
+    "indexed_at": "2026-12-21T23:09:32+08:00",
+    "description": {
+      "en": "The author shows a physical MicroDuck connected to Skydive. A laptop displays the hallway from the duck’s camera alongside two virtual joysticks. As the duck turns its head, the view shifts on screen.",
+      "zh": "作者展示了接入 Skydive 的 MicroDuck 真机。笔记本上的控制面板显示机器鸭拍到的走廊画面，下方有两个虚拟摇杆。机器鸭转头时，屏幕上的视角随之变化。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "mobile-robot"
+    ],
+    "tasks": [
+      "locomotion"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "supervision": "The clip does not establish which movements Skydive initiated independently.",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b293445000000000d0070b0"
+    },
+    "id": "microduck",
+    "source": "videos/microduck.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "The author shows a physical MicroDuck connected to Skydive. A laptop displays the hallway from the duck’s camera alongside two virtual joysticks. As the duck turns its head, the view shifts on screen.",
+    "zh": "作者展示了接入 Skydive 的 MicroDuck 真机。笔记本上的控制面板显示机器鸭拍到的走廊画面，下方有两个虚拟摇杆。机器鸭转头时，屏幕上的视角随之变化。"
+  },
+  {
+    "kind": "video",
     "name": "Skydive steers a small quadruped from a laptop",
     "name_zh": "Skydive 通过笔记本控制面板操控小型机器狗转身",
     "author": "鱼香茄子",
@@ -231,8 +267,8 @@
     "url": "https://github.com/zhangmixian/ToC_Skydive",
     "added": "2026-12-21",
     "description": {
-      "en": "The panel supports step-by-step arm and hand control. A six-stage pick-and-place routine can reuse the browser session to keep the camera view between stages. The author reports only a read-only readiness check on hardware.",
-      "zh": "控制台支持逐步操作左臂和三指手。抓放流程分为观察、规划、悬停、抓取、抬升和放置六步，可复用网页会话，在步骤间保留相机画面。作者在真机上仅做了只读就绪检查。"
+      "en": "The panel supports step-by-step arm and hand control. A six-stage pick-and-place routine can reuse the browser session to keep the camera view between stages. If the arm reaches a joint limit during planning, the inverse kinematics solver retries from other starting poses and still checks the path and final error. The author reports only a read-only readiness check on hardware.",
+      "zh": "控制台支持逐步操作左臂和三指手。抓放流程分为观察、规划、悬停、抓取、抬升和放置六步，可复用网页会话，在步骤间保留相机画面。规划时若遇到关节限位，逆运动学求解器会换用其他初始姿态重试，仍检查路径和末端误差。作者在真机上仅做了只读就绪检查。"
     },
     "embodiment": [
       "single-arm"
@@ -248,14 +284,14 @@
       "mouse"
     ],
     "evidence": {
-      "related": "https://github.com/zhangmixian/ToC_Skydive/blob/798bbb18636397060143c91e8db8a38514298bba/skills/staged-pick/scripts/pick_staged.py"
+      "related": "https://github.com/zhangmixian/ToC_Skydive/blob/3e1ea88fadbbbaea9644402fa1a5b3d85cf08179/skills/staged-pick/scripts/pick_staged.py"
     },
     "id": "toc-skydive",
     "source": "resources/toc-skydive.yaml",
     "source_platform": "GitHub",
     "category": "building",
-    "en": "The panel supports step-by-step arm and hand control. A six-stage pick-and-place routine can reuse the browser session to keep the camera view between stages. The author reports only a read-only readiness check on hardware.",
-    "zh": "控制台支持逐步操作左臂和三指手。抓放流程分为观察、规划、悬停、抓取、抬升和放置六步，可复用网页会话，在步骤间保留相机画面。作者在真机上仅做了只读就绪检查。"
+    "en": "The panel supports step-by-step arm and hand control. A six-stage pick-and-place routine can reuse the browser session to keep the camera view between stages. If the arm reaches a joint limit during planning, the inverse kinematics solver retries from other starting poses and still checks the path and final error. The author reports only a read-only readiness check on hardware.",
+    "zh": "控制台支持逐步操作左臂和三指手。抓放流程分为观察、规划、悬停、抓取、抬升和放置六步，可复用网页会话，在步骤间保留相机画面。规划时若遇到关节限位，逆运动学求解器会换用其他初始姿态重试，仍检查路径和末端误差。作者在真机上仅做了只读就绪检查。"
   },
   {
     "kind": "video",

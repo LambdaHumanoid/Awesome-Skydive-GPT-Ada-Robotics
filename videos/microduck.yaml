@@ -1,0 +1,17 @@
+kind: video
+name: MicroDuck moves as its camera feed updates on screen
+name_zh: MicroDuck 机器鸭转动头部，控制面板同步显示相机画面
+author: 萤火虫创想
+url: https://www.xiaohongshu.com/explore/6b293445000000000d0070b0
+added: 2026-12-21
+indexed_at: "2026-12-21T23:09:32+08:00"
+description:
+  en: The author shows a physical MicroDuck connected to Skydive. A laptop displays the hallway from the duck’s camera alongside two virtual joysticks. As the duck turns its head, the view shifts on screen.
+  zh: 作者展示了接入 Skydive 的 MicroDuck 真机。笔记本上的控制面板显示机器鸭拍到的走廊画面，下方有两个虚拟摇杆。机器鸭转头时，屏幕上的视角随之变化。
+environment: [hardware]
+embodiment: [mobile-robot]
+tasks: [locomotion]
+controls: [gui]
+supervision: The clip does not establish which movements Skydive initiated independently.
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b293445000000000d0070b0

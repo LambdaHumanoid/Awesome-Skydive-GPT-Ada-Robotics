@@ -1,0 +1,16 @@
+kind: tool
+name: ARX LIFT2 · Drag controls for two simulated grippers
+name_zh: ARX LIFT2 · 在相机画面中拖动控制仿真双臂夹爪
+author: tototoz
+url: https://github.com/tototoz/arx-sim-mujoco
+added: 2026-12-21
+description:
+  en: The Skydive guide covers kitchen sorting in MuJoCo. Dragging in the central camera view moves a gripper horizontally. In each wrist view, vertical drags adjust height and horizontal drags open or close the gripper.
+  zh: 作者提供了用 Skydive 在 MuJoCo 厨房中分拣物品的操作指南。在中央相机画面中拖动可让夹爪在水平面上移动，在对应腕部画面中上下拖动调节高度，左右拖动控制开合。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [sorting, manipulation]
+platforms: [mujoco, browser]
+controls: [gui, mouse]
+evidence:
+  related: https://github.com/tototoz/arx-sim-mujoco/blob/a6654fd9fd5b09704ca65317336bd1cba91d469b/docs/skydive.md

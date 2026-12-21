@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b28b483000000000f02a20f"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797837003/elapsed.svg" alt="Last check 2026-12-21 15:10:03 UTC+8" title="2026-12-21 15:10:03 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b28b483000000000f02a20f"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797840196/elapsed.svg" alt="Last check 2026-12-21 16:03:16 UTC+8" title="2026-12-21 16:03:16 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b28b483000000000f02a20f">MachEmbodied shows a wheeled robot with both arms raised</a></b>
 
 **261 Skydive projects and demos**　·　Currently checking for new posts **every 60 minutes**
@@ -572,6 +572,9 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
 
 - **[RoboParty RUA 0.3](https://github.com/Roboparty/skydive-RUA)**　`GitHub`<br>
   In two MuJoCo recordings, Skydive presses red then blue, or switches to yellow then green when the operator changes the goal mid-motion. RoboParty reports 3 passes in 9 development attempts across two layouts and several revisions. Five attempts had connection or video problems and one stalled after yellow.
+
+- **[ARX LIFT2 · Drag controls for two simulated grippers](https://github.com/tototoz/arx-sim-mujoco)**　`GitHub`<br>
+  The Skydive guide covers kitchen sorting in MuJoCo. Dragging in the central camera view moves a gripper horizontally. In each wrist view, vertical drags adjust height and horizontal drags open or close the gripper.
 
 - **[Skydive · Joint panels for two Franka FR3 arms and two Sharpa Wave hands](https://github.com/LearnerSebM/Franka_Sharpa-Wave_WebControl)**　`GitHub`<br>
   Separate Ubuntu panels control the two FR3 arms and the Sharpa Wave hands. The hand panel shows measured and target angles for 22 joints per hand. A click changes only the selected joint’s target. Both panels support offline simulation. The panel does not plan collision-free motion between the arms.

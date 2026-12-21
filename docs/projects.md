@@ -194,11 +194,11 @@ Via the unofficial Freefall client, Skydive assigned four blocks to three bins. 
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [HUA · Skydive console for a simulated Unitree G1](https://github.com/QiuQiuCave/Humanoid-Use-Agent)
 
-HUA provides a browser console and a prompt for Skydive to guide a simulated G1 with the keyboard and mouse. The preview shows G1 carrying a red can in HUA’s kitchen simulation. The authors tested the console with browser automation and have yet to report a Skydive run. / HUA 提供网页控制台和提示词，让 Skydive 通过键鼠操控仿真 G1 行走和抓取物体。配图取自 HUA 厨房仿真演示，G1 正拿着红色饮料罐。作者用浏览器自动化验证了控制台，尚未报告 Skydive 实测结果。
+HUA provides a browser console and a prompt for Skydive to guide a simulated G1 with the keyboard and mouse. The standalone console adds a read-only spectator view. A verifier replays recorded torques to check whether G1 grasped the red can, carried it and placed it on the upper shelf. The operator label alone does not confirm a Skydive run. / HUA 提供网页控制台和提示词，让 Skydive 通过键鼠操控仿真 G1 行走和抓取物体。独立版控制台增加了只读旁观视角。验证器回放记录的关节力矩，检查 G1 是否抓起红罐、搬运并放到货架上层。仅凭操作员标签无法确认是 Skydive 执行了任务。
 
 [![HUA · Skydive console for a simulated Unitree G1](../assets/thumbnails/hua-g1.jpg)](https://github.com/QiuQiuCave/Humanoid-Use-Agent)
 
-[Controls / 操作说明](https://github.com/QiuQiuCave/Humanoid-Use-Agent/blob/ff7662e5f048b19fafdbb24a3b522caa84388f1a/docs/skydive.md)
+[Controls / 操作说明](https://github.com/QiuQiuCave/HUA-Skydive/blob/b63605858829e4c1cc1a629129985ad4e36650a2/README.md#let-skydive-operate-the-browser)
 
 ## skydive-linux-ur5e
 

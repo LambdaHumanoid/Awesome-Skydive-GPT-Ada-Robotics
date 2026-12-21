@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b293445000000000d0070b0"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797865773/elapsed.svg" alt="上次巡检 2026-12-21 23:09:33 UTC+8" title="2026-12-21 23:09:33 UTC+8" width="440"></a>
+<a href="https://www.xiaohongshu.com/explore/6b293445000000000d0070b0"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797868978/elapsed.svg" alt="上次巡检 2026-12-22 00:02:58 UTC+8" title="2026-12-22 00:02:58 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b293445000000000d0070b0">MicroDuck 机器鸭转动头部，控制面板同步显示相机画面</a></b>
@@ -29,7 +29,7 @@
 <td width="50%" valign="top"><a href="https://github.com/swirl-uk/BiGym2"><img src="assets/thumbnails/bigym-teleop.jpg" width="100%" alt="BiGym 2.0 仿真 G1 网页控制台" align="bottom"></a><br><b>#04</b> 64.1&thinsp;★101<br><b><a href="https://github.com/swirl-uk/BiGym2">BiGym 2.0 仿真 G1 网页控制台</a></b><br><img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> swirl-uk<br>仿真 · 人形<br>项目<br>BiGym 提供让 Skydive 操作仿真 G1 关上厨房抽屉的提示词。网页并排展示多路相机画面和行走、双臂、夹爪控件。原项目的三倍速预览由脚本控制鼠标。</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/QiuQiuCave/Humanoid-Use-Agent"><img src="assets/thumbnails/hua-g1.jpg" width="100%" alt="HUA · 面向 Skydive 的宇树 G1 仿真控制台" align="bottom"></a><br><b>#05</b> 60.1&thinsp;★35<br><b><a href="https://github.com/QiuQiuCave/Humanoid-Use-Agent">HUA · 面向 Skydive 的宇树 G1 仿真控制台</a></b><br><img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> QiuQiuCave<br>仿真 · 人形<br>项目<br>HUA 提供网页控制台和提示词，让 Skydive 通过键鼠操控仿真 G1 行走和抓取物体。配图取自 HUA 厨房仿真演示，G1 正拿着红色饮料罐。作者用浏览器自动化验证了控制台，尚未报告 Skydive 实测结果。</td>
+<td width="50%" valign="top"><a href="https://github.com/QiuQiuCave/Humanoid-Use-Agent"><img src="assets/thumbnails/hua-g1.jpg" width="100%" alt="HUA · 面向 Skydive 的宇树 G1 仿真控制台" align="bottom"></a><br><b>#05</b> 60.1&thinsp;★35<br><b><a href="https://github.com/QiuQiuCave/Humanoid-Use-Agent">HUA · 面向 Skydive 的宇树 G1 仿真控制台</a></b><br><img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> QiuQiuCave<br>仿真 · 人形<br>项目<br>HUA 提供网页控制台和提示词，让 Skydive 通过键鼠操控仿真 G1 行走和抓取物体。独立版控制台增加了只读旁观视角。验证器回放记录的关节力矩，检查 G1 是否抓起红罐、搬运并放到货架上层。仅凭操作员标签无法确认是 Skydive 执行了任务。</td>
 <td width="50%" valign="top"><a href="https://github.com/ShengqianChen/Skydive-Humanoid"><img src="assets/thumbnails/skydive-humanoid.jpg" width="100%" alt="Skydive-Humanoid 仿真 G1 搬运饮料罐" align="bottom"></a><br><b>#06</b> 59.8&thinsp;★35<br><b><a href="https://github.com/ShengqianChen/Skydive-Humanoid">Skydive-Humanoid 仿真 G1 搬运饮料罐</a></b><br><img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> ShengqianChen<br>仿真 · 人形<br>项目<br>Skydive 通过网页控制仿真宇树 G1，任务是抓起饮料罐，放进打开的抽屉或放到蓝色盘子上。团队报告，经过五次试错，G1 用 37 秒将罐子放入抽屉，随后 118 秒内未能关上抽屉。</td>
 </tr>
 <tr>
@@ -578,6 +578,9 @@
   对比三种模型在 42 项 RoboDojo 任务上的表现，分析 GPT-6 Astra 的双臂协作难点。
 
 ## 指南与工具
+
+- **[PiPER 双臂远程控制台](https://github.com/tzhazuma/piper-control)**　`GitHub`<br>
+  网页控制台为两台 PiPER 机械臂分别提供移动和夹爪按钮。作者建议 Skydive 每次点击后核对完成步数和实际位姿或夹爪开度。仿真模式无需连接真机即可查看反馈。
 
 - **[RoboParty RUA 0.3 仿真按键与中途改目标](https://github.com/Roboparty/skydive-RUA)**　`GitHub`<br>
   两段 MuJoCo 录像中，Skydive 一次依次按下红、蓝两键，另一次在操作员中途更改目标后改按黄、绿两键。RoboParty 在两种布局、多个版本上共尝试 9 次，3 次通过，5 次遇到连接或视频问题，1 次按下黄键后停滞。

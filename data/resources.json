@@ -1,6 +1,44 @@
 [
   {
     "kind": "tool",
+    "name": "PiPER remote console for two robot arms",
+    "name_zh": "PiPER 双臂远程控制台",
+    "author": "tzhazuma",
+    "url": "https://github.com/tzhazuma/piper-control",
+    "added": "2026-12-22",
+    "description": {
+      "en": "The browser console gives each PiPER arm its own movement and gripper buttons. The Skydive guide calls for checking the step count and measured pose or gripper opening after each click. A simulation mode provides feedback without connecting to hardware.",
+      "zh": "网页控制台为两台 PiPER 机械臂分别提供移动和夹爪按钮。作者建议 Skydive 每次点击后核对完成步数和实际位姿或夹爪开度。仿真模式无需连接真机即可查看反馈。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "browser"
+    ],
+    "controls": [
+      "gui",
+      "mouse"
+    ],
+    "supervision": "The guide directs Skydive to stop and defer to an on-site operator on timeout, lockout or loss of readiness.",
+    "evidence": {
+      "instructions": "https://github.com/tzhazuma/piper-control/blob/104e14660c97183bb54453e792cf0000193d516f/README.md#用-skydive-操作"
+    },
+    "id": "piper-control",
+    "source": "resources/piper-control.yaml",
+    "source_platform": "GitHub",
+    "category": "building",
+    "en": "The browser console gives each PiPER arm its own movement and gripper buttons. The Skydive guide calls for checking the step count and measured pose or gripper opening after each click. A simulation mode provides feedback without connecting to hardware.",
+    "zh": "网页控制台为两台 PiPER 机械臂分别提供移动和夹爪按钮。作者建议 Skydive 每次点击后核对完成步数和实际位姿或夹爪开度。仿真模式无需连接真机即可查看反馈。"
+  },
+  {
+    "kind": "tool",
     "name": "ARX LIFT2 · Drag controls for two simulated grippers",
     "name_zh": "ARX LIFT2 · 在相机画面中拖动控制仿真双臂夹爪",
     "author": "tototoz",
@@ -4086,8 +4124,8 @@
     "added": "2026-12-17",
     "image": "https://raw.githubusercontent.com/QiuQiuCave/Humanoid-Use-Agent/ff7662e5f048b19fafdbb24a3b522caa84388f1a/docs/media/kitchen-demo.webp",
     "description": {
-      "en": "HUA provides a browser console and a prompt for Skydive to guide a simulated G1 with the keyboard and mouse. The preview shows G1 carrying a red can in HUA’s kitchen simulation. The authors tested the console with browser automation and have yet to report a Skydive run.",
-      "zh": "HUA 提供网页控制台和提示词，让 Skydive 通过键鼠操控仿真 G1 行走和抓取物体。配图取自 HUA 厨房仿真演示，G1 正拿着红色饮料罐。作者用浏览器自动化验证了控制台，尚未报告 Skydive 实测结果。"
+      "en": "HUA provides a browser console and a prompt for Skydive to guide a simulated G1 with the keyboard and mouse. The standalone console adds a read-only spectator view. A verifier replays recorded torques to check whether G1 grasped the red can, carried it and placed it on the upper shelf. The operator label alone does not confirm a Skydive run.",
+      "zh": "HUA 提供网页控制台和提示词，让 Skydive 通过键鼠操控仿真 G1 行走和抓取物体。独立版控制台增加了只读旁观视角。验证器回放记录的关节力矩，检查 G1 是否抓起红罐、搬运并放到货架上层。仅凭操作员标签无法确认是 Skydive 执行了任务。"
     },
     "environment": [
       "simulation"
@@ -4109,7 +4147,7 @@
       "gui"
     ],
     "evidence": {
-      "instructions": "https://github.com/QiuQiuCave/Humanoid-Use-Agent/blob/ff7662e5f048b19fafdbb24a3b522caa84388f1a/docs/skydive.md"
+      "instructions": "https://github.com/QiuQiuCave/HUA-Skydive/blob/b63605858829e4c1cc1a629129985ad4e36650a2/README.md#let-skydive-operate-the-browser"
     },
     "thumbnail": "assets/thumbnails/hua-g1.jpg",
     "id": "hua-g1",
@@ -4126,8 +4164,8 @@
       "rank": 5
     },
     "category": "simulation",
-    "en": "HUA provides a browser console and a prompt for Skydive to guide a simulated G1 with the keyboard and mouse. The preview shows G1 carrying a red can in HUA’s kitchen simulation. The authors tested the console with browser automation and have yet to report a Skydive run.",
-    "zh": "HUA 提供网页控制台和提示词，让 Skydive 通过键鼠操控仿真 G1 行走和抓取物体。配图取自 HUA 厨房仿真演示，G1 正拿着红色饮料罐。作者用浏览器自动化验证了控制台，尚未报告 Skydive 实测结果。"
+    "en": "HUA provides a browser console and a prompt for Skydive to guide a simulated G1 with the keyboard and mouse. The standalone console adds a read-only spectator view. A verifier replays recorded torques to check whether G1 grasped the red can, carried it and placed it on the upper shelf. The operator label alone does not confirm a Skydive run.",
+    "zh": "HUA 提供网页控制台和提示词，让 Skydive 通过键鼠操控仿真 G1 行走和抓取物体。独立版控制台增加了只读旁观视角。验证器回放记录的关节力矩，检查 G1 是否抓起红罐、搬运并放到货架上层。仅凭操作员标签无法确认是 Skydive 执行了任务。"
   },
   {
     "kind": "video",

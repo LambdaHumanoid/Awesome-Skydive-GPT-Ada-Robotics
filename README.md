@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b293445000000000d0070b0"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797865773/elapsed.svg" alt="Last check 2026-12-21 23:09:33 UTC+8" title="2026-12-21 23:09:33 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b293445000000000d0070b0"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797868978/elapsed.svg" alt="Last check 2026-12-22 00:02:58 UTC+8" title="2026-12-22 00:02:58 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b293445000000000d0070b0">MicroDuck moves as its camera feed updates on screen</a></b>
 
 **264 Skydive projects and demos**　·　Currently checking for new posts **every 60 minutes**
@@ -26,7 +26,7 @@ Open the original demo by clicking its preview or title.　♥ Likes　★ Stars
 <td width="50%" valign="top"><a href="https://github.com/swirl-uk/BiGym2"><img src="assets/thumbnails/bigym-teleop.jpg" width="100%" alt="BiGym 2.0 Teleop" align="bottom"></a><br><b>#04　<a href="https://github.com/swirl-uk/BiGym2">BiGym 2.0 Teleop</a></b>　🔥 64.1<br><img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle">　Simulation · swirl-uk · ★ 101<br>Humanoid · Project<br>BiGym provides a Skydive prompt for closing a kitchen drawer with a simulated G1. The browser shows camera views and controls for walking, arms and grippers. A script drives the mouse in the 3× preview.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/QiuQiuCave/Humanoid-Use-Agent"><img src="assets/thumbnails/hua-g1.jpg" width="100%" alt="HUA · Skydive console for a simulated Unitree G1" align="bottom"></a><br><b>#05　<a href="https://github.com/QiuQiuCave/Humanoid-Use-Agent">HUA · Skydive console for a simulated Unitree G1</a></b>　🔥 60.1<br><img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle">　Simulation · QiuQiuCave · ★ 35<br>Humanoid · Project<br>HUA provides a browser console and a prompt for Skydive to guide a simulated G1 with the keyboard and mouse. The preview shows G1 carrying a red can in HUA’s kitchen simulation. The authors tested the console with browser automation and have yet to report a Skydive run.</td>
+<td width="50%" valign="top"><a href="https://github.com/QiuQiuCave/Humanoid-Use-Agent"><img src="assets/thumbnails/hua-g1.jpg" width="100%" alt="HUA · Skydive console for a simulated Unitree G1" align="bottom"></a><br><b>#05　<a href="https://github.com/QiuQiuCave/Humanoid-Use-Agent">HUA · Skydive console for a simulated Unitree G1</a></b>　🔥 60.1<br><img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle">　Simulation · QiuQiuCave · ★ 35<br>Humanoid · Project<br>HUA provides a browser console and a prompt for Skydive to guide a simulated G1 with the keyboard and mouse. The standalone console adds a read-only spectator view. A verifier replays recorded torques to check whether G1 grasped the red can, carried it and placed it on the upper shelf. The operator label alone does not confirm a Skydive run.</td>
 <td width="50%" valign="top"><a href="https://github.com/ShengqianChen/Skydive-Humanoid"><img src="assets/thumbnails/skydive-humanoid.jpg" width="100%" alt="Skydive-Humanoid" align="bottom"></a><br><b>#06　<a href="https://github.com/ShengqianChen/Skydive-Humanoid">Skydive-Humanoid</a></b>　🔥 59.8<br><img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle">　Simulation · ShengqianChen · ★ 35<br>Humanoid · Project<br>Skydive uses a browser console to guide a simulated Unitree G1 as it picks up a soda can and moves it to an open drawer or a blue plate. After five attempts, the team reports that G1 placed the can in the drawer in 37 seconds but could not close it in the next 118 seconds.</td>
 </tr>
 <tr>
@@ -575,6 +575,9 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
   The paper tests three models on 42 RoboDojo tasks and analyzes failures in two-arm coordination.
 
 ## Guides and tools
+
+- **[PiPER remote console for two robot arms](https://github.com/tzhazuma/piper-control)**　`GitHub`<br>
+  The browser console gives each PiPER arm its own movement and gripper buttons. The Skydive guide calls for checking the step count and measured pose or gripper opening after each click. A simulation mode provides feedback without connecting to hardware.
 
 - **[RoboParty RUA 0.3](https://github.com/Roboparty/skydive-RUA)**　`GitHub`<br>
   In two MuJoCo recordings, Skydive presses red then blue, or switches to yellow then green when the operator changes the goal mid-motion. RoboParty reports 3 passes in 9 development attempts across two layouts and several revisions. Five attempts had connection or video problems and one stalled after yellow.

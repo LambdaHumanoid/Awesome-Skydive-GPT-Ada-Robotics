@@ -46,9 +46,9 @@ The guide asks Skydive to use a MuJoCo browser panel to find a colored marker, w
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Mindive · Four camera views for stacking blocks with two ARX X5 arms](https://github.com/XuhuaX/Mindive)
 
-Mindive adapts SuperServo waypoint controls to RoboDojo in Isaac Sim. Its Skydive guide explains how to use a head camera, two wrist cameras and a side view to stack three blocks. The repository provides instructions but no recording of a Skydive trial. / Mindive 将 SuperServo 航点控制接入 Isaac Sim 中的 RoboDojo。Skydive 操作指南介绍如何结合头部、双腕和侧面四路画面，将三块积木叠成塔。仓库提供操作说明，尚未附上 Skydive 实测录像。
+Mindive’s Skydive guide uses four camera views and SuperServo waypoints to stack three blocks in RoboDojo on Isaac Sim. The MuJoCo simulator also offers egg tray and pipe insertion tasks for two ARX X5 arms. ROS 2 monitoring is read-only. / Mindive 的 Skydive 指南介绍如何在 Isaac Sim 的 RoboDojo 环境中结合四路画面与 SuperServo 航点堆叠三块积木。MuJoCo 仿真另提供双 ARX X5 机械臂摆放鸡蛋和管件插装任务。ROS 2 仅支持只读监控。
 
-[Controls / 操作说明](https://github.com/XuhuaX/Mindive/blob/4ec2c7bddabe8a5a2845aca5bb89b62cce59e45c/SKYDIVE.md)
+[Controls / 操作说明](https://github.com/XuhuaX/Mindive/blob/7289a24aa07a0fcb518efdc261c765316fa01c39/SKYDIVE.md)
 
 ## rebot-b601
 

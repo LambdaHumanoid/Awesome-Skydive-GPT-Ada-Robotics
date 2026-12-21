@@ -1,0 +1,11 @@
+kind: guide
+name: Skydive4Robotics · Recalculate robot trial results
+name_zh: Skydive4Robotics · 复算机器人实验结果
+author: kkc-nns
+url: https://github.com/kkc-nns/skydive4robotics
+added: 2026-12-22
+description:
+  en: The interactive guide shows how lift thresholds, retest selection and manual review affect reported results. Lowering the threshold from 100 to 99.8 mm would count three of RoboParty’s six JSON trials as passes. The published result remains two.
+  zh: 交互指南用公开记录演示举升阈值、复测取样和人工复核如何影响结果。以 RoboParty 的六次 JSON 控制实验为例，若将举升阈值从 100 毫米降至 99.8 毫米，通过次数会从两次变为三次。原实验仍按两次通过记录。
+evidence:
+  related: https://github.com/kkc-nns/skydive4robotics/blob/ade4f3e33a8e60ac0f3623e0e60741c66c134b4e/lab.html

@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b293445000000000d0070b0"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797887347/elapsed.svg" alt="上次巡检 2026-12-22 05:09:07 UTC+8" title="2026-12-22 05:09:07 UTC+8" width="440"></a>
+<a href="https://www.xiaohongshu.com/explore/6b293445000000000d0070b0"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797890757/elapsed.svg" alt="上次巡检 2026-12-22 06:05:57 UTC+8" title="2026-12-22 06:05:57 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b293445000000000d0070b0">MicroDuck 机器鸭转动头部，控制面板同步显示相机画面</a></b>
@@ -585,6 +585,9 @@
 
 - **[RoboParty RUA 0.3 仿真按键与中途改目标](https://github.com/Roboparty/skydive-RUA)**　`GitHub`<br>
   两段 MuJoCo 录像中，Skydive 一次依次按下红、蓝两键，另一次在操作员中途更改目标后改按黄、绿两键。RoboParty 在两种布局、多个版本上共尝试 9 次，3 次通过，5 次遇到连接或视频问题，1 次按下黄键后停滞。另一个仿真示例可在运动中接收下一批 Skydive 指令，并用 RGB-D 跟踪结果微调剩余路径。
+
+- **[Skydive4Robotics · 复算机器人实验结果](https://github.com/kkc-nns/skydive4robotics)**　`GitHub`<br>
+  交互指南用公开记录演示举升阈值、复测取样和人工复核如何影响结果。以 RoboParty 的六次 JSON 控制实验为例，若将举升阈值从 100 毫米降至 99.8 毫米，通过次数会从两次变为三次。原实验仍按两次通过记录。
 
 - **[ARX LIFT2 · 在相机画面中拖动控制仿真双臂夹爪](https://github.com/tototoz/arx-sim-mujoco)**　`GitHub`<br>
   作者提供了用 Skydive 在 MuJoCo 厨房中分拣物品的操作指南。在中央相机画面中拖动可让夹爪在水平面上移动，在对应腕部画面中上下拖动调节高度，左右拖动控制开合。

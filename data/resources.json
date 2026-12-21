@@ -39,6 +39,42 @@
     "zh": "作者提供了用 Skydive 在 MuJoCo 厨房中分拣物品的操作指南。在中央相机画面中拖动可让夹爪在水平面上移动，在对应腕部画面中上下拖动调节高度，左右拖动控制开合。"
   },
   {
+    "kind": "benchmark",
+    "name": "BenchDive · Tactile reasoning and shelf placement",
+    "name_zh": "BenchDive · 触觉重心判断与货架摆放评测",
+    "author": "wdqdp",
+    "url": "https://github.com/wdqdp/BenchDive",
+    "added": "2026-12-21",
+    "description": {
+      "en": "Three simulated tasks test whether Skydive can infer an object's center of mass from two GelSight Mini fingertip images and use that information to place it on a shelf. Skydive controls a Franka Panda through browser buttons.",
+      "zh": "三项仿真任务测试 Skydive 能否从两指的 GelSight Mini 触觉图判断物块重心，并据此决定如何将物块放上货架。Skydive 通过浏览器按钮操控 Franka Panda 机械臂。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "browser"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "evidence": {
+      "related": "https://github.com/wdqdp/BenchDive/blob/170032837c69ac93e174b3206e766adae22720b9/README.md#skydive"
+    },
+    "id": "benchdive",
+    "source": "resources/benchdive.yaml",
+    "source_platform": "GitHub",
+    "category": "research",
+    "en": "Three simulated tasks test whether Skydive can infer an object's center of mass from two GelSight Mini fingertip images and use that information to place it on a shelf. Skydive controls a Franka Panda through browser buttons.",
+    "zh": "三项仿真任务测试 Skydive 能否从两指的 GelSight Mini 触觉图判断物块重心，并据此决定如何将物块放上货架。Skydive 通过浏览器按钮操控 Franka Panda 机械臂。"
+  },
+  {
     "kind": "tool",
     "name": "Skydive · Joint panels for two Franka FR3 arms and two Sharpa Wave hands",
     "name_zh": "Skydive · Franka FR3 双臂与 Sharpa Wave 双手关节控制面板",

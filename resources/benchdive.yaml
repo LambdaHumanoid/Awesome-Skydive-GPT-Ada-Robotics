@@ -1,0 +1,16 @@
+kind: benchmark
+name: BenchDive · Tactile reasoning and shelf placement
+name_zh: BenchDive · 触觉重心判断与货架摆放评测
+author: wdqdp
+url: https://github.com/wdqdp/BenchDive
+added: 2026-12-21
+description:
+  en: Three simulated tasks test whether Skydive can infer an object's center of mass from two GelSight Mini fingertip images and use that information to place it on a shelf. Skydive controls a Franka Panda through browser buttons.
+  zh: 三项仿真任务测试 Skydive 能否从两指的 GelSight Mini 触觉图判断物块重心，并据此决定如何将物块放上货架。Skydive 通过浏览器按钮操控 Franka Panda 机械臂。
+environment: [simulation]
+embodiment: [single-arm]
+tasks: [manipulation]
+platforms: [browser]
+controls: [gui]
+evidence:
+  related: https://github.com/wdqdp/BenchDive/blob/170032837c69ac93e174b3206e766adae22720b9/README.md#skydive

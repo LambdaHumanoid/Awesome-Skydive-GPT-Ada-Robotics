@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b28ff500000000004018e86"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797858043/elapsed.svg" alt="Last check 2026-12-21 21:00:43 UTC+8" title="2026-12-21 21:00:43 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b28ff500000000004018e86"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797861780/elapsed.svg" alt="Last check 2026-12-21 22:03:00 UTC+8" title="2026-12-21 22:03:00 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b28ff500000000004018e86">Unitree G1 tests bulb fitting with a Dex5-S hand</a></b>
 
 **263 Skydive projects and demos**　·　Currently checking for new posts **every 60 minutes**

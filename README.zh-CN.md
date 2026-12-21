@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b28ff500000000004018e86"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797858043/elapsed.svg" alt="上次巡检 2026-12-21 21:00:43 UTC+8" title="2026-12-21 21:00:43 UTC+8" width="440"></a>
+<a href="https://www.xiaohongshu.com/explore/6b28ff500000000004018e86"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797861780/elapsed.svg" alt="上次巡检 2026-12-21 22:03:00 UTC+8" title="2026-12-21 22:03:00 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b28ff500000000004018e86">宇树 G1 用 Dex5-S 灵巧手测试灯泡装配</a></b>

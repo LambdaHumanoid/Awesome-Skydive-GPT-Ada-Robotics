@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b289999000000000a03c634"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797822604/elapsed.svg" alt="上次巡检 2026-12-21 11:10:04 UTC+8" title="2026-12-21 11:10:04 UTC+8" width="440"></a>
+<a href="https://www.xiaohongshu.com/explore/6b289999000000000a03c634"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797825803/elapsed.svg" alt="上次巡检 2026-12-21 12:03:23 UTC+8" title="2026-12-21 12:03:23 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b289999000000000a03c634">Skydive 按指定范围和速度操控大头机器狗在家中行走</a></b>
@@ -588,7 +588,7 @@
   SkydiveBridge 将按键映射到 RWC-H1A 的控制指令，并显示网格、可达范围和状态栏。作者仅报告了主机仿真和协议回环测试。
 
 - **[RM65 机械臂与 SG100 灵巧手的 Skydive 操作提示词](https://github.com/voltyyyyyy/RUAinterfacesg100)**　`GitHub`<br>
-  该项目在 jimmy-h16 的控制台基础上适配 RM65 与 SG100，分别提供仿真和真机提示词，说明如何核对运行模式、相机画面和指令回执。
+  指南分别提供仿真和真机的 Skydive 提示词。控制台现可单独调节 RM65 关节和 SG100 手指，并在彩色视频旁以毫米显示 D405 深度。作者尚未在目标设备上验证运行和标定效果。
 
 - **[为 VBOT 四足机器人搭建 Skydive 驾驶台](https://github.com/VitaDynamics/vbot-vpp-studio/blob/main/docs/tutorials/skydive-teleop-cockpit.md)**　`GitHub`<br>
   教程将实时视频、激光雷达俯视图和运动按钮整合到局域网网页中，供 Skydive 看屏操作，并介绍操作者如何接管机器人。

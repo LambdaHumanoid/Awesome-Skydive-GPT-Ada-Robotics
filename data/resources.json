@@ -2672,18 +2672,18 @@
     "url": "https://github.com/voltyyyyyy/RUAinterfacesg100",
     "added": "2026-12-18",
     "description": {
-      "en": "This adaptation of jimmy-h16’s dashboard provides separate prompts for simulation and hardware. It explains how to check the active mode and compare camera views with command feedback.",
-      "zh": "该项目在 jimmy-h16 的控制台基础上适配 RM65 与 SG100，分别提供仿真和真机提示词，说明如何核对运行模式、相机画面和指令回执。"
+      "en": "The guide gives separate Skydive prompts for simulation and hardware. The dashboard now lets users move individual RM65 joints and SG100 fingers and view D405 depth in millimeters alongside color video. The author has yet to verify operation and calibration on the target hardware.",
+      "zh": "指南分别提供仿真和真机的 Skydive 提示词。控制台现可单独调节 RM65 关节和 SG100 手指，并在彩色视频旁以毫米显示 D405 深度。作者尚未在目标设备上验证运行和标定效果。"
     },
     "evidence": {
-      "related": "https://github.com/voltyyyyyy/RUAinterfacesg100/blob/13294344a18c9c70da140caf2b560c57e3ff315f/README.md"
+      "related": "https://github.com/voltyyyyyy/RUAinterfacesg100/blob/9a7df61fc0cbcf2d5934982223a500b604936fd6/README.md"
     },
     "id": "sg100-interface",
     "source": "resources/sg100-interface.yaml",
     "source_platform": "GitHub",
     "category": "guide",
-    "en": "This adaptation of jimmy-h16’s dashboard provides separate prompts for simulation and hardware. It explains how to check the active mode and compare camera views with command feedback.",
-    "zh": "该项目在 jimmy-h16 的控制台基础上适配 RM65 与 SG100，分别提供仿真和真机提示词，说明如何核对运行模式、相机画面和指令回执。"
+    "en": "The guide gives separate Skydive prompts for simulation and hardware. The dashboard now lets users move individual RM65 joints and SG100 fingers and view D405 depth in millimeters alongside color video. The author has yet to verify operation and calibration on the target hardware.",
+    "zh": "指南分别提供仿真和真机的 Skydive 提示词。控制台现可单独调节 RM65 关节和 SG100 手指，并在彩色视频旁以毫米显示 D405 深度。作者尚未在目标设备上验证运行和标定效果。"
   },
   {
     "kind": "video",

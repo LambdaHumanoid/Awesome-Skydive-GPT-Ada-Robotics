@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b289999000000000a03c634"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797822604/elapsed.svg" alt="Last check 2026-12-21 11:10:04 UTC+8" title="2026-12-21 11:10:04 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b289999000000000a03c634"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797825803/elapsed.svg" alt="Last check 2026-12-21 12:03:23 UTC+8" title="2026-12-21 12:03:23 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b289999000000000a03c634">Skydive guides a Vbot quadruped around a home</a></b>
 
 **260 Skydive projects and demos**　·　Currently checking for new posts **every 60 minutes**
@@ -585,7 +585,7 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
   SkydiveBridge maps keyboard commands to the simulated RWC-H1A and displays a grid, reach limits and a status line. The authors report simulation and protocol tests only.
 
 - **[Skydive prompts for an RM65 arm and SG100 hand](https://github.com/voltyyyyyy/RUAinterfacesg100)**　`GitHub`<br>
-  This adaptation of jimmy-h16’s dashboard provides separate prompts for simulation and hardware. It explains how to check the active mode and compare camera views with command feedback.
+  The guide gives separate Skydive prompts for simulation and hardware. The dashboard now lets users move individual RM65 joints and SG100 fingers and view D405 depth in millimeters alongside color video. The author has yet to verify operation and calibration on the target hardware.
 
 - **[Build a Skydive cockpit for a VBOT quadruped](https://github.com/VitaDynamics/vbot-vpp-studio/blob/main/docs/tutorials/skydive-teleop-cockpit.md)**　`GitHub`<br>
   The tutorial combines live video, a top-down LiDAR view and motion controls in a local web page for Skydive. It also explains how an operator can take back control.

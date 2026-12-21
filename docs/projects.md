@@ -296,7 +296,7 @@ The Galbot G1 extension exposes arm controls and three camera views in a browser
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [RoboUI browser controls for Skydive](https://github.com/RoboAgentLab/RoboAgentLab.github.io/tree/main/web/blog/roboui)
 
-RoboUI runs MuJoCo in the browser and supplies a Skydive prompt for lifting a block. The Touch panel adds fingertip forces to the main and wrist views. The preview illustrates the interface. / RoboUI 在浏览器中运行 MuJoCo，提供让 Skydive 抓起方块的提示词。Touch 面板在主视角和腕部画面之外显示指尖受力。配图为界面示例。
+RoboUI runs MuJoCo in the browser and supplies a Skydive prompt for lifting a block. The Touch panel adds fingertip forces to the main and wrist views. Its 18 ALOHA Sim tasks include closing a laptop and opening a jewelry box drawer with either arm. / RoboUI 在浏览器中运行 MuJoCo，提供让 Skydive 抓起方块的提示词。Touch 面板在主视角和腕部画面之外显示指尖受力。另有 18 项 ALOHA Sim 双臂练习，可用任一机械臂合上笔记本电脑或拉开首饰盒底层抽屉。
 
 [![RoboUI browser controls for Skydive](../assets/thumbnails/roboui.jpg)](https://github.com/RoboAgentLab/RoboAgentLab.github.io/tree/main/web/blog/roboui)
 

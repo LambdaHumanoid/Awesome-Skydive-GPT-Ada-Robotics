@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b289999000000000a03c634"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797825803/elapsed.svg" alt="上次巡检 2026-12-21 12:03:23 UTC+8" title="2026-12-21 12:03:23 UTC+8" width="440"></a>
+<a href="https://www.xiaohongshu.com/explore/6b289999000000000a03c634"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797829692/elapsed.svg" alt="上次巡检 2026-12-21 13:08:12 UTC+8" title="2026-12-21 13:08:12 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b289999000000000a03c634">Skydive 按指定范围和速度操控大头机器狗在家中行走</a></b>
@@ -579,7 +579,7 @@
   Ubuntu 面板分别显示两台 FR3 的实际关节角和目标角，可点选关节轨道设定目标。模拟模式无需连接设备，面板不提供双臂互避规划。
 
 - **[ToC\_Skydive · XW5800 左臂与 G3 三指手控制台](https://github.com/zhangmixian/ToC_Skydive)**　`GitHub`<br>
-  模拟网页让看屏操作的智能体逐步点选左臂平移、旋转和三指手动作，查看停止回执。作者在真机上仅做了只读就绪检查。
+  控制台支持逐步操作左臂和三指手。抓放流程分为观察、规划、悬停、抓取、抬升和放置六步，可复用网页会话，在步骤间保留相机画面。作者在真机上仅做了只读就绪检查。
 
 - **[Robot AGENTS.md · 仿真与真机调试指南](https://github.com/XiaohanLei/robot-agents.md)**　`GitHub`<br>
   XiaohanLei 结合用 Skydive 控制机器人的经历，介绍如何用现有工具逐项测试小改动，并保留必要的安全检查。指南强调，获准运行仿真并不代表可以启动真机。

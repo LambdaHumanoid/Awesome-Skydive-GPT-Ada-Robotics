@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b289999000000000a03c634"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797825803/elapsed.svg" alt="Last check 2026-12-21 12:03:23 UTC+8" title="2026-12-21 12:03:23 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b289999000000000a03c634"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797829692/elapsed.svg" alt="Last check 2026-12-21 13:08:12 UTC+8" title="2026-12-21 13:08:12 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b289999000000000a03c634">Skydive guides a Vbot quadruped around a home</a></b>
 
 **260 Skydive projects and demos**　·　Currently checking for new posts **every 60 minutes**
@@ -576,7 +576,7 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
   This Ubuntu panel displays measured and target angles for each arm and accepts single clicks on joint tracks. Simulation runs locally without a robot. The panel does not plan collision-free motion between the arms.
 
 - **[ToC\_Skydive · XW5800 arm and G3 hand panel](https://github.com/zhangmixian/ToC_Skydive)**　`GitHub`<br>
-  A screenshot-driven agent can click through arm and hand commands one step at a time in a mock browser panel. The author reports only a read-only readiness check on the physical robot.
+  The panel supports step-by-step arm and hand control. A six-stage pick-and-place routine can reuse the browser session to keep the camera view between stages. The author reports only a read-only readiness check on hardware.
 
 - **[Robot AGENTS.md · Debugging in simulation and on hardware](https://github.com/XiaohanLei/robot-agents.md)**　`GitHub`<br>
   Drawing on experience controlling robots with Skydive, XiaohanLei explains how to test small changes, reuse existing tools and retain required safety checks. The guide distinguishes permission to run a simulation from permission to move hardware.

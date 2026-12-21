@@ -1,14 +1,14 @@
 kind: tool
-name: Skydive · Dual Franka FR3 joint panel
-name_zh: Skydive · Franka FR3 双臂关节控制面板
+name: Skydive · Joint panels for two Franka FR3 arms and two Sharpa Wave hands
+name_zh: Skydive · Franka FR3 双臂与 Sharpa Wave 双手关节控制面板
 author: LearnerSebM
 url: https://github.com/LearnerSebM/Franka_Sharpa-Wave_WebControl
 added: 2026-12-21
 description:
-  en: This Ubuntu panel displays measured and target angles for each arm and accepts single clicks on joint tracks. Simulation runs locally without a robot. The panel does not plan collision-free motion between the arms.
-  zh: Ubuntu 面板分别显示两台 FR3 的实际关节角和目标角，可点选关节轨道设定目标。模拟模式无需连接设备，面板不提供双臂互避规划。
-embodiment: [dual-arm]
+  en: Separate Ubuntu panels control the two FR3 arms and the Sharpa Wave hands. The hand panel shows measured and target angles for 22 joints per hand. A click changes only the selected joint’s target. Both panels support offline simulation. The panel does not plan collision-free motion between the arms.
+  zh: 两个 Ubuntu 面板分别控制 FR3 双臂和 Sharpa Wave 双手，均支持离线模拟。双手面板显示每只手 22 个关节的实测角和目标角，点击轨道只修改所选关节的目标角。双臂面板不提供双臂互避规划。
+embodiment: [dual-arm, dexterous-hand]
 tasks: [manipulation]
 controls: [gui, mouse]
 evidence:
-  related: https://github.com/LearnerSebM/Franka_Sharpa-Wave_WebControl/blob/2d29d81c1d0d961c5691cdadd01f1e4ae3d193e9/franka_joint_pos_control/README.md
+  related: https://github.com/LearnerSebM/Franka_Sharpa-Wave_WebControl/blob/7805e5073ad25347cddd7c8afc44d78cdaef8a9a/README.md

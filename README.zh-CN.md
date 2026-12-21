@@ -575,6 +575,12 @@
 - **[RoboParty RUA 0.3 仿真按键与中途改目标](https://github.com/Roboparty/skydive-RUA)**　`GitHub`<br>
   两段 MuJoCo 录像中，Skydive 一次依次按下红、蓝两键，另一次在操作员中途更改目标后改按黄、绿两键。RoboParty 在两种布局、多个版本上共尝试 9 次，3 次通过，5 次遇到连接或视频问题，1 次按下黄键后停滞。
 
+- **[Skydive · Franka FR3 双臂关节控制面板](https://github.com/LearnerSebM/Franka_Sharpa-Wave_WebControl)**　`GitHub`<br>
+  Ubuntu 面板分别显示两台 FR3 的实际关节角和目标角，可点选关节轨道设定目标。模拟模式无需连接设备，面板不提供双臂互避规划。
+
+- **[ToC\_Skydive · XW5800 左臂与 G3 三指手控制台](https://github.com/zhangmixian/ToC_Skydive)**　`GitHub`<br>
+  模拟网页让看屏操作的智能体逐步点选左臂平移、旋转和三指手动作，查看停止回执。作者在真机上仅做了只读就绪检查。
+
 - **[Robot AGENTS.md · 仿真与真机调试指南](https://github.com/XiaohanLei/robot-agents.md)**　`GitHub`<br>
   XiaohanLei 结合用 Skydive 控制机器人的经历，介绍如何用现有工具逐项测试小改动，并保留必要的安全检查。指南强调，获准运行仿真并不代表可以启动真机。
 

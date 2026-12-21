@@ -1,0 +1,15 @@
+kind: tool
+name: ToC_Skydive · XW5800 arm and G3 hand panel
+name_zh: ToC_Skydive · XW5800 左臂与 G3 三指手控制台
+author: zhangmixian
+url: https://github.com/zhangmixian/ToC_Skydive
+added: 2026-12-21
+description:
+  en: A screenshot-driven agent can click through arm and hand commands one step at a time in a mock browser panel. The author reports only a read-only readiness check on the physical robot.
+  zh: 模拟网页让看屏操作的智能体逐步点选左臂平移、旋转和三指手动作，查看停止回执。作者在真机上仅做了只读就绪检查。
+embodiment: [single-arm]
+tasks: [manipulation]
+platforms: [browser]
+controls: [gui, mouse]
+evidence:
+  related: https://github.com/zhangmixian/ToC_Skydive/blob/fdaa02ff2dd2b539c84d13a591379c3f41af1976/README.md

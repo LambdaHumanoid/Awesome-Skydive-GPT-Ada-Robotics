@@ -572,6 +572,12 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
 - **[RoboParty RUA 0.3](https://github.com/Roboparty/skydive-RUA)**　`GitHub`<br>
   In two MuJoCo recordings, Skydive presses red then blue, or switches to yellow then green when the operator changes the goal mid-motion. RoboParty reports 3 passes in 9 development attempts across two layouts and several revisions. Five attempts had connection or video problems and one stalled after yellow.
 
+- **[Skydive · Dual Franka FR3 joint panel](https://github.com/LearnerSebM/Franka_Sharpa-Wave_WebControl)**　`GitHub`<br>
+  This Ubuntu panel displays measured and target angles for each arm and accepts single clicks on joint tracks. Simulation runs locally without a robot. The panel does not plan collision-free motion between the arms.
+
+- **[ToC\_Skydive · XW5800 arm and G3 hand panel](https://github.com/zhangmixian/ToC_Skydive)**　`GitHub`<br>
+  A screenshot-driven agent can click through arm and hand commands one step at a time in a mock browser panel. The author reports only a read-only readiness check on the physical robot.
+
 - **[Robot AGENTS.md · Debugging in simulation and on hardware](https://github.com/XiaohanLei/robot-agents.md)**　`GitHub`<br>
   Drawing on experience controlling robots with Skydive, XiaohanLei explains how to test small changes, reuse existing tools and retain required safety checks. The guide distinguishes permission to run a simulation from permission to move hardware.
 

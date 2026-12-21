@@ -1,5 +1,36 @@
 [
   {
+    "kind": "tool",
+    "name": "Skydive · Dual Franka FR3 joint panel",
+    "name_zh": "Skydive · Franka FR3 双臂关节控制面板",
+    "author": "LearnerSebM",
+    "url": "https://github.com/LearnerSebM/Franka_Sharpa-Wave_WebControl",
+    "added": "2026-12-21",
+    "description": {
+      "en": "This Ubuntu panel displays measured and target angles for each arm and accepts single clicks on joint tracks. Simulation runs locally without a robot. The panel does not plan collision-free motion between the arms.",
+      "zh": "Ubuntu 面板分别显示两台 FR3 的实际关节角和目标角，可点选关节轨道设定目标。模拟模式无需连接设备，面板不提供双臂互避规划。"
+    },
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "controls": [
+      "gui",
+      "mouse"
+    ],
+    "evidence": {
+      "related": "https://github.com/LearnerSebM/Franka_Sharpa-Wave_WebControl/blob/2d29d81c1d0d961c5691cdadd01f1e4ae3d193e9/franka_joint_pos_control/README.md"
+    },
+    "id": "fr3-joint-panel",
+    "source": "resources/fr3-joint-panel.yaml",
+    "source_platform": "GitHub",
+    "category": "building",
+    "en": "This Ubuntu panel displays measured and target angles for each arm and accepts single clicks on joint tracks. Simulation runs locally without a robot. The panel does not plan collision-free motion between the arms.",
+    "zh": "Ubuntu 面板分别显示两台 FR3 的实际关节角和目标角，可点选关节轨道设定目标。模拟模式无需连接设备，面板不提供双臂互避规划。"
+  },
+  {
     "kind": "project",
     "name": "GripDeck · Steering simulated arms with buttons or camera clicks",
     "name_zh": "GripDeck · 对比按钮步进和相机画面点选操控仿真机械臂",
@@ -81,6 +112,40 @@
     "outcome": "unknown",
     "en": "The author gives Skydive a control panel with a live view from the robot’s camera. The recording shows the small quadruped turning on the kitchen floor as a person steps back.",
     "zh": "作者为 Skydive 搭建了带有机载相机实时画面的控制面板。视频同时拍到笔记本和厨房地面上的小型机器狗，演示者后退后，机器狗迈步转身。"
+  },
+  {
+    "kind": "tool",
+    "name": "ToC_Skydive · XW5800 arm and G3 hand panel",
+    "name_zh": "ToC_Skydive · XW5800 左臂与 G3 三指手控制台",
+    "author": "zhangmixian",
+    "url": "https://github.com/zhangmixian/ToC_Skydive",
+    "added": "2026-12-21",
+    "description": {
+      "en": "A screenshot-driven agent can click through arm and hand commands one step at a time in a mock browser panel. The author reports only a read-only readiness check on the physical robot.",
+      "zh": "模拟网页让看屏操作的智能体逐步点选左臂平移、旋转和三指手动作，查看停止回执。作者在真机上仅做了只读就绪检查。"
+    },
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "browser"
+    ],
+    "controls": [
+      "gui",
+      "mouse"
+    ],
+    "evidence": {
+      "related": "https://github.com/zhangmixian/ToC_Skydive/blob/fdaa02ff2dd2b539c84d13a591379c3f41af1976/README.md"
+    },
+    "id": "toc-skydive",
+    "source": "resources/toc-skydive.yaml",
+    "source_platform": "GitHub",
+    "category": "building",
+    "en": "A screenshot-driven agent can click through arm and hand commands one step at a time in a mock browser panel. The author reports only a read-only readiness check on the physical robot.",
+    "zh": "模拟网页让看屏操作的智能体逐步点选左臂平移、旋转和三指手动作，查看停止回执。作者在真机上仅做了只读就绪检查。"
   },
   {
     "kind": "video",

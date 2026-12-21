@@ -265,6 +265,81 @@
   },
   {
     "kind": "video",
+    "name": "UESTC times a block transfer with two spoken cues",
+    "name_zh": "电子科大实验室记录方块抓放用时与两次语音介入",
+    "author": "UESTC Robotics Lab",
+    "url": "https://www.xiaohongshu.com/explore/6b2905c5000000000f0328c3",
+    "added": "2026-12-21",
+    "indexed_at": "2026-12-21T19:05:37+08:00",
+    "description": {
+      "en": "UESTC Robotics Lab reports about 206 seconds from the end of the initial command to block release. The team prompted Skydive to increase the step size and later indicated when to grasp. Skydive chose a 100 mm step.",
+      "zh": "电子科大机器人实验室报告，从初始口令结束到机械臂松开方块约用时 206 秒。研究人员先用语音建议增大步长，Skydive 选择了 100 毫米，随后研究人员又提示了抓取时机。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "controls": [
+      "gui",
+      "voice"
+    ],
+    "supervision": "Researchers gave two spoken cues during the trial, one about step size and one about grasp timing.",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b2905c5000000000f0328c3"
+    },
+    "id": "uestc-block",
+    "source": "videos/uestc-block.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "UESTC Robotics Lab reports about 206 seconds from the end of the initial command to block release. The team prompted Skydive to increase the step size and later indicated when to grasp. Skydive chose a 100 mm step.",
+    "zh": "电子科大机器人实验室报告，从初始口令结束到机械臂松开方块约用时 206 秒。研究人员先用语音建议增大步长，Skydive 选择了 100 毫米，随后研究人员又提示了抓取时机。"
+  },
+  {
+    "kind": "video",
+    "name": "Unitree G1 tests bulb fitting with a Dex5-S hand",
+    "name_zh": "宇树 G1 用 Dex5-S 灵巧手测试灯泡装配",
+    "author": "宇树机器人训练日常",
+    "url": "https://www.xiaohongshu.com/explore/6b28ff500000000004018e86",
+    "added": "2026-12-21",
+    "indexed_at": "2026-12-21T19:05:37+08:00",
+    "description": {
+      "en": "The author pairs Skydive with UniDex (System 0) for a bulb assembly test. The video shows the G1 humanoid alongside a 3D control view of the Dex5-S hand holding a bulb near its socket.",
+      "zh": "作者将 Skydive 与 UniDex（System 0）结合，测试灯泡装配。视频同时展示 G1 人形机器人真机和三维控制界面，界面中的 Dex5-S 灵巧手在灯座旁握住灯泡。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "humanoid",
+      "dexterous-hand"
+    ],
+    "tasks": [
+      "manipulation",
+      "assembly"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "supervision": "The author does not specify whether a human operator intervened.",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b28ff500000000004018e86"
+    },
+    "id": "unitree-dex5-bulb",
+    "source": "videos/unitree-dex5-bulb.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "The author pairs Skydive with UniDex (System 0) for a bulb assembly test. The video shows the G1 humanoid alongside a 3D control view of the Dex5-S hand holding a bulb near its socket.",
+    "zh": "作者将 Skydive 与 UniDex（System 0）结合，测试灯泡装配。视频同时展示 G1 人形机器人真机和三维控制界面，界面中的 Dex5-S 灵巧手在灯座旁握住灯泡。"
+  },
+  {
+    "kind": "video",
     "name": "Skydive guides a Vbot quadruped around a home",
     "name_zh": "Skydive 按指定范围和速度操控大头机器狗在家中行走",
     "author": "三三藏",

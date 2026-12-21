@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b293445000000000d0070b0"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797876419/elapsed.svg" alt="Last check 2026-12-22 02:06:59 UTC+8" title="2026-12-22 02:06:59 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b293445000000000d0070b0"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797879708/elapsed.svg" alt="Last check 2026-12-22 03:01:48 UTC+8" title="2026-12-22 03:01:48 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b293445000000000d0070b0">MicroDuck moves as its camera feed updates on screen</a></b>
 
 **265 Skydive projects and demos**　·　Currently checking for new posts **every 60 minutes**
@@ -581,7 +581,7 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
   The browser console gives each PiPER arm its own movement and gripper buttons. The Skydive guide calls for checking the step count and measured pose or gripper opening after each click. A simulation mode provides feedback without connecting to hardware.
 
 - **[RoboParty RUA 0.3](https://github.com/Roboparty/skydive-RUA)**　`GitHub`<br>
-  In two MuJoCo recordings, Skydive presses red then blue, or switches to yellow then green when the operator changes the goal mid-motion. RoboParty reports 3 passes in 9 development attempts across two layouts and several revisions. Five attempts had connection or video problems and one stalled after yellow.
+  Skydive presses red then blue or switches to yellow then green on cue in MuJoCo. Of 9 attempts across two layouts and several revisions, 3 passed, 5 had connection or video issues and 1 stalled after yellow. A separate simulation preloads the next command batch and uses RGB-D tracking to adjust the path.
 
 - **[ARX LIFT2 · Drag controls for two simulated grippers](https://github.com/tototoz/arx-sim-mujoco)**　`GitHub`<br>
   The Skydive guide covers kitchen sorting in MuJoCo. Dragging in the central camera view moves a gripper horizontally. In each wrist view, vertical drags adjust height and horizontal drags open or close the gripper.

@@ -442,11 +442,11 @@ Skydive reads three camera views and types one command at a time to control two 
 
 ## skydivelab
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [SkydiveLab · Simulated bottle pickup](https://github.com/HaochengWang23/SkydiveLab)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [SkydivetoLab · Bottle pickup and dual-arm pipetting](https://github.com/HaochengWang23/SkydiveLab)
 
-The author reports that Skydive used the unofficial Freefall client to control a simulated Panda arm from two camera views. In one MuJoCo trial, the arm lifted a bottle 139 mm with proximity-based grasp assistance. / 作者报告，Skydive 通过非官方客户端 Freefall 观察两个视角的画面，控制仿真 Panda 机械臂。在一次 MuJoCo 测试中，机械臂将瓶子提起 139 毫米，仿真器在夹爪靠近物体时提供抓取辅助。
+Using the unofficial Freefall client, Skydive guided a simulated Panda arm from two camera views and lifted a bottle 139 mm with proximity-based grasp assistance. In a separate AutoBio trial, Skydive used eight skills to pipette with two arms. The short previews replay logged commands and omit agent wait time. / Skydive 通过非官方客户端 Freefall 观察双路画面，操控仿真 Panda 机械臂将瓶子提起 139 毫米，仿真器在夹爪接近物体时辅助抓取。另一次 AutoBio 实验中，Skydive 调用八次技能，操控双臂完成移液。短预览按指令记录回放，省略了智能体等待时间。
 
-[![SkydiveLab · Simulated bottle pickup](../assets/thumbnails/skydivelab.jpg)](https://github.com/HaochengWang23/SkydiveLab)
+[![SkydivetoLab · Bottle pickup and dual-arm pipetting](../assets/thumbnails/skydivelab.jpg)](https://github.com/HaochengWang23/SkydiveLab)
 
 [Protocol / 评测规则](https://github.com/HaochengWang23/SkydiveLab/blob/60120af7cf6939440f45e6bc030beb1b0ffdddfb/evidence/skydive-direct-pick-seed17.json) · [Controls / 操作说明](https://github.com/HaochengWang23/SkydiveLab/blob/60120af7cf6939440f45e6bc030beb1b0ffdddfb/docs/AGENT_OPTIONS.md)
 

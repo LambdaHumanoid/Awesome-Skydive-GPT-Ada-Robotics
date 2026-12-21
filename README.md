@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b28b483000000000f02a20f"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797844102/elapsed.svg" alt="Last check 2026-12-21 17:08:22 UTC+8" title="2026-12-21 17:08:22 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b28b483000000000f02a20f"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797847610/elapsed.svg" alt="Last check 2026-12-21 18:06:50 UTC+8" title="2026-12-21 18:06:50 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b28b483000000000f02a20f">MachEmbodied shows a wheeled robot with both arms raised</a></b>
 
 **261 Skydive projects and demos**　·　Currently checking for new posts **every 60 minutes**

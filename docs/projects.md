@@ -2,6 +2,16 @@
 
 [Back to Top 10](../README.md) · [返回中文榜单](../README.zh-CN.md) · [Setup / 环境准备](start.md)
 
+## robotic-cookie-packing
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Robotic Cookie Packing · Check a grasp before moving](https://github.com/JustinFan7777777/robotic-cookie-packing)
+
+MuJoCo pauses while Skydive checks the wrist camera and decides whether to pack the cookies or retry. A controller moves the arm. With no step-by-step hints, Skydive succeeded in 6 of 6 single-fault trials and 1 of 6 trials with a second fault scheduled, tying the repeated RGB check. / MuJoCo 在决策时暂停，Skydive 查看腕部相机，决定装盒还是退回重抓，控制器负责移动机械臂。实验不提供逐步提示。单次扰动时成功 6/6，计划施加第二次扰动时成功 1/6，与反复检查 RGB 图像的规则方法持平。
+
+[![Robotic Cookie Packing · Check a grasp before moving](../assets/thumbnails/robotic-cookie-packing.jpg)](https://github.com/JustinFan7777777/robotic-cookie-packing)
+
+[Protocol / 评测规则](https://github.com/JustinFan7777777/robotic-cookie-packing/blob/da56f43b0043167d9ffa1b754226467ab1636233/skydive_live/secondary-protocol.md)
+
 ## gripdeck
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [GripDeck · Steering simulated arms with buttons or camera clicks](https://github.com/sfliucug-tech/GripDeck)

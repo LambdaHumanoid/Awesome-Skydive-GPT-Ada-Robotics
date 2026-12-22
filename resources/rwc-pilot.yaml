@@ -5,9 +5,9 @@ author: brianzhibo-design
 url: https://github.com/brianzhibo-design/RealWorldClaw/tree/main/software/rust-pilot
 added: 2026-12-18
 description:
-  en: SkydiveBridge maps keyboard commands to the simulated RWC-H1A and displays a grid, reach limits and a status line. The authors report simulation and protocol tests only.
-  zh: SkydiveBridge 将按键映射到 RWC-H1A 的控制指令，并显示网格、可达范围和状态栏。作者仅报告了主机仿真和协议回环测试。
+  en: SkydiveBridge maps keyboard commands to the simulated RWC-H1A and displays a grid, reach limits and a status line that flags stale or missing sensor readings. The authors report simulation and protocol tests only.
+  zh: SkydiveBridge 将按键映射到 RWC-H1A 的控制指令，并显示网格、可达范围和状态栏，标出已过期或缺失的传感器读数。作者仅报告了主机仿真和协议回环测试。
 environment: [simulation]
 controls: [keyboard, gui]
 evidence:
-  related: https://github.com/brianzhibo-design/RealWorldClaw/blob/3b7ec16fe96bc2c77f8199c27bead9774498f511/software/rust-pilot/crates/rwc-brain/src/skydive.rs
+  related: https://github.com/brianzhibo-design/RealWorldClaw/blob/e3994e6a5cb01b28a58bc1f9452652ba22a348ee/software/rust-pilot/crates/rwc-brain/src/skydive.rs

@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b293445000000000d0070b0"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797912662/elapsed.svg" alt="上次巡检 2026-12-22 12:11:02 UTC+8" title="2026-12-22 12:11:02 UTC+8" width="440"></a>
+<a href="https://www.xiaohongshu.com/explore/6b293445000000000d0070b0"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797915845/elapsed.svg" alt="上次巡检 2026-12-22 13:04:05 UTC+8" title="2026-12-22 13:04:05 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b293445000000000d0070b0">MicroDuck 机器鸭转动头部，控制面板同步显示相机画面</a></b>
@@ -588,6 +588,9 @@
 
 - **[Duck Bridge · 在 macOS 上控制 MicroDuck 的动作时长](https://github.com/dslmd/microduck-mac-control)**　`GitHub`<br>
   Skydive 可在本地网页面板上点击按钮或按键，让 MicroDuck 按预设时长移动。面板支持仿真、离线练习和连接真机。作者说明，按下 STOP 会将速度归零，但已开始的技能动作仍会执行完毕。
+
+- **[Skydive 机器人操控与评测指南](https://github.com/BobQC/Awesome-Skydive-Robotics)**　`GitHub`<br>
+  指南比较了六种用 Skydive 操控机器人的方式，从点击屏幕按钮到把子任务交给专用策略。阅读 RoboDojo 和 RoboClock 的评测结果时，可对照各项实验是否在推理时暂停仿真、是否允许重试。
 
 - **[Skydive4Robotics · 复算机器人实验结果](https://github.com/kkc-nns/skydive4robotics)**　`GitHub`<br>
   交互指南用公开记录演示举升阈值、复测取样和人工复核如何影响结果。以 RoboParty 的六次 JSON 控制实验为例，若将举升阈值从 100 毫米降至 99.8 毫米，通过次数会从两次变为三次。原实验仍按两次通过记录。

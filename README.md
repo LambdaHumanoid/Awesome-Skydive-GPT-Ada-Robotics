@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b293445000000000d0070b0"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797912662/elapsed.svg" alt="Last check 2026-12-22 12:11:02 UTC+8" title="2026-12-22 12:11:02 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b293445000000000d0070b0"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797915845/elapsed.svg" alt="Last check 2026-12-22 13:04:05 UTC+8" title="2026-12-22 13:04:05 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b293445000000000d0070b0">MicroDuck moves as its camera feed updates on screen</a></b>
 
 **265 Skydive projects and demos**　·　Currently checking for new posts **every 60 minutes**
@@ -585,6 +585,9 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
 
 - **[Duck Bridge · Timed movements for MicroDuck on macOS](https://github.com/dslmd/microduck-mac-control)**　`GitHub`<br>
   Skydive can click a button or press a key on a local web panel to move MicroDuck for a set duration. The panel supports simulation, offline practice and a physical robot. The author notes that pressing STOP sets velocity to zero but lets a skill already in progress finish.
+
+- **[Awesome Skydive for Robotics](https://github.com/BobQC/Awesome-Skydive-Robotics)**　`GitHub`<br>
+  Compare six ways to control robots with Skydive, from on-screen buttons to delegating tasks to a specialist policy. The guide explains how pauses during inference and repeated attempts affect the interpretation of RoboDojo and RoboClock results.
 
 - **[Skydive4Robotics · Recalculate robot trial results](https://github.com/kkc-nns/skydive4robotics)**　`GitHub`<br>
   The interactive guide shows how lift thresholds, retest selection and manual review affect reported results. Lowering the threshold from 100 to 99.8 mm would count three of RoboParty’s six JSON trials as passes. The published result remains two.

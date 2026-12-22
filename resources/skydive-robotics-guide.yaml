@@ -1,0 +1,11 @@
+kind: guide
+name: Awesome Skydive for Robotics
+name_zh: Skydive 机器人操控与评测指南
+author: BobQC
+url: https://github.com/BobQC/Awesome-Skydive-Robotics
+added: 2026-12-22
+description:
+  en: Compare six ways to control robots with Skydive, from on-screen buttons to delegating tasks to a specialist policy. The guide explains how pauses during inference and repeated attempts affect the interpretation of RoboDojo and RoboClock results.
+  zh: 指南比较了六种用 Skydive 操控机器人的方式，从点击屏幕按钮到把子任务交给专用策略。阅读 RoboDojo 和 RoboClock 的评测结果时，可对照各项实验是否在推理时暂停仿真、是否允许重试。
+evidence:
+  related: https://github.com/BobQC/Awesome-Skydive-Robotics/blob/da8dc39931981808250c95f8c382166129ad0bff/README.md

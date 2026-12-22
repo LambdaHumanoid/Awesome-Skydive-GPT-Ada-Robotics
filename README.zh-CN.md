@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b2a3a74000000001100eaba"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797945199/elapsed.svg" alt="上次巡检 2026-12-22 21:13:19 UTC+8" title="2026-12-22 21:13:19 UTC+8" width="440"></a>
+<a href="https://www.xiaohongshu.com/explore/6b2a3a74000000001100eaba"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797945949/elapsed.svg" alt="上次巡检 2026-12-22 21:25:49 UTC+8" title="2026-12-22 21:25:49 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b2a3a74000000001100eaba">Skydive 与 SuperServo 操控真机揭杯找球</a></b>

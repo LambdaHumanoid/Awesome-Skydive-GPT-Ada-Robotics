@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b2a3a74000000001100eaba"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797945199/elapsed.svg" alt="Last check 2026-12-22 21:13:19 UTC+8" title="2026-12-22 21:13:19 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b2a3a74000000001100eaba"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797945949/elapsed.svg" alt="Last check 2026-12-22 21:25:49 UTC+8" title="2026-12-22 21:25:49 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b2a3a74000000001100eaba">Skydive and SuperServo lift a cup to reveal a ball</a></b>
 
 **279 community projects and demos**　·　Currently checking for new posts **every 60 minutes**

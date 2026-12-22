@@ -1,6 +1,6 @@
 # Record one attempt · 记录一次尝试
 
-**[Submit without Git / 直接提交 Issue](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=trial.yml)** · [Contributor guide / 投稿指南](../CONTRIBUTING.md)
+**[Submit without Git / 直接提交 Issue](https://github.com/LambdaHumanoid/Awesome-Skydive-GPT-Ada-Robotics/issues/new?template=trial.yml)** · [Contributor guide / 投稿指南](../CONTRIBUTING.md)
 
 Use the original scorer when available. Save the task, initial layout, project version, visible cameras, allowed controls and time limit. Start a fresh session with solution notes and logs out of view. Record any intervention or reset, including zero. Remove private data before sharing links.
 

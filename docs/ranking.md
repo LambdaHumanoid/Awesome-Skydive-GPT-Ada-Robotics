@@ -127,4 +127,4 @@ The public snapshot stores the canonical URL, publication date and available tim
 
 公开快照只保留原始链接、发布日期和可用时刻、最近成功核对日期和互动数。页面显示的是快照日期。刷新失败时保留旧计数与原检查日，超过两天后增加同等天数的衰减，超过 14 天暂时退出榜单，核对成功后自动恢复。
 
-For a correction, [submit the original source](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=resource.yml). Maintainers verify counts, update the snapshot, run `python check.py --write`, then review the diff and run `python check.py --strict`. Never store cookies, signed links or account tokens. / 如需纠错请提交原始来源。维护者核对数据后更新快照并检查生成差异，禁止提交 Cookie、签名链接或登录凭据。
+For a correction, [submit the original source](https://github.com/LambdaHumanoid/Awesome-Skydive-GPT-Ada-Robotics/issues/new?template=resource.yml). Maintainers verify counts, update the snapshot, run `python check.py --write`, then review the diff and run `python check.py --strict`. Never store cookies, signed links or account tokens. / 如需纠错请提交原始来源。维护者核对数据后更新快照并检查生成差异，禁止提交 Cookie、签名链接或登录凭据。

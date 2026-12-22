@@ -5,7 +5,7 @@
 
 ${freshness}**$work_count community projects and demos**　·　Currently checking for new posts **every 60 minutes**
 
-[简体中文](README.zh-CN.md)　·　[GPT-Ada](#gpt-ada-spotlight)　·　[Browse by task](#browse-by-task)　·　[Capabilities](#what-can-skydive-and-gpt-ada-do)　·　[Failures](#failures-and-recoveries)　·　[Try a project](docs/projects.md)　·　[Share a demo](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=resource.yml)
+[简体中文](README.zh-CN.md)　·　[GPT-Ada](#gpt-ada-spotlight)　·　[Browse by task](#browse-by-task)　·　[Capabilities](#what-can-skydive-and-gpt-ada-do)　·　[Failures](#failures-and-recoveries)　·　[Try a project](docs/projects.md)　·　[Share a demo](https://github.com/LambdaHumanoid/Awesome-Skydive-GPT-Ada-Robotics/issues/new?template=resource.yml)
 
 </div>
 
@@ -46,7 +46,7 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
 
 $failures
 
-[Report a failure or replication](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=trial.yml) · [See examples](docs/trials.md)
+[Report a failure or replication](https://github.com/LambdaHumanoid/Awesome-Skydive-GPT-Ada-Robotics/issues/new?template=trial.yml) · [See examples](docs/trials.md)
 
 $sections
 
@@ -54,4 +54,4 @@ $sections
 
 [Add your work](CONTRIBUTING.md) · [Compare experiments](docs/trials.md) · [Full catalog](data/resources.json) · [Catalog text · CC0](LICENSE)
 
-A curated collection of Skydive and GPT-Ada robotics demos, real-world experiments, open-source projects, and trending robot-use agents. Independent community collection. Original posts, previews and code belong to their creators.
+A community-curated collection of Skydive and GPT-Ada robotics demos, projects, and research, featuring a live trending leaderboard. Independent community collection. Original posts, previews and code belong to their creators.

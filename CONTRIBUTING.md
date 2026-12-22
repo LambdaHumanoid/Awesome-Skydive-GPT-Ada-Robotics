@@ -1,6 +1,6 @@
 # Contribute · 参与共建
 
-**[Suggest a resource / 推荐资源](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=resource.yml)** · **[Report an experiment or failure / 提交实验或失败案例](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=trial.yml)**
+**[Suggest a resource / 推荐资源](https://github.com/LambdaHumanoid/Awesome-Skydive-GPT-Ada-Robotics/issues/new?template=resource.yml)** · **[Report an experiment or failure / 提交实验或失败案例](https://github.com/LambdaHumanoid/Awesome-Skydive-GPT-Ada-Robotics/issues/new?template=trial.yml)**
 
 An issue is enough. Share a public link and explain the connection to Skydive or GPT-Ada in English or Chinese. A maintainer can turn it into a catalog entry. No local setup is required. For a correction, link the existing entry and explain what changed.
 

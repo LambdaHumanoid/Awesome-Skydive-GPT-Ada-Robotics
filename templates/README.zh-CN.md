@@ -1,11 +1,11 @@
 <!-- 由目录数据生成。投稿请看 CONTRIBUTING.md。 -->
-<h1 align="center">Skydive 与 GPT-Ada 机器人热榜</h1>
+<h1 align="center">Awesome Skydive &amp; GPT-Ada Robotics</h1>
 
 <div align="center">
 
 ${freshness}收录 **$work_count 个项目与演示** · 每 **60 分钟**搜帖
 
-[GPT-Ada](#gpt-ada-官方精选) · [任务](#按任务浏览) · [能力](#skydive-与-gpt-ada-能做什么) · [纠错](#失败与纠错) · [指南](docs/projects.md) · [投稿](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=resource.yml) · [EN](README.md)
+[GPT-Ada](#gpt-ada-官方精选) · [任务](#按任务浏览) · [能力](#skydive-与-gpt-ada-能做什么) · [纠错](#失败与纠错) · [指南](docs/projects.md) · [投稿](https://github.com/LambdaHumanoid/Awesome-Skydive-GPT-Ada-Robotics/issues/new?template=resource.yml) · [EN](README.md)
 
 </div>
 
@@ -47,7 +47,7 @@ $capabilities
 
 $failures
 
-[提交一次失败或复测](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=trial.yml) · [查看记录示例](docs/trials.md)
+[提交一次失败或复测](https://github.com/LambdaHumanoid/Awesome-Skydive-GPT-Ada-Robotics/issues/new?template=trial.yml) · [查看记录示例](docs/trials.md)
 
 $sections
 
@@ -55,4 +55,4 @@ $sections
 
 [参与共建](CONTRIBUTING.md) · [如何对比实验](docs/trials.md) · [完整数据](data/resources.json) · [目录文字采用 CC0](LICENSE)
 
-[Awesome Skydive & GPT-Ada Robotics](README.md) 由社区独立维护，收录机器人演示、真机实验、开源项目和热门机器人智能体。原帖、项目预览和代码归原作者所有。
+[Awesome Skydive & GPT-Ada Robotics](README.md) 由社区独立维护，收录机器人演示、开源项目和研究成果，并提供动态热榜。原帖、项目预览和代码归原作者所有。

@@ -42,7 +42,7 @@ def targets(items):
 
 
 def get_json(url, bearer=None):
-    headers = {"Accept": "application/json", "User-Agent": "awesome-skydive-robotics/1"}
+    headers = {"Accept": "application/json", "User-Agent": "awesome-skydive-gpt-ada-robotics/1"}
     if bearer:
         headers["Authorization"] = "Bearer " + bearer
     with urlopen(Request(url, headers=headers), timeout=10) as resp:

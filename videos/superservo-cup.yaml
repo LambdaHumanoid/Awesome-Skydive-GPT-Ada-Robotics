@@ -1,0 +1,19 @@
+kind: video
+name: Skydive and SuperServo lift a cup to reveal a ball
+name_zh: Skydive 与 SuperServo 操控真机揭杯找球
+author: 搞AI机器人的小白
+url: https://www.xiaohongshu.com/explore/6b2a3a74000000001100eaba
+added: 2026-12-22
+indexed_at: "2026-12-22T19:19:14+08:00"
+links:
+  code: https://github.com/JIAjindou/SuperServo
+frame: {at: "00:15"}
+description:
+  en: A real arm lifts an inverted paper cup and reveals a yellow ball. The wrist camera shows the gripper meeting the cup while the external view shows the surrounding cups. The team reports tracking Skydive’s waypoints at 500 Hz.
+  zh: 真机机械臂提起倒扣的纸杯，露出下方的黄色小球。腕部相机显示夹爪与杯子的接触位置，外部视角同时展示周围纸杯。团队报告 SuperServo 以 500 Hz 跟踪 Skydive 给出的路径点。
+environment: [hardware]
+embodiment: [single-arm]
+tasks: [grasping, manipulation]
+supervision: The cup sequence is shown at normal speed. The post does not specify human intervention.
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b2a3a74000000001100eaba

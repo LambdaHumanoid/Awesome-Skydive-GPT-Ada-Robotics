@@ -121,6 +121,50 @@
   },
   {
     "kind": "video",
+    "name": "HeymanDex moves a paper cylinder with an RM65 and SG100 hand",
+    "name_zh": "HeymanDex 用 RM65 机械臂和 SG100 灵巧手搬纸筒",
+    "author": "HeymanDex小编手记",
+    "url": "https://www.xiaohongshu.com/explore/6b2a3c46000000000d030345",
+    "added": "2026-12-22",
+    "indexed_at": "2026-12-22T19:19:14+08:00",
+    "frame": {
+      "at": "00:00",
+      "clip": 3
+    },
+    "description": {
+      "en": "Overhead and RealSense views show the hand aligning with the paper cylinder. The interface highlights Skydive’s clicks to lower the RM65, move left with the cylinder and open the SG100 fingers over the table.",
+      "zh": "俯视和 RealSense 两路画面展示灵巧手如何对准纸筒。界面标出 Skydive 点击的按钮，先让 RM65 下降，再向左移动纸筒，最后让 SG100 在桌面上方松开手指。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "single-arm",
+      "dexterous-hand"
+    ],
+    "tasks": [
+      "grasping",
+      "pick-and-place"
+    ],
+    "controls": [
+      "gui",
+      "mouse"
+    ],
+    "supervision": "The team reports a successful test. The clips show selected steps, including a move at 4× speed. Human intervention is unspecified.",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b2a3c46000000000d030345"
+    },
+    "image": "assets/frames/heymandex-rm65.jpg",
+    "id": "heymandex-rm65",
+    "source": "videos/heymandex-rm65.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "Overhead and RealSense views show the hand aligning with the paper cylinder. The interface highlights Skydive’s clicks to lower the RM65, move left with the cylinder and open the SG100 fingers over the table.",
+    "zh": "俯视和 RealSense 两路画面展示灵巧手如何对准纸筒。界面标出 Skydive 点击的按钮，先让 RM65 下降，再向左移动纸筒，最后让 SG100 在桌面上方松开手指。"
+  },
+  {
+    "kind": "video",
     "name": "Hinyeung tests pick and place on a Franka arm",
     "name_zh": "Hinyeung 用 Franka 真机测试抓取搬运",
     "author": "HinyeungRobotics",
@@ -721,6 +765,47 @@
     "outcome": "unknown",
     "en": "The team combines five demonstrations, including a tube transfer, beaker transport and two arms unscrewing a cap. The robot scenes replay Skydive commands with waiting time removed. The instrument scene is a simulator recording.",
     "zh": "团队在五段演示中展示了跨架转移试管、搬运烧杯和双臂旋开管盖等任务。机械臂片段按 Skydive 的操作记录回放，省略了等待时间。仪器操作片段来自模拟器录屏。"
+  },
+  {
+    "kind": "video",
+    "name": "Skydive and SuperServo lift a cup to reveal a ball",
+    "name_zh": "Skydive 与 SuperServo 操控真机揭杯找球",
+    "author": "搞AI机器人的小白",
+    "url": "https://www.xiaohongshu.com/explore/6b2a3a74000000001100eaba",
+    "added": "2026-12-22",
+    "indexed_at": "2026-12-22T19:19:14+08:00",
+    "links": {
+      "code": "https://github.com/JIAjindou/SuperServo"
+    },
+    "frame": {
+      "at": "00:15"
+    },
+    "description": {
+      "en": "A real arm lifts an inverted paper cup and reveals a yellow ball. The wrist camera shows the gripper meeting the cup while the external view shows the surrounding cups. The team reports tracking Skydive’s waypoints at 500 Hz.",
+      "zh": "真机机械臂提起倒扣的纸杯，露出下方的黄色小球。腕部相机显示夹爪与杯子的接触位置，外部视角同时展示周围纸杯。团队报告 SuperServo 以 500 Hz 跟踪 Skydive 给出的路径点。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "grasping",
+      "manipulation"
+    ],
+    "supervision": "The cup sequence is shown at normal speed. The post does not specify human intervention.",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b2a3a74000000001100eaba"
+    },
+    "image": "assets/frames/superservo-cup.jpg",
+    "id": "superservo-cup",
+    "source": "videos/superservo-cup.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "A real arm lifts an inverted paper cup and reveals a yellow ball. The wrist camera shows the gripper meeting the cup while the external view shows the surrounding cups. The team reports tracking Skydive’s waypoints at 500 Hz.",
+    "zh": "真机机械臂提起倒扣的纸杯，露出下方的黄色小球。腕部相机显示夹爪与杯子的接触位置，外部视角同时展示周围纸杯。团队报告 SuperServo 以 500 Hz 跟踪 Skydive 给出的路径点。"
   },
   {
     "kind": "video",

@@ -1,0 +1,18 @@
+kind: video
+name: HeymanDex moves a paper cylinder with an RM65 and SG100 hand
+name_zh: HeymanDex 用 RM65 机械臂和 SG100 灵巧手搬纸筒
+author: HeymanDex小编手记
+url: https://www.xiaohongshu.com/explore/6b2a3c46000000000d030345
+added: 2026-12-22
+indexed_at: "2026-12-22T19:19:14+08:00"
+frame: {at: "00:00", clip: 3}
+description:
+  en: Overhead and RealSense views show the hand aligning with the paper cylinder. The interface highlights Skydive’s clicks to lower the RM65, move left with the cylinder and open the SG100 fingers over the table.
+  zh: 俯视和 RealSense 两路画面展示灵巧手如何对准纸筒。界面标出 Skydive 点击的按钮，先让 RM65 下降，再向左移动纸筒，最后让 SG100 在桌面上方松开手指。
+environment: [hardware]
+embodiment: [single-arm, dexterous-hand]
+tasks: [grasping, pick-and-place]
+controls: [gui, mouse]
+supervision: The team reports a successful test. The clips show selected steps, including a move at 4× speed. Human intervention is unspecified.
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b2a3c46000000000d030345

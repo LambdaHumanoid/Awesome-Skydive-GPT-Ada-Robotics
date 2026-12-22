@@ -1,5 +1,50 @@
 [
   {
+    "kind": "video",
+    "systems": [
+      "skydive"
+    ],
+    "name": "Skydive drives a mobile base and guides an arm toward a bottle",
+    "name_zh": "Skydive 操控移动底盘和机械臂抓取桌边的瓶子",
+    "author": "dli1988",
+    "url": "https://www.xiaohongshu.com/explore/6b2a9d0a000000002a00f49b",
+    "added": "2026-12-23",
+    "indexed_at": "2026-12-23T00:34:05+08:00",
+    "frame": {
+      "at": "00:39"
+    },
+    "description": {
+      "en": "The video pairs a real wheeled robot approaching a table with the base and arm controls on screen. The author reports that Skydive completed the grasp with occasional voice guidance and no manual takeover.",
+      "zh": "实拍画面与控制台并排显示，轮式机器人驶近桌边，机械臂向瓶子伸出。作者称 Skydive 完成了抓取，过程中只在必要时通过语音交互，没有手动接管。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "mobile-robot"
+    ],
+    "tasks": [
+      "navigation",
+      "grasping"
+    ],
+    "controls": [
+      "gui",
+      "voice"
+    ],
+    "supervision": "The author reports occasional voice guidance and no manual takeover.",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b2a9d0a000000002a00f49b"
+    },
+    "image": "assets/frames/dli-mobile-grasp.jpg",
+    "id": "dli-mobile-grasp",
+    "source": "videos/dli-mobile-grasp.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "The video pairs a real wheeled robot approaching a table with the base and arm controls on screen. The author reports that Skydive completed the grasp with occasional voice guidance and no manual takeover.",
+    "zh": "实拍画面与控制台并排显示，轮式机器人驶近桌边，机械臂向瓶子伸出。作者称 Skydive 完成了抓取，过程中只在必要时通过语音交互，没有手动接管。"
+  },
+  {
     "kind": "paper",
     "name": "AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation",
     "name_zh": "AeroDive · Skydive 如何根据语言指令驾驶仿真无人机",
@@ -178,7 +223,8 @@
       "related": "https://github.com/wxx7777/dex-skydive/blob/0b00421ad52fc25f598bd2fd32e269dad9620065/README.md"
     },
     "links": {
-      "demo": "https://github.com/wxx7777/dex-skydive/blob/0b00421ad52fc25f598bd2fd32e269dad9620065/docs/assets/demo_bimanual_organizer.gif"
+      "demo": "https://github.com/wxx7777/dex-skydive/releases/tag/v0.1.0",
+      "preview": "https://github.com/wxx7777/dex-skydive/blob/0b00421ad52fc25f598bd2fd32e269dad9620065/docs/assets/demo_bimanual_organizer.gif"
     },
     "id": "dex-skydive-h2",
     "source": "resources/dex-skydive-h2.yaml",
@@ -1218,8 +1264,8 @@
     "added": "2026-12-21",
     "image": "https://raw.githubusercontent.com/sfliucug-tech/GripDeck/769c6d8d62af6c3e6033f75d0d02a673c305238d/docs/demo.gif",
     "description": {
-      "en": "Four Skydive pilot runs show Sawyer and Fetch moving objects, sliding a window and opening a drawer in MuJoCo. A separate paired study compares axis buttons with the option to point directly in a camera view.",
-      "zh": "四段先导实验展示了 Skydive 操控 MuJoCo 中的 Sawyer 和 Fetch 搬运物体、推窗和拉开抽屉。另有配对实验比较两种操作方式，一种只用轴向按钮，另一种还可以直接在相机画面中点选。"
+      "en": "Four Skydive pilot runs show Sawyer and Fetch moving objects, sliding a window and opening a drawer in MuJoCo. In an offline replay of 241 successful trials, 208 retained success after a half-second hold, 30 lost it and 3 timed out. Original scores were unchanged.",
+      "zh": "四段先导实验展示了 Skydive 操控 MuJoCo 中的 Sawyer 和 Fetch 搬运物体、推窗和拉开抽屉。作者对 241 次成功试验做了离线复核，固定夹爪约半秒后，208 次仍成功，30 次失去成功状态，3 次超时。原始评分不变。"
     },
     "environment": [
       "simulation"
@@ -1241,8 +1287,8 @@
     ],
     "supervision": "The authors attribute the four pilot runs to ChatGPT Skydive and do not specify human interventions.",
     "evidence": {
-      "demonstrated": "https://github.com/sfliucug-tech/GripDeck/blob/769c6d8d62af6c3e6033f75d0d02a673c305238d/README.md",
-      "instructions": "https://github.com/sfliucug-tech/GripDeck#quick-start"
+      "demonstrated": "https://github.com/sfliucug-tech/Skydive-GripDeck/blob/4e94e931c6806bfc0042725e0bd8aaea682fbb3e/README.md",
+      "instructions": "https://github.com/sfliucug-tech/Skydive-GripDeck#quick-start"
     },
     "thumbnail": "assets/thumbnails/gripdeck.jpg",
     "id": "gripdeck",
@@ -1259,8 +1305,8 @@
       "rank": 151
     },
     "category": "simulation",
-    "en": "Four Skydive pilot runs show Sawyer and Fetch moving objects, sliding a window and opening a drawer in MuJoCo. A separate paired study compares axis buttons with the option to point directly in a camera view.",
-    "zh": "四段先导实验展示了 Skydive 操控 MuJoCo 中的 Sawyer 和 Fetch 搬运物体、推窗和拉开抽屉。另有配对实验比较两种操作方式，一种只用轴向按钮，另一种还可以直接在相机画面中点选。"
+    "en": "Four Skydive pilot runs show Sawyer and Fetch moving objects, sliding a window and opening a drawer in MuJoCo. In an offline replay of 241 successful trials, 208 retained success after a half-second hold, 30 lost it and 3 timed out. Original scores were unchanged.",
+    "zh": "四段先导实验展示了 Skydive 操控 MuJoCo 中的 Sawyer 和 Fetch 搬运物体、推窗和拉开抽屉。作者对 241 次成功试验做了离线复核，固定夹爪约半秒后，208 次仍成功，30 次失去成功状态，3 次超时。原始评分不变。"
   },
   {
     "kind": "video",
@@ -12584,8 +12630,8 @@
     "url": "https://github.com/HexaFuture/SkyRUA",
     "added": "2026-12-16",
     "description": {
-      "en": "A browser shows RoboDojo camera views and a Python editor for controlling two arms. The simulation pauses between commands while the operator inspects the scene.",
-      "zh": "网页并排显示 RoboDojo 相机画面和 Python 编辑器，操作者可编写代码控制双臂。代码执行间隙仿真暂停，便于观察场景。"
+      "en": "A browser shows RoboDojo camera views and a Python editor for controlling two arms. The simulation pauses between commands while the operator inspects the scene. The updated panel lets the operator set a goal and select a control mode. The FR3 driver now supports impedance control and an adjustable gripper opening limit.",
+      "zh": "网页并排显示 RoboDojo 相机画面和 Python 编辑器，操作者可编写代码控制双臂。代码执行间隙仿真暂停，便于观察场景。新版面板可设置目标和控制模式，FR3 驱动新增阻抗控制和可调的夹爪开度上限。"
     },
     "evidence": {
       "instructions": "https://github.com/HexaFuture/SkyRUA",
@@ -12611,6 +12657,7 @@
       "python"
     ],
     "links": {
+      "code": "https://github.com/HexaFuture/SkyRUA/commit/4d86621b3f9a926e8e60eb4e565ba274573aae50",
       "post": "https://www.xiaohongshu.com/explore/6b212c73000000002a005eb8",
       "preview": "https://github.com/HexaFuture/SkyRUA/blob/main/docs/skyrua_demo1.webp"
     },
@@ -12630,8 +12677,8 @@
       "rank": 14
     },
     "category": "simulation",
-    "en": "A browser shows RoboDojo camera views and a Python editor for controlling two arms. The simulation pauses between commands while the operator inspects the scene.",
-    "zh": "网页并排显示 RoboDojo 相机画面和 Python 编辑器，操作者可编写代码控制双臂。代码执行间隙仿真暂停，便于观察场景。"
+    "en": "A browser shows RoboDojo camera views and a Python editor for controlling two arms. The simulation pauses between commands while the operator inspects the scene. The updated panel lets the operator set a goal and select a control mode. The FR3 driver now supports impedance control and an adjustable gripper opening limit.",
+    "zh": "网页并排显示 RoboDojo 相机画面和 Python 编辑器，操作者可编写代码控制双臂。代码执行间隙仿真暂停，便于观察场景。新版面板可设置目标和控制模式，FR3 驱动新增阻抗控制和可调的夹爪开度上限。"
   },
   {
     "kind": "video",

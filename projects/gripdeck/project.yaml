@@ -7,8 +7,8 @@ url: https://github.com/sfliucug-tech/GripDeck
 added: 2026-12-21
 image: https://raw.githubusercontent.com/sfliucug-tech/GripDeck/769c6d8d62af6c3e6033f75d0d02a673c305238d/docs/demo.gif
 description:
-  en: Four Skydive pilot runs show Sawyer and Fetch moving objects, sliding a window and opening a drawer in MuJoCo. A separate paired study compares axis buttons with the option to point directly in a camera view.
-  zh: 四段先导实验展示了 Skydive 操控 MuJoCo 中的 Sawyer 和 Fetch 搬运物体、推窗和拉开抽屉。另有配对实验比较两种操作方式，一种只用轴向按钮，另一种还可以直接在相机画面中点选。
+  en: Four Skydive pilot runs show Sawyer and Fetch moving objects, sliding a window and opening a drawer in MuJoCo. In an offline replay of 241 successful trials, 208 retained success after a half-second hold, 30 lost it and 3 timed out. Original scores were unchanged.
+  zh: 四段先导实验展示了 Skydive 操控 MuJoCo 中的 Sawyer 和 Fetch 搬运物体、推窗和拉开抽屉。作者对 241 次成功试验做了离线复核，固定夹爪约半秒后，208 次仍成功，30 次失去成功状态，3 次超时。原始评分不变。
 environment: [simulation]
 embodiment: [single-arm]
 tasks: [manipulation, pick-and-place]
@@ -16,5 +16,5 @@ platforms: [mujoco, browser]
 controls: [gui, mouse]
 supervision: The authors attribute the four pilot runs to ChatGPT Skydive and do not specify human interventions.
 evidence:
-  demonstrated: https://github.com/sfliucug-tech/GripDeck/blob/769c6d8d62af6c3e6033f75d0d02a673c305238d/README.md
-  instructions: https://github.com/sfliucug-tech/GripDeck#quick-start
+  demonstrated: https://github.com/sfliucug-tech/Skydive-GripDeck/blob/4e94e931c6806bfc0042725e0bd8aaea682fbb3e/README.md
+  instructions: https://github.com/sfliucug-tech/Skydive-GripDeck#quick-start

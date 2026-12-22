@@ -5,8 +5,8 @@ author: HexaFuture
 url: https://github.com/HexaFuture/SkyRUA
 added: 2026-12-16
 description:
-  en: A browser shows RoboDojo camera views and a Python editor for controlling two arms. The simulation pauses between commands while the operator inspects the scene.
-  zh: 网页并排显示 RoboDojo 相机画面和 Python 编辑器，操作者可编写代码控制双臂。代码执行间隙仿真暂停，便于观察场景。
+  en: A browser shows RoboDojo camera views and a Python editor for controlling two arms. The simulation pauses between commands while the operator inspects the scene. The updated panel lets the operator set a goal and select a control mode. The FR3 driver now supports impedance control and an adjustable gripper opening limit.
+  zh: 网页并排显示 RoboDojo 相机画面和 Python 编辑器，操作者可编写代码控制双臂。代码执行间隙仿真暂停，便于观察场景。新版面板可设置目标和控制模式，FR3 驱动新增阻抗控制和可调的夹爪开度上限。
 evidence:
   instructions: https://github.com/HexaFuture/SkyRUA
   demonstrated: https://github.com/HexaFuture/SkyRUA/blob/main/docs/skyrua_demo1.mp4
@@ -25,6 +25,7 @@ controls:
 - gui
 - python
 links:
+  code: https://github.com/HexaFuture/SkyRUA/commit/4d86621b3f9a926e8e60eb4e565ba274573aae50
   post: https://www.xiaohongshu.com/explore/6b212c73000000002a005eb8
   preview: https://github.com/HexaFuture/SkyRUA/blob/main/docs/skyrua_demo1.webp
 image: https://raw.githubusercontent.com/HexaFuture/SkyRUA/main/docs/skyrua_demo1.webp

@@ -15,4 +15,5 @@ controls: [keyboard, gui]
 evidence:
   related: https://github.com/wxx7777/dex-skydive/blob/0b00421ad52fc25f598bd2fd32e269dad9620065/README.md
 links:
-  demo: https://github.com/wxx7777/dex-skydive/blob/0b00421ad52fc25f598bd2fd32e269dad9620065/docs/assets/demo_bimanual_organizer.gif
+  demo: https://github.com/wxx7777/dex-skydive/releases/tag/v0.1.0
+  preview: https://github.com/wxx7777/dex-skydive/blob/0b00421ad52fc25f598bd2fd32e269dad9620065/docs/assets/demo_bimanual_organizer.gif

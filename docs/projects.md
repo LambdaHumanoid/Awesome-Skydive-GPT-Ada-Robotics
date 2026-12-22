@@ -16,11 +16,11 @@ MuJoCo pauses while Skydive checks the wrist camera and decides whether to pack 
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [GripDeck · Steering simulated arms with buttons or camera clicks](https://github.com/sfliucug-tech/GripDeck)
 
-Four Skydive pilot runs show Sawyer and Fetch moving objects, sliding a window and opening a drawer in MuJoCo. A separate paired study compares axis buttons with the option to point directly in a camera view. / 四段先导实验展示了 Skydive 操控 MuJoCo 中的 Sawyer 和 Fetch 搬运物体、推窗和拉开抽屉。另有配对实验比较两种操作方式，一种只用轴向按钮，另一种还可以直接在相机画面中点选。
+Four Skydive pilot runs show Sawyer and Fetch moving objects, sliding a window and opening a drawer in MuJoCo. In an offline replay of 241 successful trials, 208 retained success after a half-second hold, 30 lost it and 3 timed out. Original scores were unchanged. / 四段先导实验展示了 Skydive 操控 MuJoCo 中的 Sawyer 和 Fetch 搬运物体、推窗和拉开抽屉。作者对 241 次成功试验做了离线复核，固定夹爪约半秒后，208 次仍成功，30 次失去成功状态，3 次超时。原始评分不变。
 
 [![GripDeck · Steering simulated arms with buttons or camera clicks](../assets/thumbnails/gripdeck.jpg)](https://github.com/sfliucug-tech/GripDeck)
 
-[Controls / 操作说明](https://github.com/sfliucug-tech/GripDeck#quick-start)
+[Controls / 操作说明](https://github.com/sfliucug-tech/Skydive-GripDeck#quick-start)
 
 ## dex-dj
 
@@ -488,7 +488,7 @@ The guide asks Skydive to move a red block into a box using browser controls for
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [SkyRUA](https://github.com/HexaFuture/SkyRUA)
 
-A browser shows RoboDojo camera views and a Python editor for controlling two arms. The simulation pauses between commands while the operator inspects the scene. / 网页并排显示 RoboDojo 相机画面和 Python 编辑器，操作者可编写代码控制双臂。代码执行间隙仿真暂停，便于观察场景。
+A browser shows RoboDojo camera views and a Python editor for controlling two arms. The simulation pauses between commands while the operator inspects the scene. The updated panel lets the operator set a goal and select a control mode. The FR3 driver now supports impedance control and an adjustable gripper opening limit. / 网页并排显示 RoboDojo 相机画面和 Python 编辑器，操作者可编写代码控制双臂。代码执行间隙仿真暂停，便于观察场景。新版面板可设置目标和控制模式，FR3 驱动新增阻抗控制和可调的夹爪开度上限。
 
 [![SkyRUA](https://raw.githubusercontent.com/HexaFuture/SkyRUA/main/docs/skyrua_demo1.webp)](https://github.com/HexaFuture/SkyRUA)
 

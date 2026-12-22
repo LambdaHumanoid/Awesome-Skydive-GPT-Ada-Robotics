@@ -1,0 +1,19 @@
+kind: video
+systems: [skydive]
+name: Skydive drives a mobile base and guides an arm toward a bottle
+name_zh: Skydive 操控移动底盘和机械臂抓取桌边的瓶子
+author: dli1988
+url: https://www.xiaohongshu.com/explore/6b2a9d0a000000002a00f49b
+added: 2026-12-23
+indexed_at: "2026-12-23T00:34:05+08:00"
+frame: {at: "00:39"}
+description:
+  en: The video pairs a real wheeled robot approaching a table with the base and arm controls on screen. The author reports that Skydive completed the grasp with occasional voice guidance and no manual takeover.
+  zh: 实拍画面与控制台并排显示，轮式机器人驶近桌边，机械臂向瓶子伸出。作者称 Skydive 完成了抓取，过程中只在必要时通过语音交互，没有手动接管。
+environment: [hardware]
+embodiment: [mobile-robot]
+tasks: [navigation, grasping]
+controls: [gui, voice]
+supervision: The author reports occasional voice guidance and no manual takeover.
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b2a9d0a000000002a00f49b

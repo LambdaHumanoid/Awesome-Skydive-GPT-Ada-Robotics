@@ -5,11 +5,11 @@ author: zhangmixian
 url: https://github.com/zhangmixian/ToC_Skydive
 added: 2026-12-21
 description:
-  en: The panel supports step-by-step arm and hand control. A six-stage pick-and-place routine can reuse the browser session to keep the camera view between stages. If the arm reaches a joint limit during planning, the inverse kinematics solver retries from other starting poses and still checks the path and final error. The author reports only a read-only readiness check on hardware.
-  zh: 控制台支持逐步操作左臂和三指手。抓放流程分为观察、规划、悬停、抓取、抬升和放置六步，可复用网页会话，在步骤间保留相机画面。规划时若遇到关节限位，逆运动学求解器会换用其他初始姿态重试，仍检查路径和末端误差。作者在真机上仅做了只读就绪检查。
+  en: The panel controls the arm and hand in four steps — hover, grasp, lift and place. The first step reads depth and plans a top-down grasp at the G3 pinch point. A shared browser session keeps the camera view. At joint limits, the IK solver retries from other poses and checks the path and final error. Hardware testing was limited to a read-only readiness check.
+  zh: 控制台支持逐步操作左臂和三指手。抓放流程分为悬停、抓取、抬升和放置四步。首次悬停时，系统自动读取深度信息，以 G3 指尖捏合点为目标规划自上而下的抓取动作。复用网页会话可在步骤间保留相机画面。规划时若遇到关节限位，逆运动学求解器会换用其他初始姿态重试，仍检查路径和末端误差。作者在真机上仅做了只读就绪检查。
 embodiment: [single-arm]
 tasks: [manipulation]
 platforms: [browser]
 controls: [gui, mouse]
 evidence:
-  related: https://github.com/zhangmixian/ToC_Skydive/blob/3e1ea88fadbbbaea9644402fa1a5b3d85cf08179/skills/staged-pick/scripts/pick_staged.py
+  related: https://github.com/zhangmixian/ToC_Skydive/blob/52d68f674483f9b30f042d0dfeb0094d6b5eb906/skills/staged-pick/scripts/pick_staged.py

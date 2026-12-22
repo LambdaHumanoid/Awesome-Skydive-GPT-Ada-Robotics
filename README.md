@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b27a25b000000000c00e74b"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797917893/elapsed.svg" alt="Last check 2026-12-22 13:38:13 UTC+8" title="2026-12-22 13:38:13 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b27a25b000000000c00e74b"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797919440/elapsed.svg" alt="Last check 2026-12-22 14:04:00 UTC+8" title="2026-12-22 14:04:00 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b27a25b000000000c00e74b">SkydivetoLab · Five lab demonstrations in one recording</a></b>
 
 **269 Skydive projects and demos**　·　Currently checking for new posts **every 60 minutes**
@@ -603,7 +603,7 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
   Ubuntu panels control two FR3 arms and two Sharpa Wave hands. Each hand shows measured and target angles for 22 joints. The Skydive console can simulate all devices, use three real cameras and ten fingertip sensors with simulated motion, or control the hardware. The arm panel does not plan collision-free motion between arms.
 
 - **[ToC\_Skydive · XW5800 arm and G3 hand panel](https://github.com/zhangmixian/ToC_Skydive)**　`GitHub`<br>
-  The panel supports step-by-step arm and hand control. A six-stage pick-and-place routine can reuse the browser session to keep the camera view between stages. If the arm reaches a joint limit during planning, the inverse kinematics solver retries from other starting poses and still checks the path and final error. The author reports only a read-only readiness check on hardware.
+  The panel controls the arm and hand in four steps — hover, grasp, lift and place. The first step reads depth and plans a top-down grasp at the G3 pinch point. A shared browser session keeps the camera view. At joint limits, the IK solver retries from other poses and checks the path and final error. Hardware testing was limited to a read-only readiness check.
 
 - **[Robot AGENTS.md · Debugging in simulation and on hardware](https://github.com/XiaohanLei/robot-agents.md)**　`GitHub`<br>
   Drawing on experience controlling robots with Skydive, XiaohanLei explains how to test small changes, reuse existing tools and retain required safety checks. The guide distinguishes permission to run a simulation from permission to move hardware.

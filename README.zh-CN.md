@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b27a25b000000000c00e74b"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797917893/elapsed.svg" alt="上次巡检 2026-12-22 13:38:13 UTC+8" title="2026-12-22 13:38:13 UTC+8" width="440"></a>
+<a href="https://www.xiaohongshu.com/explore/6b27a25b000000000c00e74b"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797919440/elapsed.svg" alt="上次巡检 2026-12-22 14:04:00 UTC+8" title="2026-12-22 14:04:00 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b27a25b000000000c00e74b">SkydivetoLab · 试管转移、烧杯搬运等五段实验合集</a></b>
@@ -606,7 +606,7 @@
   Ubuntu 面板控制 FR3 双臂与 Sharpa Wave 双手，显示每只手 22 个关节的实测角和目标角。Skydive 控制台支持全仿真、接入三路真实相机和十指触觉反馈但仍模拟运动，以及真机控制三种模式。双臂面板不提供双臂互避规划。
 
 - **[ToC\_Skydive · XW5800 左臂与 G3 三指手控制台](https://github.com/zhangmixian/ToC_Skydive)**　`GitHub`<br>
-  控制台支持逐步操作左臂和三指手。抓放流程分为观察、规划、悬停、抓取、抬升和放置六步，可复用网页会话，在步骤间保留相机画面。规划时若遇到关节限位，逆运动学求解器会换用其他初始姿态重试，仍检查路径和末端误差。作者在真机上仅做了只读就绪检查。
+  控制台支持逐步操作左臂和三指手。抓放流程分为悬停、抓取、抬升和放置四步。首次悬停时，系统自动读取深度信息，以 G3 指尖捏合点为目标规划自上而下的抓取动作。复用网页会话可在步骤间保留相机画面。规划时若遇到关节限位，逆运动学求解器会换用其他初始姿态重试，仍检查路径和末端误差。作者在真机上仅做了只读就绪检查。
 
 - **[Robot AGENTS.md · 仿真与真机调试指南](https://github.com/XiaohanLei/robot-agents.md)**　`GitHub`<br>
   XiaohanLei 结合用 Skydive 控制机器人的经历，介绍如何用现有工具逐项测试小改动，并保留必要的安全检查。指南强调，获准运行仿真并不代表可以启动真机。

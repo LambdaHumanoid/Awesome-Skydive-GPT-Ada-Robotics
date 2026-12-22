@@ -450,6 +450,8 @@ Using the unofficial Freefall client, Skydive guided a simulated Panda arm from 
 
 [Protocol / 评测规则](https://github.com/HaochengWang23/SkydiveLab/blob/60120af7cf6939440f45e6bc030beb1b0ffdddfb/evidence/skydive-direct-pick-seed17.json) · [Controls / 操作说明](https://github.com/HaochengWang23/SkydiveLab/blob/60120af7cf6939440f45e6bc030beb1b0ffdddfb/docs/AGENT_OPTIONS.md)
 
+<img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> [SkydivetoLab · Five lab demonstrations in one recording](https://www.xiaohongshu.com/explore/6b27a25b000000000c00e74b) / 团队在五段演示中展示了跨架转移试管、搬运烧杯和双臂旋开管盖等任务。机械臂片段按 Skydive 的操作记录回放，省略了等待时间。仪器操作片段来自模拟器录屏。
+
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [AutoBio · Two simulated arms unscrew a centrifuge tube cap](https://github.com/HaochengWang23/SkydivetoLab/blob/f4937529365d27c362297c5eaa0838c41f837fc0/dist/media/skydive-cap-removal-seed101-1x.mp4) / Skydive 通过非官方客户端 Freefall 根据截图选择七个预设动作。一只机械臂扶住离心管，另一只旋松并提起管盖。五次仿真均通过 AutoBio 判定，录像展示种子 101 的试验。
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [AutoBio · Transfer a test tube between racks](https://github.com/HaochengWang23/SkydivetoLab/blob/6abc93064e3c3a7a6766dc2a067d76d2f99d442a/dist/media/skydive-tube-transfer-seed101-1x.mp4) / Skydive 通过非官方客户端 Freefall 操控仿真机械臂转移试管。视频展示种子 101 的回放。5 次试验中有 4 次通过位置与高度检查，判分未覆盖全部松爪和安全条件。

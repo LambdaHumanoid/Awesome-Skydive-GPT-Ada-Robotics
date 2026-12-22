@@ -1,0 +1,18 @@
+kind: video
+name: SkydivetoLab · Five lab demonstrations in one recording
+name_zh: SkydivetoLab · 试管转移、烧杯搬运等五段实验合集
+author: rex
+url: https://www.xiaohongshu.com/explore/6b27a25b000000000c00e74b
+added: 2026-12-22
+indexed_at: "2026-12-22T13:32:12+08:00"
+frame: {at: "00:02"}
+description:
+  en: The team combines five demonstrations, including a tube transfer, beaker transport and two arms unscrewing a cap. The robot scenes replay Skydive commands with waiting time removed. The instrument scene is a simulator recording.
+  zh: 团队在五段演示中展示了跨架转移试管、搬运烧杯和双臂旋开管盖等任务。机械臂片段按 Skydive 的操作记录回放，省略了等待时间。仪器操作片段来自模拟器录屏。
+environment: [simulation]
+embodiment: [single-arm, dual-arm]
+tasks: [pick-and-place]
+project: skydivelab
+controls: [gui]
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b27a25b000000000c00e74b

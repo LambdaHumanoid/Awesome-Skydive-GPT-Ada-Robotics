@@ -1,0 +1,19 @@
+kind: video
+name: Q1 switches gaits in an office
+name_zh: 启元 Q1 在办公室切换步态
+author: 廖建峰
+url: https://www.xiaohongshu.com/explore/6b29211b000000001100f21c
+added: 2026-12-22
+indexed_at: "2026-12-22T13:32:12+08:00"
+frame: {at: "00:09"}
+description:
+  en: In this Skydive demonstration, the Q1 walks along a glass wall, bends its knees and leans into a turn with its arms out. The recording does not show how individual steps were generated.
+  zh: 这段 Skydive 演示中，启元 Q1 沿玻璃墙迈步，随后屈膝、张开双臂并侧身转向。录像未展示单步动作的生成方式。
+environment: [hardware]
+embodiment: [humanoid]
+tasks: [locomotion]
+supervision: The post does not specify whether a person intervened.
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b29211b000000001100f21c
+links:
+  demo: https://www.xiaohongshu.com/explore/6b2925fc000000001300b2b1

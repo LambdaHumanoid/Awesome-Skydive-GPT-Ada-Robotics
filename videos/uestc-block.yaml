@@ -5,6 +5,7 @@ author: UESTC Robotics Lab
 url: https://www.xiaohongshu.com/explore/6b2905c5000000000f0328c3
 added: 2026-12-21
 indexed_at: "2026-12-21T19:05:37+08:00"
+frame: {at: "00:15"}
 description:
   en: UESTC Robotics Lab reports about 206 seconds from the end of the initial command to block release. The team prompted Skydive to increase the step size and later indicated when to grasp. Skydive chose a 100 mm step.
   zh: 电子科大机器人实验室报告，从初始口令结束到机械臂松开方块约用时 206 秒。研究人员先用语音建议增大步长，Skydive 选择了 100 毫米，随后研究人员又提示了抓取时机。

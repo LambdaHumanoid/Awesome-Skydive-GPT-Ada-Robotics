@@ -1,67 +1,67 @@
 {
   "as_of": "2026-12-22",
-  "updated_at": "2026-12-22T10:08:08+08:00",
+  "updated_at": "2026-12-22T13:32:55+08:00",
   "observations": {
     "drawer-block": {
       "url": "https://www.xiaohongshu.com/explore/6b210103000000002503bf82",
       "published": "2026-12-15",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 39,
       "published_at": "2026-12-15T16:57:00+08:00"
     },
     "robodojo-conveyor": {
       "url": "https://www.xiaohongshu.com/explore/6b21040d000000000e002a57",
       "published": "2026-12-15",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 35,
       "published_at": "2026-12-15T17:10:00+08:00"
     },
     "mujoco-tricolor": {
       "url": "https://www.xiaohongshu.com/explore/6b20b6b1000000001100de51",
       "published": "2026-12-15",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 102,
       "estimated_at": "2026-12-15T09:05:14+08:00"
     },
     "libero-basket": {
       "url": "https://www.xiaohongshu.com/explore/6b20f6f1000000001b02a686",
       "published": "2026-12-15",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 9,
       "published_at": "2026-12-15T16:14:00+08:00"
     },
     "robotwin-cabinet": {
       "url": "https://www.xiaohongshu.com/explore/6b21044e000000002a0101fe",
       "published": "2026-12-15",
-      "checked": "2026-12-19",
+      "checked": "2026-12-22",
       "likes": 5,
       "published_at": "2026-12-15T17:11:00+08:00"
     },
     "robodojo-memory": {
       "url": "https://www.xiaohongshu.com/explore/6b210fed000000000d007b2e",
       "published": "2026-12-15",
-      "checked": "2026-12-19",
+      "checked": "2026-12-22",
       "likes": 4,
       "published_at": "2026-12-15T18:01:00+08:00"
     },
     "robodojo-shirt": {
       "url": "https://www.xiaohongshu.com/explore/6b20dc9a000000000c00eec4",
       "published": "2026-12-15",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 28,
       "estimated_at": "2026-12-15T09:05:14+08:00"
     },
     "libero-soup": {
       "url": "https://www.xiaohongshu.com/explore/6b21064d000000000401a744",
       "published": "2026-12-15",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 24,
       "estimated_at": "2026-12-15T09:05:14+08:00"
     },
     "jaka-bowl": {
       "url": "https://www.xiaohongshu.com/explore/6b20e0ee000000000901e750",
       "published": "2026-12-15",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 37,
       "published_at": "2026-12-15T14:40:00+08:00"
     },
@@ -82,15 +82,15 @@
     "robodojo-stack": {
       "url": "https://www.xiaohongshu.com/explore/6b20ea2f000000000b0396fa",
       "published": "2026-12-15",
-      "checked": "2026-12-21",
-      "likes": 45,
+      "checked": "2026-12-22",
+      "likes": 46,
       "published_at": "2026-12-15T15:20:00+08:00"
     },
     "server-assembly": {
       "url": "https://www.xiaohongshu.com/explore/6b20c01f000000001203d729",
       "published": "2026-12-15",
-      "checked": "2026-12-21",
-      "likes": 250,
+      "checked": "2026-12-22",
+      "likes": 251,
       "published_at": "2026-12-15T12:20:00+08:00"
     },
     "christmas-box": {
@@ -103,7 +103,7 @@
     "fr3-docking": {
       "url": "https://www.xiaohongshu.com/explore/6b20b3c3000000002a010c14",
       "published": "2026-12-15",
-      "checked": "2026-12-19",
+      "checked": "2026-12-22",
       "likes": 40,
       "estimated_at": "2026-12-15T08:32:01+08:00"
     },
@@ -124,8 +124,8 @@
     "panda-color": {
       "url": "https://www.xiaohongshu.com/explore/6b20af66000000000c00c488",
       "published": "2026-12-15",
-      "checked": "2026-12-21",
-      "likes": 154,
+      "checked": "2026-12-22",
+      "likes": 155,
       "estimated_at": "2026-12-15T08:32:01+08:00"
     },
     "panda-redirect": {
@@ -152,8 +152,8 @@
     "tangram-rizon": {
       "url": "https://www.xiaohongshu.com/explore/6b210df5000000000202ea02",
       "published": "2026-12-15",
-      "checked": "2026-12-19",
-      "likes": 7,
+      "checked": "2026-12-22",
+      "likes": 8,
       "published_at": "2026-12-15T17:52:00+08:00"
     },
     "robotwin-keyboard": {
@@ -187,42 +187,42 @@
     "libero-web": {
       "url": "https://www.xiaohongshu.com/explore/6b21071d000000001b029093",
       "published": "2026-12-15",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 4,
       "estimated_at": "2026-12-15T09:05:14+08:00"
     },
     "nero-peg-insertion": {
       "url": "https://www.xiaohongshu.com/explore/6b212223000000001b028140",
       "published": "2026-12-15",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 5,
       "published_at": "2026-12-15T19:18:00+08:00"
     },
     "piper-red-block": {
       "url": "https://www.xiaohongshu.com/explore/6b2128130000000016009261",
       "published": "2026-12-15",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 52,
       "estimated_at": "2026-12-15T10:19:20+08:00"
     },
     "piperx-visual-cues": {
       "url": "https://www.xiaohongshu.com/explore/6b21169600000000040196a3",
       "published": "2026-12-15",
-      "checked": "2026-12-20",
+      "checked": "2026-12-22",
       "likes": 24,
       "estimated_at": "2026-12-15T09:47:31+08:00"
     },
     "robodojo-bowl-panel": {
       "url": "https://www.xiaohongshu.com/explore/6b2130e6000000000a03d9a3",
       "published": "2026-12-15",
-      "checked": "2026-12-21",
-      "likes": 713,
+      "checked": "2026-12-22",
+      "likes": 731,
       "published_at": "2026-12-15T20:21:00+08:00"
     },
     "robodojo-bowls": {
       "url": "https://www.xiaohongshu.com/explore/6b212e30000000000d006196",
       "published": "2026-12-15",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 22,
       "estimated_at": "2026-12-15T10:32:11+08:00"
     },
@@ -285,192 +285,192 @@
     "arm-parts-transfer": {
       "url": "https://www.xiaohongshu.com/explore/6b216a3e000000001201c867",
       "published": "2026-12-16",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 5,
       "estimated_at": "2026-12-16T00:35:00+08:00"
     },
     "cola-bottle-grasp": {
       "url": "https://www.xiaohongshu.com/explore/6b21380c0000000029010da5",
       "published": "2026-12-15",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 16,
       "published_at": "2026-12-15T20:52:00+08:00"
     },
     "cyrus-arx-gripper": {
       "url": "https://www.xiaohongshu.com/explore/6b219a910000000028010b5c",
       "published": "2026-12-16",
-      "checked": "2026-12-19",
-      "likes": 12,
+      "checked": "2026-12-22",
+      "likes": 14,
       "estimated_at": "2026-12-16T03:35:00+08:00"
     },
     "dexjoco-tablet": {
       "url": "https://www.xiaohongshu.com/explore/6b217a240000000013005f4c",
       "published": "2026-12-16",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 15,
       "estimated_at": "2026-12-16T01:35:00+08:00"
     },
     "dexmal-bowl": {
       "url": "https://www.xiaohongshu.com/explore/6b215c6600000000060247a4",
       "published": "2026-12-15",
-      "checked": "2026-12-21",
-      "likes": 8,
+      "checked": "2026-12-22",
+      "likes": 9,
       "published_at": "2026-12-15T23:27:00+08:00"
     },
     "dual-arm-depth": {
       "url": "https://www.xiaohongshu.com/explore/6b21355d000000002503b681",
       "published": "2026-12-15",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 28,
       "published_at": "2026-12-15T20:41:00+08:00"
     },
     "dual-arm-four-cubes": {
       "url": "https://www.xiaohongshu.com/explore/6b215d46000000001b0298a8",
       "published": "2026-12-15",
-      "checked": "2026-12-20",
-      "likes": 22,
+      "checked": "2026-12-22",
+      "likes": 24,
       "published_at": "2026-12-15T23:31:00+08:00"
     },
     "dual-arm-tray-switch": {
       "url": "https://www.xiaohongshu.com/explore/6b21558a000000000f02be71",
       "published": "2026-12-15",
-      "checked": "2026-12-21",
-      "likes": 63,
+      "checked": "2026-12-22",
+      "likes": 64,
       "published_at": "2026-12-15T22:58:00+08:00"
     },
     "galbot-case-apple": {
       "url": "https://www.xiaohongshu.com/explore/6b217fe9000000001203b0a3",
       "published": "2026-12-16",
-      "checked": "2026-12-21",
-      "likes": 35,
+      "checked": "2026-12-22",
+      "likes": 36,
       "estimated_at": "2026-12-16T01:35:00+08:00"
     },
     "gripper-pose-blocks": {
       "url": "https://www.xiaohongshu.com/explore/6b2189d1000000000d0385ba",
       "published": "2026-12-16",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 7,
       "estimated_at": "2026-12-16T02:35:00+08:00"
     },
     "gripper-retries": {
       "url": "https://www.xiaohongshu.com/explore/6b2161a00000000013005ff7",
       "published": "2026-12-15",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 8,
       "published_at": "2026-12-15T23:49:00+08:00"
     },
     "h2x-kitchen": {
       "url": "https://www.xiaohongshu.com/explore/6b219275000000001600912d",
       "published": "2026-12-16",
-      "checked": "2026-12-21",
-      "likes": 34,
+      "checked": "2026-12-22",
+      "likes": 36,
       "estimated_at": "2026-12-16T03:35:00+08:00"
     },
     "hardware-box-retry": {
       "url": "https://www.xiaohongshu.com/explore/6b2110eb0000000010034c1a",
       "published": "2026-12-15",
-      "checked": "2026-12-21",
-      "likes": 284
+      "checked": "2026-12-22",
+      "likes": 288
     },
     "hzjack-right-hand": {
       "url": "https://www.xiaohongshu.com/explore/6b216f060000000015025f78",
       "published": "2026-12-16",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 29,
       "estimated_at": "2026-12-16T02:32:57+08:00"
     },
     "lucas-depth-stack": {
       "url": "https://www.xiaohongshu.com/explore/6b21bdd600000000150249e4",
       "published": "2026-12-16",
-      "checked": "2026-12-21",
-      "likes": 57,
+      "checked": "2026-12-22",
+      "likes": 60,
       "estimated_at": "2026-12-16T06:35:00+08:00"
     },
     "mesh-cup-grasp": {
       "url": "https://www.xiaohongshu.com/explore/6b21bab8000000000f029f91",
       "published": "2026-12-16",
-      "checked": "2026-12-21",
-      "likes": 33,
+      "checked": "2026-12-22",
+      "likes": 34,
       "estimated_at": "2026-12-16T06:35:00+08:00"
     },
     "mobile-bottle-pass": {
       "url": "https://www.xiaohongshu.com/explore/6b21523a0000000009015eb0",
       "published": "2026-12-16",
-      "checked": "2026-12-21",
-      "likes": 451,
+      "checked": "2026-12-22",
+      "likes": 457,
       "estimated_at": "2026-12-16T01:05:56+08:00"
     },
     "mobile-dual-arm": {
       "url": "https://www.xiaohongshu.com/explore/6b215b53000000000401aeea",
       "published": "2026-12-15",
-      "checked": "2026-12-19",
-      "likes": 1046,
+      "checked": "2026-12-22",
+      "likes": 1119,
       "published_at": "2026-12-15T23:22:00+08:00"
     },
     "openarmx-stack": {
       "url": "https://www.xiaohongshu.com/explore/6b21747c000000002a005cc1",
       "published": "2026-12-16",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 13,
       "estimated_at": "2026-12-16T01:35:00+08:00"
     },
     "relative-motion-teaching": {
       "url": "https://www.xiaohongshu.com/explore/6b214e23000000001100cd42",
       "published": "2026-12-15",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 20,
       "published_at": "2026-12-15T22:26:00+08:00"
     },
     "ruabench-timing": {
       "url": "https://www.xiaohongshu.com/explore/6b212a42000000000f02bc48",
       "published": "2026-12-15",
-      "checked": "2026-12-19",
-      "likes": 338
+      "checked": "2026-12-22",
+      "likes": 341
     },
     "shaowei-mujoco-prism": {
       "url": "https://www.xiaohongshu.com/explore/6b21deca000000001401b1e4",
       "published": "2026-12-16",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 12,
       "estimated_at": "2026-12-16T08:35:00+08:00"
     },
     "skyrua-parallel": {
       "url": "https://www.xiaohongshu.com/explore/6b215b36000000000401c17b",
       "published": "2026-12-15",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 30
     },
     "so101-paper-transfer": {
       "url": "https://www.xiaohongshu.com/explore/6b21d458000000000902d992",
       "published": "2026-12-16",
-      "checked": "2026-12-21",
-      "likes": 55,
+      "checked": "2026-12-22",
+      "likes": 59,
       "estimated_at": "2026-12-16T07:35:00+08:00"
     },
     "sphinx-cups-apple": {
       "url": "https://www.xiaohongshu.com/explore/6b217037000000001b029905",
       "published": "2026-12-16",
-      "checked": "2026-12-21",
-      "likes": 118,
+      "checked": "2026-12-22",
+      "likes": 120,
       "estimated_at": "2026-12-16T00:35:00+08:00"
     },
     "unitree-g1d-arm": {
       "url": "https://www.xiaohongshu.com/explore/6b21d4e5000000000c00d89c",
       "published": "2026-12-16",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 17,
       "estimated_at": "2026-12-16T07:35:00+08:00"
     },
     "urai-two-point": {
       "url": "https://www.xiaohongshu.com/explore/6b2131e1000000001003d7e9",
       "published": "2026-12-15",
-      "checked": "2026-12-21",
-      "likes": 65
+      "checked": "2026-12-22",
+      "likes": 66
     },
     "wheeled-peg": {
       "url": "https://www.xiaohongshu.com/explore/6b214250000000000c00f382",
       "published": "2026-12-15",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 28,
       "published_at": "2026-12-15T21:36:00+08:00"
     },
@@ -575,57 +575,57 @@
     "beni-office": {
       "url": "https://www.xiaohongshu.com/explore/6b2253730000000028022744",
       "published": "2026-12-16",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 33,
       "estimated_at": "2026-12-16T16:35:00+08:00"
     },
     "bigym-g1-drawer": {
       "url": "https://www.xiaohongshu.com/explore/6b21f0e3000000000b0391dc",
       "published": "2026-12-16",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 24,
       "estimated_at": "2026-12-16T09:35:00+08:00"
     },
     "compiler-can": {
       "url": "https://www.xiaohongshu.com/explore/6b2221c000000000150272f5",
       "published": "2026-12-16",
-      "checked": "2026-12-20",
+      "checked": "2026-12-22",
       "likes": 17,
       "estimated_at": "2026-12-16T13:35:00+08:00"
     },
     "franka-grasp-stop": {
       "url": "https://www.xiaohongshu.com/explore/6b22509f000000000402442b",
       "published": "2026-12-16",
-      "checked": "2026-12-19",
-      "likes": 7,
+      "checked": "2026-12-22",
+      "likes": 9,
       "estimated_at": "2026-12-16T16:35:00+08:00"
     },
     "henry-red-cube": {
       "url": "https://www.xiaohongshu.com/explore/6b224c2c0000000029010e85",
       "published": "2026-12-16",
-      "checked": "2026-12-19",
-      "likes": 24,
+      "checked": "2026-12-22",
+      "likes": 33,
       "estimated_at": "2026-12-16T16:35:00+08:00"
     },
     "pyrua-pen-holder": {
       "url": "https://www.xiaohongshu.com/explore/6b21fa1d000000001203b171",
       "published": "2026-12-16",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 28,
       "estimated_at": "2026-12-16T05:45:38+08:00"
     },
     "skyrua-sweep": {
       "url": "https://www.xiaohongshu.com/explore/6b224144000000000202d4c6",
       "published": "2026-12-16",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 5,
       "estimated_at": "2026-12-16T15:35:00+08:00"
     },
     "surgvla-needle": {
       "url": "https://www.xiaohongshu.com/explore/6b22517d000000000901e82a",
       "published": "2026-12-16",
-      "checked": "2026-12-21",
-      "likes": 13,
+      "checked": "2026-12-22",
+      "likes": 14,
       "estimated_at": "2026-12-16T08:52:36+08:00"
     },
     "roboparty-six-lifts": {
@@ -715,64 +715,64 @@
     "lento-plate": {
       "url": "https://www.xiaohongshu.com/explore/6b22c0c8000000000e001daa",
       "published": "2026-12-17",
-      "checked": "2026-12-21",
-      "likes": 50
+      "checked": "2026-12-22",
+      "likes": 56
     },
     "libero-cheese": {
       "url": "https://www.xiaohongshu.com/explore/6b22a695000000000f0310f0",
       "published": "2026-12-16",
-      "checked": "2026-12-21",
-      "likes": 19
+      "checked": "2026-12-22",
+      "likes": 20
     },
     "mesh-basket-tilt": {
       "url": "https://www.xiaohongshu.com/explore/6b22cee7000000001203cbd4",
       "published": "2026-12-17",
-      "checked": "2026-12-20",
-      "likes": 25
+      "checked": "2026-12-22",
+      "likes": 26
     },
     "piper-joint-web": {
       "url": "https://www.xiaohongshu.com/explore/6b22b2b2000000001100cd9c",
       "published": "2026-12-16",
-      "checked": "2026-12-20",
-      "likes": 26,
+      "checked": "2026-12-22",
+      "likes": 27,
       "published_at": "2026-12-16T23:48:00+08:00"
     },
     "kuavo-tea": {
       "url": "https://www.xiaohongshu.com/explore/6b228266000000001502697b",
       "published": "2026-12-16",
-      "checked": "2026-12-21",
-      "likes": 46
+      "checked": "2026-12-22",
+      "likes": 49
     },
     "leju-box-prompt": {
       "url": "https://www.xiaohongshu.com/explore/6b229fb9000000000902d4ee",
       "published": "2026-12-16",
-      "checked": "2026-12-21",
-      "likes": 72,
+      "checked": "2026-12-22",
+      "likes": 76,
       "published_at": "2026-12-16T22:27:00+08:00"
     },
     "momo-robodojo": {
       "url": "https://www.xiaohongshu.com/explore/6b22a1fc000000001003d3b9",
       "published": "2026-12-16",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 10
     },
     "piper-yellow-ball": {
       "url": "https://www.xiaohongshu.com/explore/6b22873200000000090182c0",
       "published": "2026-12-16",
-      "checked": "2026-12-19",
-      "likes": 11,
+      "checked": "2026-12-22",
+      "likes": 16,
       "published_at": "2026-12-16T20:42:00+08:00"
     },
     "s0-bulb": {
       "url": "https://www.xiaohongshu.com/explore/6b225e21000000001203db66",
       "published": "2026-12-16",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 82
     },
     "so101-red-cube": {
       "url": "https://www.xiaohongshu.com/explore/6b2263ef0000000016008a9e",
       "published": "2026-12-16",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 6
     },
     "superservo-bridge": {
@@ -785,13 +785,13 @@
     "threadrua-digits": {
       "url": "https://www.xiaohongshu.com/explore/6b22a3db000000000202e640",
       "published": "2026-12-16",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 14
     },
     "zhiwei-depth": {
       "url": "https://www.xiaohongshu.com/explore/6b22a89d000000002901066c",
       "published": "2026-12-16",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 6,
       "published_at": "2026-12-16T23:05:00+08:00"
     },
@@ -889,92 +889,92 @@
     "g1-drawer-bag": {
       "url": "https://www.xiaohongshu.com/explore/6b242405000000001600a5f6",
       "published": "2026-12-18",
-      "checked": "2026-12-21",
-      "likes": 56,
+      "checked": "2026-12-22",
+      "likes": 59,
       "published_at": "2026-12-18T02:03:00+08:00"
     },
     "g1d-ball-cup": {
       "url": "https://www.xiaohongshu.com/explore/6b24381a000000001203e8ff",
       "published": "2026-12-18",
-      "checked": "2026-12-21",
-      "likes": 56,
+      "checked": "2026-12-22",
+      "likes": 58,
       "estimated_at": "2026-12-18T03:33:00+08:00"
     },
     "lct-grasp-pause": {
       "url": "https://www.xiaohongshu.com/explore/6b2414e60000000012038230",
       "published": "2026-12-18",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 4,
       "estimated_at": "2026-12-18T00:33:00+08:00"
     },
     "skyghost-preview": {
       "url": "https://www.xiaohongshu.com/explore/6b242543000000000202c769",
       "published": "2026-12-18",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 8,
       "estimated_at": "2026-12-18T02:33:00+08:00"
     },
     "aibao2-drinks": {
       "url": "https://www.xiaohongshu.com/explore/6b23ae2000000000130065a6",
       "published": "2026-12-17",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 15,
       "published_at": "2026-12-17T17:48:00+08:00"
     },
     "carla-door": {
       "url": "https://www.xiaohongshu.com/explore/6b235db6000000002a010a0c",
       "published": "2026-12-17",
-      "checked": "2026-12-21",
-      "likes": 38,
+      "checked": "2026-12-22",
+      "likes": 40,
       "published_at": "2026-12-17T11:57:00+08:00"
     },
     "dexhands-bulb": {
       "url": "https://www.xiaohongshu.com/explore/6b23f76e0000000014022981",
       "published": "2026-12-17",
-      "checked": "2026-12-21",
-      "likes": 45,
+      "checked": "2026-12-22",
+      "likes": 47,
       "published_at": "2026-12-17T23:37:00+08:00"
     },
     "linkerbot-cube": {
       "url": "https://www.xiaohongshu.com/explore/6b235926000000000202c4ed",
       "published": "2026-12-17",
-      "checked": "2026-12-21",
-      "likes": 67,
+      "checked": "2026-12-22",
+      "likes": 70,
       "published_at": "2026-12-17T11:38:00+08:00"
     },
     "qbot-soda": {
       "url": "https://www.xiaohongshu.com/explore/6b238e02000000000f03056f",
       "published": "2026-12-17",
-      "checked": "2026-12-21",
-      "likes": 469,
+      "checked": "2026-12-22",
+      "likes": 497,
       "published_at": "2026-12-17T15:23:00+08:00"
     },
     "rimbot-workstation": {
       "url": "https://www.xiaohongshu.com/explore/6b23e65c000000001003ff0e",
       "published": "2026-12-17",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 17,
       "published_at": "2026-12-17T21:40:00+08:00"
     },
     "ur3-charger": {
       "url": "https://www.xiaohongshu.com/explore/6b2365d4000000000d039117",
       "published": "2026-12-17",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 11,
       "published_at": "2026-12-17T12:32:00+08:00"
     },
     "vbot-doorway": {
       "url": "https://www.xiaohongshu.com/explore/6b234dbc000000002501de66",
       "published": "2026-12-17",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 74,
       "published_at": "2026-12-17T10:49:00+08:00"
     },
     "vbot-lidar": {
       "url": "https://www.xiaohongshu.com/explore/6b23c35b00000000130072fc",
       "published": "2026-12-17",
-      "checked": "2026-12-21",
-      "likes": 58,
+      "checked": "2026-12-22",
+      "likes": 65,
       "published_at": "2026-12-17T19:11:00+08:00"
     },
     "abundant-office": {
@@ -987,99 +987,99 @@
     "rua-eraser": {
       "url": "https://www.xiaohongshu.com/explore/6b25622c000000000c00d5e5",
       "published": "2026-12-19",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 6,
       "estimated_at": "2026-12-19T00:32:00+08:00"
     },
     "woniu-four-plates": {
       "url": "https://www.xiaohongshu.com/explore/6b25c6df00000000130049b6",
       "published": "2026-12-19",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 12,
       "estimated_at": "2026-12-19T07:32:00+08:00"
     },
     "yi-cups-charger": {
       "url": "https://www.xiaohongshu.com/explore/6b22c4040000000013023129",
       "published": "2026-12-16",
-      "checked": "2026-12-21",
-      "likes": 32,
+      "checked": "2026-12-22",
+      "likes": 34,
       "estimated_at": "2026-12-16T22:02:00+08:00"
     },
     "dexskydive-curve": {
       "url": "https://www.xiaohongshu.com/explore/6b24a4ef00000000130089b5",
       "published": "2026-12-18",
-      "checked": "2026-12-21",
-      "likes": 36,
+      "checked": "2026-12-22",
+      "likes": 44,
       "published_at": "2026-12-18T11:13:00+08:00"
     },
     "dexskydive-pen": {
       "url": "https://www.xiaohongshu.com/explore/6b24954b00000000290131d4",
       "published": "2026-12-18",
-      "checked": "2026-12-21",
-      "likes": 30,
+      "checked": "2026-12-22",
+      "likes": 33,
       "published_at": "2026-12-18T10:07:00+08:00"
     },
     "g2-cup-tip": {
       "url": "https://www.xiaohongshu.com/explore/6b2539bc000000000d030c9c",
       "published": "2026-12-18",
-      "checked": "2026-12-21",
-      "likes": 11,
+      "checked": "2026-12-22",
+      "likes": 12,
       "published_at": "2026-12-18T22:04:00+08:00"
     },
     "piper-uncap": {
       "url": "https://www.xiaohongshu.com/explore/6b250c8c000000000c00dbbc",
       "published": "2026-12-18",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 6,
       "published_at": "2026-12-18T18:35:00+08:00"
     },
     "sinfra-three-blocks": {
       "url": "https://www.xiaohongshu.com/explore/6b24f82f000000001203fad9",
       "published": "2026-12-18",
-      "checked": "2026-12-21",
-      "likes": 4,
+      "checked": "2026-12-22",
+      "likes": 5,
       "published_at": "2026-12-18T17:14:00+08:00"
     },
     "skyrua-xylophone": {
       "url": "https://www.xiaohongshu.com/explore/6b249aa9000000000b0077d1",
       "published": "2026-12-18",
-      "checked": "2026-12-21",
-      "likes": 70,
+      "checked": "2026-12-22",
+      "likes": 75,
       "published_at": "2026-12-18T10:33:00+08:00"
     },
     "telehand-p21-cube": {
       "url": "https://www.xiaohongshu.com/explore/6b251daa00000000290137bf",
       "published": "2026-12-18",
-      "checked": "2026-12-21",
-      "likes": 17,
+      "checked": "2026-12-22",
+      "likes": 18,
       "published_at": "2026-12-18T19:48:00+08:00"
     },
     "tianji-cube-handoff": {
       "url": "https://www.xiaohongshu.com/explore/6b23ceb9000000002903e0c9",
       "published": "2026-12-18",
-      "checked": "2026-12-21",
-      "likes": 11,
+      "checked": "2026-12-22",
+      "likes": 12,
       "published_at": "2026-12-18T18:44:00+08:00"
     },
     "x500-forest": {
       "url": "https://www.xiaohongshu.com/explore/6b254247000000000f02a17f",
       "published": "2026-12-18",
-      "checked": "2026-12-21",
-      "likes": 47,
+      "checked": "2026-12-22",
+      "likes": 51,
       "published_at": "2026-12-18T22:25:00+08:00"
     },
     "xike-block-stack": {
       "url": "https://www.xiaohongshu.com/explore/6b24e97b000000000b0069db",
       "published": "2026-12-18",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 2,
       "published_at": "2026-12-18T18:01:00+08:00"
     },
     "carla-destination": {
       "url": "https://www.xiaohongshu.com/explore/6b223bd3000000001b02a12e",
       "published": "2026-12-16",
-      "checked": "2026-12-21",
-      "likes": 2,
+      "checked": "2026-12-22",
+      "likes": 3,
       "estimated_at": "2026-12-16T22:02:00+08:00"
     },
     "robodojo-trials": {
@@ -1113,50 +1113,50 @@
     "flex2-banana": {
       "url": "https://www.xiaohongshu.com/explore/6b2652dc000000001b02a385",
       "published": "2026-12-19",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 6,
       "published_at": "2026-12-19T17:48:00+08:00"
     },
     "john-cat-round-rack": {
       "url": "https://www.xiaohongshu.com/explore/6b22ac84000000001203804c",
       "published": "2026-12-19",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 37,
       "published_at": "2026-12-19T11:24:00+08:00"
     },
     "kg-dual-arm-pan": {
       "url": "https://www.xiaohongshu.com/explore/6b25a017000000001b02b94d",
       "published": "2026-12-18",
-      "checked": "2026-12-21",
-      "likes": 10,
+      "checked": "2026-12-22",
+      "likes": 11,
       "estimated_at": "2026-12-18T22:00:00+08:00"
     },
     "libero-salad-dressing": {
       "url": "https://www.xiaohongshu.com/explore/6b23da8d000000001100d648",
       "published": "2026-12-17",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 2,
       "estimated_at": "2026-12-17T22:00:00+08:00"
     },
     "robotlab-dual-blocks": {
       "url": "https://www.xiaohongshu.com/explore/6b22633a000000000c00c82e",
       "published": "2026-12-16",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 18,
       "estimated_at": "2026-12-16T22:00:00+08:00"
     },
     "superservo-hardware": {
       "url": "https://www.xiaohongshu.com/explore/6b25e483000000000202df40",
       "published": "2026-12-19",
-      "checked": "2026-12-21",
-      "likes": 19,
+      "checked": "2026-12-22",
+      "likes": 20,
       "published_at": "2026-12-19T10:05:00+08:00"
     },
     "unitree-sparring": {
       "url": "https://www.xiaohongshu.com/explore/6b26487b000000002903d2b0",
       "published": "2026-12-19",
-      "checked": "2026-12-21",
-      "likes": 800,
+      "checked": "2026-12-22",
+      "likes": 802,
       "published_at": "2026-12-19T17:03:00+08:00"
     },
     "microquack": {
@@ -1204,15 +1204,15 @@
     "dexweave-m4": {
       "url": "https://www.xiaohongshu.com/explore/6b275e65000000000b00422e",
       "published": "2026-12-20",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "likes": 6,
       "published_at": "2026-12-20T12:49:00+08:00"
     },
     "yu-crosshair-tray": {
       "url": "https://www.xiaohongshu.com/explore/6b27855a0000000028012632",
       "published": "2026-12-20",
-      "checked": "2026-12-21",
-      "likes": 159,
+      "checked": "2026-12-22",
+      "likes": 175,
       "published_at": "2026-12-20T15:35:00+08:00"
     },
     "assemble-agent": {
@@ -1263,6 +1263,90 @@
       "stars": 2,
       "published": "2026-12-17",
       "published_at": "2026-12-17T12:22:30+08:00"
+    },
+    "openarmx-tracking": {
+      "url": "https://www.xiaohongshu.com/explore/6b29df0a000000000b0048c3",
+      "published": "2026-12-22",
+      "checked": "2026-12-22",
+      "likes": 3,
+      "estimated_at": "2026-12-22T09:59:00+08:00"
+    },
+    "pidog-alpacas": {
+      "url": "https://www.xiaohongshu.com/explore/6b29db8e000000002a0047e3",
+      "published": "2026-12-22",
+      "checked": "2026-12-22",
+      "likes": 1,
+      "estimated_at": "2026-12-22T09:57:00+08:00"
+    },
+    "qiyuan-q1-gaits": {
+      "url": "https://www.xiaohongshu.com/explore/6b29211b000000001100f21c",
+      "published": "2026-12-21",
+      "checked": "2026-12-22",
+      "likes": 102,
+      "published_at": "2026-12-21T20:52:00+08:00"
+    },
+    "skydivelab-tube-transfer": {
+      "url": "https://www.xiaohongshu.com/explore/6b27a25b000000000c00e74b",
+      "published": "2026-12-21",
+      "checked": "2026-12-22",
+      "likes": 20,
+      "estimated_at": "2026-12-21T01:23:00+08:00"
+    },
+    "machembodied-arms": {
+      "url": "https://www.xiaohongshu.com/explore/6b28b483000000000f02a20f",
+      "published": "2026-12-21",
+      "checked": "2026-12-22",
+      "likes": 8,
+      "estimated_at": "2026-12-21T07:34:00+08:00"
+    },
+    "microduck": {
+      "url": "https://www.xiaohongshu.com/explore/6b293445000000000d0070b0",
+      "published": "2026-12-21",
+      "checked": "2026-12-22",
+      "likes": 6,
+      "published_at": "2026-12-21T22:14:00+08:00"
+    },
+    "mini-quadruped-turn": {
+      "url": "https://www.xiaohongshu.com/explore/6b288a7e000000002a00ce8d",
+      "published": "2026-12-21",
+      "checked": "2026-12-22",
+      "likes": 5,
+      "published_at": "2026-12-21T10:10:00+08:00"
+    },
+    "trony-rover-railing": {
+      "url": "https://www.xiaohongshu.com/explore/6b2813b7000000001201fc7b",
+      "published": "2026-12-21",
+      "checked": "2026-12-22",
+      "likes": 278,
+      "published_at": "2026-12-21T01:43:00+08:00"
+    },
+    "uestc-block": {
+      "url": "https://www.xiaohongshu.com/explore/6b2905c5000000000f0328c3",
+      "published": "2026-12-21",
+      "checked": "2026-12-22",
+      "likes": 8,
+      "published_at": "2026-12-21T18:56:00+08:00"
+    },
+    "unitree-dex5-bulb": {
+      "url": "https://www.xiaohongshu.com/explore/6b28ff500000000004018e86",
+      "published": "2026-12-21",
+      "checked": "2026-12-22",
+      "likes": 104,
+      "published_at": "2026-12-21T18:28:00+08:00"
+    },
+    "vbot-indoor-walk": {
+      "url": "https://www.xiaohongshu.com/explore/6b289999000000000a03c634",
+      "published": "2026-12-21",
+      "checked": "2026-12-22",
+      "likes": 82,
+      "published_at": "2026-12-21T11:14:00+08:00"
+    },
+    "isaac-light-button": {
+      "url": "https://www.xiaohongshu.com/explore/6b22c37d000000000d00775b",
+      "published": "2026-12-17",
+      "checked": "2026-12-22",
+      "likes": 32,
+      "estimated_at": "2026-12-17T06:41:00+08:00"
     }
   }
 }

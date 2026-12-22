@@ -1,0 +1,18 @@
+kind: video
+name: PiDog searches an office for two plush alpacas
+name_zh: PiDog 在办公室寻找两只羊驼玩偶
+author: 鱼香茄子
+url: https://www.xiaohongshu.com/explore/6b29db8e000000002a0047e3
+added: 2026-12-22
+indexed_at: "2026-12-22T13:32:12+08:00"
+frame: {at: "01:27"}
+description:
+  en: Skydive watches PiDog’s camera feed and clicks movement buttons while the onboard controller handles each step. It spots the first toy, then circles until the operator suggests looking near the tripod for the second.
+  zh: Skydive 观察 PiDog 的摄像头画面，点击网页按钮决定前进或转向，具体步态由机器狗控制器执行。它认出了第一只玩偶，寻找第二只时原地打转，得到朝三脚架方向走的语音提示后找到了目标。
+environment: [hardware]
+embodiment: [quadruped]
+tasks: [navigation]
+controls: [gui, voice]
+supervision: The operator gave a directional hint during the second search.
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b29db8e000000002a0047e3

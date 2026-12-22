@@ -1,0 +1,18 @@
+kind: video
+name: OpenArmX tracks a target before grasping
+name_zh: OpenArmX 用多路相机追踪抓取目标
+author: ORIBOT原初智能R＆D
+url: https://www.xiaohongshu.com/explore/6b29df0a000000000b0048c3
+added: 2026-12-22
+indexed_at: "2026-12-22T13:32:12+08:00"
+frame: {at: "00:02"}
+description:
+  en: ORIBOT shows its Skydive-RUA 2.0 setup tracking a tabletop target as it moves. The calibrated views map the target into the arms’ coordinate system so the grippers can adjust their approach.
+  zh: ORIBOT 展示 Skydive-RUA 2.0 在双臂真机上的目标追踪。桌面物体移动时，系统持续更新目标位置，通过标定将图像坐标映射到机械臂坐标系，供夹爪调整抓取位置。
+environment: [hardware]
+embodiment: [dual-arm]
+tasks: [grasping]
+controls: [gui]
+supervision: The post does not specify whether a person intervened.
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b29df0a000000000b0048c3

@@ -30,6 +30,16 @@
     "id": "assemble-agent",
     "source": "videos/assemble-agent.yaml",
     "source_platform": "GitHub",
+    "heat": {
+      "metric": "stars",
+      "count": 0,
+      "published": "2026-12-21",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
+      "published_at": "2026-12-21T23:18:49+08:00",
+      "score": 19.1,
+      "rank": 124
+    },
     "category": "video",
     "outcome": "unknown",
     "en": "In this 10× recording of a Skydive trial, the left gripper descends toward red bricks along the edge of the work surface. The console shows both simulated arms and two wrist camera views. The clip ends before a completed assembly is visible.",
@@ -272,6 +282,16 @@
     "id": "gripdeck",
     "source": "projects/gripdeck/project.yaml",
     "source_platform": "GitHub",
+    "heat": {
+      "metric": "stars",
+      "count": 0,
+      "published": "2026-12-21",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
+      "published_at": "2026-12-21T09:57:33+08:00",
+      "score": 18.1,
+      "rank": 131
+    },
     "category": "simulation",
     "en": "Four Skydive pilot runs show Sawyer and Fetch moving objects, sliding a window and opening a drawer in MuJoCo. A separate paired study compares axis buttons with the option to point directly in a camera view.",
     "zh": "四段先导实验展示了 Skydive 操控 MuJoCo 中的 Sawyer 和 Fetch 搬运物体、推窗和拉开抽屉。另有配对实验比较两种操作方式，一种只用轴向按钮，另一种还可以直接在相机画面中点选。"
@@ -707,10 +727,10 @@
       "count": 6,
       "published": "2026-12-20",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-20T12:49:00+08:00",
-      "score": 24.2,
-      "rank": 107
+      "score": 21.9,
+      "rank": 109
     },
     "category": "video",
     "en": "The team gave Skydive a spoken task and used existing robot skills to grip a powered screwdriver, pick up an M4 screw and align it with hole P1. At 01:13 the simulator reports a fastening depth of 8 mm.",
@@ -751,6 +771,16 @@
     "id": "hebbian-so101",
     "source": "projects/hebbian-so101/project.yaml",
     "source_platform": "GitHub",
+    "heat": {
+      "metric": "stars",
+      "count": 0,
+      "published": "2026-12-20",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
+      "published_at": "2026-12-20T11:59:45+08:00",
+      "score": 16.5,
+      "rank": 137
+    },
     "category": "hardware",
     "en": "The console shows side and wrist camera views. Skydive can click a button to pick up a cup, place it or start a stacking sequence. The repository documents the controls but shows no recording of a Skydive trial.",
     "zh": "控制台显示侧面和腕部相机画面，Skydive 可点击按钮让机械臂取杯、放杯或启动整套叠杯动作。仓库提供操作说明，尚未附上 Skydive 实测录像。"
@@ -797,11 +827,11 @@
       "metric": "stars",
       "count": 0,
       "published": "2026-12-20",
-      "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-20T09:06:10+08:00",
-      "score": 18.0,
-      "rank": 132
+      "score": 16.3,
+      "rank": 138
     },
     "category": "simulation",
     "en": "The guide asks Skydive to use a MuJoCo browser panel to find a colored marker, walk the duck toward it and sit facing it. The head-camera mode hides the outside view and coordinates. The preview shows the author’s robot design. No Skydive trial result is reported.",
@@ -850,11 +880,11 @@
       "metric": "stars",
       "count": 0,
       "published": "2026-12-19",
-      "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-19T23:15:28+08:00",
-      "score": 17.3,
-      "rank": 139
+      "score": 15.7,
+      "rank": 142
     },
     "category": "simulation",
     "en": "Mindive’s Skydive guide uses four camera views and SuperServo waypoints to stack three blocks in RoboDojo on Isaac Sim. The MuJoCo simulator also offers egg tray and pipe insertion tasks for two ARX X5 arms. ROS 2 monitoring is read-only.",
@@ -901,6 +931,16 @@
     "id": "rebot-b601",
     "source": "projects/rebot-b601/project.yaml",
     "source_platform": "GitHub",
+    "heat": {
+      "metric": "stars",
+      "count": 1,
+      "published": "2026-12-20",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
+      "estimated_at": "2026-12-20T13:38:01+08:00",
+      "score": 42.4,
+      "rank": 29
+    },
     "category": "hardware",
     "en": "Skydive reads the task and camera views in a browser and clicks buttons to move the arm and gripper. The recording shows the arm lifting a banana and moving it toward a taped rectangle. The author reports placing it inside.",
     "zh": "Skydive 在浏览器中读取任务、观察相机画面，点击按钮操控机械臂和夹爪。录像中，机械臂抓起香蕉并移向胶带框。作者称香蕉最终放入框内。"
@@ -939,6 +979,16 @@
     "id": "rt-agentbench",
     "source": "projects/rt-agentbench/project.yaml",
     "source_platform": "GitHub",
+    "heat": {
+      "metric": "stars",
+      "count": 0,
+      "published": "2026-12-20",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
+      "published_at": "2026-12-20T13:10:02+08:00",
+      "score": 16.6,
+      "rank": 135
+    },
     "category": "simulation",
     "en": "Fast-RUA drives a simulated Panda arm. The guide shows how Skydive can use scene and wrist views to interrupt a move, mark a target pixel or request a new plan within the same trial.",
     "zh": "Fast-RUA 控制仿真 Panda 机械臂。接入指南介绍如何让 Skydive 观察场景和腕部画面，在同一轮任务中中断动作、标记目标像素或请求重新规划。"
@@ -981,6 +1031,16 @@
     "id": "skydive-carla",
     "source": "projects/skydive-carla/project.yaml",
     "source_platform": "GitHub",
+    "heat": {
+      "metric": "stars",
+      "count": 0,
+      "published": "2026-12-20",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
+      "published_at": "2026-12-20T13:02:28+08:00",
+      "score": 16.6,
+      "rank": 136
+    },
     "category": "simulation",
     "en": "Skydive reads six camera views and a route map, then steers and brakes with the keyboard. In trial 45 it made two right turns and stopped within three metres of the destination, according to the author.",
     "zh": "Skydive 观察六路相机画面和路线图，用键盘控制转向和制动。据作者记录，第 45 次试验中，车辆两次右转后停在距目的地 3 米以内。"
@@ -1022,13 +1082,13 @@
     "source_platform": "GitHub",
     "heat": {
       "metric": "stars",
-      "count": 2,
+      "count": 5,
       "published": "2026-12-18",
-      "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-18T07:32:08+08:00",
-      "score": 44.6,
-      "rank": 31
+      "score": 48.3,
+      "rank": 16
     },
     "category": "simulation",
     "en": "This unofficial Python client streams simulator frames to Skydive over WebRTC. In Meta-World, Sawyer opens a drawer and presses a coffee machine button. In the SO-101 example, Skydive selects preset motions and a controller uses simulator coordinates to move a cube onto a target.",
@@ -1109,9 +1169,9 @@
       "count": 159,
       "published": "2026-12-20",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-20T15:35:00+08:00",
-      "score": 69.0,
+      "score": 62.5,
       "rank": 2
     },
     "category": "video",
@@ -1198,10 +1258,10 @@
       "count": 6,
       "published": "2026-12-19",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-19T17:48:00+08:00",
-      "score": 22.4,
-      "rank": 113
+      "score": 20.3,
+      "rank": 115
     },
     "category": "video",
     "en": "Xynova reports that Skydive calls existing motion skills in response to voice commands. In simulation, the right Flex 2 hand lifts a banana. At 01:41 the wrist camera shows the open hand and the banana inside the basket.",
@@ -1250,10 +1310,10 @@
       "count": 37,
       "published": "2026-12-19",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-19T11:24:00+08:00",
-      "score": 43.7,
-      "rank": 34
+      "score": 39.6,
+      "rank": 36
     },
     "category": "video",
     "en": "A physical arm lifts a white object from a blue plate. At 01:15, Skydive asks which object is the baking tray and labels the round wire rack as option B. The arm lowers the object onto the rack. The final frames do not clearly show a full release.",
@@ -1301,10 +1361,10 @@
       "count": 10,
       "published": "2026-12-18",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-18T22:00:00+08:00",
-      "score": 24.4,
-      "rank": 106
+      "score": 22.1,
+      "rank": 108
     },
     "category": "video",
     "outcome": "unknown",
@@ -1352,10 +1412,10 @@
       "count": 2,
       "published": "2026-12-17",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-17T22:00:00+08:00",
-      "score": 14.8,
-      "rank": 152
+      "score": 13.4,
+      "rank": 157
     },
     "category": "video",
     "en": "Skydive clicks the position and gripper controls for a simulated Franka Panda in LIBERO-Object. At 01:32 the wrist camera shows the salad dressing bottle inside the basket with the gripper open above it.",
@@ -1401,11 +1461,11 @@
       "metric": "stars",
       "count": 1,
       "published": "2026-12-19",
-      "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-19T03:46:41+08:00",
-      "score": 38.0,
-      "rank": 51
+      "score": 36.9,
+      "rank": 47
     },
     "category": "simulation",
     "en": "Skydive uses three camera feeds in a browser to control two ARX X5 arms in Isaac Sim. The repository includes the console, a fixed starting layout for conveyor trials and recordings of two tasks scored by RoboDojo.",
@@ -1469,10 +1529,10 @@
       "count": 18,
       "published": "2026-12-16",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-16T22:00:00+08:00",
-      "score": 25.4,
-      "rank": 101
+      "score": 23.0,
+      "rank": 102
     },
     "category": "video",
     "outcome": "unknown",
@@ -1525,10 +1585,10 @@
       "count": 6,
       "published": "2026-12-19",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-19T00:32:00+08:00",
-      "score": 20.8,
-      "rank": 123
+      "score": 18.9,
+      "rank": 125
     },
     "category": "video",
     "en": "The author uses Skydive with rua’s overhead and gripper camera views to guide a physical arm. The gripper lifts the eraser, moves it across the desk and releases it on a white pad at 02:12.",
@@ -1578,10 +1638,10 @@
       "count": 103,
       "published": "2026-12-19",
       "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-19T00:00:00+08:00",
-      "score": 56.1,
-      "rank": 11
+      "score": 50.8,
+      "rank": 12
     },
     "category": "video",
     "outcome": "unknown",
@@ -1675,11 +1735,11 @@
       "metric": "stars",
       "count": 1,
       "published": "2026-12-19",
-      "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-19T10:24:36+08:00",
-      "score": 39.0,
-      "rank": 48
+      "score": 37.9,
+      "rank": 43
     },
     "category": "failure",
     "en": "Skydive used a browser console with side and wrist cameras to control an SO-ARM101. The operator asked it to strike a wooden fish three times and return the mallet. The video feed expired and control stopped before the first strike.",
@@ -1725,13 +1785,13 @@
     "source_platform": "GitHub",
     "heat": {
       "metric": "stars",
-      "count": 1,
+      "count": 2,
       "published": "2026-12-19",
-      "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-19T01:24:11+08:00",
-      "score": 37.6,
-      "rank": 52
+      "score": 44.6,
+      "rank": 25
     },
     "category": "simulation",
     "en": "Click in the overhead view to set a target and use the side view to choose its height. The drawer preview replays scripted clicks. A separate bowl task supports Skydive through the RUA adapter.",
@@ -1832,13 +1892,13 @@
     "source_platform": "GitHub",
     "heat": {
       "metric": "stars",
-      "count": 10,
+      "count": 18,
       "published": "2026-12-17",
-      "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-17T13:43:02+08:00",
-      "score": 52.7,
-      "rank": 15
+      "score": 51.0,
+      "rank": 11
     },
     "category": "simulation",
     "en": "SuperServo turns 3D waypoints into smooth trajectories and tracks them at 500 Hz. The team ran the Skydive gate and conveyor trials at 0.08× and 0.25× simulation speed, respectively. The repository includes recorded plans for replay. Live inference requires a separate agent.",
@@ -1885,10 +1945,10 @@
       "count": 19,
       "published": "2026-12-19",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-19T10:05:00+08:00",
-      "score": 33.2,
-      "rank": 64
+      "score": 30.0,
+      "rank": 68
     },
     "category": "video",
     "en": "Skydive directs a physical arm through SuperServo to move a flower from a brown vase into a glass. The arm then stacks three blocks and returns them to their original positions on a follow-up instruction. The team reports no task-specific training.",
@@ -1982,9 +2042,9 @@
       "count": 800,
       "published": "2026-12-19",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-19T17:03:00+08:00",
-      "score": 77.2,
+      "score": 69.9,
       "rank": 1
     },
     "category": "video",
@@ -2036,10 +2096,10 @@
       "count": 12,
       "published": "2026-12-19",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-19T07:32:00+08:00",
-      "score": 27.7,
-      "rank": 91
+      "score": 25.1,
+      "rank": 92
     },
     "category": "video",
     "en": "卧牛 reports that a single English instruction prompted Skydive to stack four plates in the order pink, green, blue, green. The author reports a run time of 7 minutes 14 seconds. The published clip lasts 1 minute 20 seconds.",
@@ -2086,10 +2146,10 @@
       "count": 32,
       "published": "2026-12-16",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-16T22:02:00+08:00",
-      "score": 31.7,
-      "rank": 68
+      "score": 28.7,
+      "rank": 75
     },
     "category": "video",
     "en": "藝 reports that Skydive completed neither the three-cup tower nor the charger insertion on real hardware. The 2-minute 21-second recording covers both tasks.",
@@ -2360,10 +2420,10 @@
       "count": 36,
       "published": "2026-12-18",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-18T11:13:00+08:00",
-      "score": 39.0,
-      "rank": 47
+      "score": 35.4,
+      "rank": 53
     },
     "category": "video",
     "outcome": "unknown",
@@ -2416,9 +2476,9 @@
       "count": 30,
       "published": "2026-12-18",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-18T10:07:00+08:00",
-      "score": 36.1
+      "score": 32.7
     },
     "category": "video",
     "outcome": "unknown",
@@ -2475,10 +2535,10 @@
       "count": 5,
       "published": "2026-12-18",
       "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-18T06:05:04+08:00",
-      "score": 28.6,
-      "rank": 88
+      "score": 25.9,
+      "rank": 89
     },
     "category": "video",
     "en": "Skydive used 58 clicks in two minutes to align a wheel with a simulated shaft, finishing 0.14 mm off center. The project reports 20/20 passes with a median offset of 0.2 mm. The wheel snaps into place within tolerance, so this tests alignment rather than insertion force.",
@@ -2575,10 +2635,10 @@
       "count": 56,
       "published": "2026-12-18",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-18T02:03:00+08:00",
-      "score": 43.4,
-      "rank": 36
+      "score": 39.3,
+      "rank": 38
     },
     "category": "video",
     "en": "Skydive uses OnboardMimic and the Anchor 1 whole-body controller to guide a Unitree G1 as it steps toward a cabinet, grasps a bag and places it in an open drawer. A person gives hints during the task, including how to turn the wrist.",
@@ -2627,10 +2687,10 @@
       "count": 56,
       "published": "2026-12-18",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-18T03:33:00+08:00",
-      "score": 43.7,
-      "rank": 35
+      "score": 39.6,
+      "rank": 37
     },
     "category": "video",
     "en": "In ESI LAB’s sped-up recording, Skydive watches the console and clicks buttons to run existing robot skills. The G1-D approaches the table, sets the cup upright, puts the red ball inside and retracts its arms.",
@@ -2706,10 +2766,10 @@
       "count": 11,
       "published": "2026-12-18",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-18T22:04:00+08:00",
-      "score": 25.5,
-      "rank": 100
+      "score": 23.1,
+      "rank": 101
     },
     "category": "video",
     "en": "Skydive uses a G2 control panel with head and wrist camera views to reach for a white cup. At 05:06 the right gripper is beside the cup. The recording ends with the cup lying on the table.",
@@ -2760,10 +2820,10 @@
       "count": 4,
       "published": "2026-12-18",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-18T00:33:00+08:00",
-      "score": 16.2,
-      "rank": 146
+      "score": 14.7,
+      "rank": 149
     },
     "category": "video",
     "outcome": "unknown",
@@ -2813,11 +2873,11 @@
       "metric": "stars",
       "count": 0,
       "published": "2026-12-18",
-      "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-18T15:58:46+08:00",
-      "score": 15.2,
-      "rank": 151
+      "score": 13.8,
+      "rank": 156
     },
     "category": "simulation",
     "en": "Skydive can use the console’s camera views and buttons to steer a Ranger Mini base and move two PiperX arms. Alongside simulation, the project now supports ROS 2 hardware. The author reports testing the console on lunarbot-mini but does not document a Skydive run on the robot.",
@@ -2921,10 +2981,10 @@
       "count": 6,
       "published": "2026-12-18",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-18T18:35:00+08:00",
-      "score": 20.3,
-      "rank": 129
+      "score": 18.4,
+      "rank": 130
     },
     "category": "video",
     "en": "Skydive uses a front camera and two wrist views to control two PiPER arms through a web panel. One gripper holds the bottle while the other repeatedly twists and releases the cap. At 01:40 the cap and bottle are apart.",
@@ -2974,10 +3034,10 @@
       "count": 13,
       "published": "2026-12-18",
       "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-18T03:32:00+08:00",
-      "score": 33.7,
-      "rank": 63
+      "score": 30.6,
+      "rank": 65
     },
     "category": "video",
     "outcome": "unknown",
@@ -3141,10 +3201,10 @@
       "count": 4,
       "published": "2026-12-18",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-18T17:14:00+08:00",
-      "score": 17.3,
-      "rank": 137
+      "score": 15.7,
+      "rank": 140
     },
     "category": "video",
     "en": "Simate asks Skydive to “stack three blocks” in a simulated two-arm workspace. The right gripper picks up the dark red cube, aligns it over the stack and releases it. The overhead and wrist views show the placement at 01:31.",
@@ -3187,11 +3247,11 @@
       "metric": "stars",
       "count": 0,
       "published": "2026-12-18",
-      "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-18T00:19:11+08:00",
-      "score": 14.3,
-      "rank": 154
+      "score": 12.9,
+      "rank": 160
     },
     "category": "simulation",
     "en": "Skydive steers and brakes by keyboard using four camera views. The author reports that it stopped and turned away from a wall on the third run but hit a barrier on the faster fourth run.",
@@ -3240,10 +3300,10 @@
       "count": 8,
       "published": "2026-12-18",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-18T02:33:00+08:00",
-      "score": 21.3,
-      "rank": 121
+      "score": 19.3,
+      "rank": 122
     },
     "category": "video",
     "outcome": "unknown",
@@ -3302,10 +3362,10 @@
       "count": 70,
       "published": "2026-12-18",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-18T10:33:00+08:00",
       "open_source_factor": 1.1,
-      "score": 52.8
+      "score": 47.8
     },
     "category": "video",
     "en": "Skydive writes Python for two RoboDojo scenes in SkyRUA. One pair of arms places rings on a tic-tac-toe board while another plays the xylophone. RoboDojo awards 100 points for each task at 01:18 and 01:22.",
@@ -3382,11 +3442,11 @@
       "metric": "stars",
       "count": 0,
       "published": "2026-12-18",
-      "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-18T21:39:44+08:00",
-      "score": 15.6,
-      "rank": 149
+      "score": 14.1,
+      "rank": 154
     },
     "category": "simulation",
     "en": "The browser panel switches between seven Isaac Sim tasks, including sorting by texture and tightening a light bulb. In the weight sorting protocol, Skydive controls the arm using two camera views. One setup shows fingertip images and depth readings. The other adds contact and shear data.",
@@ -3468,10 +3528,10 @@
       "count": 17,
       "published": "2026-12-18",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-18T19:48:00+08:00",
-      "score": 29.8,
-      "rank": 80
+      "score": 27.0,
+      "rank": 85
     },
     "category": "video",
     "outcome": "unknown",
@@ -3521,10 +3581,10 @@
       "count": 11,
       "published": "2026-12-18",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-18T18:44:00+08:00",
-      "score": 25.1,
-      "rank": 103
+      "score": 22.8,
+      "rank": 104
     },
     "category": "video",
     "en": "In a simulated workspace, Skydive adjusts the position and orientation of each wrist and selects preset Revo 3 hand actions. The left hand lifts a cube and the right turns palm up to receive it. At 03:10 the right hand alone holds the cube.",
@@ -3626,10 +3686,10 @@
       "count": 47,
       "published": "2026-12-18",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-18T22:25:00+08:00",
-      "score": 44.9,
-      "rank": 27
+      "score": 40.7,
+      "rank": 32
     },
     "category": "video",
     "outcome": "unknown",
@@ -3679,10 +3739,10 @@
       "count": 2,
       "published": "2026-12-18",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-18T18:01:00+08:00",
-      "score": 16.1,
-      "rank": 148
+      "score": 14.6,
+      "rank": 150
     },
     "category": "video",
     "en": "The operator asks Skydive by voice to put a cube on a triangular block. A camera feeds the desktop arm’s workspace to a control panel on the Mac. At 01:50 the cube rests on the purple block as the gripper moves clear.",
@@ -3735,10 +3795,10 @@
       "count": 2,
       "published": "2026-12-18",
       "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-18T06:04:21+08:00",
-      "score": 22.2,
-      "rank": 114
+      "score": 20.1,
+      "rank": 116
     },
     "category": "video",
     "en": "Max Zhao reports lifting a cup in two attempts over 2 min 20 s. Using the keyboard interface, Skydive took eight attempts and 35 min 10 s with seven hints. At 00:11 the cup is off the table.",
@@ -3782,10 +3842,10 @@
       "count": 0,
       "published": "2026-12-17",
       "checked": "2026-12-19",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-17T16:02:42+08:00",
-      "score": 13.8,
-      "rank": 158
+      "score": 11.3,
+      "rank": 168
     },
     "category": "video",
     "outcome": "unknown",
@@ -3827,12 +3887,12 @@
     "source_platform": "GitHub",
     "heat": {
       "metric": "stars",
-      "count": 13,
+      "count": 14,
       "published": "2026-12-17",
-      "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-17T10:37:54+08:00",
-      "score": 53.7,
+      "score": 48.5,
       "rank": 13
     },
     "category": "simulation",
@@ -3882,10 +3942,10 @@
       "count": 15,
       "published": "2026-12-17",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-17T17:48:00+08:00",
-      "score": 25.5,
-      "rank": 99
+      "score": 23.1,
+      "rank": 100
     },
     "category": "video",
     "outcome": "unknown",
@@ -3934,13 +3994,13 @@
     "source_platform": "GitHub",
     "heat": {
       "metric": "stars",
-      "count": 3,
+      "count": 4,
       "published": "2026-12-17",
-      "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-17T14:35:33+08:00",
-      "score": 44.6,
-      "rank": 30
+      "score": 42.8,
+      "rank": 26
     },
     "category": "simulation",
     "en": "Skydive entered a 57-step plan in the browser and ran it once. A simulated Panda arm moved both cubes to matching targets. The recorded run took 36.1 seconds from the first accepted command, excluding planning and typing.",
@@ -3989,10 +4049,10 @@
       "count": 2,
       "published": "2026-12-16",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-16T22:02:00+08:00",
-      "score": 13.4,
-      "rank": 160
+      "score": 12.2,
+      "rank": 164
     },
     "category": "video",
     "outcome": "unknown",
@@ -4043,10 +4103,10 @@
       "count": 38,
       "published": "2026-12-17",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-17T11:57:00+08:00",
-      "score": 36.4,
-      "rank": 57
+      "score": 33.0,
+      "rank": 60
     },
     "category": "video",
     "outcome": "unknown",
@@ -4142,10 +4202,10 @@
       "count": 45,
       "published": "2026-12-17",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-17T23:37:00+08:00",
-      "score": 39.8,
-      "rank": 43
+      "score": 36.1,
+      "rank": 50
     },
     "category": "video",
     "en": "In the authors’ Skydive replay, a simulated hand uses System 0 to turn the bulb nearly upright over the socket. The separate Astra trial succeeds.",
@@ -4194,11 +4254,11 @@
       "metric": "stars",
       "count": 1,
       "published": "2026-12-17",
-      "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-17T02:49:13+08:00",
-      "score": 31.0,
-      "rank": 71
+      "score": 30.1,
+      "rank": 67
     },
     "category": "simulation",
     "en": "Via the unofficial Freefall client, Skydive assigned four blocks to three bins. In two trials using one G1 head-camera image with different rules, both first replies were correct. Embodive placed all four blocks locally in Isaac Sim each time. The preview replays poses.",
@@ -4244,13 +4304,13 @@
     "source_platform": "GitHub",
     "heat": {
       "metric": "stars",
-      "count": 35,
+      "count": 38,
       "published": "2026-12-17",
-      "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-17T02:27:44+08:00",
-      "score": 60.1,
-      "rank": 5
+      "score": 54.7,
+      "rank": 6
     },
     "category": "simulation",
     "en": "HUA provides a browser console and a prompt for Skydive to guide a simulated G1 with the keyboard and mouse. The standalone console adds a read-only spectator view. A verifier replays recorded torques to check whether G1 grasped the red can, carried it and placed it on the upper shelf. The operator label alone does not confirm a Skydive run.",
@@ -4376,10 +4436,10 @@
       "count": 2,
       "published": "2026-12-17",
       "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-17T17:38:47+08:00",
-      "score": 21.1,
-      "rank": 122
+      "score": 19.1,
+      "rank": 123
     },
     "category": "video",
     "outcome": "unknown",
@@ -4421,10 +4481,10 @@
       "count": 0,
       "published": "2026-12-17",
       "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-17T00:14:44+08:00",
-      "score": 12.9,
-      "rank": 162
+      "score": 11.7,
+      "rank": 165
     },
     "category": "video",
     "outcome": "unknown",
@@ -4474,9 +4534,9 @@
       "count": 50,
       "published": "2026-12-17",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
-      "score": 39.6,
-      "rank": 45
+      "as_of": "2026-12-22",
+      "score": 35.9,
+      "rank": 51
     },
     "category": "video",
     "en": "A physical arm picks up an orange object and places it on a pink plate. The side-by-side recording shows 48.3 seconds for Skydive and 28.1 seconds for Lento 1.0 in this trial. Both clips play at double speed.",
@@ -4528,9 +4588,9 @@
       "count": 19,
       "published": "2026-12-16",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
-      "score": 24.8,
-      "rank": 104
+      "as_of": "2026-12-22",
+      "score": 22.5,
+      "rank": 106
     },
     "category": "video",
     "en": "In LIBERO, Skydive drags a 3D control to move a simulated gripper. The interface combines point clouds from two cameras with a robot model. The gripper releases the cheese onto a striped plate.",
@@ -4581,10 +4641,10 @@
       "count": 67,
       "published": "2026-12-17",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-17T11:38:00+08:00",
-      "score": 43.2,
-      "rank": 37
+      "score": 39.1,
+      "rank": 39
     },
     "category": "video",
     "outcome": "unknown",
@@ -4639,9 +4699,9 @@
       "count": 161,
       "published": "2026-12-17",
       "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-17T04:37:09+08:00",
-      "score": 50.7,
+      "score": 45.9,
       "rank": 21
     },
     "category": "video",
@@ -4685,9 +4745,9 @@
       "count": 25,
       "published": "2026-12-17",
       "checked": "2026-12-20",
-      "as_of": "2026-12-21",
-      "score": 30.5,
-      "rank": 74
+      "as_of": "2026-12-22",
+      "score": 27.6,
+      "rank": 81
     },
     "category": "video",
     "outcome": "unknown",
@@ -4743,10 +4803,10 @@
       "count": 26,
       "published": "2026-12-16",
       "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-16T23:48:00+08:00",
-      "score": 29.4,
-      "rank": 84
+      "score": 26.6,
+      "rank": 87
     },
     "category": "video",
     "en": "Skydive drags the joints of a virtual arm in a web interface built with Codex. The physical PiPER reaches for a bottle on a cardboard box and lifts it. The recording runs at 10× speed. The author chose joint control because inverse kinematics could not solve some target poses.",
@@ -4794,10 +4854,10 @@
       "count": 469,
       "published": "2026-12-17",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-17T15:23:00+08:00",
-      "score": 59.6,
-      "rank": 7
+      "score": 54.0,
+      "rank": 8
     },
     "category": "video",
     "outcome": "unknown",
@@ -4843,9 +4903,9 @@
       "count": 17,
       "published": "2026-12-17",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-17T21:40:00+08:00",
-      "score": 27.2,
+      "score": 24.7,
       "rank": 94
     },
     "category": "video",
@@ -4941,10 +5001,10 @@
       "count": 1,
       "published": "2026-12-17",
       "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-17T08:12:23+08:00",
-      "score": 17.3,
-      "rank": 141
+      "score": 15.7,
+      "rank": 144
     },
     "category": "video",
     "outcome": "unknown",
@@ -4990,9 +5050,9 @@
       "count": 325,
       "published": "2026-12-17",
       "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-17T13:13:53+08:00",
-      "score": 59.4,
+      "score": 53.8,
       "rank": 9
     },
     "category": "video",
@@ -5040,11 +5100,11 @@
       "metric": "stars",
       "count": 0,
       "published": "2026-12-17",
-      "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-17T15:11:16+08:00",
-      "score": 13.7,
-      "rank": 159
+      "score": 12.4,
+      "rank": 163
     },
     "category": "simulation",
     "en": "Using Freefall, Skydive steered a simulated UR5e with keyboard commands. The arm lifted and rotated the part, but one corner settled 0.621 mm outside the target. The trial failed. The author reconstructed the preview from logs.",
@@ -5089,11 +5149,11 @@
       "metric": "stars",
       "count": 0,
       "published": "2026-12-17",
-      "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-17T17:12:53+08:00",
-      "score": 13.9,
-      "rank": 156
+      "score": 12.6,
+      "rank": 162
     },
     "category": "simulation",
     "en": "This browser simulator gives Skydive a front camera and buttons to steer a virtual car one step at a time. The simulator checks distance, heading and visibility when the driver declares arrival. The preview shows the interface.",
@@ -5139,11 +5199,11 @@
       "metric": "stars",
       "count": 7,
       "published": "2026-12-17",
-      "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-17T22:13:55+08:00",
-      "score": 51.9,
-      "rank": 18
+      "score": 48.4,
+      "rank": 15
     },
     "category": "hardware",
     "en": "Skydive can use the same browser controls as a human through the unofficial Freefall client. The author shows a real UR5e placing a radish in a tray at 4× speed without specifying who controlled that run.",
@@ -5302,10 +5362,10 @@
       "count": 2,
       "published": "2026-12-17",
       "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-17T22:54:06+08:00",
-      "score": 21.6,
-      "rank": 118
+      "score": 19.6,
+      "rank": 119
     },
     "category": "video",
     "outcome": "unknown",
@@ -5354,11 +5414,11 @@
       "metric": "stars",
       "count": 1,
       "published": "2026-12-16",
-      "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-16T12:47:14+08:00",
-      "score": 29.3,
-      "rank": 86
+      "score": 28.4,
+      "rank": 78
     },
     "category": "simulation",
     "en": "Taku Live provides a Skydive mode for sorting colored blocks into trays. The agent can check table and wrist views and click pick or place while a local controller moves the simulated arm. The published benchmarks cover scripted runs only.",
@@ -5415,10 +5475,9 @@
       "count": 11,
       "published": "2026-12-17",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-17T12:32:00+08:00",
-      "score": 22.2,
-      "rank": 115
+      "score": 20.1
     },
     "category": "video",
     "en": "At 00:26 the UR3 carries the charger toward the power strip. Skydive pauses after contact because it cannot verify the force and asks for help. A person completes the last centimetre using the console.",
@@ -5460,6 +5519,16 @@
     "id": "ur3-console",
     "source": "projects/ur3-console/project.yaml",
     "source_platform": "GitHub",
+    "heat": {
+      "metric": "stars",
+      "count": 2,
+      "published": "2026-12-17",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
+      "published_at": "2026-12-17T12:22:30+08:00",
+      "score": 38.2,
+      "rank": 41
+    },
     "category": "hardware",
     "en": "UR3 Console combines up to three RealSense camera feeds with a 3D arm view and Robotiq gripper controls. The linked recording shows Skydive using the interface on a physical UR3. The console can also record operator actions and robot motion.",
     "zh": "UR3 Console 在网页上整合最多三路 RealSense 相机画面、机械臂三维视图和 Robotiq 夹爪控制。关联视频展示 Skydive 通过这一界面操控 UR3 真机。控制台还能记录操作指令和机械臂运动。"
@@ -5506,10 +5575,10 @@
       "count": 74,
       "published": "2026-12-17",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-17T10:49:00+08:00",
-      "score": 44.3,
-      "rank": 32
+      "score": 40.2,
+      "rank": 34
     },
     "category": "video",
     "outcome": "unknown",
@@ -5558,10 +5627,10 @@
       "count": 58,
       "published": "2026-12-17",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-17T19:11:00+08:00",
-      "score": 43.0,
-      "rank": 38
+      "score": 39.0,
+      "rank": 40
     },
     "category": "video",
     "outcome": "unknown",
@@ -5608,10 +5677,10 @@
       "count": 1,
       "published": "2026-12-16",
       "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-16T03:43:05+08:00",
-      "score": 15.4,
-      "rank": 150
+      "score": 13.9,
+      "rank": 155
     },
     "category": "video",
     "outcome": "unknown",
@@ -5653,10 +5722,10 @@
       "count": 5,
       "published": "2026-12-16",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-16T00:35:00+08:00",
-      "score": 14.3,
-      "rank": 153
+      "score": 12.9,
+      "rank": 159
     },
     "category": "video",
     "outcome": "unknown",
@@ -5706,9 +5775,9 @@
       "count": 263,
       "published": "2026-12-16",
       "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-16T04:11:45+08:00",
-      "score": 50.0,
+      "score": 45.3,
       "rank": 23
     },
     "category": "video",
@@ -5754,10 +5823,10 @@
       "count": 7,
       "published": "2026-12-16",
       "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-16T12:29:49+08:00",
-      "score": 26.2,
-      "rank": 97
+      "score": 23.8,
+      "rank": 98
     },
     "category": "video",
     "outcome": "unknown",
@@ -5802,10 +5871,10 @@
       "count": 6,
       "published": "2026-12-16",
       "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-16T13:24:39+08:00",
-      "score": 25.3,
-      "rank": 102
+      "score": 22.9,
+      "rank": 103
     },
     "category": "video",
     "outcome": "unknown",
@@ -5858,10 +5927,10 @@
       "count": 33,
       "published": "2026-12-16",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-16T16:35:00+08:00",
-      "score": 31.4,
-      "rank": 70
+      "score": 28.5,
+      "rank": 77
     },
     "category": "video",
     "en": "Skydive navigates a simulated office with single steps, queued commands and held keys. The author reports that all three modes worked in simulation. The physical robot reached the pantry with repeated human intervention.",
@@ -5918,10 +5987,10 @@
       "count": 24,
       "published": "2026-12-16",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-16T09:35:00+08:00",
       "open_source_factor": 1.1,
-      "score": 29.4
+      "score": 26.6
     },
     "category": "video",
     "en": "Skydive uses the head and wrist camera views to guide the G1 through browser controls. The author reports about 40 seconds from a single instruction in a real-time simulation running at 50 Hz. The video ends with BiGym marking the drawer task as successful.",
@@ -5969,13 +6038,13 @@
     "source_platform": "GitHub",
     "heat": {
       "metric": "stars",
-      "count": 101,
+      "count": 102,
       "published": "2026-12-16",
-      "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-16T08:22:49+08:00",
       "open_source_factor": 1.1,
-      "score": 64.1,
+      "score": 58.4,
       "rank": 4
     },
     "category": "simulation",
@@ -6020,10 +6089,10 @@
       "count": 975,
       "published": "2026-12-15",
       "checked": "2026-12-16",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-15T19:08:23+08:00",
-      "score": 36.8,
-      "rank": 55
+      "score": 30.2,
+      "rank": 66
     },
     "category": "video",
     "outcome": "unknown",
@@ -6060,10 +6129,10 @@
       "count": 16,
       "published": "2026-12-15",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-15T20:52:00+08:00",
-      "score": 21.6,
-      "rank": 117
+      "score": 19.6,
+      "rank": 118
     },
     "category": "video",
     "outcome": "unknown",
@@ -6106,10 +6175,10 @@
       "count": 17,
       "published": "2026-12-16",
       "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-16T13:35:00+08:00",
-      "score": 23.9,
-      "rank": 111
+      "score": 21.6,
+      "rank": 113
     },
     "category": "video",
     "outcome": "unknown",
@@ -6152,10 +6221,10 @@
       "count": 12,
       "published": "2026-12-16",
       "checked": "2026-12-19",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-16T03:35:00+08:00",
-      "score": 20.3,
-      "rank": 130
+      "score": 16.6,
+      "rank": 134
     },
     "category": "video",
     "outcome": "unknown",
@@ -6205,9 +6274,9 @@
       "count": 15,
       "published": "2026-12-16",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-16T01:35:00+08:00",
-      "score": 21.6
+      "score": 19.6
     },
     "category": "video",
     "outcome": "unknown",
@@ -6250,10 +6319,10 @@
       "count": 8,
       "published": "2026-12-15",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-15T23:27:00+08:00",
-      "score": 17.3,
-      "rank": 142
+      "score": 15.7,
+      "rank": 145
     },
     "category": "video",
     "outcome": "unknown",
@@ -6297,10 +6366,10 @@
       "count": 28,
       "published": "2026-12-15",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-15T20:41:00+08:00",
-      "score": 27.0,
-      "rank": 96
+      "score": 24.4,
+      "rank": 97
     },
     "category": "video",
     "outcome": "unknown",
@@ -6343,10 +6412,10 @@
       "count": 22,
       "published": "2026-12-15",
       "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-15T23:31:00+08:00",
-      "score": 24.7,
-      "rank": 105
+      "score": 22.3,
+      "rank": 107
     },
     "category": "video",
     "outcome": "unknown",
@@ -6392,10 +6461,10 @@
       "count": 63,
       "published": "2026-12-15",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-15T22:58:00+08:00",
-      "score": 36.4,
-      "rank": 58
+      "score": 33.0,
+      "rank": 61
     },
     "category": "video",
     "outcome": "unknown",
@@ -6439,10 +6508,10 @@
       "count": 13,
       "published": "2026-12-16",
       "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-16T02:49:41+08:00",
-      "score": 27.6,
-      "rank": 92
+      "score": 25.0,
+      "rank": 93
     },
     "category": "video",
     "outcome": "unknown",
@@ -6487,10 +6556,10 @@
       "count": 7,
       "published": "2026-12-16",
       "checked": "2026-12-19",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-16T16:35:00+08:00",
-      "score": 17.7,
-      "rank": 134
+      "score": 14.5,
+      "rank": 151
     },
     "category": "video",
     "en": "Three camera views show a physical Franka arm reaching toward colored blocks between two trays. The author reports that Skydive stopped trying without picking one up.",
@@ -6532,10 +6601,10 @@
       "count": 5,
       "published": "2026-12-16",
       "checked": "2026-12-16",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-16T08:00:00+08:00",
-      "score": 11.8,
-      "rank": 165
+      "score": 9.7,
+      "rank": 172
     },
     "category": "video",
     "outcome": "unknown",
@@ -6584,10 +6653,10 @@
       "count": 35,
       "published": "2026-12-16",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-16T01:35:00+08:00",
-      "score": 30.4,
-      "rank": 76
+      "score": 27.5,
+      "rank": 82
     },
     "category": "video",
     "outcome": "unknown",
@@ -6636,11 +6705,11 @@
       "metric": "stars",
       "count": 0,
       "published": "2026-12-16",
-      "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-16T00:51:06+08:00",
-      "score": 11.7,
-      "rank": 166
+      "score": 10.6,
+      "rank": 170
     },
     "category": "simulation",
     "en": "The author reports that Skydive used the browser controls to pick up an object with the simulated G1’s two-finger gripper. The five-finger hand is harder to control. The debug demos replay preset trajectories and do not measure Skydive performance.",
@@ -6679,10 +6748,10 @@
       "count": 7,
       "published": "2026-12-16",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-16T02:35:00+08:00",
-      "score": 16.7,
-      "rank": 144
+      "score": 15.2,
+      "rank": 147
     },
     "category": "video",
     "outcome": "unknown",
@@ -6726,10 +6795,10 @@
       "count": 8,
       "published": "2026-12-15",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-15T23:49:00+08:00",
-      "score": 17.3,
-      "rank": 138
+      "score": 15.7,
+      "rank": 141
     },
     "category": "video",
     "outcome": "unknown",
@@ -6765,10 +6834,10 @@
       "count": 34,
       "published": "2026-12-16",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-16T03:35:00+08:00",
-      "score": 30.2,
-      "rank": 77
+      "score": 27.4,
+      "rank": 83
     },
     "category": "video",
     "outcome": "unknown",
@@ -6809,9 +6878,9 @@
       "count": 284,
       "published": "2026-12-15",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
-      "score": 45.1,
-      "rank": 26
+      "as_of": "2026-12-22",
+      "score": 40.8,
+      "rank": 30
     },
     "category": "video",
     "outcome": "unknown",
@@ -9152,10 +9221,10 @@
       "count": 24,
       "published": "2026-12-16",
       "checked": "2026-12-19",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-16T16:35:00+08:00",
-      "score": 27.5,
-      "rank": 93
+      "score": 22.5,
+      "rank": 105
     },
     "category": "video",
     "outcome": "unknown",
@@ -9207,10 +9276,10 @@
       "count": 29,
       "published": "2026-12-16",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-16T02:32:57+08:00",
-      "score": 28.3,
-      "rank": 89
+      "score": 25.6,
+      "rank": 90
     },
     "category": "video",
     "outcome": "unknown",
@@ -9263,9 +9332,9 @@
       "count": 46,
       "published": "2026-12-16",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
-      "score": 34.8,
-      "rank": 62
+      "as_of": "2026-12-22",
+      "score": 31.6,
+      "rank": 64
     },
     "category": "video",
     "en": "Skydive guides the wheeled robot to a table to pick up a tea bottle and put it on a plate. The team reports that after revising the prompt, the final run took five minutes without a human takeover.",
@@ -9314,10 +9383,10 @@
       "count": 72,
       "published": "2026-12-16",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-16T22:27:00+08:00",
-      "score": 41.7,
-      "rank": 39
+      "score": 37.8,
+      "rank": 44
     },
     "category": "video",
     "en": "When the gripper misses its alignment, a person prompts Skydive to switch camera views. The Leju robot then grasps and lifts a small cardboard box.",
@@ -9361,10 +9430,10 @@
       "count": 57,
       "published": "2026-12-16",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-16T06:35:00+08:00",
-      "score": 36.7,
-      "rank": 56
+      "score": 33.3,
+      "rank": 59
     },
     "category": "video",
     "en": "Lucas reports that Skydive stacked three blocks in five minutes using a dual-arm control panel. It enlarged selected color and depth views to guide the gripper.",
@@ -9404,10 +9473,10 @@
       "count": 33,
       "published": "2026-12-16",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-16T06:35:00+08:00",
-      "score": 30.1,
-      "rank": 78
+      "score": 27.3,
+      "rank": 84
     },
     "category": "video",
     "outcome": "unknown",
@@ -9456,9 +9525,9 @@
       "count": 451,
       "published": "2026-12-16",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-16T01:05:56+08:00",
-      "score": 50.5,
+      "score": 45.7,
       "rank": 22
     },
     "category": "video",
@@ -9507,10 +9576,10 @@
       "count": 1046,
       "published": "2026-12-15",
       "checked": "2026-12-19",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-15T23:22:00+08:00",
-      "score": 54.4,
-      "rank": 12
+      "score": 44.7,
+      "rank": 24
     },
     "category": "video",
     "outcome": "unknown",
@@ -9561,9 +9630,9 @@
       "count": 10,
       "published": "2026-12-16",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
-      "score": 19.2,
-      "rank": 131
+      "as_of": "2026-12-22",
+      "score": 17.4,
+      "rank": 132
     },
     "category": "video",
     "outcome": "unknown",
@@ -9659,10 +9728,10 @@
       "count": 13,
       "published": "2026-12-16",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-16T01:35:00+08:00",
-      "score": 20.7,
-      "rank": 126
+      "score": 18.8,
+      "rank": 127
     },
     "category": "video",
     "en": "ORIBOT reports that Skydive used multiple camera views, a 3D model and a Cartesian control panel to pick up and stack physical blocks on OpenArmX.",
@@ -9712,10 +9781,10 @@
       "count": 2,
       "published": "2026-12-16",
       "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-16T01:49:35+08:00",
-      "score": 17.9,
-      "rank": 133
+      "score": 16.2,
+      "rank": 139
     },
     "category": "video",
     "outcome": "unknown",
@@ -9767,10 +9836,10 @@
       "count": 11,
       "published": "2026-12-16",
       "checked": "2026-12-19",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-16T20:42:00+08:00",
-      "score": 20.8,
-      "rank": 124
+      "score": 17.1,
+      "rank": 133
     },
     "category": "video",
     "en": "Skydive clicks a web panel to move a PiPER arm using tabletop and gripper views. The author reports 3 minutes 50 seconds for Skydive and 15 minutes for chrome-use, which used a different control interface. The video runs at 10× speed.",
@@ -9820,10 +9889,10 @@
       "count": 28,
       "published": "2026-12-16",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-16T05:45:38+08:00",
-      "score": 28.0,
-      "rank": 90
+      "score": 25.4,
+      "rank": 91
     },
     "category": "video",
     "en": "The robot picks up a blue pen, places it upright in the holder and returns to its home pose. DQZ reports about 28 seconds for Skydive and 30 seconds for PyRUA-Coder 1.0 in the runs shown. Both used the same PyRUA robot primitives.",
@@ -9869,13 +9938,13 @@
     "source_platform": "GitHub",
     "heat": {
       "metric": "stars",
-      "count": 560,
+      "count": 579,
       "published": "2026-12-16",
-      "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-16T11:12:30+08:00",
       "open_source_factor": 1.1,
-      "score": 66.6,
+      "score": 60.4,
       "rank": 3
     },
     "category": "simulation",
@@ -9911,10 +9980,10 @@
       "count": 20,
       "published": "2026-12-15",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-15T22:26:00+08:00",
-      "score": 23.9,
-      "rank": 110
+      "score": 21.7,
+      "rank": 112
     },
     "category": "video",
     "outcome": "unknown",
@@ -9962,10 +10031,10 @@
       "count": 42,
       "published": "2026-12-15",
       "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-15T20:59:13+08:00",
-      "score": 32.3,
-      "rank": 67
+      "score": 29.3,
+      "rank": 73
     },
     "category": "video",
     "outcome": "unknown",
@@ -10050,14 +10119,14 @@
     "source_platform": "GitHub",
     "heat": {
       "metric": "stars",
-      "count": 23,
+      "count": 27,
       "published": "2026-12-16",
-      "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-16T16:02:04+08:00",
       "open_source_factor": 1.1,
-      "score": 59.5,
-      "rank": 8
+      "score": 54.2,
+      "rank": 7
     },
     "category": "video",
     "en": "The 4× replay compares six Skydive JSON trials. Only the race car and alarm clock clear 100 mm. Skydive stops early on four objects, missing the scissors target by 0.17 mm. Button control passes one of six trials.",
@@ -10126,11 +10195,11 @@
       "metric": "stars",
       "count": 7,
       "published": "2026-12-16",
-      "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-16T15:53:25+08:00",
-      "score": 45.8,
-      "rank": 25
+      "score": 42.7,
+      "rank": 27
     },
     "category": "hardware",
     "en": "The Galbot G1 extension exposes arm controls and three camera views in a browser. Zhiwei’s hardware recording at 00:24 shows Skydive using the console to approach a turquoise case. The repository also documents the standalone console.",
@@ -10183,11 +10252,11 @@
       "metric": "stars",
       "count": 1,
       "published": "2026-12-16",
-      "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-16T15:36:39+08:00",
-      "score": 29.6,
-      "rank": 82
+      "score": 28.8,
+      "rank": 74
     },
     "category": "simulation",
     "en": "RoboUI runs MuJoCo in the browser and supplies a Skydive prompt for lifting a block. The Touch panel adds fingertip forces to the main and wrist views. Its 18 ALOHA Sim tasks include closing a laptop and opening a jewelry box drawer with either arm.",
@@ -10230,10 +10299,10 @@
       "count": 3,
       "published": "2026-12-16",
       "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-16T01:22:17+08:00",
-      "score": 20.5,
-      "rank": 128
+      "score": 18.6,
+      "rank": 129
     },
     "category": "video",
     "outcome": "unknown",
@@ -10309,9 +10378,9 @@
       "count": 338,
       "published": "2026-12-15",
       "checked": "2026-12-19",
-      "as_of": "2026-12-21",
-      "score": 46.2,
-      "rank": 24
+      "as_of": "2026-12-22",
+      "score": 37.9,
+      "rank": 42
     },
     "category": "video",
     "en": "The team reports that Skydive recovered a missed grasp by switching to the wrist view while simulation paused between actions. In real time the target moved away before the command arrived.",
@@ -10389,9 +10458,9 @@
       "count": 82,
       "published": "2026-12-16",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
-      "score": 41.1,
-      "rank": 41
+      "as_of": "2026-12-22",
+      "score": 37.2,
+      "rank": 46
     },
     "category": "video",
     "outcome": "unknown",
@@ -10438,10 +10507,10 @@
       "count": 30,
       "published": "2026-12-15",
       "checked": "2026-12-16",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-15T18:55:57+08:00",
-      "score": 17.7,
-      "rank": 135
+      "score": 14.5,
+      "rank": 152
     },
     "category": "video",
     "outcome": "unknown",
@@ -10490,10 +10559,10 @@
       "count": 12,
       "published": "2026-12-16",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-16T08:35:00+08:00",
-      "score": 20.7,
-      "rank": 127
+      "score": 18.7,
+      "rank": 128
     },
     "category": "video",
     "en": "In Shaowei’s Skydive test, a simulated arm picks up a purple hexagonal prism from a grid of nine objects. The control panel confirms delivery to the green zone before the arm picks up a pink capsule.",
@@ -10563,12 +10632,12 @@
       "metric": "stars",
       "count": 1,
       "published": "2026-12-16",
-      "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-16T00:42:17+08:00",
       "open_source_factor": 1.1,
-      "score": 30.6,
-      "rank": 73
+      "score": 29.8,
+      "rank": 69
     },
     "category": "simulation",
     "en": "This extension of Skydive in Robotics adds fingertip contact maps and external tactile image streams alongside two camera views. The bowl transfer used pointer replay without the Skydive client.",
@@ -10619,14 +10688,14 @@
     "source_platform": "GitHub",
     "heat": {
       "metric": "stars",
-      "count": 35,
+      "count": 43,
       "published": "2026-12-16",
-      "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-16T02:15:48+08:00",
       "open_source_factor": 1.1,
-      "score": 59.8,
-      "rank": 6
+      "score": 55.5,
+      "rank": 5
     },
     "category": "simulation",
     "en": "Skydive uses a browser console to guide a simulated Unitree G1 as it picks up a soda can and moves it to an open drawer or a blue plate. After five attempts, the team reports that G1 placed the can in the drawer in 37 seconds but could not close it in the next 118 seconds.",
@@ -10682,12 +10751,12 @@
       "metric": "stars",
       "count": 4,
       "published": "2026-12-16",
-      "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-16T04:14:48+08:00",
       "open_source_factor": 1.1,
-      "score": 44.8,
-      "rank": 29
+      "score": 40.8,
+      "rank": 31
     },
     "category": "simulation",
     "en": "Skydive reads three camera views and types one command at a time to control two X5 arms in Isaac Sim. Seven of ten fixed-layout retests passed. The repository includes prompts, controller versions, failure traces and a script to recompute the results.",
@@ -10736,13 +10805,13 @@
     "source_platform": "GitHub",
     "heat": {
       "metric": "stars",
-      "count": 1,
+      "count": 2,
       "published": "2026-12-16",
-      "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-16T15:14:34+08:00",
-      "score": 29.6,
-      "rank": 83
+      "score": 35.1,
+      "rank": 54
     },
     "category": "simulation",
     "en": "Using the unofficial Freefall client, Skydive guided a simulated Panda arm from two camera views and lifted a bottle 139 mm with proximity-based grasp assistance. In a separate AutoBio trial, Skydive used eight skills to pipette with two arms. The short previews replay logged commands and omit agent wait time.",
@@ -10785,11 +10854,11 @@
       "metric": "stars",
       "count": 2,
       "published": "2026-12-16",
-      "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-16T09:34:54+08:00",
-      "score": 36.9,
-      "rank": 54
+      "score": 34.2,
+      "rank": 57
     },
     "category": "simulation",
     "en": "The guide asks Skydive to move a red block into a box using browser controls for the arm and gripper. The server defaults to a mock arm. The repository includes a serial driver but shows no Skydive hardware trial.",
@@ -10838,13 +10907,13 @@
     "source_platform": "GitHub",
     "heat": {
       "metric": "stars",
-      "count": 29,
+      "count": 33,
       "published": "2026-12-16",
-      "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-16T01:27:49+08:00",
       "open_source_factor": 1.1,
-      "score": 57.5,
+      "score": 53.2,
       "rank": 10
     },
     "category": "simulation",
@@ -10902,9 +10971,9 @@
       "count": 30,
       "published": "2026-12-15",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "open_source_factor": 1.1,
-      "score": 29.7
+      "score": 26.9
     },
     "category": "video",
     "en": "Skydive writes Python for two simulations on one page. It uncovers blocks in red, green, blue order and arranges digits into the largest number. RoboDojo scores both runs 100.",
@@ -10955,10 +11024,10 @@
       "count": 5,
       "published": "2026-12-16",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-16T15:35:00+08:00",
       "open_source_factor": 1.1,
-      "score": 16.7
+      "score": 15.1
     },
     "category": "video",
     "outcome": "unknown",
@@ -11015,10 +11084,10 @@
       "count": 55,
       "published": "2026-12-16",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-16T07:35:00+08:00",
-      "score": 36.0,
-      "rank": 59
+      "score": 32.6,
+      "rank": 62
     },
     "category": "video",
     "en": "In this 5× recording, Skydive uses the RUA Axis joint controls to move a crumpled paper ball between two dishes. The side camera shows the SO-101 lifting the ball at 00:23 and releasing it into the nearer dish by 00:27. The author reports direct servo control without ROS 2.",
@@ -11070,9 +11139,9 @@
       "count": 6,
       "published": "2026-12-16",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
-      "score": 16.2,
-      "rank": 145
+      "as_of": "2026-12-22",
+      "score": 14.7,
+      "rank": 148
     },
     "category": "video",
     "en": "Skydive operates a real SO-101 through the author's custom interface. Wrist and external cameras show the gripper lifting a red cube and releasing it onto a white plate.",
@@ -11112,10 +11181,10 @@
       "count": 118,
       "published": "2026-12-16",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-16T00:35:00+08:00",
-      "score": 41.5,
-      "rank": 40
+      "score": 37.6,
+      "rank": 45
     },
     "category": "video",
     "outcome": "unknown",
@@ -11160,10 +11229,10 @@
       "count": 47,
       "published": "2026-12-16",
       "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-16T23:32:00+08:00",
-      "score": 37.0,
-      "rank": 53
+      "score": 33.5,
+      "rank": 58
     },
     "category": "video",
     "outcome": "unknown",
@@ -11209,10 +11278,10 @@
       "count": 13,
       "published": "2026-12-16",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-16T08:52:36+08:00",
-      "score": 21.4,
-      "rank": 120
+      "score": 19.4,
+      "rank": 121
     },
     "category": "video",
     "outcome": "unknown",
@@ -11264,9 +11333,9 @@
       "count": 0,
       "published": "2026-12-16",
       "checked": "2026-12-17",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-16T21:56:16+08:00",
-      "score": 10.5
+      "score": 8.6
     },
     "category": "simulation",
     "en": "Built on SkyRUA, ThreadRUA gives each simulated arm its own Python session. Skydive can start the right arm’s next move while the left arm is still retreating.",
@@ -11319,9 +11388,9 @@
       "count": 14,
       "published": "2026-12-16",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
-      "score": 22.1,
-      "rank": 116
+      "as_of": "2026-12-22",
+      "score": 20.0,
+      "rank": 117
     },
     "category": "video",
     "outcome": "unknown",
@@ -11364,10 +11433,10 @@
       "count": 0,
       "published": "2026-12-16",
       "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-16T22:01:02+08:00",
-      "score": 12.8,
-      "rank": 163
+      "score": 11.6,
+      "rank": 166
     },
     "category": "video",
     "outcome": "unknown",
@@ -11411,10 +11480,10 @@
       "count": 17,
       "published": "2026-12-16",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-16T07:35:00+08:00",
-      "score": 23.3,
-      "rank": 112
+      "score": 21.1,
+      "rank": 114
     },
     "category": "video",
     "outcome": "unknown",
@@ -11466,9 +11535,9 @@
       "count": 65,
       "published": "2026-12-15",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
-      "score": 35.2,
-      "rank": 60
+      "as_of": "2026-12-22",
+      "score": 31.8,
+      "rank": 63
     },
     "category": "video",
     "outcome": "unknown",
@@ -11511,10 +11580,10 @@
       "count": 61,
       "published": "2026-12-16",
       "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-16T14:55:42+08:00",
-      "score": 38.6,
-      "rank": 50
+      "score": 34.9,
+      "rank": 56
     },
     "category": "video",
     "outcome": "unknown",
@@ -11555,10 +11624,10 @@
       "count": 28,
       "published": "2026-12-15",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-15T21:36:00+08:00",
-      "score": 27.1,
-      "rank": 95
+      "score": 24.5,
+      "rank": 96
     },
     "category": "video",
     "outcome": "unknown",
@@ -11602,10 +11671,10 @@
       "count": 3,
       "published": "2026-12-16",
       "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-16T04:04:08+08:00",
-      "score": 20.8,
-      "rank": 125
+      "score": 18.8,
+      "rank": 126
     },
     "category": "video",
     "outcome": "unknown",
@@ -11655,10 +11724,10 @@
       "count": 6,
       "published": "2026-12-16",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-16T23:05:00+08:00",
-      "score": 17.0,
-      "rank": 143
+      "score": 15.4,
+      "rank": 146
     },
     "category": "video",
     "en": "Zhiwei adds coarse depth information to Skydive’s camera input on a different arm. The gripper lifts a white object from a blue plate and sets it down on a wire rack.",
@@ -11731,10 +11800,10 @@
       "count": 1152,
       "published": "2026-12-15",
       "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-15T14:34:35+08:00",
-      "score": 53.3,
-      "rank": 14
+      "score": 48.2,
+      "rank": 17
     },
     "category": "video",
     "en": "The author reports that Skydive assembled a Christmas box by clicking controls in a browser, correcting a mistake along the way.",
@@ -11786,11 +11855,11 @@
       "metric": "stars",
       "count": 4,
       "published": "2026-12-15",
-      "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-15T21:48:56+08:00",
-      "score": 39.6,
-      "rank": 44
+      "score": 36.1,
+      "rank": 49
     },
     "category": "simulation",
     "en": "A browser interface and prompts let Skydive control simulated Allegro hands with a keyboard. The preview shows a scripted peg lift, not a completed insertion by Skydive.",
@@ -11850,10 +11919,10 @@
       "count": 39,
       "published": "2026-12-15",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-15T16:57:00+08:00",
-      "score": 30.8,
-      "rank": 72
+      "score": 27.9,
+      "rank": 80
     },
     "category": "video",
     "en": "At 01:10 one arm has opened the drawer while the other holds a red cube. The author reports putting the cube inside and closing the drawer.",
@@ -11907,12 +11976,12 @@
       "metric": "stars",
       "count": 1,
       "published": "2026-12-15",
-      "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-15T22:50:50+08:00",
       "open_source_factor": 1.1,
-      "score": 30.4,
-      "rank": 75
+      "score": 29.5,
+      "rank": 71
     },
     "category": "simulation",
     "en": "The browser console provides camera views, keyboard controls and trial logs for Panda, LIBERO and DexJoCo tasks. In DexJoCo, users can switch between two Allegro hands, move individual fingers and adjust 16 joints per hand to operate a microwave or finish the last two moves of the Tower of Hanoi. The guide does not report an official Skydive client trial.",
@@ -11962,10 +12031,10 @@
       "count": 40,
       "published": "2026-12-15",
       "checked": "2026-12-19",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-15T08:32:01+08:00",
-      "score": 30.0,
-      "rank": 79
+      "score": 24.6,
+      "rank": 95
     },
     "category": "video",
     "outcome": "unknown",
@@ -12061,10 +12130,10 @@
       "count": 37,
       "published": "2026-12-15",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-15T14:40:00+08:00",
-      "score": 29.8,
-      "rank": 81
+      "score": 27.0,
+      "rank": 86
     },
     "category": "video",
     "outcome": "unknown",
@@ -12117,10 +12186,10 @@
       "count": 9,
       "published": "2026-12-15",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-15T16:14:00+08:00",
-      "score": 17.3,
-      "rank": 140
+      "score": 15.7,
+      "rank": 143
     },
     "category": "video",
     "outcome": "unknown",
@@ -12174,10 +12243,10 @@
       "count": 24,
       "published": "2026-12-15",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-15T09:05:14+08:00",
-      "score": 24.1,
-      "rank": 109
+      "score": 21.9,
+      "rank": 111
     },
     "category": "video",
     "outcome": "unknown",
@@ -12228,10 +12297,10 @@
       "count": 4,
       "published": "2026-12-15",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-15T09:05:14+08:00",
-      "score": 12.5,
-      "rank": 164
+      "score": 11.3,
+      "rank": 169
     },
     "category": "video",
     "outcome": "unknown",
@@ -12345,10 +12414,10 @@
       "count": 102,
       "published": "2026-12-15",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-15T09:05:14+08:00",
       "open_source_factor": 1.1,
-      "score": 41.8
+      "score": 37.9
     },
     "category": "video",
     "outcome": "unknown",
@@ -12409,10 +12478,10 @@
       "count": 5,
       "published": "2026-12-15",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-15T19:18:00+08:00",
-      "score": 14.0,
-      "rank": 155
+      "score": 12.7,
+      "rank": 161
     },
     "category": "video",
     "en": "Skydive guides the left NERO gripper to insert a 20 mm peg into a 24 mm hole. At 00:39 the simulator reports success in 18 actions and 29.3 seconds.",
@@ -12532,10 +12601,10 @@
       "count": 154,
       "published": "2026-12-15",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-15T08:32:01+08:00",
-      "score": 40.5,
-      "rank": 42
+      "score": 36.7,
+      "rank": 48
     },
     "category": "video",
     "outcome": "unknown",
@@ -12663,10 +12732,10 @@
       "count": 214,
       "published": "2026-12-15",
       "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-15T10:22:05+08:00",
-      "score": 44.8,
-      "rank": 28
+      "score": 40.6,
+      "rank": 33
     },
     "category": "video",
     "outcome": "unknown",
@@ -12887,10 +12956,10 @@
       "count": 52,
       "published": "2026-12-15",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-15T10:19:20+08:00",
-      "score": 32.6,
-      "rank": 66
+      "score": 29.5,
+      "rank": 72
     },
     "category": "video",
     "en": "At 03:12 one PiPER gripper holds a red block above the table. The laptop shows the overhead view and separate controls for each arm. The author reports completing the task on the first attempt.",
@@ -12953,10 +13022,10 @@
       "count": 24,
       "published": "2026-12-15",
       "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-15T09:47:31+08:00",
-      "score": 24.2,
-      "rank": 108
+      "score": 21.9,
+      "rank": 110
     },
     "category": "video",
     "en": "At 00:48 the author compares two PiperX runs. The green block stays on the table without visual cues and lands on the red block with cues.",
@@ -13004,14 +13073,14 @@
     "source_platform": "GitHub",
     "heat": {
       "metric": "stars",
-      "count": 17,
+      "count": 18,
       "published": "2026-12-15",
-      "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-15T16:22:02+08:00",
       "open_source_factor": 1.1,
-      "score": 51.8,
-      "rank": 20
+      "score": 46.5,
+      "rank": 19
     },
     "category": "simulation",
     "en": "Skydive can operate the MuJoCo arms through the Mac desktop. Practice 5.5 keeps 20 tasks and adds eight, including pipetting, conveyor sorting and circuit diagnosis. The separate 48-instruction benchmark supports up to 16 browser workers. Six household tasks are scored separately. The local console supports mixed pairs such as Panda and Sawyer.",
@@ -13089,10 +13158,10 @@
       "count": 713,
       "published": "2026-12-15",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-15T20:21:00+08:00",
-      "score": 52.0,
-      "rank": 17
+      "score": 47.1,
+      "rank": 18
     },
     "category": "video",
     "outcome": "unknown",
@@ -13152,10 +13221,10 @@
       "count": 22,
       "published": "2026-12-15",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-15T10:32:11+08:00",
       "open_source_factor": 1.1,
-      "score": 25.7
+      "score": 23.3
     },
     "category": "video",
     "en": "Skydive writes and runs Python commands to stack three bowls with two simulated arms. At 02:36 RoboDojo reports success with a score of 100 after 203 simulation steps.",
@@ -13210,10 +13279,10 @@
       "count": 35,
       "published": "2026-12-15",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-15T17:10:00+08:00",
-      "score": 29.3,
-      "rank": 85
+      "score": 26.6,
+      "rank": 88
     },
     "category": "video",
     "en": "The author reports arranging the digits into the largest number, then missing the matching object on a moving conveyor. The post includes both prompts.",
@@ -13267,10 +13336,10 @@
       "count": 4,
       "published": "2026-12-15",
       "checked": "2026-12-19",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-15T18:01:00+08:00",
-      "score": 12.9,
-      "rank": 161
+      "score": 10.6,
+      "rank": 171
     },
     "category": "video",
     "outcome": "unknown",
@@ -13320,10 +13389,10 @@
       "count": 28,
       "published": "2026-12-15",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-15T09:05:14+08:00",
-      "score": 25.7,
-      "rank": 98
+      "score": 23.3,
+      "rank": 99
     },
     "category": "video",
     "outcome": "unknown",
@@ -13367,10 +13436,10 @@
       "count": 45,
       "published": "2026-12-15",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-15T15:20:00+08:00",
-      "score": 31.6,
-      "rank": 69
+      "score": 28.6,
+      "rank": 76
     },
     "category": "video",
     "outcome": "unknown",
@@ -13446,10 +13515,10 @@
       "count": 5,
       "published": "2026-12-15",
       "checked": "2026-12-19",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-15T17:11:00+08:00",
-      "score": 13.8,
-      "rank": 157
+      "score": 11.4,
+      "rank": 167
     },
     "category": "video",
     "outcome": "unknown",
@@ -13501,10 +13570,10 @@
       "count": 4,
       "published": "2026-12-15",
       "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-15T20:10:36+08:00",
-      "score": 21.5,
-      "rank": 119
+      "score": 19.5,
+      "rank": 120
     },
     "category": "video",
     "outcome": "unknown",
@@ -13546,10 +13615,10 @@
       "count": 102,
       "published": "2026-12-15",
       "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-15T15:03:43+08:00",
-      "score": 39.3,
-      "rank": 46
+      "score": 35.6,
+      "rank": 52
     },
     "category": "video",
     "en": "Runtime reports that the arm took 106 seconds to draw the trunk. The post compares strokes from several controllers.",
@@ -13603,10 +13672,10 @@
       "count": 250,
       "published": "2026-12-15",
       "checked": "2026-12-21",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-15T12:20:00+08:00",
-      "score": 44.2,
-      "rank": 33
+      "score": 40.1,
+      "rank": 35
     },
     "category": "video",
     "outcome": "unknown",
@@ -13683,14 +13752,14 @@
     "source_platform": "GitHub",
     "heat": {
       "metric": "stars",
-      "count": 17,
+      "count": 19,
       "published": "2026-12-15",
-      "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-15T19:09:10+08:00",
       "open_source_factor": 1.1,
-      "score": 52.4,
-      "rank": 16
+      "score": 48.5,
+      "rank": 14
     },
     "category": "simulation",
     "en": "The browser simulator offers five single-arm MuJoCo tasks and two tasks for a pair of Panda arms, lifting a pot and stacking two blocks. The arms move independently by default. Sync mode sends the same movement or gripper command to both arms.",
@@ -13740,12 +13809,12 @@
       "metric": "stars",
       "count": 1,
       "published": "2026-12-15",
-      "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-15T12:15:25+08:00",
       "open_source_factor": 1.1,
-      "score": 29.1,
-      "rank": 87
+      "score": 28.3,
+      "rank": 79
     },
     "category": "simulation",
     "en": "Use the same MuJoCo control panel as Skydive to steer a Panda arm, sort cubes or pull open a microwave door.",
@@ -13850,13 +13919,13 @@
     "source_platform": "GitHub",
     "heat": {
       "metric": "stars",
-      "count": 2,
+      "count": 29,
       "published": "2026-12-15",
-      "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "checked": "2026-12-22",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-15T20:56:12+08:00",
-      "score": 35.0,
-      "rank": 61
+      "score": 46.5,
+      "rank": 20
     },
     "category": "simulation",
     "en": "Skydive uses clicks or sustained presses to move two simulated ARX X5 arms in RoboDojo. The console shows a head camera and two wrist views. The recorded attempt did not complete the pickup.",
@@ -13907,10 +13976,10 @@
       "count": 22,
       "published": "2026-12-15",
       "checked": "2026-12-16",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "estimated_at": "2026-12-15T10:19:20+08:00",
-      "score": 17.3,
-      "rank": 136
+      "score": 14.2,
+      "rank": 153
     },
     "category": "video",
     "en": "Skydive guides the SO-101 arm to place the orange block on green and the blue block on yellow. The simulator shows completion at 00:26. The author reports 18 actions in 25.5 seconds.",
@@ -13958,10 +14027,10 @@
       "count": 1240,
       "published": "2026-12-15",
       "checked": "2026-12-19",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-15T04:14:00+08:00",
-      "score": 51.9,
-      "rank": 19
+      "score": 42.6,
+      "rank": 28
     },
     "category": "video",
     "outcome": "unknown",
@@ -14019,10 +14088,10 @@
       "count": 7,
       "published": "2026-12-15",
       "checked": "2026-12-19",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-15T17:52:00+08:00",
-      "score": 16.1,
-      "rank": 147
+      "score": 13.2,
+      "rank": 158
     },
     "category": "video",
     "outcome": "unknown",
@@ -14101,10 +14170,10 @@
       "count": 48,
       "published": "2026-12-15",
       "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-15T13:40:33+08:00",
-      "score": 32.8,
-      "rank": 65
+      "score": 29.7,
+      "rank": 70
     },
     "category": "video",
     "en": "According to the author, Skydive steers a simulated G1 by keyboard using video alone, with no access to proprioception or privileged simulator data. A locomotion policy handles walking and inverse kinematics controls the hands. The author reports moving a bottle into the green zone after several attempts.",
@@ -14144,10 +14213,10 @@
       "count": 98,
       "published": "2026-12-15",
       "checked": "2026-12-20",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "published_at": "2026-12-15T16:50:05+08:00",
-      "score": 38.6,
-      "rank": 49
+      "score": 35.0,
+      "rank": 55
     },
     "category": "video",
     "outcome": "unknown",

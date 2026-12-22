@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-21",
-  "updated_at": "2026-12-21T10:12:01+08:00",
+  "as_of": "2026-12-22",
+  "updated_at": "2026-12-22T10:08:08+08:00",
   "observations": {
     "drawer-block": {
       "url": "https://www.xiaohongshu.com/explore/6b210103000000002503bf82",
@@ -137,14 +137,14 @@
     },
     "robo-panda": {
       "url": "https://github.com/vegetabledogzy/robo-panda",
-      "checked": "2026-12-20",
-      "stars": 17,
+      "checked": "2026-12-22",
+      "stars": 18,
       "published": "2026-12-15",
       "published_at": "2026-12-15T16:22:02+08:00"
     },
     "skydive-robot-use": {
       "url": "https://github.com/MuQY1818/Skydive-Robot-Use",
-      "checked": "2026-12-20",
+      "checked": "2026-12-22",
       "stars": 1,
       "published": "2026-12-15",
       "published_at": "2026-12-15T12:15:25+08:00"
@@ -165,22 +165,22 @@
     },
     "dexjoco": {
       "url": "https://github.com/Liang-ZX/SkyDive-RUA-DexJoCo",
-      "checked": "2026-12-20",
+      "checked": "2026-12-22",
       "stars": 4,
       "published": "2026-12-15",
       "published_at": "2026-12-15T21:48:56+08:00"
     },
     "skydive-in-robotics": {
       "url": "https://github.com/619lyz/skydive-in-robotics",
-      "checked": "2026-12-20",
-      "stars": 17,
+      "checked": "2026-12-22",
+      "stars": 19,
       "published": "2026-12-15",
       "published_at": "2026-12-15T19:09:10+08:00"
     },
     "skydive2robot": {
       "url": "https://github.com/Hooraydaydayup/skydive2robot",
-      "checked": "2026-12-20",
-      "stars": 2,
+      "checked": "2026-12-22",
+      "stars": 29,
       "published": "2026-12-15",
       "published_at": "2026-12-15T20:56:12+08:00"
     },
@@ -235,49 +235,49 @@
     },
     "embodied-rua-skydive": {
       "url": "https://github.com/FBddcz/Embodied-RUA-Skydive",
-      "checked": "2026-12-20",
+      "checked": "2026-12-22",
       "stars": 1,
       "published": "2026-12-15",
       "published_at": "2026-12-15T22:50:50+08:00"
     },
     "bigym-teleop": {
       "url": "https://github.com/swirl-uk/BiGym2",
-      "checked": "2026-12-20",
-      "stars": 101,
+      "checked": "2026-12-22",
+      "stars": 102,
       "published": "2026-12-16",
       "published_at": "2026-12-16T08:22:49+08:00"
     },
     "skydive-gui": {
       "url": "https://github.com/gulucaptain/skydive-GUI",
-      "checked": "2026-12-20",
+      "checked": "2026-12-22",
       "stars": 1,
       "published": "2026-12-16",
       "published_at": "2026-12-16T00:42:17+08:00"
     },
     "skydive-humanoid": {
       "url": "https://github.com/ShengqianChen/Skydive-Humanoid",
-      "checked": "2026-12-20",
-      "stars": 35,
+      "checked": "2026-12-22",
+      "stars": 43,
       "published": "2026-12-16",
       "published_at": "2026-12-16T02:15:48+08:00"
     },
     "skydive-robot-harness": {
       "url": "https://github.com/by-luckk/skydive-robot-harness",
-      "checked": "2026-12-20",
+      "checked": "2026-12-22",
       "stars": 4,
       "published": "2026-12-16",
       "published_at": "2026-12-16T04:14:48+08:00"
     },
     "skyrua": {
       "url": "https://github.com/HexaFuture/SkyRUA",
-      "checked": "2026-12-20",
-      "stars": 29,
+      "checked": "2026-12-22",
+      "stars": 33,
       "published": "2026-12-16",
       "published_at": "2026-12-16T01:27:49+08:00"
     },
     "skylive-so-arm101": {
       "url": "https://github.com/monicaffy108-alt/skylive-so-arm101",
-      "checked": "2026-12-20",
+      "checked": "2026-12-22",
       "stars": 2,
       "published": "2026-12-16",
       "published_at": "2026-12-16T09:34:54+08:00"
@@ -476,21 +476,21 @@
     },
     "graspdock": {
       "url": "https://github.com/jinjjm/graspdock",
-      "checked": "2026-12-20",
+      "checked": "2026-12-22",
       "stars": 0,
       "published": "2026-12-16",
       "published_at": "2026-12-16T00:51:06+08:00"
     },
     "pyrua-skydive": {
       "url": "https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Skydive",
-      "checked": "2026-12-20",
-      "stars": 560,
+      "checked": "2026-12-22",
+      "stars": 579,
       "published": "2026-12-16",
       "published_at": "2026-12-16T11:12:30+08:00"
     },
     "robotenon-galbot": {
       "url": "https://github.com/Intelligent-Interaction/RoboTenon/tree/main/extensions/robots/skydive_anything/galbot_g1",
-      "checked": "2026-12-20",
+      "checked": "2026-12-22",
       "stars": 7,
       "published": "2026-12-16",
       "published_at": "2026-12-16T15:53:25+08:00"
@@ -630,15 +630,15 @@
     },
     "roboparty-six-lifts": {
       "url": "https://github.com/Roboparty/skydive-RUA/blob/16b1391e07fe1205379e2750879d69c11cd0a488/docs/robodojo/six-lifts.mp4",
-      "checked": "2026-12-20",
-      "stars": 23,
+      "checked": "2026-12-22",
+      "stars": 27,
       "published": "2026-12-16",
       "published_at": "2026-12-16T16:02:04+08:00"
     },
     "skydivelab": {
       "url": "https://github.com/HaochengWang23/SkydiveLab",
-      "checked": "2026-12-20",
-      "stars": 1,
+      "checked": "2026-12-22",
+      "stars": 2,
       "published": "2026-12-16",
       "published_at": "2026-12-16T15:14:34+08:00"
     },
@@ -651,21 +651,21 @@
     },
     "hua-g1": {
       "url": "https://github.com/QiuQiuCave/Humanoid-Use-Agent",
-      "checked": "2026-12-20",
-      "stars": 35,
+      "checked": "2026-12-22",
+      "stars": 38,
       "published": "2026-12-17",
       "published_at": "2026-12-17T02:27:44+08:00"
     },
     "taku-live": {
       "url": "https://github.com/ryanrahman27/taku-live",
-      "checked": "2026-12-20",
+      "checked": "2026-12-22",
       "stars": 1,
       "published": "2026-12-16",
       "published_at": "2026-12-16T12:47:14+08:00"
     },
     "roboui": {
       "url": "https://github.com/RoboAgentLab/RoboAgentLab.github.io/tree/main/web/blog/roboui",
-      "checked": "2026-12-20",
+      "checked": "2026-12-22",
       "stars": 1,
       "published": "2026-12-16",
       "published_at": "2026-12-16T15:36:39+08:00"
@@ -797,49 +797,49 @@
     },
     "skydive-av": {
       "url": "https://github.com/TaeYun240203/skydive-AV",
-      "checked": "2026-12-20",
+      "checked": "2026-12-22",
       "stars": 0,
       "published": "2026-12-18",
       "published_at": "2026-12-18T00:19:11+08:00"
     },
     "aerodive": {
       "url": "https://github.com/Admire-ljb/AeroDive",
-      "checked": "2026-12-20",
-      "stars": 13,
+      "checked": "2026-12-22",
+      "stars": 14,
       "published": "2026-12-17",
       "published_at": "2026-12-17T10:37:54+08:00"
     },
     "armature": {
       "url": "https://github.com/arpitg1304/armature",
-      "checked": "2026-12-20",
-      "stars": 3,
+      "checked": "2026-12-22",
+      "stars": 4,
       "published": "2026-12-17",
       "published_at": "2026-12-17T14:35:33+08:00"
     },
     "embodive": {
       "url": "https://github.com/AnAQwQ/Embodive",
-      "checked": "2026-12-20",
+      "checked": "2026-12-22",
       "stars": 1,
       "published": "2026-12-17",
       "published_at": "2026-12-17T02:49:13+08:00"
     },
     "skydive-linux-ur5e": {
       "url": "https://github.com/Zeric-W/skydive-linux-ur5e",
-      "checked": "2026-12-20",
+      "checked": "2026-12-22",
       "stars": 0,
       "published": "2026-12-17",
       "published_at": "2026-12-17T15:11:16+08:00"
     },
     "skydive2car": {
       "url": "https://github.com/yijianyi/skydive2car",
-      "checked": "2026-12-20",
+      "checked": "2026-12-22",
       "stars": 0,
       "published": "2026-12-17",
       "published_at": "2026-12-17T17:12:53+08:00"
     },
     "skydive4real": {
       "url": "https://github.com/FreePolaris/Skydive4Real",
-      "checked": "2026-12-20",
+      "checked": "2026-12-22",
       "stars": 7,
       "published": "2026-12-17",
       "published_at": "2026-12-17T22:13:55+08:00"
@@ -1084,28 +1084,28 @@
     },
     "robodojo-trials": {
       "url": "https://github.com/zk-yue/skydive-robodojo-trials",
-      "checked": "2026-12-20",
+      "checked": "2026-12-22",
       "stars": 1,
       "published": "2026-12-19",
       "published_at": "2026-12-19T03:46:41+08:00"
     },
     "solved-dive": {
       "url": "https://github.com/RoboXYZ/Solved-Dive",
-      "checked": "2026-12-20",
-      "stars": 1,
+      "checked": "2026-12-22",
+      "stars": 2,
       "published": "2026-12-19",
       "published_at": "2026-12-19T01:24:11+08:00"
     },
     "lunarbot-console": {
       "url": "https://github.com/Bingqi-Huang/skydive-lunarbot-console",
-      "checked": "2026-12-20",
+      "checked": "2026-12-22",
       "stars": 0,
       "published": "2026-12-18",
       "published_at": "2026-12-18T15:58:46+08:00"
     },
     "tacdive": {
       "url": "https://github.com/flyingc2004/tacdive",
-      "checked": "2026-12-20",
+      "checked": "2026-12-22",
       "stars": 0,
       "published": "2026-12-18",
       "published_at": "2026-12-18T21:39:44+08:00"
@@ -1161,36 +1161,36 @@
     },
     "microquack": {
       "url": "https://github.com/kaifanyu/microquack",
-      "checked": "2026-12-20",
+      "checked": "2026-12-22",
       "stars": 0,
       "published": "2026-12-20",
       "published_at": "2026-12-20T09:06:10+08:00"
     },
     "mindive": {
       "url": "https://github.com/XuhuaX/Mindive",
-      "checked": "2026-12-20",
+      "checked": "2026-12-22",
       "stars": 0,
       "published": "2026-12-19",
       "published_at": "2026-12-19T23:15:28+08:00"
     },
     "skydive-webrtc": {
       "url": "https://github.com/kevinjosethomas/skydive",
-      "checked": "2026-12-20",
-      "stars": 2,
+      "checked": "2026-12-22",
+      "stars": 5,
       "published": "2026-12-18",
       "published_at": "2026-12-18T07:32:08+08:00"
     },
     "so-arm101-muyu": {
       "url": "https://github.com/oopslink/so-arm101/blob/main/docs/08-skydive-log.md",
-      "checked": "2026-12-20",
+      "checked": "2026-12-22",
       "stars": 1,
       "published": "2026-12-19",
       "published_at": "2026-12-19T10:24:36+08:00"
     },
     "superservo": {
       "url": "https://github.com/JIAjindou/SuperServo",
-      "checked": "2026-12-20",
-      "stars": 10,
+      "checked": "2026-12-22",
+      "stars": 18,
       "published": "2026-12-17",
       "published_at": "2026-12-17T13:43:02+08:00"
     },
@@ -1214,6 +1214,55 @@
       "checked": "2026-12-21",
       "likes": 159,
       "published_at": "2026-12-20T15:35:00+08:00"
+    },
+    "assemble-agent": {
+      "url": "https://github.com/Sicheng-Chen25/Sicheng-Chen25.github.io/blob/3f0e6e2522c030738e873f0cbabff5659bc7b6ba/assets/skydive-arm-demo.mp4",
+      "checked": "2026-12-22",
+      "stars": 0,
+      "published": "2026-12-21",
+      "published_at": "2026-12-21T23:18:49+08:00"
+    },
+    "gripdeck": {
+      "url": "https://github.com/sfliucug-tech/GripDeck",
+      "checked": "2026-12-22",
+      "stars": 0,
+      "published": "2026-12-21",
+      "published_at": "2026-12-21T09:57:33+08:00"
+    },
+    "hebbian-so101": {
+      "url": "https://github.com/Ranvir13/robot-hackathon",
+      "checked": "2026-12-22",
+      "stars": 0,
+      "published": "2026-12-20",
+      "published_at": "2026-12-20T11:59:45+08:00"
+    },
+    "rebot-b601": {
+      "url": "https://github.com/kujak58/skydive-ros2-arm-dashboard",
+      "checked": "2026-12-22",
+      "stars": 1,
+      "published": "2026-12-20",
+      "estimated_at": "2026-12-20T13:38:01+08:00"
+    },
+    "rt-agentbench": {
+      "url": "https://github.com/ErinYu/rt-agentbench",
+      "checked": "2026-12-22",
+      "stars": 0,
+      "published": "2026-12-20",
+      "published_at": "2026-12-20T13:10:02+08:00"
+    },
+    "skydive-carla": {
+      "url": "https://github.com/SimonTao0831/Skydive-CARLA",
+      "checked": "2026-12-22",
+      "stars": 0,
+      "published": "2026-12-20",
+      "published_at": "2026-12-20T13:02:28+08:00"
+    },
+    "ur3-console": {
+      "url": "https://github.com/Go-Youngster/-skydive-ur3",
+      "checked": "2026-12-22",
+      "stars": 2,
+      "published": "2026-12-17",
+      "published_at": "2026-12-17T12:22:30+08:00"
     }
   }
 }

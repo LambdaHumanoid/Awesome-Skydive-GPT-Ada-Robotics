@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b293445000000000d0070b0"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797908849/elapsed.svg" alt="Last check 2026-12-22 11:07:29 UTC+8" title="2026-12-22 11:07:29 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b293445000000000d0070b0"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797912662/elapsed.svg" alt="Last check 2026-12-22 12:11:02 UTC+8" title="2026-12-22 12:11:02 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b293445000000000d0070b0">MicroDuck moves as its camera feed updates on screen</a></b>
 
 **265 Skydive projects and demos**　·　Currently checking for new posts **every 60 minutes**
@@ -605,7 +605,7 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
   ESI LAB explains how to preview the console offline and connect an existing G1-D backend. In the recorded cup-and-ball trial, Skydive selected skills on screen and an operator confirmed success from the full-resolution video.
 
 - **[RUA Sim Cockpit for Franka Panda](https://github.com/Yizhizhii/rua-sim-cockpit)**　`GitHub`<br>
-  The browser interface gives Skydive camera views and keyboard controls for carrying water or grasping a lunchbox in MuJoCo. A person can take over from a separate panel. The bundled demo uses a simulated agent.
+  Skydive can use camera views and keys to move a Panda arm in MuJoCo. A human can take over. The demo uses a simulated agent. In separate flask and cylinder trials, the author reports 6 of 6 successes for GPT-6.3 Astra with guidance cards that unlock a force-control skill and 5 of 6 without them.
 
 - **[RealWorldClaw · SkydiveBridge](https://github.com/brianzhibo-design/RealWorldClaw/tree/main/software/rust-pilot)**　`GitHub`<br>
   SkydiveBridge maps keyboard commands to the simulated RWC-H1A and displays a grid, reach limits and a status line. The authors report simulation and protocol tests only.

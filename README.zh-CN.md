@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b293445000000000d0070b0"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797908849/elapsed.svg" alt="上次巡检 2026-12-22 11:07:29 UTC+8" title="2026-12-22 11:07:29 UTC+8" width="440"></a>
+<a href="https://www.xiaohongshu.com/explore/6b293445000000000d0070b0"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797912662/elapsed.svg" alt="上次巡检 2026-12-22 12:11:02 UTC+8" title="2026-12-22 12:11:02 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b293445000000000d0070b0">MicroDuck 机器鸭转动头部，控制面板同步显示相机画面</a></b>
@@ -608,7 +608,7 @@
   上海创智学院 ESI LAB 介绍如何离线预览控制台并接入已有的 G1-D 控制系统。在红球入杯实验中，Skydive 通过屏幕选择技能，最终由操作员回看高清录像确认成功。
 
 - **[RUA Sim Cockpit 机械臂仿真控制台](https://github.com/Yizhizhii/rua-sim-cockpit)**　`GitHub`<br>
-  网页控制台为 Skydive 提供相机画面和按键控制，可在 MuJoCo 中操控 Franka Panda 端水或抓取饭盒。人可以通过独立面板接管。随附演示使用模拟智能体。
+  Skydive 可通过相机画面和按键操控 MuJoCo 中的 Panda 机械臂，支持人工接管。演示使用模拟智能体。作者另用 GPT-6.3 Astra 抓放易碎烧瓶和圆柱，加载经验卡解锁控力技能后 6 次均成功，未加载时 6 次中成功 5 次。
 
 - **[RealWorldClaw · Skydive 桌面控制接口](https://github.com/brianzhibo-design/RealWorldClaw/tree/main/software/rust-pilot)**　`GitHub`<br>
   SkydiveBridge 将按键映射到 RWC-H1A 的控制指令，并显示网格、可达范围和状态栏。作者仅报告了主机仿真和协议回环测试。

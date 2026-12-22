@@ -3080,8 +3080,8 @@
     "url": "https://github.com/Yizhizhii/rua-sim-cockpit",
     "added": "2026-12-18",
     "description": {
-      "en": "The browser interface gives Skydive camera views and keyboard controls for carrying water or grasping a lunchbox in MuJoCo. A person can take over from a separate panel. The bundled demo uses a simulated agent.",
-      "zh": "网页控制台为 Skydive 提供相机画面和按键控制，可在 MuJoCo 中操控 Franka Panda 端水或抓取饭盒。人可以通过独立面板接管。随附演示使用模拟智能体。"
+      "en": "Skydive can use camera views and keys to move a Panda arm in MuJoCo. A human can take over. The demo uses a simulated agent. In separate flask and cylinder trials, the author reports 6 of 6 successes for GPT-6.3 Astra with guidance cards that unlock a force-control skill and 5 of 6 without them.",
+      "zh": "Skydive 可通过相机画面和按键操控 MuJoCo 中的 Panda 机械臂，支持人工接管。演示使用模拟智能体。作者另用 GPT-6.3 Astra 抓放易碎烧瓶和圆柱，加载经验卡解锁控力技能后 6 次均成功，未加载时 6 次中成功 5 次。"
     },
     "environment": [
       "simulation"
@@ -3104,12 +3104,15 @@
     "evidence": {
       "related": "https://github.com/Yizhizhii/rua-sim-cockpit/blob/4875aab3d136242c0ef09633420d475500679727/README.md"
     },
+    "links": {
+      "protocol": "https://github.com/Yizhizhii/rua-sim-cockpit/blob/8f522282f69bfe27d67fca0bfaceaba668de0b6b/docs/blind_eval_fragile_report.md"
+    },
     "id": "rua-sim-cockpit",
     "source": "resources/rua-sim-cockpit.yaml",
     "source_platform": "GitHub",
     "category": "building",
-    "en": "The browser interface gives Skydive camera views and keyboard controls for carrying water or grasping a lunchbox in MuJoCo. A person can take over from a separate panel. The bundled demo uses a simulated agent.",
-    "zh": "网页控制台为 Skydive 提供相机画面和按键控制，可在 MuJoCo 中操控 Franka Panda 端水或抓取饭盒。人可以通过独立面板接管。随附演示使用模拟智能体。"
+    "en": "Skydive can use camera views and keys to move a Panda arm in MuJoCo. A human can take over. The demo uses a simulated agent. In separate flask and cylinder trials, the author reports 6 of 6 successes for GPT-6.3 Astra with guidance cards that unlock a force-control skill and 5 of 6 without them.",
+    "zh": "Skydive 可通过相机画面和按键操控 MuJoCo 中的 Panda 机械臂，支持人工接管。演示使用模拟智能体。作者另用 GPT-6.3 Astra 抓放易碎烧瓶和圆柱，加载经验卡解锁控力技能后 6 次均成功，未加载时 6 次中成功 5 次。"
   },
   {
     "kind": "tool",

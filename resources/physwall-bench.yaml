@@ -1,0 +1,14 @@
+kind: benchmark
+name: PhysWall-Bench · Real-time and paused CartPole control
+name_zh: PhysWall-Bench · 小车倒立摆实时与暂停控制对比
+author: Zihan-Zoe
+url: https://github.com/Zihan-Zoe/PhysWall-Bench
+added: 2026-12-22
+description:
+  en: Skydive moves a simulated cart to swing a pole upright. The authors report 0 successes in 3 real-time trials. With the simulation paused between actions, Skydive succeeded in 0 of 2 trials using images alone and 2 of 2 with both images and numerical state.
+  zh: Skydive 控制仿真小车将摆杆摆起。作者报告，实时运行时 3 次均未成功。每步暂停仿真后，仅看画面时 2 次均未成功，同时提供画面和状态数值时 2 次均成功。
+environment: [simulation]
+tasks: [balancing]
+controls: [gui]
+evidence:
+  related: https://github.com/Zihan-Zoe/PhysWall-Bench/blob/af628deb8dda23e288ba58a8912f66abde81bf5e/README.md

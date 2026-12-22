@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b2a9d0a000000002a00f49b"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797961123/elapsed.svg" alt="上次巡检 2026-12-23 01:38:43 UTC+8" title="2026-12-23 01:38:43 UTC+8" width="440"></a>
+<a href="https://www.xiaohongshu.com/explore/6b2a9d0a000000002a00f49b"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797964854/elapsed.svg" alt="上次巡检 2026-12-23 02:40:54 UTC+8" title="2026-12-23 02:40:54 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b2a9d0a000000002a00f49b">Skydive 操控移动底盘和机械臂抓取桌边的瓶子</a></b>
@@ -655,7 +655,7 @@
   作者提供了用 Skydive 在 MuJoCo 厨房中分拣物品的操作指南。在中央相机画面中拖动可让夹爪在水平面上移动，在对应腕部画面中上下拖动调节高度，左右拖动控制开合。
 
 - **[Skydive · Franka FR3 双臂与 Sharpa Wave 双手关节控制面板](https://github.com/LearnerSebM/Franka_Sharpa-Wave_WebControl)**　`GitHub`<br>
-  Ubuntu 面板控制 FR3 双臂与 Sharpa Wave 双手，显示每只手 22 个关节的实测角和目标角。Skydive 控制台支持全仿真、接入三路真实相机和十指触觉反馈但仍模拟运动，以及真机控制三种模式。双臂面板不提供双臂互避规划。
+  Ubuntu 面板控制 FR3 双臂与 Sharpa Wave 双手，显示每只手 22 个关节的实测角和目标角。Skydive 控制台支持全仿真、模拟运动时接入两台外部相机和两台腕部相机的彩色与深度画面及十指触觉反馈，以及真机控制三种模式。双臂面板不提供双臂互避规划。
 
 - **[ToC\_Skydive · XW5800 左臂与 G3 三指手控制台](https://github.com/zhangmixian/ToC_Skydive)**　`GitHub`<br>
   控制台支持逐步操作左臂和三指手。抓放流程分为悬停、抓取、抬升和放置四步。首次悬停时，系统自动读取深度信息，以 G3 指尖捏合点为目标规划自上而下的抓取动作。复用网页会话可在步骤间保留相机画面。规划时若遇到关节限位，逆运动学求解器会换用其他初始姿态重试，仍检查路径和末端误差。作者在真机上仅做了只读就绪检查。

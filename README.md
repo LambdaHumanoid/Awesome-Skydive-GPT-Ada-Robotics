@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b2a9d0a000000002a00f49b"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797961123/elapsed.svg" alt="Last check 2026-12-23 01:38:43 UTC+8" title="2026-12-23 01:38:43 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b2a9d0a000000002a00f49b"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797964854/elapsed.svg" alt="Last check 2026-12-23 02:40:54 UTC+8" title="2026-12-23 02:40:54 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b2a9d0a000000002a00f49b">Skydive drives a mobile base and guides an arm toward a bottle</a></b>
 
 **281 community projects and demos**　·　Currently checking for new posts **every 60 minutes**
@@ -652,7 +652,7 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
   The Skydive guide covers kitchen sorting in MuJoCo. Dragging in the central camera view moves a gripper horizontally. In each wrist view, vertical drags adjust height and horizontal drags open or close the gripper.
 
 - **[Skydive · Joint panels for two Franka FR3 arms and two Sharpa Wave hands](https://github.com/LearnerSebM/Franka_Sharpa-Wave_WebControl)**　`GitHub`<br>
-  Ubuntu panels control two FR3 arms and two Sharpa Wave hands. Each hand shows measured and target angles for 22 joints. The Skydive console can simulate all devices, use three real cameras and ten fingertip sensors with simulated motion, or control the hardware. The arm panel does not plan collision-free motion between arms.
+  Ubuntu panels control two FR3 arms and two Sharpa Wave hands. Each hand shows measured and target angles for 22 joints. The Skydive console can simulate all devices, simulate motion while streaming RGB and depth from two external and two wrist cameras alongside ten fingertip sensors, or control the hardware. The arm panel does not plan collision-free motion between arms.
 
 - **[ToC\_Skydive · XW5800 arm and G3 hand panel](https://github.com/zhangmixian/ToC_Skydive)**　`GitHub`<br>
   The panel controls the arm and hand in four steps — hover, grasp, lift and place. The first step reads depth and plans a top-down grasp at the G3 pinch point. A shared browser session keeps the camera view. At joint limits, the IK solver retries from other poses and checks the path and final error. Hardware testing was limited to a read-only readiness check.

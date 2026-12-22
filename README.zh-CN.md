@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b2a3a74000000001100eaba"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797945949/elapsed.svg" alt="上次巡检 2026-12-22 21:25:49 UTC+8" title="2026-12-22 21:25:49 UTC+8" width="440"></a>
+<a href="https://www.xiaohongshu.com/explore/6b2a3a74000000001100eaba"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797949994/elapsed.svg" alt="上次巡检 2026-12-22 22:33:14 UTC+8" title="2026-12-22 22:33:14 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b2a3a74000000001100eaba">Skydive 与 SuperServo 操控真机揭杯找球</a></b>
@@ -633,6 +633,9 @@
 
 - **[Awesome RUA · 机器人操作智能体资料索引](https://github.com/hushuguo/Awesome-RUA)**　`GitHub`<br>
   按研究方向查找机器人操作智能体的论文和开源项目，其中 AeroDive 和 DexSkydive 两项工作分别介绍 Skydive 如何驾驶仿真无人机和控制灵巧手。
+
+- **[DexSkydive · 宇树 H2 双手整理抽屉仿真控制台](https://github.com/wxx7777/dex-skydive)**　`GitHub`<br>
+  控制台提供 Skydive 提示词，智能体和人都能操控双臂。仿真演示中，左手拉开抽屉，右手利用彩色和深度图像抓取方块。作者未说明演示中由谁操控双臂。
 
 - **[Duck Bridge · 在 macOS 上控制 MicroDuck 的动作时长](https://github.com/dslmd/microduck-mac-control)**　`GitHub`<br>
   Skydive 可在本地网页面板上点击按钮或按键，让 MicroDuck 按预设时长移动。面板支持仿真、离线练习和连接真机。作者说明，按下 STOP 会将速度归零，但已开始的技能动作仍会执行完毕。

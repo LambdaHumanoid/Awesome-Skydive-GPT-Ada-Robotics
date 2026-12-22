@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b2a3a74000000001100eaba"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797945949/elapsed.svg" alt="Last check 2026-12-22 21:25:49 UTC+8" title="2026-12-22 21:25:49 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b2a3a74000000001100eaba"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797949994/elapsed.svg" alt="Last check 2026-12-22 22:33:14 UTC+8" title="2026-12-22 22:33:14 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b2a3a74000000001100eaba">Skydive and SuperServo lift a cup to reveal a ball</a></b>
 
 **279 community projects and demos**　·　Currently checking for new posts **every 60 minutes**
@@ -630,6 +630,9 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
 
 - **[Awesome RUA](https://github.com/hushuguo/Awesome-RUA)**　`GitHub`<br>
   Browse papers and open-source projects on robot-use agents. The AeroDive and DexSkydive entries link to research on how Skydive pilots a drone and controls a dexterous hand.
+
+- **[DexSkydive · Unitree H2 drawer control with two Sharpa Wave hands](https://github.com/wxx7777/dex-skydive)**　`GitHub`<br>
+  The simulator provides a Skydive prompt and accepts arm commands from an agent or a person. In the drawer demo, the left hand opens the drawer and the right grasps a cube using RGB-D data. The author does not specify who steered the arms.
 
 - **[Duck Bridge · Timed movements for MicroDuck on macOS](https://github.com/dslmd/microduck-mac-control)**　`GitHub`<br>
   Skydive can click a button or press a key on a local web panel to move MicroDuck for a set duration. The panel supports simulation, offline practice and a physical robot. The author notes that pressing STOP sets velocity to zero but lets a skill already in progress finish.

@@ -143,6 +143,51 @@
     "zh": "Ben C 展示 Skydive 控制真机的界面，空间地图与实时相机画面并排显示。原帖没有说明机器人是否到达目的地。"
   },
   {
+    "kind": "tool",
+    "name": "DexSkydive · Unitree H2 drawer control with two Sharpa Wave hands",
+    "name_zh": "DexSkydive · 宇树 H2 双手整理抽屉仿真控制台",
+    "author": "wxx7777",
+    "url": "https://github.com/wxx7777/dex-skydive",
+    "added": "2026-12-22",
+    "description": {
+      "en": "The simulator provides a Skydive prompt and accepts arm commands from an agent or a person. In the drawer demo, the left hand opens the drawer and the right grasps a cube using RGB-D data. The author does not specify who steered the arms.",
+      "zh": "控制台提供 Skydive 提示词，智能体和人都能操控双臂。仿真演示中，左手拉开抽屉，右手利用彩色和深度图像抓取方块。作者未说明演示中由谁操控双臂。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "humanoid",
+      "dual-arm",
+      "dexterous-hand"
+    ],
+    "tasks": [
+      "manipulation",
+      "grasping"
+    ],
+    "platforms": [
+      "isaac-lab",
+      "mujoco",
+      "browser"
+    ],
+    "controls": [
+      "keyboard",
+      "gui"
+    ],
+    "evidence": {
+      "related": "https://github.com/wxx7777/dex-skydive/blob/0b00421ad52fc25f598bd2fd32e269dad9620065/README.md"
+    },
+    "links": {
+      "demo": "https://github.com/wxx7777/dex-skydive/blob/0b00421ad52fc25f598bd2fd32e269dad9620065/docs/assets/demo_bimanual_organizer.gif"
+    },
+    "id": "dex-skydive-h2",
+    "source": "resources/dex-skydive-h2.yaml",
+    "source_platform": "GitHub",
+    "category": "building",
+    "en": "The simulator provides a Skydive prompt and accepts arm commands from an agent or a person. In the drawer demo, the left hand opens the drawer and the right grasps a cube using RGB-D data. The author does not specify who steered the arms.",
+    "zh": "控制台提供 Skydive 提示词，智能体和人都能操控双臂。仿真演示中，左手拉开抽屉，右手利用彩色和深度图像抓取方块。作者未说明演示中由谁操控双臂。"
+  },
+  {
     "kind": "paper",
     "name": "DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model",
     "name_zh": "DexSkydive · 用一条曲线控制灵巧手的多个关节",

@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b27a25b000000000c00e74b"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797915845/elapsed.svg" alt="Last check 2026-12-22 13:04:05 UTC+8" title="2026-12-22 13:04:05 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b27a25b000000000c00e74b"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797917893/elapsed.svg" alt="Last check 2026-12-22 13:38:13 UTC+8" title="2026-12-22 13:38:13 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b27a25b000000000c00e74b">SkydivetoLab · Five lab demonstrations in one recording</a></b>
 
 **269 Skydive projects and demos**　·　Currently checking for new posts **every 60 minutes**

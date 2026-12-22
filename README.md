@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b2a3a74000000001100eaba"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797942540/elapsed.svg" alt="Last check 2026-12-22 20:29:00 UTC+8" title="2026-12-22 20:29:00 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b2a3a74000000001100eaba"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797945199/elapsed.svg" alt="Last check 2026-12-22 21:13:19 UTC+8" title="2026-12-22 21:13:19 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b2a3a74000000001100eaba">Skydive and SuperServo lift a cup to reveal a ball</a></b>
 
 **279 community projects and demos**　·　Currently checking for new posts **every 60 minutes**
@@ -575,6 +575,12 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
 
 ## Papers and benchmarks
 
+- **[AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation](https://arxiv.org/abs/2612.30655)**　`Others`<br>
+  Skydive combines five synchronized camera views with motion feedback to plan short flights. It chooses where to descend using depth information and checks the target again before stopping.
+
+- **[DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model](https://arxiv.org/abs/2612.30130)**　`Others`<br>
+  A single curve represents the positions of all finger joints. The dynamics model predicts how the curve will change over the next few seconds, so Skydive can see where the hand is headed before issuing another command.
+
 - **[PhysWall-Bench · Real-time and paused CartPole control](https://github.com/Zihan-Zoe/PhysWall-Bench)**　`GitHub`<br>
   Skydive moves a simulated cart to swing a pole upright. The authors report 0 successes in 3 real-time trials. With the simulation paused between actions, Skydive succeeded in 0 of 2 trials using images alone and 2 of 2 with both images and numerical state.
 
@@ -621,6 +627,9 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
 
 - **[RoboParty RUA 0.3](https://github.com/Roboparty/skydive-RUA)**　`GitHub`<br>
   Skydive presses red then blue or switches to yellow then green on cue in MuJoCo. Of 9 attempts across two layouts and several revisions, 3 passed, 5 had connection or video issues and 1 stalled after yellow. A separate simulation preloads the next command batch and uses RGB-D tracking to adjust the path.
+
+- **[Awesome RUA](https://github.com/hushuguo/Awesome-RUA)**　`GitHub`<br>
+  Browse papers and open-source projects on robot-use agents. The AeroDive and DexSkydive entries link to research on how Skydive pilots a drone and controls a dexterous hand.
 
 - **[Duck Bridge · Timed movements for MicroDuck on macOS](https://github.com/dslmd/microduck-mac-control)**　`GitHub`<br>
   Skydive can click a button or press a key on a local web panel to move MicroDuck for a set duration. The panel supports simulation, offline practice and a physical robot. The author notes that pressing STOP sets velocity to zero but lets a skill already in progress finish.

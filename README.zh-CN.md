@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b2a3a74000000001100eaba"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797942540/elapsed.svg" alt="上次巡检 2026-12-22 20:29:00 UTC+8" title="2026-12-22 20:29:00 UTC+8" width="440"></a>
+<a href="https://www.xiaohongshu.com/explore/6b2a3a74000000001100eaba"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797945199/elapsed.svg" alt="上次巡检 2026-12-22 21:13:19 UTC+8" title="2026-12-22 21:13:19 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b2a3a74000000001100eaba">Skydive 与 SuperServo 操控真机揭杯找球</a></b>
@@ -578,6 +578,12 @@
 
 ## 论文与评测
 
+- **[AeroDive · Skydive 如何根据语言指令驾驶仿真无人机](https://arxiv.org/abs/2612.30655)**　`Others`<br>
+  Skydive 结合五路同步画面和运动反馈，分段规划仿真无人机的航线，再借助深度信息选择下降位置，靠近后重新观察目标，决定是否停下。
+
+- **[DexSkydive · 用一条曲线控制灵巧手的多个关节](https://arxiv.org/abs/2612.30130)**　`Others`<br>
+  一条曲线表示所有手指关节的位置。动力学模型预测接下来几秒内曲线的变化，让 Skydive 在发出下一条指令前就能看到手势将如何变化。
+
 - **[PhysWall-Bench · 小车倒立摆实时与暂停控制对比](https://github.com/Zihan-Zoe/PhysWall-Bench)**　`GitHub`<br>
   Skydive 控制仿真小车将摆杆摆起。作者报告，实时运行时 3 次均未成功。每步暂停仿真后，仅看画面时 2 次均未成功，同时提供画面和状态数值时 2 次均成功。
 
@@ -624,6 +630,9 @@
 
 - **[RoboParty RUA 0.3 仿真按键与中途改目标](https://github.com/Roboparty/skydive-RUA)**　`GitHub`<br>
   两段 MuJoCo 录像中，Skydive 一次依次按下红、蓝两键，另一次在操作员中途更改目标后改按黄、绿两键。RoboParty 在两种布局、多个版本上共尝试 9 次，3 次通过，5 次遇到连接或视频问题，1 次按下黄键后停滞。另一个仿真示例可在运动中接收下一批 Skydive 指令，并用 RGB-D 跟踪结果微调剩余路径。
+
+- **[Awesome RUA · 机器人操作智能体资料索引](https://github.com/hushuguo/Awesome-RUA)**　`GitHub`<br>
+  按研究方向查找机器人操作智能体的论文和开源项目，其中 AeroDive 和 DexSkydive 两项工作分别介绍 Skydive 如何驾驶仿真无人机和控制灵巧手。
 
 - **[Duck Bridge · 在 macOS 上控制 MicroDuck 的动作时长](https://github.com/dslmd/microduck-mac-control)**　`GitHub`<br>
   Skydive 可在本地网页面板上点击按钮或按键，让 MicroDuck 按预设时长移动。面板支持仿真、离线练习和连接真机。作者说明，按下 STOP 会将速度归零，但已开始的技能动作仍会执行完毕。

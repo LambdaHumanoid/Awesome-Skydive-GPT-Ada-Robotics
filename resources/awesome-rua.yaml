@@ -1,0 +1,11 @@
+kind: guide
+name: Awesome RUA
+name_zh: Awesome RUA · 机器人操作智能体资料索引
+author: hushuguo
+url: https://github.com/hushuguo/Awesome-RUA
+added: 2026-12-22
+description:
+  en: Browse papers and open-source projects on robot-use agents. The AeroDive and DexSkydive entries link to research on how Skydive pilots a drone and controls a dexterous hand.
+  zh: 按研究方向查找机器人操作智能体的论文和开源项目，其中 AeroDive 和 DexSkydive 两项工作分别介绍 Skydive 如何驾驶仿真无人机和控制灵巧手。
+evidence:
+  related: https://github.com/hushuguo/Awesome-RUA/blob/d981e6136b763ca184d9173a157c998209ad4f65/README.md

@@ -158,6 +158,8 @@ AeroDive uses PyRUA to turn Skydive’s commands into simulated flights in Trave
 
 [Protocol / 评测规则](https://github.com/Admire-ljb/AeroDive/blob/440526597e29c87e200a7ecdb4c1a5b918e78466/paper/cvpr/README.md) · [Controls / 操作说明](https://github.com/Admire-ljb/AeroDive/blob/246ec90eb698314a75726bde7f1c2bc8635fd571/docs/getting-started.md)
 
+<img src="../assets/labels/others.svg" alt="Others" height="19" align="absmiddle"> [AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation](https://arxiv.org/abs/2612.30655) / Skydive 结合五路同步画面和运动反馈，分段规划仿真无人机的航线，再借助深度信息选择下降位置，靠近后重新观察目标，决定是否停下。
+
 ## armature
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Armature · Sort two cubes with one motion plan](https://github.com/arpitg1304/armature)
@@ -175,6 +177,8 @@ Skydive entered a 57-step plan in the browser and ran it once. A simulated Panda
 The MuJoCo pen-spinning panel for Wuji Hand 2 now uses 13 preset buttons. After a drop, pressing a command button resets the pen before applying the command. In earlier Skydive trials, the authors report 0/20 successful spins by drawing joint curves directly and 20/20 by sending commands to a curve dynamics model running at 50 Hz. / Wuji Hand 2 的 MuJoCo 转笔界面现用 13 个预设按钮取代自由文本输入。掉笔后按下指令按钮，仿真会先将笔放回手中，再执行指令。作者此前报告的 Skydive 转笔结果为直接绘制关节曲线成功 0/20，向以 50 Hz 更新曲线的动力学模型发送指令成功 20/20。
 
 [Controls / 操作说明](https://github.com/gulucaptain/DexSkydive/blob/234710825315dd217c04c30e7b1635cc58d8171d/README.md)
+
+<img src="../assets/labels/others.svg" alt="Others" height="19" align="absmiddle"> [DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model](https://arxiv.org/abs/2612.30130) / 一条曲线表示所有手指关节的位置。动力学模型预测接下来几秒内曲线的变化，让 Skydive 在发出下一条指令前就能看到手势将如何变化。
 
 <img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [DexSkydive · Draw one curve to pose a simulated hand](https://www.xiaohongshu.com/explore/6b24a4ef00000000130089b5) / 作者称，Skydive 在界面上画一条曲线就能设置 16 个关节角度。00:06 至 00:12，仿真手改变手势，界面显示拇指与食指指尖的距离从 106.4 毫米缩短到 25.1 毫米。
 

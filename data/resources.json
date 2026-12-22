@@ -1,5 +1,33 @@
 [
   {
+    "kind": "paper",
+    "name": "AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation",
+    "name_zh": "AeroDive · Skydive 如何根据语言指令驾驶仿真无人机",
+    "author": "Jiabin Lou et al.",
+    "url": "https://arxiv.org/abs/2612.30655",
+    "project": "aerodive",
+    "added": "2026-12-22",
+    "description": {
+      "en": "Skydive combines five synchronized camera views with motion feedback to plan short flights. It chooses where to descend using depth information and checks the target again before stopping.",
+      "zh": "Skydive 结合五路同步画面和运动反馈，分段规划仿真无人机的航线，再借助深度信息选择下降位置，靠近后重新观察目标，决定是否停下。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "tasks": [
+      "navigation"
+    ],
+    "evidence": {
+      "related": "https://arxiv.org/abs/2612.30655"
+    },
+    "id": "aerodive-navigation",
+    "source": "papers/aerodive-navigation.yaml",
+    "source_platform": "Others",
+    "category": "research",
+    "en": "Skydive combines five synchronized camera views with motion feedback to plan short flights. It chooses where to descend using depth information and checks the target again before stopping.",
+    "zh": "Skydive 结合五路同步画面和运动反馈，分段规划仿真无人机的航线，再借助深度信息选择下降位置，靠近后重新观察目标，决定是否停下。"
+  },
+  {
     "kind": "video",
     "systems": [
       "skydive"
@@ -49,6 +77,27 @@
     "zh": "陈思丞以 10 倍速展示 Skydive 操控仿真机械臂的过程。左侧夹爪下降，靠近工作台边缘的红色积木。控制台同时显示双臂全景和两路腕部相机画面，片段未展示拼装完成的结果。"
   },
   {
+    "kind": "guide",
+    "name": "Awesome RUA",
+    "name_zh": "Awesome RUA · 机器人操作智能体资料索引",
+    "author": "hushuguo",
+    "url": "https://github.com/hushuguo/Awesome-RUA",
+    "added": "2026-12-22",
+    "description": {
+      "en": "Browse papers and open-source projects on robot-use agents. The AeroDive and DexSkydive entries link to research on how Skydive pilots a drone and controls a dexterous hand.",
+      "zh": "按研究方向查找机器人操作智能体的论文和开源项目，其中 AeroDive 和 DexSkydive 两项工作分别介绍 Skydive 如何驾驶仿真无人机和控制灵巧手。"
+    },
+    "evidence": {
+      "related": "https://github.com/hushuguo/Awesome-RUA/blob/d981e6136b763ca184d9173a157c998209ad4f65/README.md"
+    },
+    "id": "awesome-rua",
+    "source": "resources/awesome-rua.yaml",
+    "source_platform": "GitHub",
+    "category": "guide",
+    "en": "Browse papers and open-source projects on robot-use agents. The AeroDive and DexSkydive entries link to research on how Skydive pilots a drone and controls a dexterous hand.",
+    "zh": "按研究方向查找机器人操作智能体的论文和开源项目，其中 AeroDive 和 DexSkydive 两项工作分别介绍 Skydive 如何驾驶仿真无人机和控制灵巧手。"
+  },
+  {
     "kind": "video",
     "systems": [
       "skydive"
@@ -92,6 +141,31 @@
     "outcome": "unknown",
     "en": "Ben C shows a live camera feed alongside a spatial map in the robot console. The post leaves completion of the navigation task open.",
     "zh": "Ben C 展示 Skydive 控制真机的界面，空间地图与实时相机画面并排显示。原帖没有说明机器人是否到达目的地。"
+  },
+  {
+    "kind": "paper",
+    "name": "DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model",
+    "name_zh": "DexSkydive · 用一条曲线控制灵巧手的多个关节",
+    "author": "Haoyu Zhao et al.",
+    "url": "https://arxiv.org/abs/2612.30130",
+    "project": "dexdive",
+    "added": "2026-12-22",
+    "description": {
+      "en": "A single curve represents the positions of all finger joints. The dynamics model predicts how the curve will change over the next few seconds, so Skydive can see where the hand is headed before issuing another command.",
+      "zh": "一条曲线表示所有手指关节的位置。动力学模型预测接下来几秒内曲线的变化，让 Skydive 在发出下一条指令前就能看到手势将如何变化。"
+    },
+    "tasks": [
+      "manipulation"
+    ],
+    "evidence": {
+      "related": "https://arxiv.org/abs/2612.30130"
+    },
+    "id": "dexskydive",
+    "source": "papers/dexskydive.yaml",
+    "source_platform": "Others",
+    "category": "research",
+    "en": "A single curve represents the positions of all finger joints. The dynamics model predicts how the curve will change over the next few seconds, so Skydive can see where the hand is headed before issuing another command.",
+    "zh": "一条曲线表示所有手指关节的位置。动力学模型预测接下来几秒内曲线的变化，让 Skydive 在发出下一条指令前就能看到手势将如何变化。"
   },
   {
     "kind": "tool",

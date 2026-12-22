@@ -1,0 +1,14 @@
+kind: paper
+name: "AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation"
+name_zh: AeroDive · Skydive 如何根据语言指令驾驶仿真无人机
+author: Jiabin Lou et al.
+url: https://arxiv.org/abs/2612.30655
+project: aerodive
+added: 2026-12-22
+description:
+  en: Skydive combines five synchronized camera views with motion feedback to plan short flights. It chooses where to descend using depth information and checks the target again before stopping.
+  zh: Skydive 结合五路同步画面和运动反馈，分段规划仿真无人机的航线，再借助深度信息选择下降位置，靠近后重新观察目标，决定是否停下。
+environment: [simulation]
+tasks: [navigation]
+evidence:
+  related: https://arxiv.org/abs/2612.30655

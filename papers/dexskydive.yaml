@@ -1,0 +1,13 @@
+kind: paper
+name: "DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model"
+name_zh: DexSkydive · 用一条曲线控制灵巧手的多个关节
+author: Haoyu Zhao et al.
+url: https://arxiv.org/abs/2612.30130
+project: dexdive
+added: 2026-12-22
+description:
+  en: A single curve represents the positions of all finger joints. The dynamics model predicts how the curve will change over the next few seconds, so Skydive can see where the hand is headed before issuing another command.
+  zh: 一条曲线表示所有手指关节的位置。动力学模型预测接下来几秒内曲线的变化，让 Skydive 在发出下一条指令前就能看到手势将如何变化。
+tasks: [manipulation]
+evidence:
+  related: https://arxiv.org/abs/2612.30130

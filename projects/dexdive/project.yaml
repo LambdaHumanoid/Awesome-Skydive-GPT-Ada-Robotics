@@ -1,16 +1,17 @@
 kind: project
-name: DexDive · A pen-spinning interface for a simulated Wuji Hand 2
-name_zh: DexDive · 仿真 Wuji Hand 2 灵巧手转笔控制台
+name: DexSkydive · A pen-spinning interface for a simulated Wuji Hand 2
+name_zh: DexSkydive · 仿真 Wuji Hand 2 灵巧手转笔控制台
 author: gulucaptain
-url: https://github.com/gulucaptain/DexDive
+url: https://github.com/gulucaptain/DexSkydive
 added: 2026-12-17
 description:
-  en: The interface lets Skydive inspect joint curves and type commands to change the spin of a pen in MuJoCo. The author provides a test guide but does not document a completed Skydive run.
-  zh: Skydive 可在网页上观察关节曲线和笔的状态，输入文字指令调整仿真灵巧手转笔的速度和方向。作者提供了测试指南，尚未展示完整的 Skydive 实测。
+  en: The authors report 20 Skydive trials per interface with a simulated Wuji Hand 2 in MuJoCo. Drawing joint curves directly produced 0 successful pen spins in 20 attempts. Sending commands to a curve dynamics model that updates the 20 joints at 50 Hz produced 20 successes in 20 attempts.
+  zh: 作者在 MuJoCo 中用仿真 Wuji Hand 2 测试了两种 Skydive 转笔方式。直接绘制关节曲线时，20 次均未成功。向曲线动力学模型发送指令，由模型以 50 Hz 更新 20 个关节的控制曲线时，20 次均成功。
 environment: [simulation]
 embodiment: [dexterous-hand]
 tasks: [manipulation]
 platforms: [mujoco, browser]
-controls: [gui, keyboard]
+controls: [gui, keyboard, mouse]
 evidence:
-  instructions: https://github.com/gulucaptain/DexDive/blob/bea118052ad73dbbb50a7f2ca8fcd589d5e96988/README.md
+  instructions: https://github.com/gulucaptain/DexSkydive/blob/2eb226c2e0ec1d6d437c3121a0019c49fc5aa074/README.md
+  demonstrated: https://github.com/gulucaptain/DexSkydive/blob/2eb226c2e0ec1d6d437c3121a0019c49fc5aa074/README.md#-results

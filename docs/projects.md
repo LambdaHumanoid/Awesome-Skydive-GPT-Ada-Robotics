@@ -170,11 +170,11 @@ Skydive entered a 57-step plan in the browser and ran it once. A simulated Panda
 
 ## dexdive
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [DexDive · A pen-spinning interface for a simulated Wuji Hand 2](https://github.com/gulucaptain/DexDive)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [DexSkydive · A pen-spinning interface for a simulated Wuji Hand 2](https://github.com/gulucaptain/DexSkydive)
 
-The interface lets Skydive inspect joint curves and type commands to change the spin of a pen in MuJoCo. The author provides a test guide but does not document a completed Skydive run. / Skydive 可在网页上观察关节曲线和笔的状态，输入文字指令调整仿真灵巧手转笔的速度和方向。作者提供了测试指南，尚未展示完整的 Skydive 实测。
+The authors report 20 Skydive trials per interface with a simulated Wuji Hand 2 in MuJoCo. Drawing joint curves directly produced 0 successful pen spins in 20 attempts. Sending commands to a curve dynamics model that updates the 20 joints at 50 Hz produced 20 successes in 20 attempts. / 作者在 MuJoCo 中用仿真 Wuji Hand 2 测试了两种 Skydive 转笔方式。直接绘制关节曲线时，20 次均未成功。向曲线动力学模型发送指令，由模型以 50 Hz 更新 20 个关节的控制曲线时，20 次均成功。
 
-[Controls / 操作说明](https://github.com/gulucaptain/DexDive/blob/bea118052ad73dbbb50a7f2ca8fcd589d5e96988/README.md)
+[Controls / 操作说明](https://github.com/gulucaptain/DexSkydive/blob/2eb226c2e0ec1d6d437c3121a0019c49fc5aa074/README.md)
 
 <img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> [DexSkydive · Draw one curve to pose a simulated hand](https://www.xiaohongshu.com/explore/6b24a4ef00000000130089b5) / 作者称，Skydive 在界面上画一条曲线就能设置 16 个关节角度。00:06 至 00:12，仿真手改变手势，界面显示拇指与食指指尖的距离从 106.4 毫米缩短到 25.1 毫米。
 

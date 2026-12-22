@@ -4978,8 +4978,8 @@
     "url": "https://github.com/gulucaptain/DexSkydive",
     "added": "2026-12-17",
     "description": {
-      "en": "The authors report 20 Skydive trials per interface with a simulated Wuji Hand 2 in MuJoCo. Drawing joint curves directly produced 0 successful pen spins in 20 attempts. Sending commands to a curve dynamics model that updates the 20 joints at 50 Hz produced 20 successes in 20 attempts.",
-      "zh": "作者在 MuJoCo 中用仿真 Wuji Hand 2 测试了两种 Skydive 转笔方式。直接绘制关节曲线时，20 次均未成功。向曲线动力学模型发送指令，由模型以 50 Hz 更新 20 个关节的控制曲线时，20 次均成功。"
+      "en": "The MuJoCo pen-spinning panel for Wuji Hand 2 now uses 13 preset buttons. After a drop, pressing a command button resets the pen before applying the command. In earlier Skydive trials, the authors report 0/20 successful spins by drawing joint curves directly and 20/20 by sending commands to a curve dynamics model running at 50 Hz.",
+      "zh": "Wuji Hand 2 的 MuJoCo 转笔界面现用 13 个预设按钮取代自由文本输入。掉笔后按下指令按钮，仿真会先将笔放回手中，再执行指令。作者此前报告的 Skydive 转笔结果为直接绘制关节曲线成功 0/20，向以 50 Hz 更新曲线的动力学模型发送指令成功 20/20。"
     },
     "environment": [
       "simulation"
@@ -4996,19 +4996,18 @@
     ],
     "controls": [
       "gui",
-      "keyboard",
       "mouse"
     ],
     "evidence": {
-      "instructions": "https://github.com/gulucaptain/DexSkydive/blob/2eb226c2e0ec1d6d437c3121a0019c49fc5aa074/README.md",
+      "instructions": "https://github.com/gulucaptain/DexSkydive/blob/234710825315dd217c04c30e7b1635cc58d8171d/README.md",
       "demonstrated": "https://github.com/gulucaptain/DexSkydive/blob/2eb226c2e0ec1d6d437c3121a0019c49fc5aa074/README.md#-results"
     },
     "id": "dexdive",
     "source": "projects/dexdive/project.yaml",
     "source_platform": "GitHub",
     "category": "simulation",
-    "en": "The authors report 20 Skydive trials per interface with a simulated Wuji Hand 2 in MuJoCo. Drawing joint curves directly produced 0 successful pen spins in 20 attempts. Sending commands to a curve dynamics model that updates the 20 joints at 50 Hz produced 20 successes in 20 attempts.",
-    "zh": "作者在 MuJoCo 中用仿真 Wuji Hand 2 测试了两种 Skydive 转笔方式。直接绘制关节曲线时，20 次均未成功。向曲线动力学模型发送指令，由模型以 50 Hz 更新 20 个关节的控制曲线时，20 次均成功。"
+    "en": "The MuJoCo pen-spinning panel for Wuji Hand 2 now uses 13 preset buttons. After a drop, pressing a command button resets the pen before applying the command. In earlier Skydive trials, the authors report 0/20 successful spins by drawing joint curves directly and 20/20 by sending commands to a curve dynamics model running at 50 Hz.",
+    "zh": "Wuji Hand 2 的 MuJoCo 转笔界面现用 13 个预设按钮取代自由文本输入。掉笔后按下指令按钮，仿真会先将笔放回手中，再执行指令。作者此前报告的 Skydive 转笔结果为直接绘制关节曲线成功 0/20，向以 50 Hz 更新曲线的动力学模型发送指令成功 20/20。"
   },
   {
     "kind": "video",

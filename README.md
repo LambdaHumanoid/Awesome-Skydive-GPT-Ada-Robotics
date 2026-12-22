@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b293445000000000d0070b0"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797894669/elapsed.svg" alt="Last check 2026-12-22 07:11:09 UTC+8" title="2026-12-22 07:11:09 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b293445000000000d0070b0"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797897841/elapsed.svg" alt="Last check 2026-12-22 08:04:01 UTC+8" title="2026-12-22 08:04:01 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b293445000000000d0070b0">MicroDuck moves as its camera feed updates on screen</a></b>
 
 **265 Skydive projects and demos**　·　Currently checking for new posts **every 60 minutes**
@@ -582,6 +582,9 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
 
 - **[RoboParty RUA 0.3](https://github.com/Roboparty/skydive-RUA)**　`GitHub`<br>
   Skydive presses red then blue or switches to yellow then green on cue in MuJoCo. Of 9 attempts across two layouts and several revisions, 3 passed, 5 had connection or video issues and 1 stalled after yellow. A separate simulation preloads the next command batch and uses RGB-D tracking to adjust the path.
+
+- **[Duck Bridge · Timed movements for MicroDuck on macOS](https://github.com/dslmd/microduck-mac-control)**　`GitHub`<br>
+  Skydive can click a button or press a key on a local web panel to move MicroDuck for a set duration. The panel supports simulation, offline practice and a physical robot. The author notes that pressing STOP sets velocity to zero but lets a skill already in progress finish.
 
 - **[Skydive4Robotics · Recalculate robot trial results](https://github.com/kkc-nns/skydive4robotics)**　`GitHub`<br>
   The interactive guide shows how lift thresholds, retest selection and manual review affect reported results. Lowering the threshold from 100 to 99.8 mm would count three of RoboParty’s six JSON trials as passes. The published result remains two.

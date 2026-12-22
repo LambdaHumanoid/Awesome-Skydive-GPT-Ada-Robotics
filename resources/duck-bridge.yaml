@@ -1,0 +1,14 @@
+kind: tool
+name: Duck Bridge · Timed movements for MicroDuck on macOS
+name_zh: Duck Bridge · 在 macOS 上控制 MicroDuck 的动作时长
+author: dslmd
+url: https://github.com/dslmd/microduck-mac-control
+added: 2026-12-22
+description:
+  en: Skydive can click a button or press a key on a local web panel to move MicroDuck for a set duration. The panel supports simulation, offline practice and a physical robot. The author notes that pressing STOP sets velocity to zero but lets a skill already in progress finish.
+  zh: Skydive 可在本地网页面板上点击按钮或按键，让 MicroDuck 按预设时长移动。面板支持仿真、离线练习和连接真机。作者说明，按下 STOP 会将速度归零，但已开始的技能动作仍会执行完毕。
+embodiment: [mobile-robot]
+tasks: [locomotion]
+controls: [keyboard, gui, mouse]
+evidence:
+  related: https://github.com/dslmd/microduck-mac-control/blob/40708a0b32a89e5e72d4dacbf443664ee484e3cb/SKYDIVE.md

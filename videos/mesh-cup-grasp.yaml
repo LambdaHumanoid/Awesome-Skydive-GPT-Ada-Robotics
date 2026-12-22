@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: A robot arm lifts an orange object toward a mesh cup
 name_zh: 真机夹爪提起橙色物体并移向网杯
 author: 格子不吃蛋

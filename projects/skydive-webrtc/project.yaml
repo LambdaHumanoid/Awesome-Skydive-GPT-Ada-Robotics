@@ -1,4 +1,5 @@
 kind: project
+systems: [skydive]
 name: Skydive WebRTC client for Sawyer and SO-101
 name_zh: 用 Skydive WebRTC 客户端控制 Sawyer 和 SO-101 仿真机械臂
 author: kevinjosethomas

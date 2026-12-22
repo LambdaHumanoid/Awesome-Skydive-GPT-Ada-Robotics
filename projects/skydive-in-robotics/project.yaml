@@ -1,4 +1,5 @@
 kind: project
+systems: [skydive]
 name: Skydive in Robotics
 author: 619lyz
 url: https://github.com/619lyz/skydive-in-robotics

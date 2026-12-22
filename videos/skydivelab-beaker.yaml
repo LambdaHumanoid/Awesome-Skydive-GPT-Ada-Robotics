@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Moving a beaker to a target in MuJoCo
 name_zh: Skydive 在 MuJoCo 中将烧杯搬到指定位置
 author: HaochengWang23

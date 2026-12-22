@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: HeymanDex moves a paper cylinder with an RM65 and SG100 hand
 name_zh: HeymanDex 用 RM65 机械臂和 SG100 灵巧手搬纸筒
 author: HeymanDex小编手记

@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Draw an elephant’s trunk
 name_zh: 补画大象鼻子
 author: Runtime

@@ -1,4 +1,5 @@
 kind: project
+systems: [skydive]
 name: UR5e on Linux · A placement misses by 0.621 mm
 name_zh: Linux 上操控 UR5e · 放置越界 0.621 毫米
 author: Zeric-W

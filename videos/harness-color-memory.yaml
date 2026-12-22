@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Uncover blocks from memory
 name_zh: 凭记忆按颜色揭杯
 author: by-luckk

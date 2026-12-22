@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Pack objects facing left
 name_zh: 将物品正面朝左装箱
 author: by-luckk

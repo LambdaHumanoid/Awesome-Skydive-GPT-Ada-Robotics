@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: SkyRUA · Play tic-tac-toe and the xylophone side by side
 name_zh: SkyRUA · 双臂并行下井字棋、敲木琴
 author: 樱花雪

@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Skydive operates a real arm through SenseCraft Robotics
 name_zh: Skydive 通过 SenseCraft 网页遥操作真机机械臂
 author: Seeed Studio

@@ -1,11 +1,11 @@
 <!-- 由目录数据生成。投稿请看 CONTRIBUTING.md。 -->
-<h1 align="center">Skydive 机器人热榜</h1>
+<h1 align="center">Skydive 与 GPT-Ada 机器人热榜</h1>
 
 <div align="center">
 
 ${freshness}收录 **$work_count 个项目与演示** · 每 **60 分钟**搜帖
 
-[任务](#按任务浏览) · [能力](#skydive-到底能做到什么程度) · [纠错](#失败与纠错) · [指南](docs/projects.md) · [投稿](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=resource.yml) · [EN](README.md)
+[GPT-Ada](#gpt-ada-官方精选) · [任务](#按任务浏览) · [能力](#skydive-与-gpt-ada-能做什么) · [纠错](#失败与纠错) · [指南](docs/projects.md) · [投稿](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=resource.yml) · [EN](README.md)
 
 </div>
 
@@ -18,13 +18,17 @@ $board
 
 <sub>预览取自作者发布的演示和项目仓库。经核实的开源作品加分 10%，热度不代表机器人性能。部分原帖需登录查看。</sub>
 
+## GPT-Ada 官方精选
+
+$spotlight
+
 ${more}## 按任务浏览
 
 每类优先展示热度最高的两项。点击标题直达原帖，▶ 标出桌面预览对应的项目。
 
 $tasks
 
-## Skydive 到底能做到什么程度？
+## Skydive 与 GPT-Ada 能做什么？
 
 下面逐条看演示中发生了什么。时间指向原视频中的片段，单次演示无法推算成功率。
 
@@ -51,4 +55,4 @@ $sections
 
 [参与共建](CONTRIBUTING.md) · [如何对比实验](docs/trials.md) · [完整数据](data/resources.json) · [目录文字采用 CC0](LICENSE)
 
-[Awesome Skydive Robotics](README.md) 由社区独立维护。原帖、项目预览和代码归原作者所有。
+[Awesome Skydive & GPT-Ada Robotics](README.md) 由社区独立维护，收录机器人演示、真机实验、开源项目和热门机器人智能体。原帖、项目预览和代码归原作者所有。

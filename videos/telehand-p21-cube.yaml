@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: TeleHand Pro P21 · Two simulated hands turn a puzzle cube
 name_zh: TeleHand Pro P21 · 两只仿真灵巧手协作拧魔方
 author: Sean 雷雄

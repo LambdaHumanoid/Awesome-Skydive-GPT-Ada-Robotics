@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Drop bottles into a bin
 name_zh: 将瓶子放进垃圾桶
 author: by-luckk

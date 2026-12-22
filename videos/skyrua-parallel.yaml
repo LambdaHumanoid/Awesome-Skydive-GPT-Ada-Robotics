@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Run two RoboDojo tasks side by side
 name_zh: 双臂并行挑战揭杯和数字排序
 author: 樱花雪

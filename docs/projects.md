@@ -4,7 +4,7 @@
 
 ## gripdeck
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [GripDeck · Steering simulated arms with buttons or camera clicks](https://github.com/sfliucug-tech/GripDeck)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [GripDeck · Steering simulated arms with buttons or camera clicks](https://github.com/sfliucug-tech/GripDeck)
 
 Four Skydive pilot runs show Sawyer and Fetch moving objects, sliding a window and opening a drawer in MuJoCo. A separate paired study compares axis buttons with the option to point directly in a camera view. / 四段先导实验展示了 Skydive 操控 MuJoCo 中的 Sawyer 和 Fetch 搬运物体、推窗和拉开抽屉。另有配对实验比较两种操作方式，一种只用轴向按钮，另一种还可以直接在相机画面中点选。
 
@@ -14,7 +14,7 @@ Four Skydive pilot runs show Sawyer and Fetch moving objects, sliding a window a
 
 ## dex-dj
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Dex · Mix tracks with a simulated two-armed DJ](https://github.com/ryanrahman27/dex)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Dex · Mix tracks with a simulated two-armed DJ](https://github.com/ryanrahman27/dex)
 
 Dex provides a browser dashboard for Skydive to direct a two-armed DJ in Isaac Sim. The agent reads deck meters and camera views, then selects one gesture at a time to mix two tracks. The author reports separate sessions with Astra 6.3 and Skydive. Dex handles beatmatching locally. / Dex 提供浏览器控制台，供 Skydive 根据电平表和相机画面逐次选择动作，指挥 Isaac Sim 中的双臂机器人混合两首曲目。作者分别记录了 Astra 6.3 和 Skydive 两场实验，均由 Dex 在本地对拍。
 
@@ -22,11 +22,11 @@ Dex provides a browser dashboard for Skydive to direct a two-armed DJ in Isaac S
 
 [Controls / 操作说明](https://github.com/ryanrahman27/dex/blob/e909b65faa9dd59a2dbfdc915fe0ce47335f4272/docs/skydive.md)
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Dex swaps the bass between two tracks in nine Skydive actions](https://github.com/ryanrahman27/dex/blob/e909b65faa9dd59a2dbfdc915fe0ce47335f4272/docs/media/skydive.mp4) / 据作者介绍，在 127 秒的 Isaac Sim 实验中，Skydive 收到一次提示后选择了九个动作，Dex 在本地完成对拍。控制台无法区分智能体点击和人工点击。01:01 时，一只手调低 A 盘低音，另一只手同时调高 B 盘低音。公开视频用记录的动作配合合成曲目回放。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Dex swaps the bass between two tracks in nine Skydive actions](https://github.com/ryanrahman27/dex/blob/e909b65faa9dd59a2dbfdc915fe0ce47335f4272/docs/media/skydive.mp4) / 据作者介绍，在 127 秒的 Isaac Sim 实验中，Skydive 收到一次提示后选择了九个动作，Dex 在本地完成对拍。控制台无法区分智能体点击和人工点击。01:01 时，一只手调低 A 盘低音，另一只手同时调高 B 盘低音。公开视频用记录的动作配合合成曲目回放。
 
 ## hebbian-so101
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Robot Hackathon · SO-101 cup stacking controls for Skydive](https://github.com/Ranvir13/robot-hackathon)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Robot Hackathon · SO-101 cup stacking controls for Skydive](https://github.com/Ranvir13/robot-hackathon)
 
 The console shows side and wrist camera views. Skydive can click a button to pick up a cup, place it or start a stacking sequence. The repository documents the controls but shows no recording of a Skydive trial. / 控制台显示侧面和腕部相机画面，Skydive 可点击按钮让机械臂取杯、放杯或启动整套叠杯动作。仓库提供操作说明，尚未附上 Skydive 实测录像。
 
@@ -34,7 +34,7 @@ The console shows side and wrist camera views. Skydive can click a button to pic
 
 ## microquack
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Microquack · Guide a simulated robot duck to a colored marker](https://github.com/kaifanyu/microquack)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Microquack · Guide a simulated robot duck to a colored marker](https://github.com/kaifanyu/microquack)
 
 The guide asks Skydive to use a MuJoCo browser panel to find a colored marker, walk the duck toward it and sit facing it. The head-camera mode hides the outside view and coordinates. The preview shows the author’s robot design. No Skydive trial result is reported. / 作者给出的任务是让 Skydive 操作 MuJoCo 网页面板，找到指定颜色的标记，引导机器鸭走近并面向标记坐下。仅用头部相机时，界面隐藏外部视角和坐标。预览图为作者的机器人设计图，尚未公布 Skydive 实测结果。
 
@@ -44,7 +44,7 @@ The guide asks Skydive to use a MuJoCo browser panel to find a colored marker, w
 
 ## mindive
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Mindive · Four camera views for stacking blocks with two ARX X5 arms](https://github.com/XuhuaX/Mindive)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Mindive · Four camera views for stacking blocks with two ARX X5 arms](https://github.com/XuhuaX/Mindive)
 
 Mindive’s Skydive guide uses four camera views and SuperServo waypoints to stack three blocks in RoboDojo on Isaac Sim. The MuJoCo simulator also offers egg tray and pipe insertion tasks for two ARX X5 arms. ROS 2 monitoring is read-only. / Mindive 的 Skydive 指南介绍如何在 Isaac Sim 的 RoboDojo 环境中结合四路画面与 SuperServo 航点堆叠三块积木。MuJoCo 仿真另提供双 ARX X5 机械臂摆放鸡蛋和管件插装任务。ROS 2 仅支持只读监控。
 
@@ -52,7 +52,7 @@ Mindive’s Skydive guide uses four camera views and SuperServo waypoints to sta
 
 ## rebot-b601
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Skydive ROS 2 dashboard for the Seeed reBot Arm B601-DM](https://github.com/kujak58/skydive-ros2-arm-dashboard)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Skydive ROS 2 dashboard for the Seeed reBot Arm B601-DM](https://github.com/kujak58/skydive-ros2-arm-dashboard)
 
 Skydive reads the task and camera views in a browser and clicks buttons to move the arm and gripper. The recording shows the arm lifting a banana and moving it toward a taped rectangle. The author reports placing it inside. / Skydive 在浏览器中读取任务、观察相机画面，点击按钮操控机械臂和夹爪。录像中，机械臂抓起香蕉并移向胶带框。作者称香蕉最终放入框内。
 
@@ -62,7 +62,7 @@ Skydive reads the task and camera views in a browser and clicks buttons to move 
 
 ## rt-agentbench
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [RT-AgentBench · Skydive supervises Fast-RUA in LIBERO-PRO](https://github.com/ErinYu/rt-agentbench)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [RT-AgentBench · Skydive supervises Fast-RUA in LIBERO-PRO](https://github.com/ErinYu/rt-agentbench)
 
 Fast-RUA drives a simulated Panda arm. The guide shows how Skydive can use scene and wrist views to interrupt a move, mark a target pixel or request a new plan within the same trial. / Fast-RUA 控制仿真 Panda 机械臂。接入指南介绍如何让 Skydive 观察场景和腕部画面，在同一轮任务中中断动作、标记目标像素或请求重新规划。
 
@@ -70,7 +70,7 @@ Fast-RUA drives a simulated Panda arm. The guide shows how Skydive can use scene
 
 ## skydive-carla
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Skydive-CARLA · Two right turns and a stop in Town10](https://github.com/SimonTao0831/Skydive-CARLA)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Skydive-CARLA · Two right turns and a stop in Town10](https://github.com/SimonTao0831/Skydive-CARLA)
 
 Skydive reads six camera views and a route map, then steers and brakes with the keyboard. In trial 45 it made two right turns and stopped within three metres of the destination, according to the author. / Skydive 观察六路相机画面和路线图，用键盘控制转向和制动。据作者记录，第 45 次试验中，车辆两次右转后停在距目的地 3 米以内。
 
@@ -78,7 +78,7 @@ Skydive reads six camera views and a route map, then steers and brakes with the 
 
 ## skydive-webrtc
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Skydive WebRTC client for Sawyer and SO-101](https://github.com/kevinjosethomas/skydive)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Skydive WebRTC client for Sawyer and SO-101](https://github.com/kevinjosethomas/skydive)
 
 This unofficial Python client streams simulator frames to Skydive over WebRTC. In Meta-World, Sawyer opens a drawer and presses a coffee machine button. In the SO-101 example, Skydive selects preset motions and a controller uses simulator coordinates to move a cube onto a target. / 这个非官方 Python 客户端通过 WebRTC 把仿真画面传给 Skydive。Sawyer 在 Meta-World 中拉开抽屉、按下咖啡机按钮。SO-101 搬运方块时，Skydive 选择预设动作，底层控制器利用仿真坐标把方块放到目标位置。
 
@@ -86,19 +86,19 @@ This unofficial Python client streams simulator frames to Skydive over WebRTC. I
 
 ## robodojo-trials
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Skydive RoboDojo Trials · Three views of two ARX X5 arms](https://github.com/zk-yue/skydive-robodojo-trials)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Skydive RoboDojo Trials · Three views of two ARX X5 arms](https://github.com/zk-yue/skydive-robodojo-trials)
 
 Skydive uses three camera feeds in a browser to control two ARX X5 arms in Isaac Sim. The repository includes the console, a fixed starting layout for conveyor trials and recordings of two tasks scored by RoboDojo. / Skydive 通过浏览器中的三路相机画面操控 Isaac Sim 里的两台 ARX X5 机械臂。仓库提供控制台、传送带任务的固定初始布局，以及两段由 RoboDojo 判定结果的录像。
 
 [Controls / 操作说明](https://github.com/zk-yue/skydive-robodojo-trials/blob/2ee2eab39b9922b31b340a35fcf834eb331d1aea/README.md)
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [RoboDojo · Match the first object on a conveyor](https://github.com/zk-yue/skydive-robodojo-trials/releases/download/demo/match-and-pick-from-conveyor.mp4) / 任务要求记住传送带上的首件物体，再抓取与它匹配的物体。腕部画面中，两根夹指之间可见绿色物体。作者报告本次尝试未通过 RoboDojo 判定。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [RoboDojo · Match the first object on a conveyor](https://github.com/zk-yue/skydive-robodojo-trials/releases/download/demo/match-and-pick-from-conveyor.mp4) / 任务要求记住传送带上的首件物体，再抓取与它匹配的物体。腕部画面中，两根夹指之间可见绿色物体。作者报告本次尝试未通过 RoboDojo 判定。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [RoboDojo · Arrange four digits to make the largest number](https://github.com/zk-yue/skydive-robodojo-trials/releases/download/demo/arrange-largest-number.mp4) / Skydive 将四个数字放到圆形底座上。录像中，数字在两台机械臂之间排成一行。RoboDojo 判定排列正确。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [RoboDojo · Arrange four digits to make the largest number](https://github.com/zk-yue/skydive-robodojo-trials/releases/download/demo/arrange-largest-number.mp4) / Skydive 将四个数字放到圆形底座上。录像中，数字在两台机械臂之间排成一行。RoboDojo 判定排列正确。
 
 ## solved-dive
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Solved-Dive · Guide a simulated arm from two camera views](https://github.com/RoboXYZ/Solved-Dive)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Solved-Dive · Guide a simulated arm from two camera views](https://github.com/RoboXYZ/Solved-Dive)
 
 Click in the overhead view to set a target and use the side view to choose its height. The drawer preview replays scripted clicks. A separate bowl task supports Skydive through the RUA adapter. / 在俯视图点击确定水平位置，再用侧视图设置高度。抽屉预览回放的是脚本点击。另一个带深度信息的碗操作任务可通过 RUA 接入 Skydive。
 
@@ -106,11 +106,11 @@ Click in the overhead view to set a target and use the side view to choose its h
 
 [Controls / 操作说明](https://github.com/RoboXYZ/Solved-Dive/blob/582690a6f055c8048f5b586cde839f5c56e72885/docs/development.md#optional-skydive-rua-experiment)
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Solved-Dive · Retry a drawer pull and put cream cheese inside](https://github.com/RoboXYZ/Solved-Dive/releases/download/v0.1.0/skydive-drawer.mp4) / 在这段 89 秒的 LIBERO 仿真录像中，Skydive 根据双视角画面和屏幕提示执行了 30 次单击和 8 次双击。作者通过画面确认，这次试验结束时奶油奶酪已放进中层抽屉。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Solved-Dive · Retry a drawer pull and put cream cheese inside](https://github.com/RoboXYZ/Solved-Dive/releases/download/v0.1.0/skydive-drawer.mp4) / 在这段 89 秒的 LIBERO 仿真录像中，Skydive 根据双视角画面和屏幕提示执行了 30 次单击和 8 次双击。作者通过画面确认，这次试验结束时奶油奶酪已放进中层抽屉。
 
 ## superservo
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [SuperServo · Track and replay Skydive motion plans](https://github.com/JIAjindou/SuperServo)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [SuperServo · Track and replay Skydive motion plans](https://github.com/JIAjindou/SuperServo)
 
 SuperServo turns 3D waypoints into smooth trajectories and tracks them at 500 Hz. The team ran the Skydive gate and conveyor trials at 0.08× and 0.25× simulation speed, respectively. The repository includes recorded plans for replay. Live inference requires a separate agent. / SuperServo 将三维路径点转成平滑轨迹，以 500 Hz 跟踪执行。团队在升降门和传送带任务中分别将仿真速度降到 0.08 倍和 0.25 倍。仓库提供已记录的运动计划供回放，实时运行 Skydive 需另接智能体。
 
@@ -122,7 +122,7 @@ SuperServo turns 3D waypoints into smooth trajectories and tracks them at 500 Hz
 
 ## lunarbot-console
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [LunarBot Console · A mobile base and two PiperX arms](https://github.com/Bingqi-Huang/skydive-lunarbot-console)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [LunarBot Console · A mobile base and two PiperX arms](https://github.com/Bingqi-Huang/skydive-lunarbot-console)
 
 Skydive can use the console’s camera views and buttons to steer a Ranger Mini base and move two PiperX arms. Alongside simulation, the project now supports ROS 2 hardware. The author reports testing the console on lunarbot-mini but does not document a Skydive run on the robot. / Skydive 可通过控制台的相机画面和按钮操控 Ranger Mini 底盘与 PiperX 双臂。项目在仿真之外新增了 ROS 2 真机支持。作者报告已在 lunarbot-mini 上测试控制台，尚未展示 Skydive 操控真机的过程。
 
@@ -132,7 +132,7 @@ Skydive can use the console’s camera views and buttons to steer a Ranger Mini 
 
 ## skydive-av
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Skydive AV · Four driving trials in CARLA](https://github.com/TaeYun240203/skydive-AV)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Skydive AV · Four driving trials in CARLA](https://github.com/TaeYun240203/skydive-AV)
 
 Skydive steers and brakes by keyboard using four camera views. The author reports that it stopped and turned away from a wall on the third run but hit a barrier on the faster fourth run. / Skydive 观察四路相机画面，通过键盘控制转向和加减速。作者报告，第三次测试中车辆刹停后转向避开墙面，第四次提速后驶出车道撞上护栏。
 
@@ -140,7 +140,7 @@ Skydive steers and brakes by keyboard using four camera views. The author report
 
 ## tacdive
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [TacDive · Test tactile feedback in a weight sorting task](https://github.com/flyingc2004/tacdive)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [TacDive · Test tactile feedback in a weight sorting task](https://github.com/flyingc2004/tacdive)
 
 The browser panel switches between seven Isaac Sim tasks, including sorting by texture and tightening a light bulb. In the weight sorting protocol, Skydive controls the arm using two camera views. One setup shows fingertip images and depth readings. The other adds contact and shear data. / 网页面板可切换七项 Isaac Sim 仿真任务，包括按粗糙度分拣和拧紧灯泡。在重量分拣对照实验方案中，Skydive 根据双路相机画面操控机械臂。一组显示指尖触觉图和深度读数，另一组还显示接触和剪切信息。
 
@@ -152,7 +152,7 @@ The browser panel switches between seven Isaac Sim tasks, including sorting by t
 
 ## aerodive
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [AeroDive · Navigate a simulated drone with Skydive](https://github.com/Admire-ljb/AeroDive)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [AeroDive · Navigate a simulated drone with Skydive](https://github.com/Admire-ljb/AeroDive)
 
 AeroDive uses PyRUA to turn Skydive’s commands into simulated flights in TravelUAV. The authors report 3 successes in 5 tasks across five maps with V3.11 and 11 in the first 19 completed TropicalIsland tasks. The island sample covers only one scene. / AeroDive 通过 PyRUA 将 Skydive 的文本指令转为 TravelUAV 仿真飞行动作。作者报告，V3.11 在五张地图各飞一次，成功 3 次。另一个队列只跑完了前 19 项，成功 11 次，均来自 TropicalIsland 单一场景。
 
@@ -160,7 +160,7 @@ AeroDive uses PyRUA to turn Skydive’s commands into simulated flights in Trave
 
 ## armature
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Armature · Sort two cubes with one motion plan](https://github.com/arpitg1304/armature)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Armature · Sort two cubes with one motion plan](https://github.com/arpitg1304/armature)
 
 Skydive entered a 57-step plan in the browser and ran it once. A simulated Panda arm moved both cubes to matching targets. The recorded run took 36.1 seconds from the first accepted command, excluding planning and typing. / Skydive 在浏览器中一次提交 57 步动作计划，仿真 Panda 机械臂将两块积木分别放到同色目标区。这次演示从接收首条指令到完成用时 36.1 秒，不含规划和输入时间。
 
@@ -170,19 +170,19 @@ Skydive entered a 57-step plan in the browser and ran it once. A simulated Panda
 
 ## dexdive
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [DexSkydive · A pen-spinning interface for a simulated Wuji Hand 2](https://github.com/gulucaptain/DexSkydive)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [DexSkydive · A pen-spinning interface for a simulated Wuji Hand 2](https://github.com/gulucaptain/DexSkydive)
 
 The MuJoCo pen-spinning panel for Wuji Hand 2 now uses 13 preset buttons. After a drop, pressing a command button resets the pen before applying the command. In earlier Skydive trials, the authors report 0/20 successful spins by drawing joint curves directly and 20/20 by sending commands to a curve dynamics model running at 50 Hz. / Wuji Hand 2 的 MuJoCo 转笔界面现用 13 个预设按钮取代自由文本输入。掉笔后按下指令按钮，仿真会先将笔放回手中，再执行指令。作者此前报告的 Skydive 转笔结果为直接绘制关节曲线成功 0/20，向以 50 Hz 更新曲线的动力学模型发送指令成功 20/20。
 
 [Controls / 操作说明](https://github.com/gulucaptain/DexSkydive/blob/234710825315dd217c04c30e7b1635cc58d8171d/README.md)
 
-<img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> [DexSkydive · Draw one curve to pose a simulated hand](https://www.xiaohongshu.com/explore/6b24a4ef00000000130089b5) / 作者称，Skydive 在界面上画一条曲线就能设置 16 个关节角度。00:06 至 00:12，仿真手改变手势，界面显示拇指与食指指尖的距离从 106.4 毫米缩短到 25.1 毫米。
+<img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [DexSkydive · Draw one curve to pose a simulated hand](https://www.xiaohongshu.com/explore/6b24a4ef00000000130089b5) / 作者称，Skydive 在界面上画一条曲线就能设置 16 个关节角度。00:06 至 00:12，仿真手改变手势，界面显示拇指与食指指尖的距离从 106.4 毫米缩短到 25.1 毫米。
 
-<img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> [DexSkydive · A simulated Wuji hand spins a pen](https://www.xiaohongshu.com/explore/6b24954b00000000290131d4) / 作者演示为 Skydive 设计的转笔界面。00:49，仿真灵巧手在指间转动笔杆，画面下方同步显示各手指的关节曲线。仅凭录像无法确认每条指令由谁发出。
+<img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [DexSkydive · A simulated Wuji hand spins a pen](https://www.xiaohongshu.com/explore/6b24954b00000000290131d4) / 作者演示为 Skydive 设计的转笔界面。00:49，仿真灵巧手在指间转动笔杆，画面下方同步显示各手指的关节曲线。仅凭录像无法确认每条指令由谁发出。
 
 ## embodive
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Embodive · Sort four blocks with a simulated AgiBot G1](https://github.com/AnAQwQ/Embodive)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Embodive · Sort four blocks with a simulated AgiBot G1](https://github.com/AnAQwQ/Embodive)
 
 Via the unofficial Freefall client, Skydive assigned four blocks to three bins. In two trials using one G1 head-camera image with different rules, both first replies were correct. Embodive placed all four blocks locally in Isaac Sim each time. The preview replays poses. / 作者通过非官方客户端 Freefall，每次向 Skydive 提供一张图和一条分拣规则。Skydive 为四块积木分别选择三个筐中的一个，Embodive 在本地规划抓取动作并在 Isaac Sim 中执行。配图为仿真位姿回放。后续两次测试使用同一张仿真头部相机图像和两条不同的分拣规则，Skydive 的首次回答均正确，Embodive 每次都将四块积木放入指定筐中。
 
@@ -192,7 +192,7 @@ Via the unofficial Freefall client, Skydive assigned four blocks to three bins. 
 
 ## hua-g1
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [HUA · Skydive console for a simulated Unitree G1](https://github.com/QiuQiuCave/Humanoid-Use-Agent)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [HUA · Skydive console for a simulated Unitree G1](https://github.com/QiuQiuCave/Humanoid-Use-Agent)
 
 HUA provides a browser console and a prompt for Skydive to guide a simulated G1 with the keyboard and mouse. The standalone console adds a read-only spectator view. A verifier replays recorded torques to check whether G1 grasped the red can, carried it and placed it on the upper shelf. The operator label alone does not confirm a Skydive run. / HUA 提供网页控制台和提示词，让 Skydive 通过键鼠操控仿真 G1 行走和抓取物体。独立版控制台增加了只读旁观视角。验证器回放记录的关节力矩，检查 G1 是否抓起红罐、搬运并放到货架上层。仅凭操作员标签无法确认是 Skydive 执行了任务。
 
@@ -202,7 +202,7 @@ HUA provides a browser console and a prompt for Skydive to guide a simulated G1 
 
 ## skydive-linux-ur5e
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [UR5e on Linux · A placement misses by 0.621 mm](https://github.com/Zeric-W/skydive-linux-ur5e)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [UR5e on Linux · A placement misses by 0.621 mm](https://github.com/Zeric-W/skydive-linux-ur5e)
 
 Using Freefall, Skydive steered a simulated UR5e with keyboard commands. The arm lifted and rotated the part, but one corner settled 0.621 mm outside the target. The trial failed. The author reconstructed the preview from logs. / Skydive 通过 Freefall 发送键盘指令，操控仿真 UR5e 抓起并旋转工件。松爪后，工件一角超出目标边界 0.621 毫米，本次放置未通过。预览图由作者根据日志重建。
 
@@ -212,7 +212,7 @@ Using Freefall, Skydive steered a simulated UR5e with keyboard commands. The arm
 
 ## skydive2car
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Skydive2Car · Navigate a room from a front camera](https://github.com/yijianyi/skydive2car)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Skydive2Car · Navigate a room from a front camera](https://github.com/yijianyi/skydive2car)
 
 This browser simulator gives Skydive a front camera and buttons to steer a virtual car one step at a time. The simulator checks distance, heading and visibility when the driver declares arrival. The preview shows the interface. / 作者提供了让 Skydive 看前置相机、逐步点击按钮操控仿真小车的提示词。点击确认到达后，浏览器根据距离、车头朝向和遮挡情况判分。配图为控制台界面。
 
@@ -222,7 +222,7 @@ This browser simulator gives Skydive a front camera and buttons to steer a virtu
 
 ## skydive4real
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Skydive4Real · A two-camera UR5e console for Linux](https://github.com/FreePolaris/Skydive4Real)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Skydive4Real · A two-camera UR5e console for Linux](https://github.com/FreePolaris/Skydive4Real)
 
 Skydive can use the same browser controls as a human through the unofficial Freefall client. The author shows a real UR5e placing a radish in a tray at 4× speed without specifying who controlled that run. / Skydive 可通过非官方客户端 Freefall 使用与人相同的网页控件，支持 MuJoCo 仿真和 UR5e 真机。作者的四倍速动图展示真机把萝卜放入托盘，未说明这次操作由谁控制。
 
@@ -232,7 +232,7 @@ Skydive can use the same browser controls as a human through the unofficial Free
 
 ## taku-live
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Taku Live · Sort blocks with a simulated Dyna Taku](https://github.com/ryanrahman27/taku-live)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Taku Live · Sort blocks with a simulated Dyna Taku](https://github.com/ryanrahman27/taku-live)
 
 Taku Live provides a Skydive mode for sorting colored blocks into trays. The agent can check table and wrist views and click pick or place while a local controller moves the simulated arm. The published benchmarks cover scripted runs only. / Taku Live 提供 Skydive 模式，可通过桌面和腕部相机观察彩色积木，点击抓取或放置按钮，由本地控制器驱动仿真机械臂完成分拣。项目公布的评测仅覆盖脚本运行，尚无 Skydive 实测结果。
 
@@ -242,17 +242,17 @@ Taku Live provides a Skydive mode for sorting colored blocks into trays. The age
 
 ## ur3-console
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [UR3 Console · Browser controls and interaction recording](https://github.com/Go-Youngster/-skydive-ur3)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [UR3 Console · Browser controls and interaction recording](https://github.com/Go-Youngster/-skydive-ur3)
 
 UR3 Console combines up to three RealSense camera feeds with a 3D arm view and Robotiq gripper controls. The linked recording shows Skydive using the interface on a physical UR3. The console can also record operator actions and robot motion. / UR3 Console 在网页上整合最多三路 RealSense 相机画面、机械臂三维视图和 Robotiq 夹爪控制。关联视频展示 Skydive 通过这一界面操控 UR3 真机。控制台还能记录操作指令和机械臂运动。
 
 [Controls / 操作说明](https://github.com/Go-Youngster/-skydive-ur3/blob/3cc9d12b29de32a3462c6a11f5d34e600a1e1268/README.md)
 
-<img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> [A physical UR3 aligns a charger with a power strip](https://www.xiaohongshu.com/explore/6b2365d4000000000d039117) / 00:26，UR3 夹起充电头移向插排。接触后，Skydive 因无法确认受力而暂停，请求现场人员接手。最后约一厘米由人操作控制台完成。
+<img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [A physical UR3 aligns a charger with a power strip](https://www.xiaohongshu.com/explore/6b2365d4000000000d039117) / 00:26，UR3 夹起充电头移向插排。接触后，Skydive 因无法确认受力而暂停，请求现场人员接手。最后约一厘米由人操作控制台完成。
 
 ## bigym-teleop
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [BiGym 2.0 Teleop](https://github.com/swirl-uk/BiGym2)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [BiGym 2.0 Teleop](https://github.com/swirl-uk/BiGym2)
 
 BiGym provides a Skydive prompt for closing a kitchen drawer with a simulated G1. The browser shows camera views and controls for walking, arms and grippers. A script drives the mouse in the 3× preview. / BiGym 提供让 Skydive 操作仿真 G1 关上厨房抽屉的提示词。网页并排展示多路相机画面和行走、双臂、夹爪控件。原项目的三倍速预览由脚本控制鼠标。
 
@@ -260,11 +260,11 @@ BiGym provides a Skydive prompt for closing a kitchen drawer with a simulated G1
 
 [Controls / 操作说明](https://github.com/swirl-uk/BiGym2#drive-a-humanoid-with-a-computer-use-agent) · [Preview / 原图](https://github.com/swirl-uk/BiGym2/blob/main/docs/images/teleop.webp)
 
-<img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> [A simulated Unitree G1 closes the top drawer in BiGym 2.0](https://www.xiaohongshu.com/explore/6b21f0e3000000000b0391dc) / Skydive 根据头部和双腕相机的三路画面，通过网页控件操纵 G1 推上顶层抽屉。作者称，仿真以 50 Hz 实时运行，一句指令后约 40 秒完成任务。片尾 BiGym 显示成功。
+<img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [A simulated Unitree G1 closes the top drawer in BiGym 2.0](https://www.xiaohongshu.com/explore/6b21f0e3000000000b0391dc) / Skydive 根据头部和双腕相机的三路画面，通过网页控件操纵 G1 推上顶层抽屉。作者称，仿真以 50 Hz 实时运行，一句指令后约 40 秒完成任务。片尾 BiGym 显示成功。
 
 ## graspdock
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [GraspDock · G1 grasping workbench](https://github.com/jinjjm/graspdock)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [GraspDock · G1 grasping workbench](https://github.com/jinjjm/graspdock)
 
 The author reports that Skydive used the browser controls to pick up an object with the simulated G1’s two-finger gripper. The five-finger hand is harder to control. The debug demos replay preset trajectories and do not measure Skydive performance. / 作者报告，Skydive 操作网页控件，成功用仿真 G1 的双指夹爪抓起物体，五指灵巧手更难控制。调试模式回放预设轨迹，不计入 Skydive 的抓取表现。
 
@@ -274,7 +274,7 @@ The author reports that Skydive used the browser controls to pick up an object w
 
 ## pyrua-skydive
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [PyRUA-Skydive · Multi-camera robot control](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Skydive)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [PyRUA-Skydive · Multi-camera robot control](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Skydive)
 
 PyRUA streams multiple camera views to Skydive at 15 Hz. It uses depth to map clicks to 3D positions and turns text and hotkeys into robot commands in LIBERO, RoboDojo and RoboCasa365. The preview shows the project’s RoboDojo environment. / PyRUA 以 15 Hz 向 Skydive 传输多路相机画面，结合深度信息将点击位置映射到三维空间，并把文本与快捷键转换为机械臂指令。支持 LIBERO、RoboDojo 和 RoboCasa365。配图为项目的 RoboDojo 仿真环境。
 
@@ -284,7 +284,7 @@ PyRUA streams multiple camera views to Skydive at 15 Hz. It uses depth to map cl
 
 ## robotenon-galbot
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [RoboTenon browser console for Galbot G1](https://github.com/Intelligent-Interaction/RoboTenon/tree/main/extensions/robots/skydive_anything/galbot_g1)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [RoboTenon browser console for Galbot G1](https://github.com/Intelligent-Interaction/RoboTenon/tree/main/extensions/robots/skydive_anything/galbot_g1)
 
 The Galbot G1 extension exposes arm controls and three camera views in a browser. Zhiwei’s hardware recording at 00:24 shows Skydive using the console to approach a turquoise case. The repository also documents the standalone console. / 该扩展把银河通用 G1 的机械臂控制和三路相机画面放进一个网页。预览取自 Zhiwei 的真机演示，00:24 可见 Skydive 控制夹爪靠近青色盒子。仓库还介绍了控制台的独立运行方式。
 
@@ -294,7 +294,7 @@ The Galbot G1 extension exposes arm controls and three camera views in a browser
 
 ## roboui
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [RoboUI browser controls for Skydive](https://github.com/RoboAgentLab/RoboAgentLab.github.io/tree/main/web/blog/roboui)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [RoboUI browser controls for Skydive](https://github.com/RoboAgentLab/RoboAgentLab.github.io/tree/main/web/blog/roboui)
 
 RoboUI runs MuJoCo in the browser and supplies a Skydive prompt for lifting a block. The Touch panel adds fingertip forces to the main and wrist views. Its 18 ALOHA Sim tasks include closing a laptop and opening a jewelry box drawer with either arm. / RoboUI 在浏览器中运行 MuJoCo，提供让 Skydive 抓起方块的提示词。Touch 面板在主视角和腕部画面之外显示指尖受力。另有 18 项 ALOHA Sim 双臂练习，可用任一机械臂合上笔记本电脑或拉开首饰盒底层抽屉。
 
@@ -304,7 +304,7 @@ RoboUI runs MuJoCo in the browser and supplies a Skydive prompt for lifting a bl
 
 ## skydive-gui
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Skydive GUI](https://github.com/gulucaptain/skydive-GUI)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Skydive GUI](https://github.com/gulucaptain/skydive-GUI)
 
 This extension of Skydive in Robotics adds fingertip contact maps and external tactile image streams alongside two camera views. The bowl transfer used pointer replay without the Skydive client. / 在 Skydive in Robotics 双相机画面旁加入双指接触热图，也可接入外部触觉图像流。取碗放盘测试使用鼠标操作回放，未调用 Skydive 客户端。
 
@@ -314,7 +314,7 @@ This extension of Skydive in Robotics adds fingertip contact maps and external t
 
 ## skydive-humanoid
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Skydive-Humanoid](https://github.com/ShengqianChen/Skydive-Humanoid)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Skydive-Humanoid](https://github.com/ShengqianChen/Skydive-Humanoid)
 
 Skydive uses a browser console to guide a simulated Unitree G1 as it picks up a soda can and moves it to an open drawer or a blue plate. After five attempts, the team reports that G1 placed the can in the drawer in 37 seconds but could not close it in the next 118 seconds. / Skydive 通过网页控制仿真宇树 G1，任务是抓起饮料罐，放进打开的抽屉或放到蓝色盘子上。团队报告，经过五次试错，G1 用 37 秒将罐子放入抽屉，随后 118 秒内未能关上抽屉。
 
@@ -324,7 +324,7 @@ Skydive uses a browser console to guide a simulated Unitree G1 as it picks up a 
 
 ## skydive-robot-harness
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Skydive Robot Harness · RoboDojo](https://github.com/by-luckk/skydive-robot-harness)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Skydive Robot Harness · RoboDojo](https://github.com/by-luckk/skydive-robot-harness)
 
 Skydive reads three camera views and types one command at a time to control two X5 arms in Isaac Sim. Seven of ten fixed-layout retests passed. The repository includes prompts, controller versions, failure traces and a script to recompute the results. / Skydive 观察头部和双腕画面，逐条输入指令控制 Isaac Sim 里的双 X5 机械臂。固定布局复测通过 7 项，共 10 项。仓库提供提示词、分版本控制器、失败记录和结果复算脚本。
 
@@ -332,117 +332,117 @@ Skydive reads three camera views and types one command at a time to control two 
 
 [Protocol / 评测规则](https://github.com/by-luckk/skydive-robot-harness#protocol) · [Controls / 操作说明](https://github.com/by-luckk/skydive-robot-harness#live-skydive)
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Recognize a returning conveyor item](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/match_and_pick_from_conveyor.mp4) / Skydive 记住传送带上第一个物品的外观，在匹配物品再次出现时将其抓起。第 329 步评测通过，上限为 700 步，得分 100 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Recognize a returning conveyor item](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/match_and_pick_from_conveyor.mp4) / Skydive 记住传送带上第一个物品的外观，在匹配物品再次出现时将其抓起。第 329 步评测通过，上限为 700 步，得分 100 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Stack three bowls in a random layout](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/stack_bowls_random.mp4) / 任务要求 Skydive 从随机摆放的位置拿起三只碗并叠放。第 498 步指令流结束，上限为 800 步，得分 0 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Stack three bowls in a random layout](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/stack_bowls_random.mp4) / 任务要求 Skydive 从随机摆放的位置拿起三只碗并叠放。第 498 步指令流结束，上限为 800 步，得分 0 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Insert a charger into a power strip](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/plug_in_charger.mp4) / Skydive 在仿真中尝试将充电器对准插线板的插孔并插入。第 400 步达到步数上限，得分 0 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Insert a charger into a power strip](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/plug_in_charger.mp4) / Skydive 在仿真中尝试将充电器对准插线板的插孔并插入。第 400 步达到步数上限，得分 0 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Uncover blocks from memory](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/cover_blocks.mp4) / Skydive 从左到右盖住三块积木，再凭记忆按红、绿、蓝的顺序揭开。第 587 步评测通过，上限为 800 步，得分 100 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Uncover blocks from memory](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/cover_blocks.mp4) / Skydive 从左到右盖住三块积木，再凭记忆按红、绿、蓝的顺序揭开。第 587 步评测通过，上限为 800 步，得分 100 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Pick a conveyor item by its picture](https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/pick_from_conveyor_by_image.mp4) / 任务要求 Skydive 将篮子提起超过 8 厘米，按图找出传送带上的目标物并放进篮子。运行达到 700 步上限，得分为零。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Pick a conveyor item by its picture](https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/pick_from_conveyor_by_image.mp4) / 任务要求 Skydive 将篮子提起超过 8 厘米，按图找出传送带上的目标物并放进篮子。运行达到 700 步上限，得分为零。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Insert a coin into a coin bank](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/deposit_coin.mp4) / Skydive 需从支架上取下硬币并对准存钱罐的投币口。G7 版本在第 300 步达到步数上限，未通过评测，上限为 300 步，得分 0 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Insert a coin into a coin bank](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/deposit_coin.mp4) / Skydive 需从支架上取下硬币并对准存钱罐的投币口。G7 版本在第 300 步达到步数上限，未通过评测，上限为 300 步，得分 0 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Organize four items on a desk](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/organize_table.mp4) / Skydive 需将闹钟、摆件和鼠标分别放到抽屉上、底座上和鼠标垫上，再把键盘推入框内。第 778 步指令流结束，上限为 1,000 步，得分 50 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Organize four items on a desk](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/organize_table.mp4) / Skydive 需将闹钟、摆件和鼠标分别放到抽屉上、底座上和鼠标垫上，再把键盘推入框内。第 778 步指令流结束，上限为 1,000 步，得分 50 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Arrange digits to make the largest number](https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/arrange_largest_number_random.mp4) / Skydive 需要在底板上从左到右排出最大的数。这次随机布局测试的指令流在第 165 步结束，步数上限为 1,050，得分为零。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Arrange digits to make the largest number](https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/arrange_largest_number_random.mp4) / Skydive 需要在底板上从左到右排出最大的数。这次随机布局测试的指令流在第 165 步结束，步数上限为 1,050，得分为零。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Make the largest number in the fixed layout](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/arrange_largest_number.mp4) / Skydive 把数字从大到小排到底板上。这次采用固定布局，另有随机布局的尝试记录。第 506 步评测通过，上限为 1,050 步，得分 100 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Make the largest number in the fixed layout](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/arrange_largest_number.mp4) / Skydive 把数字从大到小排到底板上。这次采用固定布局，另有随机布局的尝试记录。第 506 步评测通过，上限为 1,050 步，得分 100 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Order five nesting dolls by size](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/sort_nesting_dolls_by_size.mp4) / 任务要求 Skydive 将五个套娃从左到右按从小到大的顺序排成一行。第 214 步指令流结束，上限为 1,050 步，得分 0 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Order five nesting dolls by size](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/sort_nesting_dolls_by_size.mp4) / 任务要求 Skydive 将五个套娃从左到右按从小到大的顺序排成一行。第 214 步指令流结束，上限为 1,050 步，得分 0 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Complete the equation and reset the arm](https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/solve_equation.mp4) / Skydive 选出缺失的数字或运算符，放到指定位置后复位机械臂。评测器在第 189 步判定通过，满分 100 分，步数上限为 300。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Complete the equation and reset the arm](https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/solve_equation.mp4) / Skydive 选出缺失的数字或运算符，放到指定位置后复位机械臂。评测器在第 189 步判定通过，满分 100 分，步数上限为 300。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Match nuts to bolts by color](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/fasten_screws.mp4) / Skydive 需按颜色配对螺母与螺栓，再逐个拧紧。G6 版本在第 319 步指令流结束，未通过评测，上限为 1900 步，得分 0 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Match nuts to bolts by color](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/fasten_screws.mp4) / Skydive 需按颜色配对螺母与螺栓，再逐个拧紧。G6 版本在第 319 步指令流结束，未通过评测，上限为 1900 步，得分 0 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Pack four eggs and close the lid](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/fill_egg_holder.mp4) / Skydive 需将篮子里的四枚鸡蛋移入蛋盒，再盖上盒盖。G6 版本在第 665 步指令流结束，未通过评测，上限为 700 步，得分 25 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Pack four eggs and close the lid](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/fill_egg_holder.mp4) / Skydive 需将篮子里的四枚鸡蛋移入蛋盒，再盖上盒盖。G6 版本在第 665 步指令流结束，未通过评测，上限为 700 步，得分 25 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Fold clothes](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/fold_clothes.mp4) / Skydive 需把摊开的衣物整齐叠好。G9 版本在第 500 步达到步数上限，未通过评测，上限为 500 步，得分 20 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Fold clothes](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/fold_clothes.mp4) / Skydive 需把摊开的衣物整齐叠好。G9 版本在第 500 步达到步数上限，未通过评测，上限为 500 步，得分 20 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Fold clothes in a random layout](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/fold_clothes_random.mp4) / Skydive 需在随机布局中把摊开的衣物整齐叠好。G6 版本在第 500 步达到步数上限，未通过评测，上限为 500 步，得分 0 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Fold clothes in a random layout](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/fold_clothes_random.mp4) / Skydive 需在随机布局中把摊开的衣物整齐叠好。G6 版本在第 500 步达到步数上限，未通过评测，上限为 500 步，得分 0 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Lift and hold a pair of scissors](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/general_pickup.mp4) / Skydive 需夹住剪刀并提起至少 100 毫米，保持夹持。v1 版本在第 130 步通过评测，上限为 200 步，得分 100 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Lift and hold a pair of scissors](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/general_pickup.mp4) / Skydive 需夹住剪刀并提起至少 100 毫米，保持夹持。v1 版本在第 130 步通过评测，上限为 200 步，得分 100 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Mug hanging stops before the step limit](https://github.com/by-luckk/skydive-robot-harness/blob/38cf8546ccc0cbb56b8152f796c116f6b2fcf8cb/docs/media/hang_mugs_random.mp4) / Skydive 尝试把所有杯子挂上杯架。G12 记录在第 355 步以 policy\_eof 结束，未达到 800 步上限，得分为零。日志未说明指令中断原因。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Mug hanging stops before the step limit](https://github.com/by-luckk/skydive-robot-harness/blob/38cf8546ccc0cbb56b8152f796c116f6b2fcf8cb/docs/media/hang_mugs_random.mp4) / Skydive 尝试把所有杯子挂上杯架。G12 记录在第 355 步以 policy\_eof 结束，未达到 800 步上限，得分为零。日志未说明指令中断原因。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Hang mugs on a rack](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/hang_mugs.mp4) / Skydive 需将所有带柄杯子挂上杯架。G6 版本在第 295 步指令流结束，未通过评测，上限为 800 步，得分 0 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Hang mugs on a rack](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/hang_mugs.mp4) / Skydive 需将所有带柄杯子挂上杯架。G6 版本在第 295 步指令流结束，未通过评测，上限为 800 步，得分 0 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Fit three tubes into a rack](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/insert_tubes.mp4) / Skydive 需把三根管子放入支架，松开夹爪并让双臂复位。v8 版本在第 459 步通过评测，上限为 500 步，得分 100 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Fit three tubes into a rack](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/insert_tubes.mp4) / Skydive 需把三根管子放入支架，松开夹爪并让双臂复位。v8 版本在第 459 步通过评测，上限为 500 步，得分 100 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Pass a key between arms and turn it](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/insert_key.mp4) / 任务要求 Skydive 拿起钥匙，交给另一只机械臂，再插入锁孔并转动。第 300 步达到步数上限，得分 15 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Pass a key between arms and turn it](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/insert_key.mp4) / 任务要求 Skydive 拿起钥匙，交给另一只机械臂，再插入锁孔并转动。第 300 步达到步数上限，得分 15 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Declare a kong in mahjong](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/make_kong.mp4) / Skydive 需等对手打出目标牌，再用手中的同类牌开杠。G6 版本在第 581 步指令流结束，未通过评测，上限为 600 步，得分 0 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Declare a kong in mahjong](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/make_kong.mp4) / Skydive 需等对手打出目标牌，再用手中的同类牌开杠。G6 版本在第 581 步指令流结束，未通过评测，上限为 600 步，得分 0 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Sort cars, watches and toys by instruction](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/classify_objects_by_language.mp4) / Skydive 将汽车放入左篮、手表放入中篮、木制玩具放入右篮，随后让机械臂复位。第 999 步评测通过，上限为 1,100 步，得分 100 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Sort cars, watches and toys by instruction](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/classify_objects_by_language.mp4) / Skydive 将汽车放入左篮、手表放入中篮、木制玩具放入右篮，随后让机械臂复位。第 999 步评测通过，上限为 1,100 步，得分 100 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Pack objects facing left](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/pack_objects_into_box.mp4) / Skydive 需把所有物品放进箱子，让正面统一朝左。G8 版本在第 612 步指令流结束，未通过评测，上限为 1300 步，得分 10 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Pack objects facing left](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/pack_objects_into_box.mp4) / Skydive 需把所有物品放进箱子，让正面统一朝左。G8 版本在第 612 步指令流结束，未通过评测，上限为 1300 步，得分 10 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Pack items facing left in a random layout](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/pack_objects_into_box_random.mp4) / Skydive 尝试将随机摆放的物品全部装箱，并让每件物品的正面朝左。第 623 步指令流结束，上限为 1,300 步，得分 10 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Pack items facing left in a random layout](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/pack_objects_into_box_random.mp4) / Skydive 尝试将随机摆放的物品全部装箱，并让每件物品的正面朝左。第 623 步指令流结束，上限为 1,300 步，得分 10 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Match stacking toys to pegs](https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/play_stacking_toy.mp4) / Skydive 尝试将每个玩具部件套上对应立柱。提交 44 次后，指令流在第 769 步结束，步数上限为 1,200，得分为零。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Match stacking toys to pegs](https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/play_stacking_toy.mp4) / Skydive 尝试将每个玩具部件套上对应立柱。提交 44 次后，指令流在第 769 步结束，步数上限为 1,200，得分为零。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Hold a pen cup while filling it](https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/fill_pen_holder.mp4) / 任务要求 Skydive 用一只机械臂握住笔筒，另一只把笔逐一放入，再放下笔筒。指令流在第 755 步结束，步数上限为 1,100，得分 40，未通过。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Hold a pen cup while filling it](https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/fill_pen_holder.mp4) / 任务要求 Skydive 用一只机械臂握住笔筒，另一只把笔逐一放入，再放下笔筒。指令流在第 755 步结束，步数上限为 1,100，得分 40，未通过。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Pour into bowls by color and position](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/pour_by_language.mp4) / 任务指定紫瓶对黑碗、红瓶对白碗、青瓶对棕碗，还要求按序号选择对应瓶碗，倒完后复位。第 583 步指令流结束，上限为 800 步，得分 0 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Pour into bowls by color and position](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/pour_by_language.mp4) / 任务指定紫瓶对黑碗、红瓶对白碗、青瓶对棕碗，还要求按序号选择对应瓶碗，倒完后复位。第 583 步指令流结束，上限为 800 步，得分 0 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Pour balls from a cup into a vase](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/pour_balls_into_vase.mp4) / Skydive 需将杯子里的所有小球倒进花瓶。G6 版本在第 422 步指令流结束，未通过评测，上限为 600 步，得分 0 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Pour balls from a cup into a vase](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/pour_balls_into_vase.mp4) / Skydive 需将杯子里的所有小球倒进花瓶。G6 版本在第 422 步指令流结束，未通过评测，上限为 600 步，得分 0 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Pour liquid from a bottle into a cup](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/pour_liquid_into_cup.mp4) / Skydive 需控制瓶身倾角，把液体倒入杯中。G6 版本在第 201 步指令流结束，未通过评测，上限为 400 步，得分 0 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Pour liquid from a bottle into a cup](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/pour_liquid_into_cup.mp4) / Skydive 需控制瓶身倾角，把液体倒入杯中。G6 版本在第 201 步指令流结束，未通过评测，上限为 400 步，得分 0 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Pour liquid from a bottle into a cup in a random layout](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/pour_liquid_into_cup_random.mp4) / Skydive 需在随机布局中控制瓶身倾角，把液体倒入杯中。G6 版本在第 400 步达到步数上限，未通过评测，上限为 400 步，得分 0 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Pour liquid from a bottle into a cup in a random layout](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/pour_liquid_into_cup_random.mp4) / Skydive 需在随机布局中控制瓶身倾角，把液体倒入杯中。G6 版本在第 400 步达到步数上限，未通过评测，上限为 400 步，得分 0 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Press buttons according to number cards](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/press_by_number.mp4) / Skydive 需按卡片指示的次数按下左侧和中间的红键，每组用蓝键确认。v3 版本在第 570 步通过评测，上限为 700 步，得分 100 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Press buttons according to number cards](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/press_by_number.mp4) / Skydive 需按卡片指示的次数按下左侧和中间的红键，每组用蓝键确认。v3 版本在第 570 步通过评测，上限为 700 步，得分 100 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Align a T-shaped block with its target](https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/push_T_random.mp4) / Skydive 尝试推动 T 形积木，让它与灰色 T 形底板重合。指令流在第 201 步结束，步数上限为 600，得分为零。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Align a T-shaped block with its target](https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/push_T_random.mp4) / Skydive 尝试推动 T 形积木，让它与灰色 T 形底板重合。指令流在第 201 步结束，步数上限为 600，得分为零。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Slide a T into its outline](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/push_T.mp4) / Skydive 需不抬起红色 T 形块，通过推移对齐位置和角度。v8 版本在第 303 步通过评测，上限为 600 步，得分 100 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Slide a T into its outline](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/push_T.mp4) / Skydive 需不抬起红色 T 形块，通过推移对齐位置和角度。v8 版本在第 303 步通过评测，上限为 600 步，得分 100 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Drop bottles into a bin](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/put_bottles_into_dustbin.mp4) / Skydive 需拾起瓶子放入垃圾桶，必要时在双手间交接。G6 版本在第 487 步通过评测，上限为 700 步，得分 100 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Drop bottles into a bin](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/put_bottles_into_dustbin.mp4) / Skydive 需拾起瓶子放入垃圾桶，必要时在双手间交接。G6 版本在第 487 步通过评测，上限为 700 步，得分 100 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Repeat a demonstrated sorting sequence](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/imitate_sorting_sequence.mp4) / Skydive 需要观察并记住物品的摆放顺序，再按原顺序将对应物品放进篮子。第 12 步评测未通过，上限为 1,600 步，得分 0 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Repeat a demonstrated sorting sequence](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/imitate_sorting_sequence.mp4) / Skydive 需要观察并记住物品的摆放顺序，再按原顺序将对应物品放进篮子。第 12 步评测未通过，上限为 1,600 步，得分 0 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Line up blocks using a set square](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/align_blocks.mp4) / Skydive 需要借助三角尺的直边将三块积木推成一排，再让机械臂复位。第 200 步达到步数上限，得分 0 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Line up blocks using a set square](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/align_blocks.mp4) / Skydive 需要借助三角尺的直边将三块积木推成一排，再让机械臂复位。第 200 步达到步数上限，得分 0 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Sort five nesting dolls by size in a random layout](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/sort_nesting_dolls_by_size_random.mp4) / Skydive 需在随机布局中从左到右按从小到大的顺序排好五个套娃。G6 版本在第 739 步指令流结束，未通过评测，上限为 1050 步，得分 0 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Sort five nesting dolls by size in a random layout](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/sort_nesting_dolls_by_size_random.mp4) / Skydive 需在随机布局中从左到右按从小到大的顺序排好五个套娃。G6 版本在第 739 步指令流结束，未通过评测，上限为 1050 步，得分 0 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Stack blocks with different textures](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/stack_blocks.mp4) / Skydive 需将三块纹理不同的积木叠在一起。G6 版本在第 526 步通过评测，上限为 550 步，得分 100 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Stack blocks with different textures](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/stack_blocks.mp4) / Skydive 需将三块纹理不同的积木叠在一起。G6 版本在第 526 步通过评测，上限为 550 步，得分 100 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Nest three bowls](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/stack_bowls.mp4) / Skydive 需把三只碗逐一套在一起。G8 版本在第 655 步通过评测，上限为 800 步，得分 100 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Nest three bowls](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/stack_bowls.mp4) / Skydive 需把三只碗逐一套在一起。G8 版本在第 655 步通过评测，上限为 800 步，得分 100 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Stack blue, yellow and orange blocks in order](https://github.com/by-luckk/skydive-robot-harness/blob/38cf8546ccc0cbb56b8152f796c116f6b2fcf8cb/docs/media/stack_blocks_by_language.mp4) / G12 测试要求 Skydive 从下到上按蓝、黄、橙叠放积木，再让机械臂复位。评测器在第 364 步判定通过，步数上限为 400。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Stack blue, yellow and orange blocks in order](https://github.com/by-luckk/skydive-robot-harness/blob/38cf8546ccc0cbb56b8152f796c116f6b2fcf8cb/docs/media/stack_blocks_by_language.mp4) / G12 测试要求 Skydive 从下到上按蓝、黄、橙叠放积木，再让机械臂复位。评测器在第 364 步判定通过，步数上限为 400。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Put away headphones and a laptop](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/store_laptop_and_headphones.mp4) / Skydive 需将耳机挂到支架上，合上笔记本电脑并插入立式支架。G6 版本在第 551 步指令流结束，未通过评测，上限为 800 步，得分 0 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Put away headphones and a laptop](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/store_laptop_and_headphones.mp4) / Skydive 需将耳机挂到支架上，合上笔记本电脑并插入立式支架。G6 版本在第 551 步指令流结束，未通过评测，上限为 800 步，得分 0 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Put away headphones and a laptop in a random layout](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/store_laptop_and_headphones_random.mp4) / Skydive 需在随机布局中将耳机挂到支架上，合上笔记本电脑并插入立式支架。G6 版本在第 400 步指令流结束，未通过评测，上限为 800 步，得分 0 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Put away headphones and a laptop in a random layout](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/store_laptop_and_headphones_random.mp4) / Skydive 需在随机布局中将耳机挂到支架上，合上笔记本电脑并插入立式支架。G6 版本在第 400 步指令流结束，未通过评测，上限为 800 步，得分 0 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Swap two blocks using a middle pad](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/swap_blocks.mp4) / Skydive 需利用中间垫交换方块，每次放好后按下按钮。v7 版本在第 470 步通过评测，上限为 700 步，得分 100 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Swap two blocks using a middle pad](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/swap_blocks.mp4) / Skydive 需利用中间垫交换方块，每次放好后按下按钮。v7 版本在第 470 步通过评测，上限为 700 步，得分 100 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Swap two T-shaped blocks](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/swap_T.mp4) / Skydive 需要交换两块积木的位置，并按各自目标位置要求的朝向放下。第 400 步达到步数上限，得分 0 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Swap two T-shaped blocks](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/swap_T.mp4) / Skydive 需要交换两块积木的位置，并按各自目标位置要求的朝向放下。第 400 步达到步数上限，得分 0 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Hand over a broom and sweep blocks](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/sweep_blocks.mp4) / Skydive 需把扫帚交给右手，再配合簸箕清扫桌面物体。G6 版本在第 589 步指令流结束，未通过评测，上限为 1000 步，得分 0 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Hand over a broom and sweep blocks](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/sweep_blocks.mp4) / Skydive 需把扫帚交给右手，再配合簸箕清扫桌面物体。G6 版本在第 589 步指令流结束，未通过评测，上限为 1000 步，得分 0 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Hand over a broom and sweep objects in a random layout](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/sweep_blocks_random.mp4) / Skydive 需在随机布局中把扫帚交给右手，再配合簸箕清扫桌面物体。G6 版本在第 1000 步达到步数上限，未通过评测，上限为 1000 步，得分 0 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Hand over a broom and sweep objects in a random layout](https://github.com/by-luckk/skydive-robot-harness/blob/078a2cd803f46bbc3ee52c72218f92b513564f4e/docs/media/sweep_blocks_random.mp4) / Skydive 需在随机布局中把扫帚交给右手，再配合簸箕清扫桌面物体。G6 版本在第 1000 步达到步数上限，未通过评测，上限为 1000 步，得分 0 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Stack three blocks with different textures](https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/stack_blocks_random.mp4) / Skydive 需要把随机摆放的三块不同纹理积木叠起来。指令流在第 144 步结束，步数上限为 550，得分为零。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Stack three blocks with different textures](https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/stack_blocks_random.mp4) / Skydive 需要把随机摆放的三块不同纹理积木叠起来。指令流在第 144 步结束，步数上限为 550，得分为零。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Group objects across three baskets](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/classify_objects.mp4) / Skydive 将物品分类放进三个篮子，指令没有指定各类物品对应的篮子。第 1,038 步评测通过，上限为 1,100 步，得分 100 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Group objects across three baskets](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/classify_objects.mp4) / Skydive 将物品分类放进三个篮子，指令没有指定各类物品对应的篮子。第 1,038 步评测通过，上限为 1,100 步，得分 100 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Play tic-tac-toe as the first player](https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/play_tic_tac_toe.mp4) / Skydive 在井字棋对局中先手落子。评测器在第 547 步给出 50 分并判定未通过，步数上限为 1,100。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Play tic-tac-toe as the first player](https://github.com/by-luckk/skydive-robot-harness/blob/a9a5df82b90207e9afc8dab3d390dd679d6f8c31/docs/media/play_tic_tac_toe.mp4) / Skydive 在井字棋对局中先手落子。评测器在第 547 步给出 50 分并判定未通过，步数上限为 1,100。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Toast two slices in a fixed layout](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/make_toast.mp4) / 固定布局中，Skydive 需要将两片面包放入烤面包机，再压下拨杆。第 586 步指令流结束，上限为 1,400 步，得分 0 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Toast two slices in a fixed layout](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/make_toast.mp4) / 固定布局中，Skydive 需要将两片面包放入烤面包机，再压下拨杆。第 586 步指令流结束，上限为 1,400 步，得分 0 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Load a toaster in a random layout](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/make_toast_random.mp4) / Skydive 尝试从随机位置取出两片面包，放进烤面包机并压下拨杆。第 386 步指令流结束，上限为 1,400 步，得分 0 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Load a toaster in a random layout](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/make_toast_random.mp4) / Skydive 尝试从随机位置取出两片面包，放进烤面包机并压下拨杆。第 386 步指令流结束，上限为 1,400 步，得分 0 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Return tools to their slots](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/store_tools_in_toolbox.mp4) / Skydive 需要辨认工具箱内的槽位，放回对应的工具并复位机械臂。第 737 步指令流结束，上限为 900 步，得分 0 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Return tools to their slots](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/store_tools_in_toolbox.mp4) / Skydive 需要辨认工具箱内的槽位，放回对应的工具并复位机械臂。第 737 步指令流结束，上限为 900 步，得分 0 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Build a tower with blocks and boards](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/build_tower.mp4) / 任务要求 Skydive 将木板和木块组合堆叠成塔。第 667 步指令流结束，上限为 1,050 步，得分 0 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Build a tower with blocks and boards](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/build_tower.mp4) / 任务要求 Skydive 将木板和木块组合堆叠成塔。第 667 步指令流结束，上限为 1,050 步，得分 0 分。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Play the xylophone from left to right](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/play_Xylophone.mp4) / Skydive 需要先抓住琴槌，再从左到右逐一敲击琴键。第 455 步指令流结束，上限为 500 步，得分 0 分。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Play the xylophone from left to right](https://github.com/by-luckk/skydive-robot-harness/blob/5d2c9aa7ae20f8143b5f35a8473e24114d8237bb/docs/media/play_Xylophone.mp4) / Skydive 需要先抓住琴槌，再从左到右逐一敲击琴键。第 455 步指令流结束，上限为 500 步，得分 0 分。
 
 ## skydivelab
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [SkydivetoLab · Bottle pickup and dual-arm pipetting](https://github.com/HaochengWang23/SkydiveLab)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [SkydivetoLab · Bottle pickup and dual-arm pipetting](https://github.com/HaochengWang23/SkydiveLab)
 
 Using the unofficial Freefall client, Skydive guided a simulated Panda arm from two camera views and lifted a bottle 139 mm with proximity-based grasp assistance. In a separate AutoBio trial, Skydive used eight skills to pipette with two arms. The short previews replay logged commands and omit agent wait time. / Skydive 通过非官方客户端 Freefall 观察双路画面，操控仿真 Panda 机械臂将瓶子提起 139 毫米，仿真器在夹爪接近物体时辅助抓取。另一次 AutoBio 实验中，Skydive 调用八次技能，操控双臂完成移液。短预览按指令记录回放，省略了智能体等待时间。
 
@@ -450,21 +450,21 @@ Using the unofficial Freefall client, Skydive guided a simulated Panda arm from 
 
 [Protocol / 评测规则](https://github.com/HaochengWang23/SkydiveLab/blob/60120af7cf6939440f45e6bc030beb1b0ffdddfb/evidence/skydive-direct-pick-seed17.json) · [Controls / 操作说明](https://github.com/HaochengWang23/SkydiveLab/blob/60120af7cf6939440f45e6bc030beb1b0ffdddfb/docs/AGENT_OPTIONS.md)
 
-<img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> [SkydivetoLab · Five lab demonstrations in one recording](https://www.xiaohongshu.com/explore/6b27a25b000000000c00e74b) / 团队在五段演示中展示了跨架转移试管、搬运烧杯和双臂旋开管盖等任务。机械臂片段按 Skydive 的操作记录回放，省略了等待时间。仪器操作片段来自模拟器录屏。
+<img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [SkydivetoLab · Five lab demonstrations in one recording](https://www.xiaohongshu.com/explore/6b27a25b000000000c00e74b) / 团队在五段演示中展示了跨架转移试管、搬运烧杯和双臂旋开管盖等任务。机械臂片段按 Skydive 的操作记录回放，省略了等待时间。仪器操作片段来自模拟器录屏。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [AutoBio · Two simulated arms unscrew a centrifuge tube cap](https://github.com/HaochengWang23/SkydivetoLab/blob/f4937529365d27c362297c5eaa0838c41f837fc0/dist/media/skydive-cap-removal-seed101-1x.mp4) / Skydive 通过非官方客户端 Freefall 根据截图选择七个预设动作。一只机械臂扶住离心管，另一只旋松并提起管盖。五次仿真均通过 AutoBio 判定，录像展示种子 101 的试验。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [AutoBio · Two simulated arms unscrew a centrifuge tube cap](https://github.com/HaochengWang23/SkydivetoLab/blob/f4937529365d27c362297c5eaa0838c41f837fc0/dist/media/skydive-cap-removal-seed101-1x.mp4) / Skydive 通过非官方客户端 Freefall 根据截图选择七个预设动作。一只机械臂扶住离心管，另一只旋松并提起管盖。五次仿真均通过 AutoBio 判定，录像展示种子 101 的试验。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [AutoBio · Transfer a test tube between racks](https://github.com/HaochengWang23/SkydivetoLab/blob/6abc93064e3c3a7a6766dc2a067d76d2f99d442a/dist/media/skydive-tube-transfer-seed101-1x.mp4) / Skydive 通过非官方客户端 Freefall 操控仿真机械臂转移试管。视频展示种子 101 的回放。5 次试验中有 4 次通过位置与高度检查，判分未覆盖全部松爪和安全条件。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [AutoBio · Transfer a test tube between racks](https://github.com/HaochengWang23/SkydivetoLab/blob/6abc93064e3c3a7a6766dc2a067d76d2f99d442a/dist/media/skydive-tube-transfer-seed101-1x.mp4) / Skydive 通过非官方客户端 Freefall 操控仿真机械臂转移试管。视频展示种子 101 的回放。5 次试验中有 4 次通过位置与高度检查，判分未覆盖全部松爪和安全条件。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Moving a beaker to a target in MuJoCo](https://github.com/HaochengWang23/SkydivetoLab/blob/5f73ce8b3c98f3b609a7704fbcec3fc9d7fb8fce/dist/media/skydive-beaker-transport-seed17-1x.mp4) / 在一次仿真测试中，Skydive 通过非官方客户端 Freefall 搬运烧杯并撤回夹爪，四项检查全部通过，仿真用时 8.4 秒。仿真器提供高层动作，并在夹爪靠近物体时辅助抓取。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Moving a beaker to a target in MuJoCo](https://github.com/HaochengWang23/SkydivetoLab/blob/5f73ce8b3c98f3b609a7704fbcec3fc9d7fb8fce/dist/media/skydive-beaker-transport-seed17-1x.mp4) / 在一次仿真测试中，Skydive 通过非官方客户端 Freefall 搬运烧杯并撤回夹爪，四项检查全部通过，仿真用时 8.4 秒。仿真器提供高层动作，并在夹爪靠近物体时辅助抓取。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [SkydivetoLab · Simulated dual-arm pipetting](https://github.com/HaochengWang23/SkydivetoLab/blob/5f73ce8b3c98f3b609a7704fbcec3fc9d7fb8fce/dist/media/skydive-autobio-pipette-seed17-1x.mp4) / 作者报告，Skydive 通过非官方客户端 Freefall 使用 AutoBio 的高层控制接口。双臂移液任务通过仿真器判定，仿真用时 14.23 秒。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [SkydivetoLab · Simulated dual-arm pipetting](https://github.com/HaochengWang23/SkydivetoLab/blob/5f73ce8b3c98f3b609a7704fbcec3fc9d7fb8fce/dist/media/skydive-autobio-pipette-seed17-1x.mp4) / 作者报告，Skydive 通过非官方客户端 Freefall 使用 AutoBio 的高层控制接口。双臂移液任务通过仿真器判定，仿真用时 14.23 秒。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [SkydivetoLab · Closing a simulated thermal cycler lid](https://github.com/HaochengWang23/SkydivetoLab/blob/5f73ce8b3c98f3b609a7704fbcec3fc9d7fb8fce/dist/media/skydive-autobio-thermal-seed17-1x.mp4) / 作者报告，Skydive 通过非官方客户端 Freefall 使用 AutoBio 的高层控制接口。合盖任务通过仿真器判定，仿真用时 21.2 秒。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [SkydivetoLab · Closing a simulated thermal cycler lid](https://github.com/HaochengWang23/SkydivetoLab/blob/5f73ce8b3c98f3b609a7704fbcec3fc9d7fb8fce/dist/media/skydive-autobio-thermal-seed17-1x.mp4) / 作者报告，Skydive 通过非官方客户端 Freefall 使用 AutoBio 的高层控制接口。合盖任务通过仿真器判定，仿真用时 21.2 秒。
 
 ## skylive-so-arm101
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [skylive-so-arm101](https://github.com/monicaffy108-alt/skylive-so-arm101)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [skylive-so-arm101](https://github.com/monicaffy108-alt/skylive-so-arm101)
 
 The guide asks Skydive to move a red block into a box using browser controls for the arm and gripper. The server defaults to a mock arm. The repository includes a serial driver but shows no Skydive hardware trial. / 作者给出的 Skydive 示例任务是点击网页上的机械臂和夹爪控件，将红色方块放入盒中。服务默认模拟机械臂。仓库已提供串口驱动，尚未展示 Skydive 真机实测。
 
@@ -472,7 +472,7 @@ The guide asks Skydive to move a red block into a box using browser controls for
 
 ## skyrua
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [SkyRUA](https://github.com/HexaFuture/SkyRUA)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [SkyRUA](https://github.com/HexaFuture/SkyRUA)
 
 A browser shows RoboDojo camera views and a Python editor for controlling two arms. The simulation pauses between commands while the operator inspects the scene. / 网页并排显示 RoboDojo 相机画面和 Python 编辑器，操作者可编写代码控制双臂。代码执行间隙仿真暂停，便于观察场景。
 
@@ -480,17 +480,17 @@ A browser shows RoboDojo camera views and a Python editor for controlling two ar
 
 [Original post / 原帖](https://www.xiaohongshu.com/explore/6b212c73000000002a005eb8) · [Controls / 操作说明](https://github.com/HexaFuture/SkyRUA) · [Preview / 原图](https://github.com/HexaFuture/SkyRUA/blob/main/docs/skyrua_demo1.webp)
 
-<img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> [SkyRUA · Play tic-tac-toe and the xylophone side by side](https://www.xiaohongshu.com/explore/6b249aa9000000000b0077d1) / Skydive 在 SkyRUA 中为两个 RoboDojo 场景编写 Python 代码，一组双臂在井字棋盘上放圆环，另一组敲木琴。01:18 和 01:22，木琴和井字棋任务先后获得 100 分。
+<img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [SkyRUA · Play tic-tac-toe and the xylophone side by side](https://www.xiaohongshu.com/explore/6b249aa9000000000b0077d1) / Skydive 在 SkyRUA 中为两个 RoboDojo 场景编写 Python 代码，一组双臂在井字棋盘上放圆环，另一组敲木琴。01:18 和 01:22，木琴和井字棋任务先后获得 100 分。
 
-<img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> [Run two RoboDojo tasks side by side](https://www.xiaohongshu.com/explore/6b215b36000000000401c17b) / Skydive 在同一网页为两个仿真场景编写 Python，按红、绿、蓝顺序揭杯，并把数字排成最大数。RoboDojo 两项均给出 100 分。
+<img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Run two RoboDojo tasks side by side](https://www.xiaohongshu.com/explore/6b215b36000000000401c17b) / Skydive 在同一网页为两个仿真场景编写 Python，按红、绿、蓝顺序揭杯，并把数字排成最大数。RoboDojo 两项均给出 100 分。
 
-<img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> [Pass a broom between arms to sweep blocks](https://www.xiaohongshu.com/explore/6b224144000000000202d4c6) / Skydive 在 SkyRUA 中编写 Python 指令，让左臂夹起扫帚，再交给右臂。RoboDojo 的任务目标是把彩色积木扫进簸箕。
+<img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Pass a broom between arms to sweep blocks](https://www.xiaohongshu.com/explore/6b224144000000000202d4c6) / Skydive 在 SkyRUA 中编写 Python 指令，让左臂夹起扫帚，再交给右臂。RoboDojo 的任务目标是把彩色积木扫进簸箕。
 
-<img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> [Stack three bowls in RoboDojo](https://www.xiaohongshu.com/explore/6b212e30000000000d006196) / Skydive 在网页中编写并运行 Python 代码，控制仿真双臂把三只碗叠在一起。02:36，RoboDojo 显示任务成功，得分 100，共 203 个仿真步。
+<img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Stack three bowls in RoboDojo](https://www.xiaohongshu.com/explore/6b212e30000000000d006196) / Skydive 在网页中编写并运行 Python 代码，控制仿真双臂把三只碗叠在一起。02:36，RoboDojo 显示任务成功，得分 100，共 203 个仿真步。
 
 ## threadrua
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [ThreadRUA](https://github.com/cskrren/ThreadRUA)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [ThreadRUA](https://github.com/cskrren/ThreadRUA)
 
 Built on SkyRUA, ThreadRUA gives each simulated arm its own Python session. Skydive can start the right arm’s next move while the left arm is still retreating. / ThreadRUA 在 SkyRUA 基础上为两只仿真机械臂各设一个 Python 会话。左臂还在回撤时，Skydive 就能通过浏览器让右臂开始下一步动作。
 
@@ -498,11 +498,11 @@ Built on SkyRUA, ThreadRUA gives each simulated arm its own Python session. Skyd
 
 [Controls / 操作说明](https://github.com/cskrren/ThreadRUA#quick-start) · [Preview / 原图](https://github.com/cskrren/ThreadRUA/blob/main/docs/preview.png)
 
-<img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> [ThreadRUA sorts digits while planning the next grasp](https://www.xiaohongshu.com/explore/6b22a3db000000000202e640) / 两只仿真机械臂按降序排列数字时，Skydive 在独立的 Python 编辑器里编写下一次抓取指令。录像并排展示相机画面、执行中的命令和等待执行的代码。
+<img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [ThreadRUA sorts digits while planning the next grasp](https://www.xiaohongshu.com/explore/6b22a3db000000000202e640) / 两只仿真机械臂按降序排列数字时，Skydive 在独立的 Python 编辑器里编写下一次抓取指令。录像并排展示相机画面、执行中的命令和等待执行的代码。
 
 ## dexjoco
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [SkyDive × DexJoCo](https://github.com/Liang-ZX/SkyDive-RUA-DexJoCo)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [SkyDive × DexJoCo](https://github.com/Liang-ZX/SkyDive-RUA-DexJoCo)
 
 A browser interface and prompts let Skydive control simulated Allegro hands with a keyboard. The preview shows a scripted peg lift, not a completed insertion by Skydive. / 项目提供浏览器控制台和提示词，供 Skydive 通过键盘操控仿真 Allegro 灵巧手。预览展示脚本抬起销钉，尚无 Skydive 完成插销的实测结果。
 
@@ -510,11 +510,11 @@ A browser interface and prompts let Skydive control simulated Allegro hands with
 
 [Controls / 操作说明](https://github.com/Liang-ZX/SkyDive-RUA-DexJoCo/blob/main/Skydive.md) · [Preview / 原图](https://github.com/Liang-ZX/SkyDive-RUA-DexJoCo/blob/main/preview.png)
 
-<img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> [DexJoCo hand reaches for a tablet keypad](https://www.xiaohongshu.com/explore/6b217a240000000013005f4c) / 仿真灵巧手伸向倾斜平板上的数字键。梁志烜报告，Skydive 还会自主选择观察视角。片段不足以确认解锁成功。
+<img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [DexJoCo hand reaches for a tablet keypad](https://www.xiaohongshu.com/explore/6b217a240000000013005f4c) / 仿真灵巧手伸向倾斜平板上的数字键。梁志烜报告，Skydive 还会自主选择观察视角。片段不足以确认解锁成功。
 
 ## embodied-rua-skydive
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Embodied RUA Skydive](https://github.com/FBddcz/Embodied-RUA-Skydive)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Embodied RUA Skydive](https://github.com/FBddcz/Embodied-RUA-Skydive)
 
 The browser console provides camera views, keyboard controls and trial logs for Panda, LIBERO and DexJoCo tasks. In DexJoCo, users can switch between two Allegro hands, move individual fingers and adjust 16 joints per hand to operate a microwave or finish the last two moves of the Tower of Hanoi. The guide does not report an official Skydive client trial. / 行知为 Panda、LIBERO 和 DexJoCo 任务提供相机画面、键盘控制和操作日志。DexJoCo 面板可切换左右两只 Allegro 灵巧手，逐指屈伸或微调每只手的 16 个关节，用于操作微波炉或完成汉诺塔的最后两步。指南未报告官方 Skydive 客户端的实测结果。
 
@@ -524,7 +524,7 @@ The browser console provides camera views, keyboard controls and trial logs for 
 
 ## robo-panda
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [robo-panda](https://github.com/vegetabledogzy/robo-panda)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [robo-panda](https://github.com/vegetabledogzy/robo-panda)
 
 Skydive can operate the MuJoCo arms through the Mac desktop. Practice 5.5 keeps 20 tasks and adds eight, including pipetting, conveyor sorting and circuit diagnosis. The separate 48-instruction benchmark supports up to 16 browser workers. Six household tasks are scored separately. The local console supports mixed pairs such as Panda and Sawyer. / Skydive 可通过 Mac 桌面操作 MuJoCo 仿真机械臂。Practice 5.5 保留 20 项练习，新增微量分液、传送带分拣、电路板排障等 8 项挑战。独立的 48 条指令基准最多可并行运行 16 个浏览器环境。六项家务任务单独计分，本地控制台支持 Panda 和 Sawyer 等不同机械臂配对。
 
@@ -532,7 +532,7 @@ Skydive can operate the MuJoCo arms through the Mac desktop. Practice 5.5 keeps 
 
 [Launch / 在线体验](https://vegetabledogzy.github.io/robo-panda/bench.html) · [Protocol / 评测规则](https://github.com/vegetabledogzy/robo-panda/blob/main/docs/BLIND.md) · [Controls / 操作说明](https://github.com/vegetabledogzy/robo-panda/blob/main/docs/README.zh-CN.md#在-mac-上交给桌面-agent)
 
-<img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> [Stack three colors with two arms](https://www.xiaohongshu.com/explore/6b20b6b1000000001100de51) / 作者参照 RoboDojo 搭建了 MuJoCo 场景。00:35，右臂把蓝块移到红绿两块上方，腕部视角显示对齐情况。
+<img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Stack three colors with two arms](https://www.xiaohongshu.com/explore/6b20b6b1000000001100de51) / 作者参照 RoboDojo 搭建了 MuJoCo 场景。00:35，右臂把蓝块移到红绿两块上方，腕部视角显示对齐情况。
 
 ### [Scripted walkthroughs / 脚本演示](https://github.com/vegetabledogzy/robo-panda/blob/main/docs/README.zh-CN.md#更多练习场景)
 
@@ -553,7 +553,7 @@ These scripted clips demonstrate the tasks. / 以下为脚本回放，不计入 
 
 ## skydive-in-robotics
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Skydive in Robotics](https://github.com/619lyz/skydive-in-robotics)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Skydive in Robotics](https://github.com/619lyz/skydive-in-robotics)
 
 The browser simulator offers five single-arm MuJoCo tasks and two tasks for a pair of Panda arms, lifting a pot and stacking two blocks. The arms move independently by default. Sync mode sends the same movement or gripper command to both arms. / 网页仿真器提供 5 项单臂任务和 2 项双臂任务。两台 Panda 机械臂可在 MuJoCo 中抬锅或堆叠两块积木。默认分别控制两臂，开启同步后，两臂会收到相同的移动或夹爪指令。
 
@@ -561,13 +561,13 @@ The browser simulator offers five single-arm MuJoCo tasks and two tasks for a pa
 
 [Launch / 在线体验](https://619lyz.github.io/skydive-in-robotics/#sim) · [Protocol / 评测规则](https://www.xiaohongshu.com/explore/6b21485c000000002503b4e5) · [Controls / 操作说明](https://github.com/619lyz/skydive-in-robotics/blob/main/docs/guide.zh-CN.md) · [Preview / 原图](https://github.com/619lyz/skydive-in-robotics/blob/main/docs/preview.png)
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Move the black bowl onto the plate](https://github.com/619lyz/skydive-in-robotics/blob/main/docs/demos/bowl-on-plate.gif) / 仿真 Panda 把黑碗移到白盘上，腕部相机能看到碗落在盘沿内侧。作者以三倍速展示操作。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Move the black bowl onto the plate](https://github.com/619lyz/skydive-in-robotics/blob/main/docs/demos/bowl-on-plate.gif) / 仿真 Panda 把黑碗移到白盘上，腕部相机能看到碗落在盘沿内侧。作者以三倍速展示操作。
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Slide the blue ring over the peg](https://github.com/619lyz/skydive-in-robotics/blob/main/docs/demos/ring-on-peg.gif) / Panda 提起蓝色圆环并将它套到橙色立柱上。腕部视角能看到柱头从环中露出，录像为三倍速。
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Slide the blue ring over the peg](https://github.com/619lyz/skydive-in-robotics/blob/main/docs/demos/ring-on-peg.gif) / Panda 提起蓝色圆环并将它套到橙色立柱上。腕部视角能看到柱头从环中露出，录像为三倍速。
 
 ## skydive-robot-use
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [Skydive Robot Use](https://github.com/MuQY1818/Skydive-Robot-Use)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Skydive Robot Use](https://github.com/MuQY1818/Skydive-Robot-Use)
 
 Use the same MuJoCo control panel as Skydive to steer a Panda arm, sort cubes or pull open a microwave door. / 你和 Skydive 可以用同一套 MuJoCo 控制面板操控 Panda 机械臂，试试分拣方块或拉开微波炉门。
 
@@ -581,7 +581,7 @@ Use the same MuJoCo control panel as Skydive to steer a Panda arm, sort cubes or
 
 ## skydive2robot
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> [skydive2robot](https://github.com/Hooraydaydayup/skydive2robot)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [skydive2robot](https://github.com/Hooraydaydayup/skydive2robot)
 
 Skydive uses clicks or sustained presses to move two simulated ARX X5 arms in RoboDojo. The console shows a head camera and two wrist views. The recorded attempt did not complete the pickup. / Skydive 通过单击或长按网页按钮控制 RoboDojo 中的 ARX X5 仿真双臂。控制台同步显示头部和双腕视角，作者公开的这次尝试未能完成抓取。
 

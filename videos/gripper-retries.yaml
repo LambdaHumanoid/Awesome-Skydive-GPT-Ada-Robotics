@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Real arm retries after empty grasps
 name_zh: 真机夹爪抓空后反复下降重试
 author: 汉英小词典

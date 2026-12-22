@@ -1,4 +1,5 @@
 kind: project
+systems: [skydive]
 name: RT-AgentBench · Skydive supervises Fast-RUA in LIBERO-PRO
 name_zh: RT-AgentBench · 用 Skydive 监督 Fast-RUA 操作仿真机械臂
 author: ErinYu

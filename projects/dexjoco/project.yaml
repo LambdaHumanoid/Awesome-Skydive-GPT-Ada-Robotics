@@ -1,4 +1,5 @@
 kind: project
+systems: [skydive]
 name: SkyDive × DexJoCo
 name_zh: DexJoCo 灵巧手控制台
 author: Liang-ZX

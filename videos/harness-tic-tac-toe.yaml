@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Play tic-tac-toe as the first player
 name_zh: 先手下井字棋
 author: by-luckk

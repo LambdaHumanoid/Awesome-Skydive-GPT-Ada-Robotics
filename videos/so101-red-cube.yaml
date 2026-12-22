@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: SO-101 places a red cube on a white plate
 name_zh: SO-101 将红色方块放到白盘上
 author: KawaiiiZp

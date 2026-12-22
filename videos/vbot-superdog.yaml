@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Skydive steers Vbot SuperDog through a browser
 name_zh: Skydive 通过浏览器驾驶 Vbot SuperDog
 author: Vbot Atom

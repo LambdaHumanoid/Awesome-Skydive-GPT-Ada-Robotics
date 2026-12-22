@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Skydive and SuperServo build a block bridge
 name_zh: Skydive 与 SuperServo 在仿真中搭积木桥
 author: 贾金豆 Physical-AI

@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: A simulated Franka fits a wheel onto a motor shaft
 name_zh: 仿真 Franka 机械臂将车轮装上电机轴
 author: Gehao Zhang (@gehao_zhang_)

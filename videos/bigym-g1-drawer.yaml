@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: A simulated Unitree G1 closes the top drawer in BiGym 2.0
 name_zh: 宇树 G1 在 BiGym 2.0 仿真中关上顶层抽屉
 author: Nagi-ovo

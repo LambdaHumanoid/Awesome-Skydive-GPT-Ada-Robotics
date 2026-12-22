@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: A human prompts a camera switch during a box grasp
 name_zh: 乐聚机器人抓箱时，操作者提示切换视角
 author: 邴振山

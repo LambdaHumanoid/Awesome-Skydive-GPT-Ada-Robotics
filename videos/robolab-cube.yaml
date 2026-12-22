@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Move a Rubik’s cube over a red bowl in Robolab
 name_zh: Robolab 机械臂夹起魔方移到红碗上方
 author: Lucas (@quantbagel)

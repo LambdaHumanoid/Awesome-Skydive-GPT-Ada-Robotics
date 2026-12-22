@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Two simulated hands uncover a button and switch on a light
 name_zh: 双手协作移开透明罩，按下按钮点亮灯泡
 author: Jesse

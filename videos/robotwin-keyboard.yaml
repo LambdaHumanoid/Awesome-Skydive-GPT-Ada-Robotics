@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Keyboard control of two arms in RoboTwin
 name_zh: RoboTwin 键盘操控双臂
 author: Jiawei Wang

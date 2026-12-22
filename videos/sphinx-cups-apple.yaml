@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Three cups and a guided apple pickup
 name_zh: 三杯堆叠失败与示教后的苹果入碗
 author: Sphinx

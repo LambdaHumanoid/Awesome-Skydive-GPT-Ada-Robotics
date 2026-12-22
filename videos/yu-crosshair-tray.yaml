@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Skydive uses camera crosshairs to move a container onto a tray
 name_zh: Skydive 用相机准星引导双臂真机将蓝白罐放到托盘上
 author: yu

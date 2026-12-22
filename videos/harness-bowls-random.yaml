@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Stack three bowls in a random layout
 name_zh: 随机布局下叠放三只碗
 author: by-luckk

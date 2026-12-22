@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Skydive directs a mobile arm to clear a table
 name_zh: Skydive 指挥轮足机械臂清理桌面
 author: _拉普拉斯兽_

@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Assemble-Agent · A simulated arm reaches for red bricks
 name_zh: Assemble-Agent · 仿真机械臂靠近红色积木
 author: 陈思丞

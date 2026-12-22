@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Slide the blue ring over the peg
 name_zh: Panda 蓝环套柱
 author: 619lyz

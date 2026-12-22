@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Make the largest number in the fixed layout
 name_zh: 固定布局下排出最大数
 author: by-luckk

@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Build a simulated arm controller with Skydive
 name_zh: 从零搭建 Skydive 仿真机械臂控制器
 author: 盒子桥

@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: A real Unitree G1 carries a bottle to a blue plate
 name_zh: 宇树 G1 真机沿桌移动，将瓶子放到蓝盘上
 author: ShengqianChen

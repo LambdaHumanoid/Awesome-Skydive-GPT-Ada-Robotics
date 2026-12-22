@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Skydive switches to an overhead LiDAR view to guide a Vbot quadruped
 name_zh: Skydive 切换激光雷达俯视图，操控大头机器狗绕障
 author: 张振尧

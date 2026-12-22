@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: PiPER lifts a bottle using a virtual arm interface
 name_zh: Skydive 拖动网页虚拟关节，控制 PiPER 真机提起水瓶
 author: 小明在具身

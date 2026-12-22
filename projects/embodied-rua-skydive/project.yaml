@@ -1,4 +1,5 @@
 kind: project
+systems: [skydive]
 name: Embodied RUA Skydive
 name_zh: 行知多任务仿真平台
 author: FBddcz

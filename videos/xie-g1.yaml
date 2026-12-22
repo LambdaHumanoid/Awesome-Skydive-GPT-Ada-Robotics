@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Walk and move a bottle with G1
 name_zh: G1 行走与搬瓶子
 author: Weiji Xie

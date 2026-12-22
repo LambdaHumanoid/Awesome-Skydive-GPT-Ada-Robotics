@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Grasp a curved needle in the SurgVLA simulator
 name_zh: 在 SurgVLA 仿真中抓取弯曲的缝合针
 author: 十二岁

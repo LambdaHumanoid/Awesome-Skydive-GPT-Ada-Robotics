@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Stack three bowls in RoboDojo
 name_zh: RoboDojo 双臂叠三只碗
 author: 樱花雪

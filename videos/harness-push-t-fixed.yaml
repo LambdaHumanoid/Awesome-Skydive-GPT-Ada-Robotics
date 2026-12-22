@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Slide a T into its outline
 name_zh: 推移红色 T 形块对齐轮廓
 author: by-luckk

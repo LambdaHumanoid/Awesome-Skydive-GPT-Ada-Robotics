@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Teleoperate a wheeled quadruped outdoors
 name_zh: 户外遥操轮式四足机器人
 author: Taylor Hou

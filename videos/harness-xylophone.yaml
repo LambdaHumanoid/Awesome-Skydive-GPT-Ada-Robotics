@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Play the xylophone from left to right
 name_zh: 从左到右敲木琴
 author: by-luckk

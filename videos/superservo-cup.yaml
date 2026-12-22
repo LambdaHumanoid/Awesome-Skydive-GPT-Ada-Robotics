@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Skydive and SuperServo lift a cup to reveal a ball
 name_zh: Skydive 与 SuperServo 操控真机揭杯找球
 author: 搞AI机器人的小白

@@ -1,4 +1,5 @@
 kind: project
+systems: [skydive]
 name: Embodive · Sort four blocks with a simulated AgiBot G1
 name_zh: Embodive · 让仿真智元 G1 双臂分拣四块积木
 author: AnAQwQ

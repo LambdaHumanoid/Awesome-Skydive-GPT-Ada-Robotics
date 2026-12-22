@@ -2,9 +2,17 @@
 
 **[Suggest a resource / 推荐资源](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=resource.yml)** · **[Report an experiment or failure / 提交实验或失败案例](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=trial.yml)**
 
-An issue is enough. Share a public link and explain the connection to Skydive in English or Chinese. A maintainer can turn it into a catalog entry. No local setup is required. For a correction, link the existing entry and explain what changed.
+An issue is enough. Share a public link and explain the connection to Skydive or GPT-Ada in English or Chinese. A maintainer can turn it into a catalog entry. No local setup is required. For a correction, link the existing entry and explain what changed.
 
-可以只发 Issue，用中文或英文介绍资源与 Skydive 的关系并附公开链接。维护者可以代为收录，无需安装环境。纠错时请附现有条目和变更说明。
+可以只发 Issue，用中文或英文介绍资源与 Skydive 或 GPT-Ada 的关系并附公开链接。维护者可以代为收录，无需安装环境。纠错时请附现有条目和变更说明。
+
+## Skydive and GPT-Ada · 系统标签
+
+For a community project, demo or trial, add `systems: [skydive]` or `systems: [gpt-ada]` based on the original source. Use both only when both are documented. Identify what controls the robot and disclose human help. A comparison, hashtag or repost alone is insufficient. Link multiple reports of the same demonstration in one entry.
+
+社区项目、演示和实验请根据原始证据填写 `systems: [skydive]` 或 `systems: [gpt-ada]`。只有原帖明确说明两者共同参与时才标两项。说明谁控制机器人、人工介入了哪些步骤。仅提及名称、标签或转发不足以收录。同一演示的多平台来源归入同一条目。
+
+OpenAI’s Voyager examples are curated in [Spotlight](data/spotlight.json). Their original covers are credited there. Community replications need independent evidence. / OpenAI 官方演示及封面来源单列在精选中，社区复现需提供独立证据。
 
 ## One file per PR entry · 每条投稿一个文件
 

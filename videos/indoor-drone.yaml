@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: A short indoor drone flight through a mirrored phone screen
 name_zh: Skydive 通过手机投屏操控无人机在室内短途飞行
 author: Paul J Lipsky

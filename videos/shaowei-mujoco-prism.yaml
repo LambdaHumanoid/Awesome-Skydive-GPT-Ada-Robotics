@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: A MuJoCo arm places a purple hexagonal prism in the green zone
 name_zh: MuJoCo 机械臂将紫色六棱柱放入绿区
 author: 少威shaowei

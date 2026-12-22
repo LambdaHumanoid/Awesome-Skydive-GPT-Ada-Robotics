@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Declare a kong in mahjong
 name_zh: 等待对手出牌后开杠
 author: by-luckk

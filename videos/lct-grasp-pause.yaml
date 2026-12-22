@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Skydive pauses a dual-arm grasp to ask for a calibrated pose
 name_zh: 三路画面仍难判断距离，Skydive 暂停抓取并请求标定位姿
 author: NEO杨

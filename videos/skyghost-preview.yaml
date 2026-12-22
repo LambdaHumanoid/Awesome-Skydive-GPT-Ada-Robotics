@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Skydive previews a grasp across camera views with SkyGhost
 name_zh: Skydive 用 SkyGhost 在多路相机画面中预演抓取
 author: STZheng

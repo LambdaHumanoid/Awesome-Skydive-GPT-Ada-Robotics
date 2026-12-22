@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: XLeRobot lifts a cup on the eighth attempt
 name_zh: XLeRobot 第八次尝试提起杯子
 author: Max Zhao (@mzhao1599)

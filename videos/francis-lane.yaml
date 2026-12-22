@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Lane keeping with six camera views
 name_zh: 六路相机下的仿真车道保持测试
 author: Michael Francis

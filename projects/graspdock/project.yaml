@@ -1,4 +1,5 @@
 kind: project
+systems: [skydive]
 name: GraspDock · G1 grasping workbench
 name_zh: GraspDock 仿真 G1 抓取实验台
 author: jinjjm

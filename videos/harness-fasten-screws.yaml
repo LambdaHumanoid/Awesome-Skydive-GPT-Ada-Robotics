@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Match nuts to bolts by color
 name_zh: 将螺母拧到同色螺栓上
 author: by-luckk

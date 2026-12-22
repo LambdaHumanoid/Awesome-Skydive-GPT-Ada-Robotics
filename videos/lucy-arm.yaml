@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Writing on a whiteboard, sweeping a table and closing a box
 name_zh: 用键鼠操控真机机械臂写白板、扫桌面和盖盒子
 author: Lucy Cai

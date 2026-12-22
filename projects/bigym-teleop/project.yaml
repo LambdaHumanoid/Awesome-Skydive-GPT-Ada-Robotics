@@ -1,4 +1,5 @@
 kind: project
+systems: [skydive]
 name: BiGym 2.0 Teleop
 name_zh: BiGym 2.0 仿真 G1 网页控制台
 author: swirl-uk

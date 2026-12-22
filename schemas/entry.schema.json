@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Awesome Skydive Robotics entry",
+  "title": "Awesome Skydive & GPT-Ada Robotics entry",
   "$defs": {
     "slug": {
       "type": "string",
@@ -40,6 +40,12 @@
   "type": "object",
   "additionalProperties": false,
   "properties": {
+    "systems": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {"enum": ["skydive", "gpt-ada"]}
+    },
     "kind": {
       "enum": ["project", "experiment", "paper", "video", "prompt", "failure", "benchmark", "guide", "tool", "dataset"]
     },

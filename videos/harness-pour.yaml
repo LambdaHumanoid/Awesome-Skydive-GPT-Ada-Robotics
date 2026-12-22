@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Pour into bowls by color and position
 name_zh: 按颜色和位置向三只碗倒液体
 author: by-luckk

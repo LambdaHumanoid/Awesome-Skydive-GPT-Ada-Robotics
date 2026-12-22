@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Skydive turns a bulb upright but drops it beside the socket
 name_zh: Skydive 操控灵巧手转正灯泡，松手后灯泡掉在灯座旁
 author: 世界毁灭鸭 (Yuliang Wu, Jianwen Li, Xiaolong Huang)

@@ -1,4 +1,5 @@
 kind: project
+systems: [skydive]
 name: SkydivetoLab · Bottle pickup and dual-arm pipetting
 name_zh: SkydivetoLab · 仿真单臂抓瓶与双臂移液
 author: HaochengWang23

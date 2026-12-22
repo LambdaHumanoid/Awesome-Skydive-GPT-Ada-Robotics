@@ -1,4 +1,5 @@
 kind: project
+systems: [skydive]
 name: ThreadRUA
 name_zh: ThreadRUA 双臂并行控制
 author: cskrren

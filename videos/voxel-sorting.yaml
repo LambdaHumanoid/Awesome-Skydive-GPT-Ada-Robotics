@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Steering Voxel to sort trash through an office camera
 name_zh: Skydive 通过办公室监控画面操控 Voxel 分拣垃圾
 author: Ros Shinkle

@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Insert a coin into a coin bank
 name_zh: 将硬币投入存钱罐
 author: by-luckk

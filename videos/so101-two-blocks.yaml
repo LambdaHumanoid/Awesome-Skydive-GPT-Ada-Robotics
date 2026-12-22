@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: SO-101 sorts two blocks in MuJoCo
 name_zh: SO-101 在 MuJoCo 中分拣双色方块
 author: 电波Robot

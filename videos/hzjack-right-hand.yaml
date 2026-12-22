@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: A real dexterous hand attempts to grasp a yellow cube
 name_zh: 真机右侧灵巧手尝试抓取黄色方块
 author: hzJack

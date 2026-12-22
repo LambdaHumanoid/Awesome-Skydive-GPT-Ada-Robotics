@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Adjusting the ARX right gripper with three camera views
 name_zh: 三路相机下调节 ARX 右臂夹爪
 author: Cyrus

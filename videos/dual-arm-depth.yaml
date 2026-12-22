@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Real dual-arm corrections from 2D views
 name_zh: 双臂真机凭二维画面反复纠偏
 author: 好运

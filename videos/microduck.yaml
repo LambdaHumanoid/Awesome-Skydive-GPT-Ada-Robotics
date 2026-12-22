@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: MicroDuck moves as its camera feed updates on screen
 name_zh: MicroDuck 机器鸭转动头部，控制面板同步显示相机画面
 author: 萤火虫创想

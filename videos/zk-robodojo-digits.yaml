@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: RoboDojo · Arrange four digits to make the largest number
 name_zh: RoboDojo · 把四个数字排成最大数
 author: zk-yue

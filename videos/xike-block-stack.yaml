@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: A desktop arm places a cube on a triangular block
 name_zh: 桌面机械臂把方块放到三角形积木上
 author: 矽客机器人刘工

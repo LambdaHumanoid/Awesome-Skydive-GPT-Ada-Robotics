@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Skydive picks up both blocks during a failed swap
 name_zh: Skydive 同时抓起两块积木，未能交换位置
 author: Yuliang Wu, Jianwen Li, Xiaolong Huang

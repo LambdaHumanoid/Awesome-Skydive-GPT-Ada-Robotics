@@ -1,4 +1,5 @@
 kind: project
+systems: [skydive]
 name: skylive-so-arm101
 name_zh: skylive-so-arm101 机械臂网页控制台
 author: monicaffy108-alt

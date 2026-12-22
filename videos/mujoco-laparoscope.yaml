@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: A voice prompt centers the gallbladder in a simulated scope view
 name_zh: 语音指令让仿真腹腔镜对准胆囊
 author: Namkee Oh, MD

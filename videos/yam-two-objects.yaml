@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Pack a brick, then a ball
 name_zh: 先装积木，再装球
 author: Jiafei Duan

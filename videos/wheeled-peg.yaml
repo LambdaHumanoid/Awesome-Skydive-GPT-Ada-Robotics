@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Wheeled quadruped aligns a peg with a ring
 name_zh: 轮足机器人用机械臂对准插孔
 author: 硅基漫步

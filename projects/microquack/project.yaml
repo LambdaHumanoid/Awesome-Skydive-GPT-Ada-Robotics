@@ -1,4 +1,5 @@
 kind: project
+systems: [skydive]
 name: Microquack · Guide a simulated robot duck to a colored marker
 name_zh: Microquack · 引导仿真机器鸭走向指定颜色的标记
 author: kaifanyu

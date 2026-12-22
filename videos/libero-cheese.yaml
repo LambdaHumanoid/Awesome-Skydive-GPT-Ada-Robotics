@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Dragging a gripper through a point cloud to plate cheese
 name_zh: Skydive 在点云中拖动夹爪，将奶酪放入盘中
 author: 鱼子酱

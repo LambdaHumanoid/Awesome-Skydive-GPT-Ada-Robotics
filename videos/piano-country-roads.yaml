@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Two simulated arms play Country Roads
 name_zh: 双臂十指在仿真钢琴上弹奏《乡村路带我回家》
 author: xiao hu

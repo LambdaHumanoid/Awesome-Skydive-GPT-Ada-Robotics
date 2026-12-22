@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Press buttons according to number cards
 name_zh: 按数字卡片指定的次数按键
 author: by-luckk

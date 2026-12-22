@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Two-point pick and place on a dual-arm robot with URAI
 name_zh: 通过 URAI 两点抓放界面操作双臂真机
 author: 具身人机

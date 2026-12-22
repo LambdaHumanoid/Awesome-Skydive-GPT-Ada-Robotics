@@ -1,4 +1,5 @@
 kind: project
+systems: [skydive]
 name: Solved-Dive · Guide a simulated arm from two camera views
 name_zh: Solved-Dive · 双视角点击控制仿真机械臂
 author: RoboXYZ

@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Two grippers approach a bowl on a real table
 name_zh: 双臂真机对准桌面上的碗
 author: 这里是外卖员

@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Pass a key between arms and turn it
 name_zh: 双臂交接钥匙并开锁
 author: by-luckk

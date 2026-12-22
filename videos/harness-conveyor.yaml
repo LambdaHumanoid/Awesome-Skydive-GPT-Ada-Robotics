@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Pick a conveyor item by its picture
 name_zh: 按图从传送带取物
 author: by-luckk

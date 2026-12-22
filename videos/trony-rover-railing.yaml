@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Skydive steers a rover beside a railing with spoken guidance
 name_zh: Skydive 在语音引导下操控小车，在栏杆旁调整方向
 author: Trony

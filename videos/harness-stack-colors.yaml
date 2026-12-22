@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Stack blue, yellow and orange blocks in order
 name_zh: 按蓝、黄、橙顺序叠放积木
 author: by-luckk

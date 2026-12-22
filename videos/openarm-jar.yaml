@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: OpenArm 2.0 · Insert a peg in simulation and pack a jar on hardware
 name_zh: OpenArm 2.0 · 仿真圆柱插孔与真机抓罐入箱
 author: 西图Situr

@@ -1,0 +1,55 @@
+{
+  "publisher": "OpenAI",
+  "system": "gpt-ada",
+  "url": "https://openai.com/index/voyager/#robotics",
+  "cases": [
+    {
+      "id": "tasks",
+      "poster": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/3b7c6683-b030-42cb-8142-2e51c122878c.9b527d29.webp",
+      "title": {
+        "en": "Household and manufacturing tasks",
+        "zh": "家庭与制造任务"
+      },
+      "context": {
+        "en": "Simulation + hardware",
+        "zh": "仿真与真机"
+      },
+      "description": {
+        "en": "OpenAI compared models on 50 internal tasks, from unlocking a padlock to sorting moving blocks. GPT-Ada outperformed earlier OpenAI models in both simulation and the lab.",
+        "zh": "从用钥匙开锁到分拣传送带上的积木，OpenAI 在 50 项内部任务上对比了不同模型。GPT-Ada 在仿真和真机评测中的整体表现均优于此前的 OpenAI 模型。"
+      }
+    },
+    {
+      "id": "vase",
+      "poster": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/5569c196-11f0-4bcf-b30b-838acc408a76.2af4ce51.webp",
+      "title": {
+        "en": "Straightening a freshly printed vase",
+        "zh": "取出并扶正倾斜的花瓶"
+      },
+      "context": {
+        "en": "Hardware",
+        "zh": "真机"
+      },
+      "description": {
+        "en": "As the vase tilts inside the 3D printer, the robot raises its free wrist for a side view. The other hand straightens the vase and sets it down.",
+        "zh": "从 3D 打印机取花瓶时，机器人发现瓶身倾斜。它抬起空闲手腕，从侧面观察，再用另一只手将花瓶扶正、放下。"
+      }
+    },
+    {
+      "id": "piano",
+      "poster": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/eebc0f3d-c3b8-4b03-b240-0cacbb8e18cc.9b8cd819.webp",
+      "title": {
+        "en": "Learning a piano passage from feedback",
+        "zh": "根据反馈练习钢琴片段"
+      },
+      "context": {
+        "en": "Hardware + human feedback",
+        "zh": "真机与人工反馈"
+      },
+      "description": {
+        "en": "A researcher gives feedback between takes, and the robot tests hand movements in simulation. In under 20 minutes it goes from missing 12 of 59 notes to playing all 59 correctly.",
+        "zh": "研究员在两次演奏之间给出反馈，机器人先在仿真中尝试手部动作。不到 20 分钟，同一乐段从 59 个音符中错 12 个，进步到全部弹对。"
+      }
+    }
+  ]
+}

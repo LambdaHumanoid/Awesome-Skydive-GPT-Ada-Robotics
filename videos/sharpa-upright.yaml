@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Skydive and Sharpa CraftNet stand a pin upright in simulation and on hardware
 name_zh: Skydive 与 Sharpa CraftNet 在仿真和真机上将细杆立起
 author: Sharpa

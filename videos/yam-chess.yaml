@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Skydive plays both sides of a chess game with a simulated arm
 name_zh: Skydive 操控仿真机械臂，执黑白双方下国际象棋
 author: josh

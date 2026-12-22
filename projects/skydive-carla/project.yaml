@@ -1,4 +1,5 @@
 kind: project
+systems: [skydive]
 name: Skydive-CARLA · Two right turns and a stop in Town10
 name_zh: Skydive-CARLA · 在 Town10 连续右转两次并停车
 author: SimonTao0831

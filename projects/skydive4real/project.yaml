@@ -1,4 +1,5 @@
 kind: project
+systems: [skydive]
 name: Skydive4Real · A two-camera UR5e console for Linux
 name_zh: Skydive4Real · Linux 双视角 UR5e 控制台
 author: FreePolaris

@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: A first run steering a robot dog through a custom GUI
 name_zh: 用自制界面首次操控机器狗
 author: megumiiiiiiii

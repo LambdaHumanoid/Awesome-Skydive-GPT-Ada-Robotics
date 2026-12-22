@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Fit three tubes into a rack
 name_zh: 将三根管子插入支架
 author: by-luckk

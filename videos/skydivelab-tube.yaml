@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: AutoBio · Transfer a test tube between racks
 name_zh: AutoBio · 在两个试管架之间转移试管
 author: HaochengWang23

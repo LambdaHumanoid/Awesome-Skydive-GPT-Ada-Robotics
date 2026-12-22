@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Swap two T-shaped blocks
 name_zh: 交换两块 T 形积木的位置
 author: by-luckk

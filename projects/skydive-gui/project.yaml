@@ -1,4 +1,5 @@
 kind: project
+systems: [skydive]
 name: Skydive GUI
 name_zh: Skydive GUI 视触觉机械臂仿真台
 author: gulucaptain

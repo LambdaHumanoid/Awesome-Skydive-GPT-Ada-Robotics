@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Simulated arm between pickup and drop-off stations
 name_zh: 仿真机械臂在取料点与放置点之间移动
 author: 合目入梦(Cheng)

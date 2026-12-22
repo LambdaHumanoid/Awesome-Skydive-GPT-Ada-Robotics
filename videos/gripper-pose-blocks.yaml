@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Real gripper approaches an orange block
 name_zh: 真机夹爪对准橙色积木
 author: 我先睡一步

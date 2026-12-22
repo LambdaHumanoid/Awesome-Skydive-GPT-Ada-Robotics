@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: RoboDojo · Match the first object on a conveyor
 name_zh: RoboDojo · 在传送带上抓取与首件匹配的物体
 author: zk-yue

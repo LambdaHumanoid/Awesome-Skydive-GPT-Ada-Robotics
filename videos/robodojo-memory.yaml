@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Press buttons, play mahjong and turn a screw
 name_zh: RoboDojo 按键、麻将与拧螺丝
 author: wz7in

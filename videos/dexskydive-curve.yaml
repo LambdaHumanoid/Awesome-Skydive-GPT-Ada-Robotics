@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: DexSkydive · Draw one curve to pose a simulated hand
 name_zh: DexSkydive · 一笔画出曲线，控制仿真灵巧手的 16 个关节
 author: 咕噜船长

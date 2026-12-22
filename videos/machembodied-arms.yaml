@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: MachEmbodied shows a wheeled robot with both arms raised
 name_zh: MachEmbodied 展示自制轮式机器人双臂举起的姿态
 author: MachEmbodied

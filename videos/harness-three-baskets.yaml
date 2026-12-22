@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Group objects across three baskets
 name_zh: 按类别把物品分进三个篮子
 author: by-luckk

@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Six RoboDojo lifts with a 100 mm target
 name_zh: 六组抓取对照，提起 100 毫米才算通过
 author: RoboParty

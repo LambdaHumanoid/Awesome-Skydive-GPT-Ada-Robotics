@@ -1,4 +1,5 @@
 kind: project
+systems: [skydive]
 name: DexSkydive · A pen-spinning interface for a simulated Wuji Hand 2
 name_zh: DexSkydive · 仿真 Wuji Hand 2 灵巧手转笔控制台
 author: gulucaptain

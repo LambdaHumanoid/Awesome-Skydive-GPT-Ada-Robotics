@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Ben C tests Skydive on a physical robot
 name_zh: Ben C 测试 Skydive 操控真机
 author: Ben C

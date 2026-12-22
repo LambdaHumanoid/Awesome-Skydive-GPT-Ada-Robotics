@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Arrange digits to make the largest number
 name_zh: 排列数字组成最大数
 author: by-luckk

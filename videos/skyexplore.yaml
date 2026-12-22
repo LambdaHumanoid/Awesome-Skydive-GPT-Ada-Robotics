@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: SkyExplore moves a blue block with a real UR7e and runs two LIBERO simulations
 name_zh: SkyExplore 操控 UR7e 真机搬运蓝色方块，并行测试两个 LIBERO 仿真环境
 author: Lijun Sun

@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Lift and hold a pair of scissors
 name_zh: 将剪刀提起至少 100 毫米
 author: by-luckk

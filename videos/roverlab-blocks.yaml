@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: A RoverLab mobile arm drops a blue block into a bin and stacks two red blocks
 name_zh: Skydive 驾驶 RoverLab 仿真小车，用机械臂搬运积木
 author: Benjamin Stevens

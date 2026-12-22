@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Sort cars, watches and toys by instruction
 name_zh: 按指令分拣汽车、手表和木制玩具
 author: by-luckk

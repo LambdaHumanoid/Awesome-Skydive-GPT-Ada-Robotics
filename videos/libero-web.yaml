@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Steer a LIBERO arm in a browser
 name_zh: 网页版 LIBERO 桌面操作
 author: 这条鱼好咸啊

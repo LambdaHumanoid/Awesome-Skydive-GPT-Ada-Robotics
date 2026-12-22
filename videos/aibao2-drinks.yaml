@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Aibao 2 switches arms to handle a cola can and a water bottle
 name_zh: 爱宝 2 双臂接力，左手放可乐罐、右手伸向水瓶
 author: Fight-Hawking (智平方 XLab)

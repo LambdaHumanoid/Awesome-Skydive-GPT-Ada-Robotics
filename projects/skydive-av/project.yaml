@@ -1,4 +1,5 @@
 kind: project
+systems: [skydive]
 name: Skydive AV · Four driving trials in CARLA
 name_zh: Skydive AV · 四次 CARLA 仿真驾驶测试
 author: TaeYun240203

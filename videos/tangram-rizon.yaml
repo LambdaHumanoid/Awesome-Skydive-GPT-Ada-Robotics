@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Fit tangram pieces with a Rizon 4s
 name_zh: Rizon 4s 拼七巧板
 author: Zane

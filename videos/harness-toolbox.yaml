@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Return tools to their slots
 name_zh: 将工具放回对应槽位
 author: by-luckk

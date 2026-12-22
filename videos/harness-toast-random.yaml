@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Load a toaster in a random layout
 name_zh: 随机布局下操作烤面包机
 author: by-luckk

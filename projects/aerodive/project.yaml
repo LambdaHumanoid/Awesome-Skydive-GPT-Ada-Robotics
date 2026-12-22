@@ -1,4 +1,5 @@
 kind: project
+systems: [skydive]
 name: AeroDive · Navigate a simulated drone with Skydive
 name_zh: AeroDive · 用 Skydive 操控仿真无人机导航
 author: Admire-ljb

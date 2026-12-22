@@ -1,4 +1,5 @@
 kind: project
+systems: [skydive]
 name: Skydive ROS 2 dashboard for the Seeed reBot Arm B601-DM
 name_zh: Seeed reBot Arm B601-DM 的 Skydive ROS 2 控制台
 author: kujak58

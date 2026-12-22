@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: PiPER places a yellow ball in a white box
 name_zh: 松灵 PiPER 将黄球放进白盒
 author: 尤里卡

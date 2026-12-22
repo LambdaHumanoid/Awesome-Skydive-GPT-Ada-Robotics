@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: OpenArmX tracks a target before grasping
 name_zh: OpenArmX 用多路相机追踪抓取目标
 author: ORIBOT原初智能R＆D

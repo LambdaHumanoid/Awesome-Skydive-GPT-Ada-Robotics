@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: SInfra Roboplay · Stack three blocks
 name_zh: SInfra Roboplay · 一句话让机械臂堆叠三块积木
 author: Simate

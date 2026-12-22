@@ -1,4 +1,5 @@
 kind: project
+systems: [skydive]
 name: Skydive RoboDojo Trials · Three views of two ARX X5 arms
 name_zh: Skydive RoboDojo Trials · 三视角控制双 ARX X5 机械臂
 author: zk-yue

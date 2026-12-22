@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Retrying a physical task with a cardboard box
 name_zh: 纸箱场景中的真机失败重试
 author: 藝

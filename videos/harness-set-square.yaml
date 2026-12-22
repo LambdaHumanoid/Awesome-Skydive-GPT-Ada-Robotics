@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Line up blocks using a set square
 name_zh: 用三角尺推齐三块积木
 author: by-luckk

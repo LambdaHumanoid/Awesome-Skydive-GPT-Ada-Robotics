@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Depth-assisted grasping with a different robot arm
 name_zh: 更换机械臂后，用深度信息辅助抓取
 author: Zhiwei

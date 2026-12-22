@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Skydive completes 21 of 120 real-time RoboClock trials
 name_zh: RoboClock 实时评测，Skydive 在 120 次试验中成功 21 次
 author: Yujie Zhao

@@ -1,4 +1,5 @@
 kind: project
+systems: [skydive]
 name: Armature · Sort two cubes with one motion plan
 name_zh: Armature · 一次提交动作计划，让机械臂按颜色分拣两块积木
 author: Arpit Gupta

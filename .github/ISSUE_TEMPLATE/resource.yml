@@ -28,7 +28,7 @@ body:
     id: description
     attributes:
       label: What does it do? / 工作简介
-      description: English or Chinese. Mention the robot, task, controls and connection to Skydive. / 中英任选，说明机器人、任务、操作方式和与 Skydive 的关系。
+      description: English or Chinese. Mention the robot, task, controls and connection to Skydive or GPT-Ada. / 中英任选，说明机器人、任务、操作方式和与 Skydive 或 GPT-Ada 的关系。
     validations:
       required: true
   - type: dropdown

@@ -1,4 +1,5 @@
 kind: project
+systems: [skydive]
 name: Skydive2Car · Navigate a room from a front camera
 name_zh: Skydive2Car · 只看前置相机，在房间里寻找红球
 author: yijianyi

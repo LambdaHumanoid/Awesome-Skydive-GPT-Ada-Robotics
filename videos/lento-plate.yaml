@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Skydive and Lento 1.0 move an object onto a plate
 name_zh: Skydive 与 Lento 1.0 真机抓取入盘计时对照
 author: 于超 THU

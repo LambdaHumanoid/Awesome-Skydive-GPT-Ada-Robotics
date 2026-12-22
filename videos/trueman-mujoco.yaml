@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Driving a robot through 16 MuJoCo rooms
 name_zh: 在 MuJoCo 的 16 个房间里用键鼠操控机器人
 author: Trueman

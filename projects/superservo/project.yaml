@@ -1,4 +1,5 @@
 kind: project
+systems: [skydive]
 name: SuperServo · Track and replay Skydive motion plans
 name_zh: SuperServo · 跟踪与回放 Skydive 运动轨迹
 author: Jindou Jia et al.

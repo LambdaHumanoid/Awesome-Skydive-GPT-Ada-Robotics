@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Swap two blocks using a middle pad
 name_zh: 借助中间垫交换方块
 author: by-luckk

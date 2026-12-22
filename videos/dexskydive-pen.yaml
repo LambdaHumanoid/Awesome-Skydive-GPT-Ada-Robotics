@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: DexSkydive · A simulated Wuji hand spins a pen
 name_zh: DexSkydive · 仿真灵巧手转笔与实时关节曲线
 author: 咕噜船长

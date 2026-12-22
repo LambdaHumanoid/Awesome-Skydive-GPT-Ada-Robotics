@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 frame: {at: "00:31"}
 name: Stack blocks in RoboDojo
 name_zh: RoboDojo 异材质堆叠

@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: SuperServo · Move a flower and restore a block layout
 name_zh: SuperServo 真机移花、叠积木与复位
 author: 濯远Rebooting

@@ -1,4 +1,5 @@
 kind: project
+systems: [skydive]
 name: LunarBot Console · A mobile base and two PiperX arms
 name_zh: LunarBot 控制台 · 移动底盘与 PiperX 双臂
 author: Bingqi-Huang

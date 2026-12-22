@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Navigate CARLA streets from a single destination prompt
 name_zh: 一条目的地指令，让 Skydive 在 CARLA 街道中驾驶
 author: 美式发生

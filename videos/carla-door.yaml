@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Skydive and CARLA handle an open car door in Town13
 name_zh: Skydive 与 CARLA 协同应对路边突然打开的车门
 author: 小羊习习

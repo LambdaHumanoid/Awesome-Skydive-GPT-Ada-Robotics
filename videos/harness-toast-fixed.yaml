@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Toast two slices in a fixed layout
 name_zh: 固定布局下烤两片面包
 author: by-luckk

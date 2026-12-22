@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Push-T and bowl stacking in RoboDojo
 name_zh: RoboDojo 双臂仿真推块对齐与叠碗
 author: momo

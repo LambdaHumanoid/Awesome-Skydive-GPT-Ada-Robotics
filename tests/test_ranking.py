@@ -121,8 +121,8 @@ class RankingTests(unittest.TestCase):
         views = outputs(items, snapshot)
         for page in ("README.md", "README.zh-CN.md"):
             text = views[page]
-            self.assertEqual(text.count('valign="top"'), 10)
-            self.assertEqual(text.count('width="100%"'), 10)
+            self.assertEqual(text.split("</table>", 1)[0].count('valign="top"'), 10)
+            self.assertEqual(text.split("</table>", 1)[0].count('width="100%"'), 10)
             self.assertEqual(text.count('align="bottom"></a><br><b>#'), 10)
             self.assertEqual(text.count('width="112"'), 2)
             self.assertEqual(text.count('<td align="right"'), 2)
@@ -135,7 +135,7 @@ class RankingTests(unittest.TestCase):
         items, snapshot = fixture()
         for name, text in outputs(items, snapshot).items():
             if name.startswith("README"):
-                self.assertNotIn('width="100%"', text)
+                self.assertNotIn('width="100%"', text.split('## GPT-Ada', 1)[0])
                 self.assertNotIn('width="112"', text)
                 self.assertIn('href="https://x.com/author/status/111"', text)
                 self.assertNotIn('assets/mini/', text)
@@ -179,7 +179,7 @@ class RankingTests(unittest.TestCase):
         views = outputs(items, snapshot)
         for page, desc in (("README.md", "Read about {}."), ("README.zh-CN.md", "介绍 {}。")):
             text = views[page]
-            self.assertNotIn("<img", text)
+            self.assertNotIn("<img", text.split("## GPT-Ada", 1)[1].split("</table>", 1)[1])
             self.assertNotIn("preview.png", text)
             self.assertEqual(text.count("`GitHub`"), len(items))
             for item in items:
@@ -210,7 +210,7 @@ class RankingTests(unittest.TestCase):
         items[0]["image"] = "assets/frames/fixture-00.jpg"
         views = outputs(items, snapshot)
         check_homepage_layout(views)
-        self.assertEqual(views["README.md"].count('valign="top"'), 1)
+        self.assertEqual(views["README.md"].split("</table>", 1)[0].count('valign="top"'), 1)
         items[1]["image"] = "assets/frames/fixture-01.jpg"
         for reason in ("deleted", "private", "missing", "broken-preview"):
             held = rank(items, snapshot, holds={items[1]["url"]: reason})

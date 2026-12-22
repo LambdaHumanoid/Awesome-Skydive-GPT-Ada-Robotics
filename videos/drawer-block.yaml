@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Put a block in a drawer and close it
 name_zh: 双臂拉开抽屉收积木
 author: Zheng Geng

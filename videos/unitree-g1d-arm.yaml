@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Fine adjustments to the right arm of a Unitree G1-D
 name_zh: 宇树 G1-D 真机右臂微调
 author: 汤尤宝

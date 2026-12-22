@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Mobile dual-arm bottle handoff attempt
 name_zh: 轮式双臂真机尝试左右手传瓶
 author: Gavin and Rachel

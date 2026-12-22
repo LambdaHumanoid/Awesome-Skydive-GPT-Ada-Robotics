@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: DexJoCo hand reaches for a tablet keypad
 name_zh: DexJoCo 灵巧手点击虚拟平板数字键
 author: 梁志烜 Zhixuan Liang

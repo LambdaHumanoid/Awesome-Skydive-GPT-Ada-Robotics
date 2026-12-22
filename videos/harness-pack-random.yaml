@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Pack items facing left in a random layout
 name_zh: 随机布局下统一朝向装箱
 author: by-luckk

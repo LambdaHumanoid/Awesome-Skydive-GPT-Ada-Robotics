@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Arrange digits and match a moving object
 name_zh: RoboDojo 排数字与传送带抓取
 author: olivervia

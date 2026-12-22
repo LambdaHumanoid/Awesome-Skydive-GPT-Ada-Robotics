@@ -1,4 +1,5 @@
 kind: project
+systems: [skydive]
 name: Skydive Robot Use
 author: MuQY1818
 url: https://github.com/MuQY1818/Skydive-Robot-Use

@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: X500 · Drone navigation through a simulated forest
 name_zh: X500 无人机仿真穿越树林
 author: 鼠鼠我啊

@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: OpenArmX picks and stacks blocks
 name_zh: OpenArmX 双臂真机抓取并堆叠方块
 author: ORIBOT原初智能R＆D

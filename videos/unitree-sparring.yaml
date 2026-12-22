@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Two Unitree humanoids spar in a ring
 name_zh: 宇树人形机器人在围栏内对练
 author: 宇树机器人训练日常

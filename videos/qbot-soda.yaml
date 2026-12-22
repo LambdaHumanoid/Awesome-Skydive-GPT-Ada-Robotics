@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: A humanoid grips a soda bottle and spills the drink
 name_zh: 人形机器人夹住芬达瓶，饮料喷洒到桌面
 author: QBot的小世界

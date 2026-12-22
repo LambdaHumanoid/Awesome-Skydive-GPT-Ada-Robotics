@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Skydive on a real JAKA arm
 name_zh: 真机实验，skydive
 author: 柠

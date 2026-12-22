@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: PiPER gripper lifts a red block
 name_zh: PiPER 真机夹起红色方块
 author: Don Dominic

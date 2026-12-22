@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Skydive choreographs gestures for the Prima 1 robotic hand
 name_zh: Skydive 为 Prima 1 灵巧手编排手势
 author: Xynova Robotics (@XynovaRobotics)

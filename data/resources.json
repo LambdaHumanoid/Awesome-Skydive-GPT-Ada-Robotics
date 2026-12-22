@@ -1,6 +1,9 @@
 [
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Assemble-Agent · A simulated arm reaches for red bricks",
     "name_zh": "Assemble-Agent · 仿真机械臂靠近红色积木",
     "author": "陈思丞",
@@ -47,6 +50,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Ben C tests Skydive on a physical robot",
     "name_zh": "Ben C 测试 Skydive 操控真机",
     "author": "Ben C",
@@ -121,6 +127,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "HeymanDex moves a paper cylinder with an RM65 and SG100 hand",
     "name_zh": "HeymanDex 用 RM65 机械臂和 SG100 灵巧手搬纸筒",
     "author": "HeymanDex小编手记",
@@ -165,6 +174,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Hinyeung tests pick and place on a Franka arm",
     "name_zh": "Hinyeung 用 Franka 真机测试抓取搬运",
     "author": "HinyeungRobotics",
@@ -210,6 +222,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "A simulated gripper misses the blue cylinder",
     "name_zh": "仿真夹爪未能抓住蓝色圆柱",
     "author": "Lucky",
@@ -261,6 +276,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "A first run steering a robot dog through a custom GUI",
     "name_zh": "用自制界面首次操控机器狗",
     "author": "megumiiiiiiii",
@@ -309,6 +327,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "MOSS picks up litter with Skydive at the controls",
     "name_zh": "Skydive 通过按钮操控 MOSS 捡垃圾",
     "author": "metr0x",
@@ -354,6 +375,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "A voice prompt centers the gallbladder in a simulated scope view",
     "name_zh": "语音指令让仿真腹腔镜对准胆囊",
     "author": "Namkee Oh, MD",
@@ -398,6 +422,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "OpenArmX tracks a target before grasping",
     "name_zh": "OpenArmX 用多路相机追踪抓取目标",
     "author": "ORIBOT原初智能R＆D",
@@ -479,6 +506,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "PiDog searches an office for two plush alpacas",
     "name_zh": "PiDog 在办公室寻找两只羊驼玩偶",
     "author": "鱼香茄子",
@@ -569,6 +599,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Q1 switches gaits in an office",
     "name_zh": "启元 Q1 在办公室切换步态",
     "author": "廖建峰",
@@ -620,6 +653,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive operates a real arm through SenseCraft Robotics",
     "name_zh": "Skydive 通过 SenseCraft 网页遥操作真机机械臂",
     "author": "Seeed Studio",
@@ -746,6 +782,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "SkydivetoLab · Five lab demonstrations in one recording",
     "name_zh": "SkydivetoLab · 试管转移、烧杯搬运等五段实验合集",
     "author": "rex",
@@ -798,6 +837,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive and SuperServo lift a cup to reveal a ball",
     "name_zh": "Skydive 与 SuperServo 操控真机揭杯找球",
     "author": "搞AI机器人的小白",
@@ -839,6 +881,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive steers Vbot SuperDog through a browser",
     "name_zh": "Skydive 通过浏览器驾驶 Vbot SuperDog",
     "author": "Vbot Atom",
@@ -998,6 +1043,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "GripDeck · Steering simulated arms with buttons or camera clicks",
     "name_zh": "GripDeck · 对比按钮步进和相机画面点选操控仿真机械臂",
     "author": "sfliucug-tech",
@@ -1051,6 +1099,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "MachEmbodied shows a wheeled robot with both arms raised",
     "name_zh": "MachEmbodied 展示自制轮式机器人双臂举起的姿态",
     "author": "MachEmbodied",
@@ -1100,6 +1151,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "MicroDuck moves as its camera feed updates on screen",
     "name_zh": "MicroDuck 机器鸭转动头部，控制面板同步显示相机画面",
     "author": "萤火虫创想",
@@ -1151,6 +1205,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive steers a small quadruped from a laptop",
     "name_zh": "Skydive 通过笔记本控制面板操控小型机器狗转身",
     "author": "鱼香茄子",
@@ -1235,6 +1292,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive steers a rover beside a railing with spoken guidance",
     "name_zh": "Skydive 在语音引导下操控小车，在栏杆旁调整方向",
     "author": "Trony",
@@ -1287,6 +1347,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "UESTC times a block transfer with two spoken cues",
     "name_zh": "电子科大实验室记录方块抓放用时与两次语音介入",
     "author": "UESTC Robotics Lab",
@@ -1339,6 +1402,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Unitree G1 tests bulb fitting with a Dex5-S hand",
     "name_zh": "宇树 G1 用 Dex5-S 灵巧手测试灯泡装配",
     "author": "宇树机器人训练日常",
@@ -1395,6 +1461,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive guides a Vbot quadruped around a home",
     "name_zh": "Skydive 按指定范围和速度操控大头机器狗在家中行走",
     "author": "三三藏",
@@ -1446,6 +1515,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "Dex · Mix tracks with a simulated two-armed DJ",
     "name_zh": "Dex · 仿真双臂机器人打碟",
     "author": "ryanrahman27",
@@ -1486,6 +1558,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Dex swaps the bass between two tracks in nine Skydive actions",
     "name_zh": "Skydive 用九个动作指挥 Dex 混音，双手交替切换低音",
     "author": "ryanrahman27",
@@ -1531,6 +1606,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "DexWeave R1 tightens an M4 screw in simulation",
     "name_zh": "灵脉天工 DexWeave R1 仿真抓取电批并锁紧 M4 螺钉",
     "author": "灵脉天工",
@@ -1584,6 +1662,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "Robot Hackathon · SO-101 cup stacking controls for Skydive",
     "name_zh": "Robot Hackathon · 供 Skydive 操作 SO-101 叠杯的网页控制台",
     "author": "Ranvir13",
@@ -1633,6 +1714,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "Microquack · Guide a simulated robot duck to a colored marker",
     "name_zh": "Microquack · 引导仿真机器鸭走向指定颜色的标记",
     "author": "kaifanyu",
@@ -1685,6 +1769,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "Mindive · Four camera views for stacking blocks with two ARX X5 arms",
     "name_zh": "Mindive · 四视角操控双 ARX X5 机械臂叠积木",
     "author": "XuhuaX",
@@ -1738,6 +1825,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive ROS 2 dashboard for the Seeed reBot Arm B601-DM",
     "name_zh": "Seeed reBot Arm B601-DM 的 Skydive ROS 2 控制台",
     "author": "kujak58",
@@ -1793,6 +1883,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "RT-AgentBench · Skydive supervises Fast-RUA in LIBERO-PRO",
     "name_zh": "RT-AgentBench · 用 Skydive 监督 Fast-RUA 操作仿真机械臂",
     "author": "ErinYu",
@@ -1841,6 +1934,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive-CARLA · Two right turns and a stop in Town10",
     "name_zh": "Skydive-CARLA · 在 Town10 连续右转两次并停车",
     "author": "SimonTao0831",
@@ -1893,6 +1989,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive WebRTC client for Sawyer and SO-101",
     "name_zh": "用 Skydive WebRTC 客户端控制 Sawyer 和 SO-101 仿真机械臂",
     "author": "kevinjosethomas",
@@ -1973,6 +2072,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive uses camera crosshairs to move a container onto a tray",
     "name_zh": "Skydive 用相机准星引导双臂真机将蓝白罐放到托盘上",
     "author": "yu",
@@ -2026,6 +2128,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "AutoBio · Two simulated arms unscrew a centrifuge tube cap",
     "name_zh": "AutoBio · 仿真双臂协作旋下离心管盖",
     "author": "HaochengWang23",
@@ -2068,6 +2173,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Flex 2 picks up a banana and places it in a basket",
     "name_zh": "Flex 2 灵巧手抓起香蕉放入篮中",
     "author": "Xynova曦诺未来",
@@ -2122,6 +2230,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive asks which tray to use during a single-arm transfer",
     "name_zh": "单臂真机从蓝盘夹起物体后，Skydive 询问烤盘位置",
     "author": "John Cat",
@@ -2174,6 +2285,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Dual arms move colorful toys into a pan",
     "name_zh": "双臂真机将彩色玩具夹进锅中",
     "author": "KG",
@@ -2226,6 +2340,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Place a salad dressing bottle in a basket",
     "name_zh": "在 LIBERO 中将沙拉酱瓶放入篮子",
     "author": "ll",
@@ -2276,6 +2393,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive RoboDojo Trials · Three views of two ARX X5 arms",
     "name_zh": "Skydive RoboDojo Trials · 三视角控制双 ARX X5 机械臂",
     "author": "zk-yue",
@@ -2347,6 +2467,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Guide two arms past barriers with motion commands",
     "name_zh": "用运动指令控制双臂越过挡板搬方块",
     "author": "萌睿",
@@ -2394,6 +2517,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "rua · A six-axis arm lifts a blackboard eraser",
     "name_zh": "rua · 六轴机械臂抓起黑板擦",
     "author": "代号而已🤔",
@@ -2449,6 +2575,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Two Skydive agents play table football on real robot arms",
     "name_zh": "两个 Skydive 智能体操控真机机械臂对战桌上足球",
     "author": "Angchen Xie",
@@ -2504,6 +2633,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "AutoBio · Transfer a test tube between racks",
     "name_zh": "AutoBio · 在两个试管架之间转移试管",
     "author": "HaochengWang23",
@@ -2550,6 +2682,9 @@
   },
   {
     "kind": "failure",
+    "systems": [
+      "skydive"
+    ],
     "name": "SO-ARM101 · Wooden fish trial 10",
     "name_zh": "SO-ARM101 敲木鱼第 10 号任务",
     "author": "oopslink",
@@ -2601,6 +2736,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "Solved-Dive · Guide a simulated arm from two camera views",
     "name_zh": "Solved-Dive · 双视角点击控制仿真机械臂",
     "author": "RoboXYZ",
@@ -2653,6 +2791,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Solved-Dive · Retry a drawer pull and put cream cheese inside",
     "name_zh": "Solved-Dive · 重试拉开抽屉，放入奶油奶酪",
     "author": "RoboXYZ",
@@ -2708,6 +2849,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "SuperServo · Track and replay Skydive motion plans",
     "name_zh": "SuperServo · 跟踪与回放 Skydive 运动轨迹",
     "author": "Jindou Jia et al.",
@@ -2760,6 +2904,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "SuperServo · Move a flower and restore a block layout",
     "name_zh": "SuperServo 真机移花、叠积木与复位",
     "author": "濯远Rebooting",
@@ -2810,6 +2957,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "SuperSONIC · A G1 sorts six objects with Skydive",
     "name_zh": "SuperSONIC · Skydive 指挥 G1 真机分类收拾六件物品",
     "author": "NVIDIA GEAR",
@@ -2855,6 +3005,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Two Unitree humanoids spar in a ring",
     "name_zh": "宇树人形机器人在围栏内对练",
     "author": "宇树机器人训练日常",
@@ -2908,6 +3061,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Two robot arms stack four plates in a specified color order",
     "name_zh": "双臂按指定颜色顺序叠放四只盘子",
     "author": "卧牛",
@@ -2961,6 +3117,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Early releases in a cup tower trial and a failed charger insertion",
     "name_zh": "真机叠杯提前松爪，充电头插接也未完成",
     "author": "藝",
@@ -3011,6 +3170,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "RoboDojo · Match the first object on a conveyor",
     "name_zh": "RoboDojo · 在传送带上抓取与首件匹配的物体",
     "author": "zk-yue",
@@ -3053,6 +3215,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "RoboDojo · Arrange four digits to make the largest number",
     "name_zh": "RoboDojo · 把四个数字排成最大数",
     "author": "zk-yue",
@@ -3095,6 +3260,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Two hands work together to collect four bottles",
     "name_zh": "双手协作将四只瓶子放入收纳箱",
     "author": "Yuliang Wu, Jianwen Li, Xiaolong Huang",
@@ -3139,6 +3307,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive fits three nuts onto matching bolts",
     "name_zh": "Skydive 将三枚螺母套到对应螺栓上",
     "author": "Yuliang Wu, Jianwen Li, Xiaolong Huang",
@@ -3183,6 +3354,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive picks up both blocks during a failed swap",
     "name_zh": "Skydive 同时抓起两块积木，未能交换位置",
     "author": "Yuliang Wu, Jianwen Li, Xiaolong Huang",
@@ -3231,6 +3405,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "DexSkydive · Draw one curve to pose a simulated hand",
     "name_zh": "DexSkydive · 一笔画出曲线，控制仿真灵巧手的 16 个关节",
     "author": "咕噜船长",
@@ -3286,6 +3463,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "DexSkydive · A simulated Wuji hand spins a pen",
     "name_zh": "DexSkydive · 仿真灵巧手转笔与实时关节曲线",
     "author": "咕噜船长",
@@ -3341,6 +3521,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "A simulated Franka fits a wheel onto a motor shaft",
     "name_zh": "仿真 Franka 机械臂将车轮装上电机轴",
     "author": "Gehao Zhang (@gehao_zhang_)",
@@ -3400,6 +3583,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "A real Unitree G1 carries a bottle to a blue plate",
     "name_zh": "宇树 G1 真机沿桌移动，将瓶子放到蓝盘上",
     "author": "ShengqianChen",
@@ -3447,6 +3633,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive guides a real G1 to put a bag in a drawer",
     "name_zh": "Skydive 操控 G1 真机迈步抓取袋子并放入抽屉",
     "author": "IridescentJiang",
@@ -3500,6 +3689,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "A real Unitree G1-D rights a cup and drops a red ball into it",
     "name_zh": "宇树 G1-D 真机扶正杯子，再把红球放进杯中",
     "author": "rex",
@@ -3576,6 +3768,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "G2 · A cup tips over during a grasp attempt",
     "name_zh": "G2 真机抓杯时碰倒水杯",
     "author": "隋伟",
@@ -3631,6 +3826,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive pauses a dual-arm grasp to ask for a calibrated pose",
     "name_zh": "三路画面仍难判断距离，Skydive 暂停抓取并请求标定位姿",
     "author": "NEO杨",
@@ -3686,6 +3884,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "LunarBot Console · A mobile base and two PiperX arms",
     "name_zh": "LunarBot 控制台 · 移动底盘与 PiperX 双臂",
     "author": "Bingqi-Huang",
@@ -3739,6 +3940,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "OpenArm 2.0 · Insert a peg in simulation and pack a jar on hardware",
     "name_zh": "OpenArm 2.0 · 仿真圆柱插孔与真机抓罐入箱",
     "author": "西图Situr",
@@ -3790,6 +3994,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Two PiPER arms unscrew a bottle cap with voice guidance",
     "name_zh": "两台 PiPER 机械臂在持续语音指导下拧开瓶盖",
     "author": "puky?pudding",
@@ -3846,6 +4053,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive choreographs gestures for the Prima 1 robotic hand",
     "name_zh": "Skydive 为 Prima 1 灵巧手编排手势",
     "author": "Xynova Robotics (@XynovaRobotics)",
@@ -4019,6 +4229,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "SInfra Roboplay · Stack three blocks",
     "name_zh": "SInfra Roboplay · 一句话让机械臂堆叠三块积木",
     "author": "Simate",
@@ -4069,6 +4282,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive AV · Four driving trials in CARLA",
     "name_zh": "Skydive AV · 四次 CARLA 仿真驾驶测试",
     "author": "TaeYun240203",
@@ -4116,6 +4332,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive previews a grasp across camera views with SkyGhost",
     "name_zh": "Skydive 用 SkyGhost 在多路相机画面中预演抓取",
     "author": "STZheng",
@@ -4169,6 +4388,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "SkyRUA · Play tic-tac-toe and the xylophone side by side",
     "name_zh": "SkyRUA · 双臂并行下井字棋、敲木琴",
     "author": "樱花雪",
@@ -4261,6 +4483,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "TacDive · Test tactile feedback in a weight sorting task",
     "name_zh": "TacDive · 用机械臂按重量分拣，对比两种触觉反馈",
     "author": "flyingc2004",
@@ -4345,6 +4570,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "TeleHand Pro P21 · Two simulated hands turn a puzzle cube",
     "name_zh": "TeleHand Pro P21 · 两只仿真灵巧手协作拧魔方",
     "author": "Sean 雷雄",
@@ -4397,6 +4625,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Tianji arms and Revo 3 hands pass a cube from left to right",
     "name_zh": "Tianji 双臂与 Revo 3 灵巧手传递魔方",
     "author": "多诺万",
@@ -4508,6 +4739,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "X500 · Drone navigation through a simulated forest",
     "name_zh": "X500 无人机仿真穿越树林",
     "author": "鼠鼠我啊",
@@ -4555,6 +4789,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "A desktop arm places a cube on a triangular block",
     "name_zh": "桌面机械臂把方块放到三角形积木上",
     "author": "矽客机器人刘工",
@@ -4607,6 +4844,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "XLeRobot lifts a cup on the eighth attempt",
     "name_zh": "XLeRobot 第八次尝试提起杯子",
     "author": "Max Zhao (@mzhao1599)",
@@ -4663,6 +4903,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Navigate a simulated office and reach toward a shelf",
     "name_zh": "在仿真办公室穿过过道，伸手靠近货架",
     "author": "kyle (@kylecompute)",
@@ -4711,6 +4954,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "AeroDive · Navigate a simulated drone with Skydive",
     "name_zh": "AeroDive · 用 Skydive 操控仿真无人机导航",
     "author": "Admire-ljb",
@@ -4758,6 +5004,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Aibao 2 switches arms to handle a cola can and a water bottle",
     "name_zh": "爱宝 2 双臂接力，左手放可乐罐、右手伸向水瓶",
     "author": "Fight-Hawking (智平方 XLab)",
@@ -4811,6 +5060,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "Armature · Sort two cubes with one motion plan",
     "name_zh": "Armature · 一次提交动作计划，让机械臂按颜色分拣两块积木",
     "author": "Arpit Gupta",
@@ -4865,6 +5117,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Navigate CARLA streets from a single destination prompt",
     "name_zh": "一条目的地指令，让 Skydive 在 CARLA 街道中驾驶",
     "author": "美式发生",
@@ -4918,6 +5173,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive and CARLA handle an open car door in Town13",
     "name_zh": "Skydive 与 CARLA 协同应对路边突然打开的车门",
     "author": "小羊习习",
@@ -4972,6 +5230,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "DexSkydive · A pen-spinning interface for a simulated Wuji Hand 2",
     "name_zh": "DexSkydive · 仿真 Wuji Hand 2 灵巧手转笔控制台",
     "author": "gulucaptain",
@@ -5011,6 +5272,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive turns a bulb upright but drops it beside the socket",
     "name_zh": "Skydive 操控灵巧手转正灯泡，松手后灯泡掉在灯座旁",
     "author": "世界毁灭鸭 (Yuliang Wu, Jianwen Li, Xiaolong Huang)",
@@ -5071,6 +5335,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "Embodive · Sort four blocks with a simulated AgiBot G1",
     "name_zh": "Embodive · 让仿真智元 G1 双臂分拣四块积木",
     "author": "AnAQwQ",
@@ -5124,6 +5391,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "HUA · Skydive console for a simulated Unitree G1",
     "name_zh": "HUA · 面向 Skydive 的宇树 G1 仿真控制台",
     "author": "QiuQiuCave",
@@ -5176,6 +5446,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "A short indoor drone flight through a mirrored phone screen",
     "name_zh": "Skydive 通过手机投屏操控无人机在室内短途飞行",
     "author": "Paul J Lipsky",
@@ -5216,6 +5489,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Two simulated hands uncover a button and switch on a light",
     "name_zh": "双手协作移开透明罩，按下按钮点亮灯泡",
     "author": "Jesse",
@@ -5267,6 +5543,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Guide a gripper over a workbench with camera and depth views",
     "name_zh": "用相机和深度图引导夹爪对准工作台上的物体",
     "author": "Lev Kozlov",
@@ -5316,6 +5595,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "LaViRA and Skydive select objects on a crowded table",
     "name_zh": "LaViRA 与 Skydive 在杂物中挑选指定物体",
     "author": "Hongyu Ding",
@@ -5361,6 +5643,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive and Lento 1.0 move an object onto a plate",
     "name_zh": "Skydive 与 Lento 1.0 真机抓取入盘计时对照",
     "author": "于超 THU",
@@ -5412,6 +5697,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Dragging a gripper through a point cloud to plate cheese",
     "name_zh": "Skydive 在点云中拖动夹爪，将奶酪放入盘中",
     "author": "鱼子酱",
@@ -5466,6 +5754,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Linkerbot lifts a cube for a two-hand transfer in MuJoCo",
     "name_zh": "灵心巧手用 Skydive 在 MuJoCo 中抓起方块，准备双手交接",
     "author": "灵心巧手",
@@ -5521,6 +5812,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Writing on a whiteboard, sweeping a table and closing a box",
     "name_zh": "用键鼠操控真机机械臂写白板、扫桌面和盖盒子",
     "author": "Lucy Cai",
@@ -5579,6 +5873,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Tilting a mesh basket and clearing tape to reach a screw",
     "name_zh": "夹起网篮倾倒物品，移开胶带再取螺丝",
     "author": "格子不吃蛋",
@@ -5624,6 +5921,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "PiPER lifts a bottle using a virtual arm interface",
     "name_zh": "Skydive 拖动网页虚拟关节，控制 PiPER 真机提起水瓶",
     "author": "小明在具身",
@@ -5682,6 +5982,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "A humanoid grips a soda bottle and spills the drink",
     "name_zh": "人形机器人夹住芬达瓶，饮料喷洒到桌面",
     "author": "QBot的小世界",
@@ -5734,6 +6037,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "RIMBOT transfers a circuit board from a tray to a fixture",
     "name_zh": "日冕超级工站将电路板从料盘移入夹具",
     "author": "日冕开物",
@@ -5783,6 +6089,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive completes 21 of 120 real-time RoboClock trials",
     "name_zh": "RoboClock 实时评测，Skydive 在 120 次试验中成功 21 次",
     "author": "Yujie Zhao",
@@ -5827,6 +6136,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "A RoverLab mobile arm drops a blue block into a bin and stacks two red blocks",
     "name_zh": "Skydive 驾驶 RoverLab 仿真小车，用机械臂搬运积木",
     "author": "Benjamin Stevens",
@@ -5881,6 +6193,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive and Sharpa CraftNet stand a pin upright in simulation and on hardware",
     "name_zh": "Skydive 与 Sharpa CraftNet 在仿真和真机上将细杆立起",
     "author": "Sharpa",
@@ -5930,6 +6245,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "UR5e on Linux · A placement misses by 0.621 mm",
     "name_zh": "Linux 上操控 UR5e · 放置越界 0.621 毫米",
     "author": "Zeric-W",
@@ -5980,6 +6298,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive2Car · Navigate a room from a front camera",
     "name_zh": "Skydive2Car · 只看前置相机，在房间里寻找红球",
     "author": "yijianyi",
@@ -6029,6 +6350,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive4Real · A two-camera UR5e console for Linux",
     "name_zh": "Skydive4Real · Linux 双视角 UR5e 控制台",
     "author": "FreePolaris",
@@ -6079,6 +6403,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Moving a beaker to a target in MuJoCo",
     "name_zh": "Skydive 在 MuJoCo 中将烧杯搬到指定位置",
     "author": "HaochengWang23",
@@ -6118,6 +6445,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "SkydivetoLab · Simulated dual-arm pipetting",
     "name_zh": "SkydivetoLab · 仿真双臂移液",
     "author": "HaochengWang23",
@@ -6154,6 +6484,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "SkydivetoLab · Closing a simulated thermal cycler lid",
     "name_zh": "SkydivetoLab · 仿真机械臂合上热循环仪盖子",
     "author": "HaochengWang23",
@@ -6186,6 +6519,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "SkyExplore moves a blue block with a real UR7e and runs two LIBERO simulations",
     "name_zh": "SkyExplore 操控 UR7e 真机搬运蓝色方块，并行测试两个 LIBERO 仿真环境",
     "author": "Lijun Sun",
@@ -6242,6 +6578,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "Taku Live · Sort blocks with a simulated Dyna Taku",
     "name_zh": "Taku Live · 操控仿真 Dyna Taku 分拣积木",
     "author": "ryanrahman27",
@@ -6294,6 +6633,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "A physical UR3 aligns a charger with a power strip",
     "name_zh": "UR3 真机抓取充电头并对准插排",
     "author": "知春路行人",
@@ -6353,6 +6695,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "UR3 Console · Browser controls and interaction recording",
     "name_zh": "UR3 Console · 网页控制机械臂与记录交互数据",
     "author": "Go-Youngster",
@@ -6403,6 +6748,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Guide a Vbot quadruped through a glass doorway",
     "name_zh": "Skydive 操控 Vbot 机器狗「大头」穿过玻璃门",
     "author": "余轶南-Vbot维他动力",
@@ -6455,6 +6803,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive switches to an overhead LiDAR view to guide a Vbot quadruped",
     "name_zh": "Skydive 切换激光雷达俯视图，操控大头机器狗绕障",
     "author": "张振尧",
@@ -6507,6 +6858,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive plays both sides of a chess game with a simulated arm",
     "name_zh": "Skydive 操控仿真机械臂，执黑白双方下国际象棋",
     "author": "josh",
@@ -6557,6 +6911,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Simulated arm between pickup and drop-off stations",
     "name_zh": "仿真机械臂在取料点与放置点之间移动",
     "author": "合目入梦(Cheng)",
@@ -6602,6 +6959,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "ARXbot dual-arm fruit manipulation",
     "name_zh": "ARXbot 双臂仿真操控水果",
     "author": "ARX",
@@ -6655,6 +7015,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive steers a simulated gripper to sort colored blocks",
     "name_zh": "Skydive 操控仿真夹爪按颜色分拣积木",
     "author": "Ashwin Mathews",
@@ -6703,6 +7066,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive operates a physical arm through a browser",
     "name_zh": "Skydive 通过浏览器操控真机机械臂",
     "author": "Zak Azatian",
@@ -6751,6 +7117,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "BENI navigates from a desk to the office pantry",
     "name_zh": "BENI 从工位出发寻找茶水间的咖啡机",
     "author": "HandsomeWu",
@@ -6806,6 +7175,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "A simulated Unitree G1 closes the top drawer in BiGym 2.0",
     "name_zh": "宇树 G1 在 BiGym 2.0 仿真中关上顶层抽屉",
     "author": "Nagi-ovo",
@@ -6866,6 +7238,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "BiGym 2.0 Teleop",
     "name_zh": "BiGym 2.0 仿真 G1 网页控制台",
     "author": "swirl-uk",
@@ -6921,6 +7296,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Build a simulated arm controller with Skydive",
     "name_zh": "从零搭建 Skydive 仿真机械臂控制器",
     "author": "盒子桥",
@@ -6969,6 +7347,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Grasping a cola bottle on a round table",
     "name_zh": "真机在圆桌上尝试抓取可乐瓶",
     "author": "王广聪",
@@ -7009,6 +7390,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "A simulated humanoid carries a red can in HUA Skydive",
     "name_zh": "Skydive 操控仿真人形机器人搬运红罐",
     "author": "Compiler",
@@ -7055,6 +7439,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Adjusting the ARX right gripper with three camera views",
     "name_zh": "三路相机下调节 ARX 右臂夹爪",
     "author": "Cyrus",
@@ -7101,6 +7488,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "DexJoCo hand reaches for a tablet keypad",
     "name_zh": "DexJoCo 灵巧手点击虚拟平板数字键",
     "author": "梁志烜 Zhixuan Liang",
@@ -7153,6 +7543,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Two grippers approach a bowl on a real table",
     "name_zh": "双臂真机对准桌面上的碗",
     "author": "这里是外卖员",
@@ -7199,6 +7592,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Real dual-arm corrections from 2D views",
     "name_zh": "双臂真机凭二维画面反复纠偏",
     "author": "好运",
@@ -7246,6 +7642,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Four cubes flank a tray in a dual-arm simulation",
     "name_zh": "双臂仿真挑战托盘两侧的四个方块",
     "author": "夏天喝可乐",
@@ -7292,6 +7691,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Switching tasks in a dual-arm tray simulation",
     "name_zh": "双臂仿真中切换积木操作任务",
     "author": "夏天喝可乐",
@@ -7341,6 +7743,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Lane keeping with six camera views",
     "name_zh": "六路相机下的仿真车道保持测试",
     "author": "Michael Francis",
@@ -7388,6 +7793,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Franka stops before lifting a block",
     "name_zh": "Franka 真机未能抓起方块",
     "author": "张逸飞",
@@ -7435,6 +7843,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Three colored blocks stacked in a Franka trial",
     "name_zh": "Franka 单臂实测中的三色积木塔",
     "author": "折月__",
@@ -7481,6 +7892,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Galbot G1 handles a glasses case and an apple",
     "name_zh": "银河通用 G1 尝试依次搬放眼镜盒和苹果",
     "author": "John Cat",
@@ -7533,6 +7947,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "GraspDock · G1 grasping workbench",
     "name_zh": "GraspDock 仿真 G1 抓取实验台",
     "author": "jinjjm",
@@ -7585,6 +8002,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Real gripper approaches an orange block",
     "name_zh": "真机夹爪对准橙色积木",
     "author": "我先睡一步",
@@ -7628,6 +8048,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Real arm retries after empty grasps",
     "name_zh": "真机夹爪抓空后反复下降重试",
     "author": "汉英小词典",
@@ -7675,6 +8098,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "H2-X walks toward a kitchen island in simulation",
     "name_zh": "H2-X 在仿真厨房中走向岛台",
     "author": "Flood Sung",
@@ -7714,6 +8140,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Retrying a physical task with a cardboard box",
     "name_zh": "纸箱场景中的真机失败重试",
     "author": "藝",
@@ -7757,6 +8186,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Recognize a returning conveyor item",
     "name_zh": "记住传送带首件并再次抓取",
     "author": "by-luckk",
@@ -7800,6 +8232,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Stack three bowls in a random layout",
     "name_zh": "随机布局下叠放三只碗",
     "author": "by-luckk",
@@ -7843,6 +8278,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Insert a charger into a power strip",
     "name_zh": "将充电器插入插线板",
     "author": "by-luckk",
@@ -7886,6 +8324,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Uncover blocks from memory",
     "name_zh": "凭记忆按颜色揭杯",
     "author": "by-luckk",
@@ -7929,6 +8370,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Pick a conveyor item by its picture",
     "name_zh": "按图从传送带取物",
     "author": "by-luckk",
@@ -7972,6 +8416,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Insert a coin into a coin bank",
     "name_zh": "将硬币投入存钱罐",
     "author": "by-luckk",
@@ -8014,6 +8461,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Organize four items on a desk",
     "name_zh": "整理桌面上的四件物品",
     "author": "by-luckk",
@@ -8057,6 +8507,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Arrange digits to make the largest number",
     "name_zh": "排列数字组成最大数",
     "author": "by-luckk",
@@ -8100,6 +8553,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Make the largest number in the fixed layout",
     "name_zh": "固定布局下排出最大数",
     "author": "by-luckk",
@@ -8143,6 +8599,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Order five nesting dolls by size",
     "name_zh": "按大小给五个套娃排队",
     "author": "by-luckk",
@@ -8186,6 +8645,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Complete the equation and reset the arm",
     "name_zh": "补全算式并复位机械臂",
     "author": "by-luckk",
@@ -8229,6 +8691,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Match nuts to bolts by color",
     "name_zh": "将螺母拧到同色螺栓上",
     "author": "by-luckk",
@@ -8271,6 +8736,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Pack four eggs and close the lid",
     "name_zh": "装入四枚鸡蛋并盖好盒盖",
     "author": "by-luckk",
@@ -8313,6 +8781,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Fold clothes",
     "name_zh": "折叠衣物",
     "author": "by-luckk",
@@ -8355,6 +8826,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Fold clothes in a random layout",
     "name_zh": "随机布局下折叠衣物",
     "author": "by-luckk",
@@ -8397,6 +8871,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Lift and hold a pair of scissors",
     "name_zh": "将剪刀提起至少 100 毫米",
     "author": "by-luckk",
@@ -8439,6 +8916,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Mug hanging stops before the step limit",
     "name_zh": "随机挂杯任务提前中止",
     "author": "by-luckk",
@@ -8482,6 +8962,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Hang mugs on a rack",
     "name_zh": "将杯子挂到杯架上",
     "author": "by-luckk",
@@ -8524,6 +9007,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Fit three tubes into a rack",
     "name_zh": "将三根管子插入支架",
     "author": "by-luckk",
@@ -8566,6 +9052,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Pass a key between arms and turn it",
     "name_zh": "双臂交接钥匙并开锁",
     "author": "by-luckk",
@@ -8609,6 +9098,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Declare a kong in mahjong",
     "name_zh": "等待对手出牌后开杠",
     "author": "by-luckk",
@@ -8651,6 +9143,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Sort cars, watches and toys by instruction",
     "name_zh": "按指令分拣汽车、手表和木制玩具",
     "author": "by-luckk",
@@ -8694,6 +9189,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Pack objects facing left",
     "name_zh": "将物品正面朝左装箱",
     "author": "by-luckk",
@@ -8736,6 +9234,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Pack items facing left in a random layout",
     "name_zh": "随机布局下统一朝向装箱",
     "author": "by-luckk",
@@ -8779,6 +9280,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Match stacking toys to pegs",
     "name_zh": "把玩具套到对应的立柱上",
     "author": "by-luckk",
@@ -8822,6 +9326,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Hold a pen cup while filling it",
     "name_zh": "双臂配合收纳散落的笔",
     "author": "by-luckk",
@@ -8865,6 +9372,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Pour into bowls by color and position",
     "name_zh": "按颜色和位置向三只碗倒液体",
     "author": "by-luckk",
@@ -8908,6 +9418,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Pour balls from a cup into a vase",
     "name_zh": "把杯中小球倒入花瓶",
     "author": "by-luckk",
@@ -8950,6 +9463,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Pour liquid from a bottle into a cup",
     "name_zh": "从瓶中倒液体入杯",
     "author": "by-luckk",
@@ -8992,6 +9508,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Pour liquid from a bottle into a cup in a random layout",
     "name_zh": "随机布局下从瓶中倒液体入杯",
     "author": "by-luckk",
@@ -9034,6 +9553,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Press buttons according to number cards",
     "name_zh": "按数字卡片指定的次数按键",
     "author": "by-luckk",
@@ -9076,6 +9598,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Align a T-shaped block with its target",
     "name_zh": "推动 T 形积木对齐目标",
     "author": "by-luckk",
@@ -9119,6 +9644,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Slide a T into its outline",
     "name_zh": "推移红色 T 形块对齐轮廓",
     "author": "by-luckk",
@@ -9161,6 +9689,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Drop bottles into a bin",
     "name_zh": "将瓶子放进垃圾桶",
     "author": "by-luckk",
@@ -9203,6 +9734,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Repeat a demonstrated sorting sequence",
     "name_zh": "复现物品入篮顺序",
     "author": "by-luckk",
@@ -9246,6 +9780,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Line up blocks using a set square",
     "name_zh": "用三角尺推齐三块积木",
     "author": "by-luckk",
@@ -9289,6 +9826,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Sort five nesting dolls by size in a random layout",
     "name_zh": "随机布局下按大小排列五个套娃",
     "author": "by-luckk",
@@ -9331,6 +9871,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Stack blocks with different textures",
     "name_zh": "叠放三块不同纹理的积木",
     "author": "by-luckk",
@@ -9373,6 +9916,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Nest three bowls",
     "name_zh": "叠放三只碗",
     "author": "by-luckk",
@@ -9415,6 +9961,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Stack blue, yellow and orange blocks in order",
     "name_zh": "按蓝、黄、橙顺序叠放积木",
     "author": "by-luckk",
@@ -9458,6 +10007,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Put away headphones and a laptop",
     "name_zh": "收纳耳机与笔记本电脑",
     "author": "by-luckk",
@@ -9500,6 +10052,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Put away headphones and a laptop in a random layout",
     "name_zh": "随机布局下收纳耳机与笔记本电脑",
     "author": "by-luckk",
@@ -9542,6 +10097,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Swap two blocks using a middle pad",
     "name_zh": "借助中间垫交换方块",
     "author": "by-luckk",
@@ -9584,6 +10142,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Swap two T-shaped blocks",
     "name_zh": "交换两块 T 形积木的位置",
     "author": "by-luckk",
@@ -9627,6 +10188,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Hand over a broom and sweep blocks",
     "name_zh": "双臂交接扫帚清扫积木",
     "author": "by-luckk",
@@ -9669,6 +10233,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Hand over a broom and sweep objects in a random layout",
     "name_zh": "随机布局下双臂交接扫帚清扫物体",
     "author": "by-luckk",
@@ -9711,6 +10278,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Stack three blocks with different textures",
     "name_zh": "堆叠三块不同纹理的积木",
     "author": "by-luckk",
@@ -9754,6 +10324,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Group objects across three baskets",
     "name_zh": "按类别把物品分进三个篮子",
     "author": "by-luckk",
@@ -9797,6 +10370,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Play tic-tac-toe as the first player",
     "name_zh": "先手下井字棋",
     "author": "by-luckk",
@@ -9840,6 +10416,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Toast two slices in a fixed layout",
     "name_zh": "固定布局下烤两片面包",
     "author": "by-luckk",
@@ -9883,6 +10462,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Load a toaster in a random layout",
     "name_zh": "随机布局下操作烤面包机",
     "author": "by-luckk",
@@ -9926,6 +10508,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Return tools to their slots",
     "name_zh": "将工具放回对应槽位",
     "author": "by-luckk",
@@ -9969,6 +10554,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Build a tower with blocks and boards",
     "name_zh": "用木块和木板搭塔",
     "author": "by-luckk",
@@ -10012,6 +10600,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Play the xylophone from left to right",
     "name_zh": "从左到右敲木琴",
     "author": "by-luckk",
@@ -10055,6 +10646,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Approach a red cube with five camera views",
     "name_zh": "五路相机辅助仿真机械臂靠近红方块",
     "author": "Henry Liu",
@@ -10101,6 +10695,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "A real dexterous hand attempts to grasp a yellow cube",
     "name_zh": "真机右侧灵巧手尝试抓取黄色方块",
     "author": "hzJack",
@@ -10156,6 +10753,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "KUAVO-5W moves a tea bottle onto a plate",
     "name_zh": "乐聚 KUAVO-5W 将绿茶瓶放到盘中",
     "author": "邴振山",
@@ -10210,6 +10810,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "A human prompts a camera switch during a box grasp",
     "name_zh": "乐聚机器人抓箱时，操作者提示切换视角",
     "author": "邴振山",
@@ -10262,6 +10865,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Dual arms stack three blocks using color and depth views",
     "name_zh": "双臂真机借助彩色图和深度图叠放三个方块",
     "author": "Lucas亡命天涯",
@@ -10309,6 +10915,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "A robot arm lifts an orange object toward a mesh cup",
     "name_zh": "真机夹爪提起橙色物体并移向网杯",
     "author": "格子不吃蛋",
@@ -10353,6 +10962,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Mobile dual-arm bottle handoff attempt",
     "name_zh": "轮式双臂真机尝试左右手传瓶",
     "author": "Gavin and Rachel",
@@ -10405,6 +11017,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Drive a mobile base while moving both arms",
     "name_zh": "轮式双臂在家居环境中边走边操作",
     "author": "3白",
@@ -10456,6 +11071,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Push-T and bowl stacking in RoboDojo",
     "name_zh": "RoboDojo 双臂仿真推块对齐与叠碗",
     "author": "momo",
@@ -10551,6 +11169,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "OpenArmX picks and stacks blocks",
     "name_zh": "OpenArmX 双臂真机抓取并堆叠方块",
     "author": "ORIBOT原初智能R＆D",
@@ -10607,6 +11228,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Two simulated arms play Country Roads",
     "name_zh": "双臂十指在仿真钢琴上弹奏《乡村路带我回家》",
     "author": "xiao hu",
@@ -10661,6 +11285,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "PiPER places a yellow ball in a white box",
     "name_zh": "松灵 PiPER 将黄球放进白盒",
     "author": "尤里卡",
@@ -10715,6 +11342,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive places a blue pen in a holder using PyRUA",
     "name_zh": "Skydive 通过 PyRUA 操控真机将蓝笔放入笔筒",
     "author": "DQZ",
@@ -10768,6 +11398,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "PyRUA-Skydive · Multi-camera robot control",
     "name_zh": "PyRUA-Skydive 多视角机械臂控制",
     "author": "DAGroup-PKU",
@@ -10821,6 +11454,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Hold-to-move control before and after a demonstration",
     "name_zh": "按住移动、松开停止：示教前后的操作对比",
     "author": "厂长李同学",
@@ -10860,6 +11496,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Move a Rubik’s cube over a red bowl in Robolab",
     "name_zh": "Robolab 机械臂夹起魔方移到红碗上方",
     "author": "Lucas (@quantbagel)",
@@ -10948,6 +11587,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Six RoboDojo lifts with a 100 mm target",
     "name_zh": "六组抓取对照，提起 100 毫米才算通过",
     "author": "RoboParty",
@@ -11023,6 +11665,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "RoboTenon browser console for Galbot G1",
     "name_zh": "RoboTenon 的银河通用 G1 网页控制台",
     "author": "Intelligent-Interaction",
@@ -11075,6 +11720,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "RoboUI browser controls for Skydive",
     "name_zh": "RoboUI 浏览器仿真控制台",
     "author": "LV-Robotics Lab",
@@ -11132,6 +11780,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Driving a simulated RC car in RoomPilot",
     "name_zh": "Skydive 驾驶仿真遥控车寻找红球和书架",
     "author": "Hideyoshi Moriya",
@@ -11206,6 +11857,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Grasping with and without a simulation pause",
     "name_zh": "暂停仿真与实时抓取对照",
     "author": "于超 THU",
@@ -11288,6 +11942,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Guide a dexterous hand to screw in a bulb and hammer a nail",
     "name_zh": "用灵巧手拧灯泡、敲钉子",
     "author": "liang heng",
@@ -11337,6 +11994,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive directs a mobile arm to clear a table",
     "name_zh": "Skydive 指挥轮足机械臂清理桌面",
     "author": "_拉普拉斯兽_",
@@ -11387,6 +12047,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "A MuJoCo arm places a purple hexagonal prism in the green zone",
     "name_zh": "MuJoCo 机械臂将紫色六棱柱放入绿区",
     "author": "少威shaowei",
@@ -11458,6 +12121,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive GUI",
     "name_zh": "Skydive GUI 视触觉机械臂仿真台",
     "author": "gulucaptain",
@@ -11513,6 +12179,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive-Humanoid",
     "name_zh": "Skydive-Humanoid 仿真 G1 搬运饮料罐",
     "author": "ShengqianChen",
@@ -11571,6 +12240,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive Robot Harness · RoboDojo",
     "name_zh": "Skydive Robot Harness 双臂仿真与回放",
     "author": "by-luckk",
@@ -11632,6 +12304,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "SkydivetoLab · Bottle pickup and dual-arm pipetting",
     "name_zh": "SkydivetoLab · 仿真单臂抓瓶与双臂移液",
     "author": "HaochengWang23",
@@ -11686,6 +12361,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "skylive-so-arm101",
     "name_zh": "skylive-so-arm101 机械臂网页控制台",
     "author": "monicaffy108-alt",
@@ -11733,6 +12411,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "SkyRUA",
     "author": "HexaFuture",
     "url": "https://github.com/HexaFuture/SkyRUA",
@@ -11789,6 +12470,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Run two RoboDojo tasks side by side",
     "name_zh": "双臂并行挑战揭杯和数字排序",
     "author": "樱花雪",
@@ -11848,6 +12532,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Pass a broom between arms to sweep blocks",
     "name_zh": "双臂交接扫帚清扫积木",
     "author": "了不起的豆沙包",
@@ -11903,6 +12590,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "SO-101 moves a paper ball between two dishes",
     "name_zh": "SO-101 真机将纸团从一个浅碟移到另一个浅碟",
     "author": "大果丁",
@@ -11962,6 +12652,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "SO-101 places a red cube on a white plate",
     "name_zh": "SO-101 将红色方块放到白盘上",
     "author": "KawaiiiZp",
@@ -12016,6 +12709,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Three cups and a guided apple pickup",
     "name_zh": "三杯堆叠失败与示教后的苹果入碗",
     "author": "Sphinx",
@@ -12060,6 +12756,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive and SuperServo build a block bridge",
     "name_zh": "Skydive 与 SuperServo 在仿真中搭积木桥",
     "author": "贾金豆 Physical-AI",
@@ -12108,6 +12807,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Grasp a curved needle in the SurgVLA simulator",
     "name_zh": "在 SurgVLA 仿真中抓取弯曲的缝合针",
     "author": "十二岁",
@@ -12157,6 +12859,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "ThreadRUA",
     "name_zh": "ThreadRUA 双臂并行控制",
     "author": "cskrren",
@@ -12210,6 +12915,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "ThreadRUA sorts digits while planning the next grasp",
     "name_zh": "ThreadRUA 双臂排列数字时同步规划下一次抓取",
     "author": "Circle",
@@ -12266,6 +12974,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Driving a robot through 16 MuJoCo rooms",
     "name_zh": "在 MuJoCo 的 16 个房间里用键鼠操控机器人",
     "author": "Trueman",
@@ -12312,6 +13023,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Fine adjustments to the right arm of a Unitree G1-D",
     "name_zh": "宇树 G1-D 真机右臂微调",
     "author": "汤尤宝",
@@ -12359,6 +13073,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Two-point pick and place on a dual-arm robot with URAI",
     "name_zh": "通过 URAI 两点抓放界面操作双臂真机",
     "author": "具身人机",
@@ -12413,6 +13130,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Steering Voxel to sort trash through an office camera",
     "name_zh": "Skydive 通过办公室监控画面操控 Voxel 分拣垃圾",
     "author": "Ros Shinkle",
@@ -12459,6 +13179,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Wheeled quadruped aligns a peg with a ring",
     "name_zh": "轮足机器人用机械臂对准插孔",
     "author": "硅基漫步",
@@ -12503,6 +13226,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Teleoperate a wheeled quadruped outdoors",
     "name_zh": "户外遥操轮式四足机器人",
     "author": "Taylor Hou",
@@ -12550,6 +13276,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Depth-assisted grasping with a different robot arm",
     "name_zh": "更换机械臂后，用深度信息辅助抓取",
     "author": "Zhiwei",
@@ -12621,6 +13350,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Assemble a gift box",
     "name_zh": "组装圣诞礼盒",
     "author": "Nikhil Abraham",
@@ -12678,6 +13410,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "SkyDive × DexJoCo",
     "name_zh": "DexJoCo 灵巧手控制台",
     "author": "Liang-ZX",
@@ -12734,6 +13469,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Put a block in a drawer and close it",
     "name_zh": "双臂拉开抽屉收积木",
     "author": "Zheng Geng",
@@ -12797,6 +13535,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "Embodied RUA Skydive",
     "name_zh": "行知多任务仿真平台",
     "author": "FBddcz",
@@ -12856,6 +13597,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "frame": {
       "at": "08:51"
     },
@@ -12947,6 +13691,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive on a real JAKA arm",
     "name_zh": "真机实验，skydive",
     "author": "柠",
@@ -13009,6 +13756,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Move butter into a basket in LIBERO",
     "name_zh": "LIBERO 黄油入篮练习",
     "author": "魂小人",
@@ -13065,6 +13815,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Pack soup and tomato sauce in LIBERO-10",
     "name_zh": "LIBERO-10 汤罐与番茄酱入篮",
     "author": "Kun Song",
@@ -13122,6 +13875,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Steer a LIBERO arm in a browser",
     "name_zh": "网页版 LIBERO 桌面操作",
     "author": "这条鱼好咸啊",
@@ -13239,6 +13995,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Stack three colors with two arms",
     "name_zh": "MuJoCo 双臂三色堆叠",
     "author": "柠",
@@ -13293,6 +14052,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "NERO peg insertion in MuJoCo",
     "name_zh": "NERO 机械臂在 MuJoCo 中插销",
     "author": "123321123",
@@ -13390,6 +14152,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Move the black bowl onto the plate",
     "name_zh": "Panda 将黑碗放上白盘",
     "author": "619lyz",
@@ -13433,6 +14198,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "frame": {
       "at": "00:15"
     },
@@ -13555,6 +14323,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Switch from red to yellow mid-stack",
     "name_zh": "堆叠途中把红块换成黄块",
     "author": "Aravind Rajeswaran",
@@ -13611,6 +14382,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Slide the blue ring over the peg",
     "name_zh": "Panda 蓝环套柱",
     "author": "619lyz",
@@ -13780,6 +14554,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "PiPER gripper lifts a red block",
     "name_zh": "PiPER 真机夹起红色方块",
     "author": "Don Dominic",
@@ -13834,6 +14611,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Stacking blocks on PiperX with and without visual cues",
     "name_zh": "PiperX 真机叠方块，有无视觉提示对比",
     "author": "舟舟不皱眉头",
@@ -13900,6 +14680,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "robo-panda",
     "name_zh": "robo-panda 桌面与多机械臂仿真评测",
     "author": "vegetabledogzy",
@@ -13984,6 +14767,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "RoboDojo bowl stacking with on-screen controls",
     "name_zh": "RoboDojo 按钮操控双臂叠碗",
     "author": "穆尧_YaoMarkMu",
@@ -14037,6 +14823,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Stack three bowls in RoboDojo",
     "name_zh": "RoboDojo 双臂叠三只碗",
     "author": "樱花雪",
@@ -14099,6 +14888,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Arrange digits and match a moving object",
     "name_zh": "RoboDojo 排数字与传送带抓取",
     "author": "olivervia",
@@ -14157,6 +14949,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Press buttons, play mahjong and turn a screw",
     "name_zh": "RoboDojo 按键、麻将与拧螺丝",
     "author": "wz7in",
@@ -14215,6 +15010,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Fold a shirt in RoboDojo",
     "name_zh": "RoboDojo 双臂叠衣",
     "author": "thinking",
@@ -14268,6 +15066,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "frame": {
       "at": "00:31"
     },
@@ -14340,6 +15141,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Load a cabinet in RoboTwin",
     "name_zh": "RoboTwin 开柜收纳",
     "author": "实名上网",
@@ -14394,6 +15198,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Keyboard control of two arms in RoboTwin",
     "name_zh": "RoboTwin 键盘操控双臂",
     "author": "Jiawei Wang",
@@ -14449,6 +15256,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Draw an elephant’s trunk",
     "name_zh": "补画大象鼻子",
     "author": "Runtime",
@@ -14493,6 +15303,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "frame": {
       "at": "00:15"
     },
@@ -14577,6 +15390,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive in Robotics",
     "author": "619lyz",
     "url": "https://github.com/619lyz/skydive-in-robotics",
@@ -14634,6 +15450,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive Robot Use",
     "author": "MuQY1818",
     "url": "https://github.com/MuQY1818/Skydive-Robot-Use",
@@ -14743,6 +15562,9 @@
   },
   {
     "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "skydive2robot",
     "name_zh": "skydive2robot 双臂控制台",
     "author": "Hooraydaydayup",
@@ -14800,6 +15622,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "SO-101 sorts two blocks in MuJoCo",
     "name_zh": "SO-101 在 MuJoCo 中分拣双色方块",
     "author": "电波Robot",
@@ -14854,6 +15679,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Voice-guided pick and place",
     "name_zh": "语音指令搬积木",
     "author": "Josh Gruenstein",
@@ -14906,6 +15734,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Fit tangram pieces with a Rizon 4s",
     "name_zh": "Rizon 4s 拼七巧板",
     "author": "Zane",
@@ -14992,6 +15823,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Walk and move a bottle with G1",
     "name_zh": "G1 行走与搬瓶子",
     "author": "Weiji Xie",
@@ -15048,6 +15882,9 @@
   },
   {
     "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Pack a brick, then a ball",
     "name_zh": "先装积木，再装球",
     "author": "Jiafei Duan",

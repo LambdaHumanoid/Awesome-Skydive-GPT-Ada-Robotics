@@ -1,4 +1,5 @@
 kind: project
+systems: [skydive]
 name: Dex · Mix tracks with a simulated two-armed DJ
 name_zh: Dex · 仿真双臂机器人打碟
 author: ryanrahman27

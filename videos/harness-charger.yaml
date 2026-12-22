@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Insert a charger into a power strip
 name_zh: 将充电器插入插线板
 author: by-luckk

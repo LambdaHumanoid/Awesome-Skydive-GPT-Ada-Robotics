@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: A physical UR3 aligns a charger with a power strip
 name_zh: UR3 真机抓取充电头并对准插排
 author: 知春路行人

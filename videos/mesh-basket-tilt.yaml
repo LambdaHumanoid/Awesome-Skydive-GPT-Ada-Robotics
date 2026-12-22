@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Tilting a mesh basket and clearing tape to reach a screw
 name_zh: 夹起网篮倾倒物品，移开胶带再取螺丝
 author: 格子不吃蛋

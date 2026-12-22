@@ -1,4 +1,5 @@
 kind: project
+systems: [skydive]
 name: UR3 Console · Browser controls and interaction recording
 name_zh: UR3 Console · 网页控制机械臂与记录交互数据
 author: Go-Youngster

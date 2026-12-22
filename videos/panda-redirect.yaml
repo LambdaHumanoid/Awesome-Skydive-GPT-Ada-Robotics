@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Switch from red to yellow mid-stack
 name_zh: 堆叠途中把红块换成黄块
 author: Aravind Rajeswaran

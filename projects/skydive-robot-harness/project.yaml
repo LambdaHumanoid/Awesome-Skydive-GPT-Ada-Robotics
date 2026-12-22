@@ -1,4 +1,5 @@
 kind: project
+systems: [skydive]
 name: Skydive Robot Harness · RoboDojo
 name_zh: Skydive Robot Harness 双臂仿真与回放
 author: by-luckk

@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Linkerbot lifts a cube for a two-hand transfer in MuJoCo
 name_zh: 灵心巧手用 Skydive 在 MuJoCo 中抓起方块，准备双手交接
 author: 灵心巧手

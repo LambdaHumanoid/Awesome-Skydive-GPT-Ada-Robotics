@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Drive a mobile base while moving both arms
 name_zh: 轮式双臂在家居环境中边走边操作
 author: 3白

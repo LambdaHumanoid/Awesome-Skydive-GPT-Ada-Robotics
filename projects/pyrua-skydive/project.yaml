@@ -1,4 +1,5 @@
 kind: project
+systems: [skydive]
 name: PyRUA-Skydive · Multi-camera robot control
 name_zh: PyRUA-Skydive 多视角机械臂控制
 author: DAGroup-PKU

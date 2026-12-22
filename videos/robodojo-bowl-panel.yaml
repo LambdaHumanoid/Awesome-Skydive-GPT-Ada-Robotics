@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: RoboDojo bowl stacking with on-screen controls
 name_zh: RoboDojo 按钮操控双臂叠碗
 author: 穆尧_YaoMarkMu

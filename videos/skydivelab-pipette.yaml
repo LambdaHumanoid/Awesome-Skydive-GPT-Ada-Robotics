@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: SkydivetoLab · Simulated dual-arm pipetting
 name_zh: SkydivetoLab · 仿真双臂移液
 author: HaochengWang23

@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Hand over a broom and sweep objects in a random layout
 name_zh: 随机布局下双臂交接扫帚清扫物体
 author: by-luckk

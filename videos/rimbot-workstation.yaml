@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: RIMBOT transfers a circuit board from a tray to a fixture
 name_zh: 日冕超级工站将电路板从料盘移入夹具
 author: 日冕开物

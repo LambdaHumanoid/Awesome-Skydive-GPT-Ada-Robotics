@@ -1,4 +1,5 @@
 kind: project
+systems: [skydive]
 name: GripDeck · Steering simulated arms with buttons or camera clicks
 name_zh: GripDeck · 对比按钮步进和相机画面点选操控仿真机械臂
 author: sfliucug-tech

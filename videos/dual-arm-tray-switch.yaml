@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Switching tasks in a dual-arm tray simulation
 name_zh: 双臂仿真中切换积木操作任务
 author: 夏天喝可乐

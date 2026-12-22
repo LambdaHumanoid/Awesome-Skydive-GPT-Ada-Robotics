@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Guide two arms past barriers with motion commands
 name_zh: 用运动指令控制双臂越过挡板搬方块
 author: 萌睿

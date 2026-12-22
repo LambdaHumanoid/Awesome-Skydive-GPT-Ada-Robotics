@@ -1,4 +1,5 @@
 kind: project
+systems: [skydive]
 name: Skydive-Humanoid
 name_zh: Skydive-Humanoid 仿真 G1 搬运饮料罐
 author: ShengqianChen

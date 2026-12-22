@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Guide a Vbot quadruped through a glass doorway
 name_zh: Skydive 操控 Vbot 机器狗「大头」穿过玻璃门
 author: 余轶南-Vbot维他动力

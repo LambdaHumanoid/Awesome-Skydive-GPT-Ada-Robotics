@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Pour liquid from a bottle into a cup
 name_zh: 从瓶中倒液体入杯
 author: by-luckk

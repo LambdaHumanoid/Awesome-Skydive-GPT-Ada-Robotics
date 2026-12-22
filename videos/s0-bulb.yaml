@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Guide a dexterous hand to screw in a bulb and hammer a nail
 name_zh: 用灵巧手拧灯泡、敲钉子
 author: liang heng

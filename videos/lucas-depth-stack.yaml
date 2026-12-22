@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Dual arms stack three blocks using color and depth views
 name_zh: 双臂真机借助彩色图和深度图叠放三个方块
 author: Lucas亡命天涯

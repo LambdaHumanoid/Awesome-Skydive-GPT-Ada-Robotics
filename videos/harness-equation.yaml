@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Complete the equation and reset the arm
 name_zh: 补全算式并复位机械臂
 author: by-luckk

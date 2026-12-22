@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: SkydivetoLab · Closing a simulated thermal cycler lid
 name_zh: SkydivetoLab · 仿真机械臂合上热循环仪盖子
 author: HaochengWang23

@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Stacking blocks on PiperX with and without visual cues
 name_zh: PiperX 真机叠方块，有无视觉提示对比
 author: 舟舟不皱眉头

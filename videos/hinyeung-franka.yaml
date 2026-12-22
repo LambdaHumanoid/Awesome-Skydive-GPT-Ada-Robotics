@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Hinyeung tests pick and place on a Franka arm
 name_zh: Hinyeung 用 Franka 真机测试抓取搬运
 author: HinyeungRobotics

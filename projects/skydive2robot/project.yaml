@@ -1,4 +1,5 @@
 kind: project
+systems: [skydive]
 name: skydive2robot
 name_zh: skydive2robot 双臂控制台
 author: Hooraydaydayup

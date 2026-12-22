@@ -1,4 +1,5 @@
 kind: project
+systems: [skydive]
 name: TacDive · Test tactile feedback in a weight sorting task
 name_zh: TacDive · 用机械臂按重量分拣，对比两种触觉反馈
 author: flyingc2004

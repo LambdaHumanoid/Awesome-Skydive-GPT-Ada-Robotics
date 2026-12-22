@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Repeat a demonstrated sorting sequence
 name_zh: 复现物品入篮顺序
 author: by-luckk

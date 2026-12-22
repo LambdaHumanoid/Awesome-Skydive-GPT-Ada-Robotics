@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Two robot arms stack four plates in a specified color order
 name_zh: 双臂按指定颜色顺序叠放四只盘子
 author: 卧牛

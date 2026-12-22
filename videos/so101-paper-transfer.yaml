@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: SO-101 moves a paper ball between two dishes
 name_zh: SO-101 真机将纸团从一个浅碟移到另一个浅碟
 author: 大果丁

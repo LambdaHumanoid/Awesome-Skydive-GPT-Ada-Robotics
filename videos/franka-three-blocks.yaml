@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Three colored blocks stacked in a Franka trial
 name_zh: Franka 单臂实测中的三色积木塔
 author: 折月__

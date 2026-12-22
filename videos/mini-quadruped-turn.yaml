@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Skydive steers a small quadruped from a laptop
 name_zh: Skydive 通过笔记本控制面板操控小型机器狗转身
 author: 鱼香茄子

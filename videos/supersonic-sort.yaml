@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: SuperSONIC · A G1 sorts six objects with Skydive
 name_zh: SuperSONIC · Skydive 指挥 G1 真机分类收拾六件物品
 author: NVIDIA GEAR

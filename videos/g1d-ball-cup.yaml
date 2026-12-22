@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: A real Unitree G1-D rights a cup and drops a red ball into it
 name_zh: 宇树 G1-D 真机扶正杯子，再把红球放进杯中
 author: rex

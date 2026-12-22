@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Navigate a simulated office and reach toward a shelf
 name_zh: 在仿真办公室穿过过道，伸手靠近货架
 author: kyle (@kylecompute)

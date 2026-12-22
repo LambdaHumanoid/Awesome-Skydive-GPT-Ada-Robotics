@@ -1,4 +1,5 @@
 kind: project
+systems: [skydive]
 name: robo-panda
 name_zh: robo-panda 桌面与多机械臂仿真评测
 author: vegetabledogzy

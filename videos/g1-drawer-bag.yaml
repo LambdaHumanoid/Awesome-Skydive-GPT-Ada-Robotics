@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Skydive guides a real G1 to put a bag in a drawer
 name_zh: Skydive 操控 G1 真机迈步抓取袋子并放入抽屉
 author: IridescentJiang

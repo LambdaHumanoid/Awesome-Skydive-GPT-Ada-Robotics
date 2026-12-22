@@ -7,7 +7,7 @@ from itertools import groupby
 from string import Template
 from .ranking import board_entries, rank, source
 
-from .catalog import ROOT, RUNS
+from .catalog import ROOT, RUNS, check_jpeg
 from .discovery import CAPABILITIES, FAILURES, outcome, task_groups, with_replications
 
 PAGES = {"en": "README.md", "zh": "README.zh-CN.md"}
@@ -82,11 +82,49 @@ def anchor(url, label):
     return f'<a href="{html.escape(url)}">{html.escape(label)}</a>'
 
 
+SYSTEMS = {"skydive": "Skydive", "gpt-ada": "GPT-Ada"}
+
+
+def system_badge(key, prefix=""):
+    return (f'<img src="{prefix}assets/labels/{key}.svg" '
+            f'alt="{SYSTEMS[key]}" height="19" align="absmiddle">')
+
+
+def spotlight(lang):
+    """Editorial gallery only. Never pass these cases to rank(), freshness() or export()."""
+    group = json.loads((ROOT / "data/spotlight.json").read_text(encoding="utf-8"))
+    url = group["url"]
+    if url != "https://openai.com/index/voyager/#robotics" or group["system"] != "gpt-ada":
+        raise ValueError("Unexpected Voyager source")
+    cases = group["cases"]
+    if [case["id"] for case in cases] != ["tasks", "vase", "piano"]:
+        raise ValueError("Expected one comparison and two individual trials")
+    cards = []
+    for case in cases:
+        if not case["poster"].startswith("https://cdn.openai.com/mdx-assets/"):
+            raise ValueError("Expected an OpenAI poster")
+        src = f'assets/spotlight/{case["id"]}.jpg'
+        width, height = check_jpeg(ROOT, src, "Voyager preview")
+        if width * 9 != height * (25 if case["id"] == "tasks" else 16):
+            raise ValueError(f"Unexpected preview ratio for {src}")
+        label = case["title"][lang]
+        caption = html.escape(case["description"][lang])
+        context = html.escape(case["context"][lang])
+        cards.append(f'<a href="{url}"><img src="{src}" width="100%" '
+                     f'alt="{html.escape(label)}" align="bottom"></a><br>'
+                     f'<b>{anchor(url, label)}</b><br>{system_badge(group["system"])} '
+                     f'· {html.escape(group["publisher"])} · {context}<br>{caption}')
+    return ("<table>\n<tr>\n" + f'<td colspan="2" valign="top">{cards[0]}</td>\n'
+            + "</tr>\n<tr>\n" + "".join(f'<td width="50%" valign="top">{v}</td>\n'
+                                         for v in cards[1:]) + "</tr>\n</table>")
+
+
 def badge(item, prefix=""):
     platform = item.get("source_platform") or source(item["url"])
     label = "rednote" if platform == "小红书" else platform
-    return (f'<img src="{prefix}assets/labels/{BADGES[platform]}.svg" '
+    icon = (f'<img src="{prefix}assets/labels/{BADGES[platform]}.svg" '
             f'alt="{label}" height="19" align="absmiddle">')
+    return " ".join([icon, *(system_badge(key, prefix) for key in item.get("systems", []))])
 
 
 def preview_src(item, prefix=""):
@@ -426,7 +464,7 @@ def render(items, lang, as_of, checked):
     template = (ROOT / "templates" / PAGES[lang]).read_text(encoding="utf-8")
     return Template(template).substitute(
         as_of=as_of, freshness=freshness(items, lang, checked), work_count=work_count,
-        board=board, more=more, tasks=task_index(items, lang),
+        board=board, spotlight=spotlight(lang), more=more, tasks=task_index(items, lang),
         capabilities=capability_table(items, lang), failures=failure_list(items, lang),
         sections="\n\n".join(sections))
 

@@ -1,11 +1,11 @@
 <!-- Generated from the catalog. Contribute YAML, not a README edit. -->
-<h1 align="center">Awesome Skydive Robotics</h1>
+<h1 align="center">Awesome Skydive &amp; GPT-Ada Robotics</h1>
 
 <div align="center">
 
-${freshness}**$work_count Skydive projects and demos**　·　Currently checking for new posts **every 60 minutes**
+${freshness}**$work_count community projects and demos**　·　Currently checking for new posts **every 60 minutes**
 
-[简体中文](README.zh-CN.md)　·　[Browse by task](#browse-by-task)　·　[Capabilities](#what-can-skydive-do)　·　[Failures](#failures-and-recoveries)　·　[Try a project](docs/projects.md)　·　[Share a demo](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=resource.yml)
+[简体中文](README.zh-CN.md)　·　[GPT-Ada](#gpt-ada-spotlight)　·　[Browse by task](#browse-by-task)　·　[Capabilities](#what-can-skydive-and-gpt-ada-do)　·　[Failures](#failures-and-recoveries)　·　[Try a project](docs/projects.md)　·　[Share a demo](https://github.com/LambdaHumanoid/Awesome-skydive-robotics/issues/new?template=resource.yml)
 
 </div>
 
@@ -17,13 +17,17 @@ $board
 
 <sub>Previews come from the linked demos and repositories. Verified open-source work gets a 10% bonus. Some posts require sign-in.</sub>
 
+## GPT-Ada Spotlight
+
+$spotlight
+
 ${more}## Browse by task
 
 Each category shows its top two entries first. Titles link to the original sources. ▶ marks the desktop preview.
 
 $tasks
 
-## What can Skydive do?
+## What can Skydive and GPT-Ada do?
 
 Times refer to the original recordings. Each observation describes one attempt. A single clip cannot establish a success rate.
 
@@ -50,4 +54,4 @@ $sections
 
 [Add your work](CONTRIBUTING.md) · [Compare experiments](docs/trials.md) · [Full catalog](data/resources.json) · [Catalog text · CC0](LICENSE)
 
-Independent community collection. Original posts, previews and code belong to their creators.
+A curated collection of Skydive and GPT-Ada robotics demos, real-world experiments, open-source projects, and trending robot-use agents. Independent community collection. Original posts, previews and code belong to their creators.

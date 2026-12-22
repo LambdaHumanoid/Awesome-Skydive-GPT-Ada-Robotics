@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Approach a red cube with five camera views
 name_zh: 五路相机辅助仿真机械臂靠近红方块
 author: Henry Liu

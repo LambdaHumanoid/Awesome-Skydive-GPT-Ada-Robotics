@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Skydive fits three nuts onto matching bolts
 name_zh: Skydive 将三枚螺母套到对应螺栓上
 author: Yuliang Wu, Jianwen Li, Xiaolong Huang

@@ -1,4 +1,5 @@
 kind: project
+systems: [skydive]
 name: Robot Hackathon · SO-101 cup stacking controls for Skydive
 name_zh: Robot Hackathon · 供 Skydive 操作 SO-101 叠杯的网页控制台
 author: Ranvir13

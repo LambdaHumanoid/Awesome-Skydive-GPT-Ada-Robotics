@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: A simulated humanoid carries a red can in HUA Skydive
 name_zh: Skydive 操控仿真人形机器人搬运红罐
 author: Compiler

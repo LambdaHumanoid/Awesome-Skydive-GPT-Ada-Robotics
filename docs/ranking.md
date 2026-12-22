@@ -2,6 +2,10 @@
 
 [English homepage](../README.md) · [中文首页](../README.zh-CN.md) · [Public observations / 公开快照](../data/heat.json) · [Scoring code / 计算代码](../scripts/ranking.py)
 
+Skydive and GPT-Ada community entries share the same ranking rules. The official Voyager Spotlight is separate from the community count, engagement data and Top 10. Its three examples share a source and receive no score.
+
+Skydive 与 GPT-Ada 社区条目共用同一套排名规则。Voyager 官方精选的三项演示来自同一来源，单独展示，不计入社区条目总数、互动统计或热榜。
+
 ## Project count · 项目总数
 
 The homepage total adds the cards in **Top 10** and the rows in **More projects and recordings**. Each displayed entry counts once, including unranked demos and separate recordings from the same project. Links in task indexes and other sections do not add to the total.
@@ -31,7 +35,7 @@ The board helps readers discover recent work. It combines public attention, rece
 - **X / rednote** — likes on the original post. / 原帖点赞，不累加搬运、引用和评论。
 - **GitHub** — repository stars, with decay starting when the Skydive feature first became public. / 使用仓库 Star，从 Skydive 功能首次公开时开始衰减。
 - **Others** — public likes if available. / 其他平台只使用可核实的公开点赞。
-- **Scope / 范围** — Skydive projects, recordings, experiments and failures. Papers, prompts, scripted walkthroughs and related tools stay outside the rankings. Linked records share one slot per project, using the strongest entry. / 收录直接使用 Skydive 的项目、视频、实验和失败案例。同一项目多个关联记录只取最高分占一席。论文、提示词、背景工具和脚本演示不参与竞争。
+- **Scope / 范围** — Skydive and GPT-Ada projects, recordings, experiments and failures. Papers, prompts, scripted walkthroughs and related tools stay outside the rankings. Linked records share one slot per project, using the strongest entry. / 收录直接使用 Skydive 的项目、视频、实验和失败案例。同一项目多个关联记录只取最高分占一席。论文、提示词、背景工具和脚本演示不参与竞争。
 - **Missing data / 缺失值** — an unavailable count is never recorded as zero. Items without a public count and publication date remain in the compact list. / 缺少可验证的发布日期或互动数时，保留在带缩略图的列表里，缺失数据不记作零。
 
 ## Formula · 公式

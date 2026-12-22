@@ -61,7 +61,7 @@ class DiscoveryTests(unittest.TestCase):
         # The project, its clip, the replication and the independent demo each have a row.
         for expected, catalog in [(4, entries), (5, entries + [demo("new-demo")])]:
             views = outputs(catalog, snapshot)
-            self.assertIn(f"**{expected} Skydive projects and demos**", views["README.md"])
+            self.assertIn(f"**{expected} community projects and demos**", views["README.md"])
             self.assertIn(f"**{expected} 个项目与演示**", views["README.zh-CN.md"])
 
     def test_moving_a_demo_into_the_top_ten_preserves_the_total(self):
@@ -72,7 +72,7 @@ class DiscoveryTests(unittest.TestCase):
                 observations = {item["id"]: dict(url=item["url"], likes=7, published=day, checked=day)
                                 for item in entries[:ranked]}
                 views = outputs(entries, {"as_of": day, "observations": observations})
-                self.assertIn("**12 Skydive projects and demos**", views["README.md"])
+                self.assertIn("**12 community projects and demos**", views["README.md"])
                 self.assertIn("**12 个项目与演示**", views["README.zh-CN.md"])
                 for page in ("README.md", "README.zh-CN.md"):
                     numbers = re.findall(r"<b>#(\d+)", views[page])
@@ -110,7 +110,7 @@ class DiscoveryTests(unittest.TestCase):
                 clip["outcome"] = outcome
             views = outputs([clip], snapshot)
             for page, text in [("README.md", en), ("README.zh-CN.md", zh)]:
-                card = views[page].split("</table>")[0]
+                card = next(line for line in views[page].splitlines() if "<b>#01 " in line)
                 if outcome in {"success", None}:
                     self.assertNotIn(text, views[page])
                     self.assertNotIn("<br><br>", card)

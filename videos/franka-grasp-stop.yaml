@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Franka stops before lifting a block
 name_zh: Franka 真机未能抓起方块
 author: 张逸飞

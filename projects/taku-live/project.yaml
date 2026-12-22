@@ -1,4 +1,5 @@
 kind: project
+systems: [skydive]
 name: Taku Live · Sort blocks with a simulated Dyna Taku
 name_zh: Taku Live · 操控仿真 Dyna Taku 分拣积木
 author: ryanrahman27

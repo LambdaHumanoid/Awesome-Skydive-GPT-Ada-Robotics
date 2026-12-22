@@ -82,6 +82,11 @@ def validate(entry):
         url_key(url)
     kind = entry["kind"]
     evidence = set(entry["evidence"])
+    if kind in RUNS | {"video", "project"}:
+        host, _, path, _, _ = url_key(entry["url"])
+        if ((host in {"openai.com", "www.openai.com"} and path.rstrip("/") == "/index/voyager")
+                or (host == "x.com" and path == "/status/2135014457265009092")):
+            raise ValueError("Voyager belongs in the official Spotlight")
     if "indexed_at" in entry:
         if (kind not in RUNS | {"video"} or source(entry["url"]) not in {"X", "小红书"}
                 or evidence.intersection({"scripted", "related"})

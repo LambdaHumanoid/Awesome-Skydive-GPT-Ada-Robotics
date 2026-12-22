@@ -1,4 +1,5 @@
 kind: video
+systems: [skydive]
 name: Order five nesting dolls by size
 name_zh: 按大小给五个套娃排队
 author: by-luckk

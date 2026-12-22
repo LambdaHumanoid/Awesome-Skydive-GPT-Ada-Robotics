@@ -180,7 +180,7 @@ class DiscoveryTests(unittest.TestCase):
             views = outputs([clip], snap)
             for page in ("README.md", "README.zh-CN.md"):
                 self.assertEqual(views[page].count(switch), 2)
-                self.assertNotIn("<picture>", views[page].split("</table>")[0])
+                self.assertNotIn("<picture>", views[page].split("## GPT-Ada ", 1)[0])
                 width = "100%" if ranked else "112"
                 self.assertIn(f'src="frame.jpg" width="{width}"', views[page])
 

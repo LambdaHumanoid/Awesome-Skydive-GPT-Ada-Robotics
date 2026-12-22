@@ -17,6 +17,11 @@
       "description": {
         "en": "OpenAI compared models on 50 internal tasks, from unlocking a padlock to sorting moving blocks. GPT-Ada outperformed earlier OpenAI models in both simulation and the lab.",
         "zh": "从用钥匙开锁到分拣传送带上的积木，OpenAI 在 50 项内部任务上对比了不同模型。GPT-Ada 在仿真和真机评测中的整体表现均优于此前的 OpenAI 模型。"
+      },
+      "clip": {
+        "video_id": "voyager-figure-08",
+        "start_seconds": 6.25,
+        "duration_seconds": 4
       }
     },
     {
@@ -33,6 +38,11 @@
       "description": {
         "en": "As the vase tilts inside the 3D printer, the robot raises its free wrist for a side view. The other hand straightens the vase and sets it down.",
         "zh": "从 3D 打印机取花瓶时，机器人发现瓶身倾斜。它抬起空闲手腕，从侧面观察，再用另一只手将花瓶扶正、放下。"
+      },
+      "clip": {
+        "video_id": "voyager-robotics-vase",
+        "start_seconds": 20,
+        "duration_seconds": 5
       }
     },
     {
@@ -49,6 +59,11 @@
       "description": {
         "en": "A researcher gives feedback between takes, and the robot tests hand movements in simulation. In under 20 minutes it goes from missing 12 of 59 notes to playing all 59 correctly.",
         "zh": "研究员在两次演奏之间给出反馈，机器人先在仿真中尝试手部动作。不到 20 分钟，同一乐段从 59 个音符中错 12 个，进步到全部弹对。"
+      },
+      "clip": {
+        "video_id": "voyager-figure-09",
+        "start_seconds": 55.5,
+        "duration_seconds": 4.5
       }
     }
   ]

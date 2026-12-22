@@ -48,11 +48,11 @@
 
 <table>
 <tr>
-<td colspan="2" valign="top"><a href="https://openai.com/index/voyager/#robotics"><img src="assets/spotlight/tasks.jpg" width="100%" alt="家庭与制造任务" align="bottom"></a><br><b><a href="https://openai.com/index/voyager/#robotics">家庭与制造任务</a></b><br><img src="assets/labels/gpt-ada.svg" alt="GPT-Ada" height="19" align="absmiddle"> · OpenAI · 仿真与真机<br>从用钥匙开锁到分拣传送带上的积木，OpenAI 在 50 项内部任务上对比了不同模型。GPT-Ada 在仿真和真机评测中的整体表现均优于此前的 OpenAI 模型。</td>
+<td colspan="2" valign="top"><a href="https://openai.com/index/voyager/#robotics"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/spotlight/tasks.jpg"><img src="assets/spotlight/tasks.gif" width="100%" alt="家庭与制造任务" align="bottom"></picture></a><br><b><a href="https://openai.com/index/voyager/#robotics">家庭与制造任务</a></b><br><img src="assets/labels/gpt-ada.svg" alt="GPT-Ada" height="19" align="absmiddle"> · OpenAI · 仿真与真机<br>从用钥匙开锁到分拣传送带上的积木，OpenAI 在 50 项内部任务上对比了不同模型。GPT-Ada 在仿真和真机评测中的整体表现均优于此前的 OpenAI 模型。</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://openai.com/index/voyager/#robotics"><img src="assets/spotlight/vase.jpg" width="100%" alt="取出并扶正倾斜的花瓶" align="bottom"></a><br><b><a href="https://openai.com/index/voyager/#robotics">取出并扶正倾斜的花瓶</a></b><br><img src="assets/labels/gpt-ada.svg" alt="GPT-Ada" height="19" align="absmiddle"> · OpenAI · 真机<br>从 3D 打印机取花瓶时，机器人发现瓶身倾斜。它抬起空闲手腕，从侧面观察，再用另一只手将花瓶扶正、放下。</td>
-<td width="50%" valign="top"><a href="https://openai.com/index/voyager/#robotics"><img src="assets/spotlight/piano.jpg" width="100%" alt="根据反馈练习钢琴片段" align="bottom"></a><br><b><a href="https://openai.com/index/voyager/#robotics">根据反馈练习钢琴片段</a></b><br><img src="assets/labels/gpt-ada.svg" alt="GPT-Ada" height="19" align="absmiddle"> · OpenAI · 真机与人工反馈<br>研究员在两次演奏之间给出反馈，机器人先在仿真中尝试手部动作。不到 20 分钟，同一乐段从 59 个音符中错 12 个，进步到全部弹对。</td>
+<td width="50%" valign="top"><a href="https://openai.com/index/voyager/#robotics"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/spotlight/vase.jpg"><img src="assets/spotlight/vase.gif" width="100%" alt="取出并扶正倾斜的花瓶" align="bottom"></picture></a><br><b><a href="https://openai.com/index/voyager/#robotics">取出并扶正倾斜的花瓶</a></b><br><img src="assets/labels/gpt-ada.svg" alt="GPT-Ada" height="19" align="absmiddle"> · OpenAI · 真机<br>从 3D 打印机取花瓶时，机器人发现瓶身倾斜。它抬起空闲手腕，从侧面观察，再用另一只手将花瓶扶正、放下。</td>
+<td width="50%" valign="top"><a href="https://openai.com/index/voyager/#robotics"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/spotlight/piano.jpg"><img src="assets/spotlight/piano.gif" width="100%" alt="根据反馈练习钢琴片段" align="bottom"></picture></a><br><b><a href="https://openai.com/index/voyager/#robotics">根据反馈练习钢琴片段</a></b><br><img src="assets/labels/gpt-ada.svg" alt="GPT-Ada" height="19" align="absmiddle"> · OpenAI · 真机与人工反馈<br>研究员在两次演奏之间给出反馈，机器人先在仿真中尝试手部动作。不到 20 分钟，同一乐段从 59 个音符中错 12 个，进步到全部弹对。</td>
 </tr>
 </table>
 

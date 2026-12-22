@@ -5,6 +5,9 @@ import re
 from datetime import datetime
 from itertools import groupby
 from string import Template
+
+import imagesize
+
 from .ranking import board_entries, rank, source
 
 from .catalog import ROOT, RUNS, check_jpeg
@@ -103,15 +106,29 @@ def spotlight(lang):
     for case in cases:
         if not case["poster"].startswith("https://cdn.openai.com/mdx-assets/"):
             raise ValueError("Expected an OpenAI poster")
-        src = f'assets/spotlight/{case["id"]}.jpg'
-        width, height = check_jpeg(ROOT, src, "Voyager preview")
+        still = f'assets/spotlight/{case["id"]}.jpg'
+        width, height = check_jpeg(ROOT, still, "Voyager preview")
+        src = f'assets/spotlight/{case["id"]}.gif'
+        path = ROOT / src
+        if path.is_symlink() or path.stat().st_size > 4 * 1024 * 1024:
+            raise ValueError(f"Expected a local GIF up to 4 MiB for {src}")
+        data = path.read_bytes()
+        if (not data.startswith(b"GIF89a") or not data.endswith(b";")
+                or b"NETSCAPE2.0\x03\x01\x00\x00" not in data
+                or data.count(b"\x21\xf9\x04") < 2):
+            raise ValueError(f"Expected a looping animation for {src}")
+        w, h = imagesize.get(str(path))
+        if w <= 0 or w * height != h * width:
+            raise ValueError(f"GIF and poster aspect ratios differ for {src}")
         if width * 9 != height * (25 if case["id"] == "tasks" else 16):
             raise ValueError(f"Unexpected preview ratio for {src}")
         label = case["title"][lang]
         caption = html.escape(case["description"][lang])
         context = html.escape(case["context"][lang])
-        cards.append(f'<a href="{url}"><img src="{src}" width="100%" '
-                     f'alt="{html.escape(label)}" align="bottom"></a><br>'
+        cards.append(f'<a href="{url}"><picture>'
+                     f'<source media="(prefers-reduced-motion: reduce)" srcset="{still}">'
+                     f'<img src="{src}" width="100%" '
+                     f'alt="{html.escape(label)}" align="bottom"></picture></a><br>'
                      f'<b>{anchor(url, label)}</b><br>{system_badge(group["system"])} '
                      f'· {html.escape(group["publisher"])} · {context}<br>{caption}')
     return ("<table>\n<tr>\n" + f'<td colspan="2" valign="top">{cards[0]}</td>\n'

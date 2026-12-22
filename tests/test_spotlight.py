@@ -29,7 +29,9 @@ class SpotlightTests(unittest.TestCase):
             feature, after = rest.split("\n## ", 1)
             self.assertIn("## 🔥", before)
             self.assertIn("More projects" if lang == "en" else "更多项目", after)
-            self.assertEqual(feature.count("assets/spotlight/"), 3)
+            for case in ("tasks", "vase", "piano"):
+                self.assertEqual(feature.count(f'src="assets/spotlight/{case}.gif"'), 1)
+                self.assertIn(f'media="(prefers-reduced-motion: reduce)" srcset="assets/spotlight/{case}.jpg"', feature)
             self.assertEqual(feature.count('width="50%"'), 2)
             self.assertEqual(feature.count('colspan="2"'), 1)
             self.assertNotIn("<b>#", feature)

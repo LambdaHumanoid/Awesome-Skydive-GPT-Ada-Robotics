@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b293445000000000d0070b0"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797897841/elapsed.svg" alt="上次巡检 2026-12-22 08:04:01 UTC+8" title="2026-12-22 08:04:01 UTC+8" width="440"></a>
+<a href="https://www.xiaohongshu.com/explore/6b293445000000000d0070b0"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797901485/elapsed.svg" alt="上次巡检 2026-12-22 09:04:45 UTC+8" title="2026-12-22 09:04:45 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b293445000000000d0070b0">MicroDuck 机器鸭转动头部，控制面板同步显示相机画面</a></b>

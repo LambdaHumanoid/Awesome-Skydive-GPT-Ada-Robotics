@@ -15,3 +15,8 @@ controls: [voice]
 outcome: success
 evidence:
   demonstrated: https://www.xiaohongshu.com/explore/6b2652dc000000001b02a385
+links:
+  post: https://x.com/XynovaRobotics/status/2134822832857325686
+incident:
+  en: Xynova reports that the banana slipped outside the basket on the second run. After verbal feedback, Skydive adjusted the pre-grasp pose and vertical displacement. The third run placed it in the basket.
+  zh: 曦诺报告第二轮香蕉滑落在篮外。收到口头反馈后，Skydive 调整预抓姿态和垂直位移，第三轮成功将香蕉放入篮中。

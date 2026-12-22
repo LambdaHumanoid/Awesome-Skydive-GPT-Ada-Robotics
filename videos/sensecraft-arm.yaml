@@ -1,0 +1,17 @@
+kind: video
+name: Skydive operates a real arm through SenseCraft Robotics
+name_zh: Skydive 通过 SenseCraft 网页遥操作真机机械臂
+author: Seeed Studio
+url: https://x.com/seeedstudio/status/2135012427896910042
+added: 2026-12-22
+indexed_at: "2026-12-22T14:25:36+08:00"
+image: https://pbs.twimg.com/amplify_video_thumb/2134976120118484992/img/eL7W2PcNIJl_IAl8?format=jpg&name=medium
+description:
+  en: Seeed Studio gives Skydive a single prompt and access to the SenseCraft Robotics web console to operate a physical arm remotely.
+  zh: Seeed Studio 只给出一条任务指令，让 Skydive 通过 SenseCraft Robotics 的网页遥操作平台远程控制真机机械臂。
+environment: [hardware]
+embodiment: [single-arm]
+tasks: [manipulation]
+supervision: The post does not establish the level of human intervention.
+evidence:
+  demonstrated: https://x.com/seeedstudio/status/2135012427896910042

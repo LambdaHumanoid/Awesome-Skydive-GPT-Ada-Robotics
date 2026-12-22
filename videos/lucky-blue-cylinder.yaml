@@ -1,0 +1,22 @@
+kind: video
+name: A simulated gripper misses the blue cylinder
+name_zh: 仿真夹爪未能抓住蓝色圆柱
+author: Lucky
+url: https://x.com/lucky_z2/status/2134411927225016717
+added: 2026-12-22
+indexed_at: "2026-12-22T14:25:36+08:00"
+image: https://pbs.twimg.com/amplify_video_thumb/2134411601658998785/img/_zWYMK-W9q3ifvDu?format=jpg&name=medium
+description:
+  en: Lucky tries to align a gripper with a blue cylinder using several camera angles. The views prove difficult to reconcile and the gripper misses.
+  zh: Lucky 让 Skydive 根据多个视角调整夹爪与蓝色圆柱的相对位置。不同视角下的对齐判断出现偏差，夹爪最终抓空。
+environment: [simulation]
+embodiment: [single-arm]
+tasks: [grasping]
+evidence:
+  demonstrated: https://x.com/lucky_z2/status/2134411927225016717
+outcome: failure
+incident:
+  en: The gripper misses the cylinder despite adjustments from several viewpoints.
+  zh: 根据多个视角调整夹爪位置后仍未抓住圆柱。
+links:
+  demo: https://vector-wangel.github.io/MuJoCo-GS-Web/

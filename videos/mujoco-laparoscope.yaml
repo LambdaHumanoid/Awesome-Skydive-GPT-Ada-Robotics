@@ -1,0 +1,16 @@
+kind: video
+name: A voice prompt centers the gallbladder in a simulated scope view
+name_zh: 语音指令让仿真腹腔镜对准胆囊
+author: Namkee Oh, MD
+url: https://x.com/NamkeeOh/status/2134340493387747639
+added: 2026-12-22
+indexed_at: "2026-12-22T14:25:36+08:00"
+image: https://pbs.twimg.com/amplify_video_thumb/2134340436177420288/img/Mt99-CtliW8XeyRd?format=jpg&name=medium
+description:
+  en: Namkee Oh asks Skydive to center the gallbladder in the camera view. A simulated robot in MuJoCo moves the laparoscope to bring the target into view.
+  zh: Namkee Oh 要求 Skydive 将胆囊置于画面中央。MuJoCo 中的仿真机器人移动腹腔镜，将目标移入视野。
+environment: [simulation]
+tasks: [alignment]
+evidence:
+  demonstrated: https://x.com/NamkeeOh/status/2134340493387747639
+controls: [voice]

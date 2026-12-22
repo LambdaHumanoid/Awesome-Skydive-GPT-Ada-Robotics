@@ -1,0 +1,18 @@
+kind: video
+name: MOSS picks up litter with Skydive at the controls
+name_zh: Skydive 通过按钮操控 MOSS 捡垃圾
+author: metr0x
+url: https://x.com/metrox_eth/status/2134236919898996861
+added: 2026-12-22
+indexed_at: "2026-12-22T14:25:36+08:00"
+image: https://pbs.twimg.com/amplify_video_thumb/2134236750843379712/img/EEv3B6JaXkwWmxjI?format=jpg&name=medium
+description:
+  en: Skydive clicks the control buttons while the onboard Jetson handles the robot’s decisions. The builder reports three successful pickups in three attempts, shown in one take at double speed.
+  zh: Skydive 负责点击控制按钮，机器人端的 Jetson 负责决策。作者报告 MOSS 三次拾取均成功，视频以两倍速连续展示全过程。
+environment: [hardware]
+tasks: [pick-and-place]
+supervision: The post does not establish the level of human intervention.
+evidence:
+  demonstrated: https://x.com/metrox_eth/status/2134236919898996861
+controls: [gui]
+outcome: success

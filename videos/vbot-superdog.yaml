@@ -1,0 +1,21 @@
+kind: video
+name: Skydive steers Vbot SuperDog through a browser
+name_zh: Skydive 通过浏览器驾驶 Vbot SuperDog
+author: Vbot Atom
+url: https://x.com/VbotRobotics/status/2134923714353602854
+added: 2026-12-22
+indexed_at: "2026-12-22T14:25:36+08:00"
+image: https://pbs.twimg.com/amplify_video_thumb/2134923427228405761/img/_lRMyenPHI9dKj9f?format=jpg&name=medium
+description:
+  en: Vbot’s cockpit streams video at 30 fps over the local network. Skydive steers through the browser while LiDAR and depth sensing support braking and the operator can take over.
+  zh: Vbot 在机器狗上运行网页驾驶台，经局域网传回每秒 30 帧的视频。Skydive 通过浏览器操控，系统结合激光雷达和深度信息刹车，并保留人工接管功能。
+environment: [hardware]
+embodiment: [quadruped]
+tasks: [navigation]
+supervision: The post does not establish the level of human intervention.
+evidence:
+  demonstrated: https://x.com/VbotRobotics/status/2134923714353602854
+controls: [gui]
+links:
+  code: https://github.com/VitaDynamics/vbot-vpp-studio
+  demo: https://vpp.vbot.cn/vpps/skydive_cockpit

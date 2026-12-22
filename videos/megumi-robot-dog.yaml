@@ -1,0 +1,18 @@
+kind: video
+name: A first run steering a robot dog through a custom GUI
+name_zh: 用自制界面首次操控机器狗
+author: megumiiiiiiii
+url: https://x.com/katooomegumiii/status/2134829941661589845
+added: 2026-12-22
+indexed_at: "2026-12-22T14:25:36+08:00"
+image: https://pbs.twimg.com/amplify_video_thumb/2134829753547083776/img/qsYLRW6zemUMVGbz?format=jpg&name=medium
+description:
+  en: The author records a first attempt in one take, giving Skydive a custom graphical interface to operate a robot dog indoors.
+  zh: 作者为机器狗制作了图形控制界面，用一镜到底的方式记录 Skydive 第一次通过这个界面操控机器狗在室内活动。
+environment: [hardware]
+embodiment: [quadruped]
+tasks: [locomotion]
+supervision: The post does not establish the level of human intervention.
+evidence:
+  demonstrated: https://x.com/katooomegumiii/status/2134829941661589845
+controls: [gui]

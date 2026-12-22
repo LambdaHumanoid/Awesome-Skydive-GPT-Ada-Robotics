@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://x.com/VbotRobotics/status/2134923714353602854"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797928873/elapsed.svg" alt="Last check 2026-12-22 16:41:13 UTC+8" title="2026-12-22 16:41:13 UTC+8" width="440"></a><br>
+<a href="https://x.com/VbotRobotics/status/2134923714353602854"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797930560/elapsed.svg" alt="Last check 2026-12-22 17:09:20 UTC+8" title="2026-12-22 17:09:20 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/x.svg" alt="X" height="19" align="absmiddle"> <b><a href="https://x.com/VbotRobotics/status/2134923714353602854">Skydive steers Vbot SuperDog through a browser</a></b>
 
 **277 Skydive projects and demos**　·　Currently checking for new posts **every 60 minutes**
@@ -608,8 +608,8 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
 - **[Duck Bridge · Timed movements for MicroDuck on macOS](https://github.com/dslmd/microduck-mac-control)**　`GitHub`<br>
   Skydive can click a button or press a key on a local web panel to move MicroDuck for a set duration. The panel supports simulation, offline practice and a physical robot. The author notes that pressing STOP sets velocity to zero but lets a skill already in progress finish.
 
-- **[skydive-plus · Three-view control panel for simulated arms](https://github.com/Harvey-015/skydive-plus)**　`GitHub`<br>
-  The Skydive panel shows front, side and gripper views in MuJoCo. Buttons and keyboard shortcuts move the arm and operate the gripper. The author tested the panel with browser automation and screenshots. The block pickups used scripts. Skydive itself has yet to be tested.
+- **[skydive-plus · Single- and dual-arm controls in MuJoCo](https://github.com/Harvey-015/skydive-plus)**　`GitHub`<br>
+  The single-arm panel shows front, side and gripper views. The ALOHA 2 simulation adds a wrist camera on each arm and supports passing a bar between arms or lifting it together. The author tested ALOHA 2 with scripts and on-screen buttons only. Skydive itself has yet to be tested.
 
 - **[Awesome Skydive for Robotics](https://github.com/BobQC/Awesome-Skydive-Robotics)**　`GitHub`<br>
   Compare six ways to control robots with Skydive, from on-screen buttons to delegating tasks to a specialist policy. The guide explains how pauses during inference and repeated attempts affect the interpretation of RoboDojo and RoboClock results.

@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://x.com/VbotRobotics/status/2134923714353602854"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797928873/elapsed.svg" alt="上次巡检 2026-12-22 16:41:13 UTC+8" title="2026-12-22 16:41:13 UTC+8" width="440"></a>
+<a href="https://x.com/VbotRobotics/status/2134923714353602854"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797930560/elapsed.svg" alt="上次巡检 2026-12-22 17:09:20 UTC+8" title="2026-12-22 17:09:20 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/x.svg" alt="X" height="19" align="absmiddle"><br>
 <b><a href="https://x.com/VbotRobotics/status/2134923714353602854">Skydive 通过浏览器驾驶 Vbot SuperDog</a></b>
@@ -611,8 +611,8 @@
 - **[Duck Bridge · 在 macOS 上控制 MicroDuck 的动作时长](https://github.com/dslmd/microduck-mac-control)**　`GitHub`<br>
   Skydive 可在本地网页面板上点击按钮或按键，让 MicroDuck 按预设时长移动。面板支持仿真、离线练习和连接真机。作者说明，按下 STOP 会将速度归零，但已开始的技能动作仍会执行完毕。
 
-- **[skydive-plus · 仿真机械臂三视角控制台](https://github.com/Harvey-015/skydive-plus)**　`GitHub`<br>
-  面向 Skydive 的 MuJoCo 控制台同时显示正面、侧面和夹爪视角，可用按钮和快捷键移动机械臂、开合夹爪。作者用浏览器自动化和截图测试了页面，抓取方块的结果来自脚本，尚未用 Skydive 实测。
+- **[skydive-plus · MuJoCo 单臂与双臂控制台](https://github.com/Harvey-015/skydive-plus)**　`GitHub`<br>
+  单臂控制台同时显示正面、侧面和夹爪视角。新增的 ALOHA 2 双臂仿真为两臂各配一个腕部摄像头，可在空中交接长条或合力抬起长条。作者仅用脚本和网页按钮测试了双臂仿真，尚未用 Skydive 实测。
 
 - **[Skydive 机器人操控与评测指南](https://github.com/BobQC/Awesome-Skydive-Robotics)**　`GitHub`<br>
   指南比较了六种用 Skydive 操控机器人的方式，从点击屏幕按钮到把子任务交给专用策略。阅读 RoboDojo 和 RoboClock 的评测结果时，可对照各项实验是否在推理时暂停仿真、是否允许重试。

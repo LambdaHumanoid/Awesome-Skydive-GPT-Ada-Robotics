@@ -1,16 +1,16 @@
 kind: tool
-name: skydive-plus · Three-view control panel for simulated arms
-name_zh: skydive-plus · 仿真机械臂三视角控制台
+name: skydive-plus · Single- and dual-arm controls in MuJoCo
+name_zh: skydive-plus · MuJoCo 单臂与双臂控制台
 author: Harvey-015
 url: https://github.com/Harvey-015/skydive-plus
 added: 2026-12-22
 description:
-  en: The Skydive panel shows front, side and gripper views in MuJoCo. Buttons and keyboard shortcuts move the arm and operate the gripper. The author tested the panel with browser automation and screenshots. The block pickups used scripts. Skydive itself has yet to be tested.
-  zh: 面向 Skydive 的 MuJoCo 控制台同时显示正面、侧面和夹爪视角，可用按钮和快捷键移动机械臂、开合夹爪。作者用浏览器自动化和截图测试了页面，抓取方块的结果来自脚本，尚未用 Skydive 实测。
+  en: The single-arm panel shows front, side and gripper views. The ALOHA 2 simulation adds a wrist camera on each arm and supports passing a bar between arms or lifting it together. The author tested ALOHA 2 with scripts and on-screen buttons only. Skydive itself has yet to be tested.
+  zh: 单臂控制台同时显示正面、侧面和夹爪视角。新增的 ALOHA 2 双臂仿真为两臂各配一个腕部摄像头，可在空中交接长条或合力抬起长条。作者仅用脚本和网页按钮测试了双臂仿真，尚未用 Skydive 实测。
 environment: [simulation]
-embodiment: [single-arm]
+embodiment: [single-arm, dual-arm]
 tasks: [manipulation]
 platforms: [mujoco, browser]
 controls: [gui, keyboard]
 evidence:
-  related: https://github.com/Harvey-015/skydive-plus/blob/d845fc750a37f9ee03a3a452758097a2c9dbcd45/README.md
+  related: https://github.com/Harvey-015/skydive-plus/blob/be7acb7a9d66ba7483e20c1955e988f36d2c9b0c/README.md

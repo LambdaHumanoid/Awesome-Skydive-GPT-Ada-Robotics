@@ -55,8 +55,8 @@
     "url": "https://github.com/portpowered/Wifedive/tree/main/crates/skydive-roborock",
     "added": "2026-12-23",
     "description": {
-      "en": "Skydive uses the vacuum’s camera to steer it through Port OS. The author reports testing new and resumed model sessions on hardware but does not specify human intervention. A separate Azure test verified that camera-only mode blocked scripted moves with the model off.",
-      "zh": "Skydive 根据机载相机画面，通过 Port OS 控制扫地机器人移动。作者在真机上测试了新建和续接模型会话，未说明人工介入情况。另一次 Azure 测试未启用模型，验证了仅相机模式会拒绝脚本发出的移动指令。"
+      "en": "Skydive steers a Roborock vacuum via Port OS. The author reports 27 of 27 moves executed in 60 seconds in Azure simulation. On hardware, camera-only mode blocked scripted moves with the model off. With the model on, it streamed 951 frames in 40 seconds while the vacuum stayed still. Azure driving tests on hardware are pending.",
+      "zh": "Skydive 通过 Port OS 操控石头扫地机器人。作者报告，Azure 仿真在 60 秒内执行了全部 27 个动作。真机仅相机模式下，关闭模型时系统拒绝了脚本移动指令，启用模型后摄像头在 40 秒内向模型传送了 951 帧画面，机器人保持静止。通过 Azure 驱动真机移动尚未测试。"
     },
     "environment": [
       "hardware",
@@ -74,8 +74,8 @@
     "source": "resources/skydive-roborock.yaml",
     "source_platform": "GitHub",
     "category": "building",
-    "en": "Skydive uses the vacuum’s camera to steer it through Port OS. The author reports testing new and resumed model sessions on hardware but does not specify human intervention. A separate Azure test verified that camera-only mode blocked scripted moves with the model off.",
-    "zh": "Skydive 根据机载相机画面，通过 Port OS 控制扫地机器人移动。作者在真机上测试了新建和续接模型会话，未说明人工介入情况。另一次 Azure 测试未启用模型，验证了仅相机模式会拒绝脚本发出的移动指令。"
+    "en": "Skydive steers a Roborock vacuum via Port OS. The author reports 27 of 27 moves executed in 60 seconds in Azure simulation. On hardware, camera-only mode blocked scripted moves with the model off. With the model on, it streamed 951 frames in 40 seconds while the vacuum stayed still. Azure driving tests on hardware are pending.",
+    "zh": "Skydive 通过 Port OS 操控石头扫地机器人。作者报告，Azure 仿真在 60 秒内执行了全部 27 个动作。真机仅相机模式下，关闭模型时系统拒绝了脚本移动指令，启用模型后摄像头在 40 秒内向模型传送了 951 帧画面，机器人保持静止。通过 Azure 驱动真机移动尚未测试。"
   },
   {
     "kind": "paper",

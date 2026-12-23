@@ -3,7 +3,7 @@
 
 <div align="center">
 
-${freshness}**$work_count community projects and demos**　·　Currently checking for new posts **every 60 minutes**
+${freshness}**$work_count community projects and demos**　·　Currently checking for new posts **every 2 hours**
 
 [简体中文](README.zh-CN.md)　·　[GPT-Ada](#gpt-ada-spotlight)　·　[Browse by task](#browse-by-task)　·　[Capabilities](#what-can-skydive-and-gpt-ada-do)　·　[Failures](#failures-and-recoveries)　·　[Try a project](docs/projects.md)　·　[Share a demo](https://github.com/LambdaHumanoid/Awesome-Skydive-GPT-Ada-Robotics/issues/new?template=resource.yml)
 

@@ -136,8 +136,8 @@ class RefreshTests(unittest.TestCase):
                       url="https://www.xiaohongshu.com/explore/6b20e0ee000000000901e750",
                       name="Latest demo", name_zh="最新演示")
         views = outputs([newest, self.x], {"as_of": "2026-12-16", "observations": {}}, checked=self.time.isoformat())
-        for path, name, cadence in [("README.md", "Latest demo", "60 minutes"),
-                                     ("README.zh-CN.md", "最新演示", "60 分钟")]:
+        for path, name, cadence in [("README.md", "Latest demo", "2 hours"),
+                                     ("README.zh-CN.md", "最新演示", "2 小时")]:
             header = views[path].split("</div>", 1)[0]
             lang = "zh" if "zh-CN" in path else "en"
             timer = f"/{lang}/{int(self.time.timestamp())}/elapsed.svg"

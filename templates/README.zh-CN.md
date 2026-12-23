@@ -3,7 +3,7 @@
 
 <div align="center">
 
-${freshness}收录 **$work_count 个项目与演示** · 每 **60 分钟**搜帖
+${freshness}收录 **$work_count 个项目与演示** · 每 **2 小时**搜帖一次
 
 [GPT-Ada](#gpt-ada-官方精选) · [任务](#按任务浏览) · [能力](#skydive-与-gpt-ada-能做什么) · [纠错](#失败与纠错) · [指南](docs/projects.md) · [投稿](https://github.com/LambdaHumanoid/Awesome-Skydive-GPT-Ada-Robotics/issues/new?template=resource.yml) · [EN](README.md)
 

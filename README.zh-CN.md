@@ -8,7 +8,7 @@
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b2b290f0000000029013a92">OpenArmX 首次抓取 M5 螺钉失手后调整姿态重试</a></b>
 
-收录 **282 个项目与演示** · 每 **60 分钟**搜帖
+收录 **282 个项目与演示** · 每 **2 小时**搜帖一次
 
 [GPT-Ada](#gpt-ada-官方精选) · [任务](#按任务浏览) · [能力](#skydive-与-gpt-ada-能做什么) · [纠错](#失败与纠错) · [指南](docs/projects.md) · [投稿](https://github.com/LambdaHumanoid/Awesome-Skydive-GPT-Ada-Robotics/issues/new?template=resource.yml) · [EN](README.md)
 

@@ -92,23 +92,23 @@ Use the first verified public push, branch creation, release or visibility event
 
 ## New posts · 新帖收录
 
-We currently check X, rednote and GitHub every 60 minutes. Look for original Skydive robot experiments, including failed attempts. Check the author, original URL, media and related projects before adding a post. Skip reposts, speculation and duplicate demonstrations. Follow the [contribution guide](../CONTRIBUTING.md) for bilingual descriptions and previews.
+We check rednote and GitHub every 2 hours. A separate read-only X API check runs every 4 hours. Look for original Skydive robot experiments, including failed attempts. Check the author, original URL, media and related projects before adding a post. Skip reposts, speculation and duplicate demonstrations. Follow the [contribution guide](../CONTRIBUTING.md) for bilingual descriptions and previews.
 
-目前每 60 分钟查找 X、rednote 和 GitHub 的新内容。核对原作者、原链、演示画面和项目关联，跳过转载、猜测和重复演示。按[投稿指南](../CONTRIBUTING.md)收录。新帖可先进入列表，待核对公开互动量后再参加热榜。
+每 2 小时查找小红书和 GitHub 的新内容。独立的 X API 只读巡检每 4 小时运行一次。核对原作者、原链、演示画面和项目关联，跳过转载、猜测和重复演示。按[投稿指南](../CONTRIBUTING.md)收录。新帖可先进入列表，待核对公开互动量后再参加热榜。
 
 For a newly accepted X or rednote recording or trial, set `indexed_at` once, for example `"2026-12-15T18:10:28+08:00"`. Use the Beijing time of first inclusion and match the `added` date. Keep this time unchanged during edits, empty checks and count refreshes.
 
 新收录的 X 或 rednote 演示与实验在 YAML 里填写一次 `indexed_at`，采用首次收录的北京时间，与 `added` 同日。空巡检、修订、单独新增 GitHub 项目及热度刷新均不改动新帖时间。
 
-The clock shows when the latest hourly patrol finished. Save the start time from `python -m scripts.patrol plan`. After attempting all three sources, run `python -m scripts.patrol stamp "$started" --x "$x" --rednote "$rednote" --github "$github"` with each source's actual status. Publish `data/last-check.json` and regenerate both homepages even when no posts qualify or a source is unavailable. Keep separate coverage times and errors in the private cloud run log. Standalone heat updates leave the clock unchanged.
+The clock shows when the last complete GitHub and rednote check finished. Save the start time from `python -m scripts.patrol plan`. Only after both sources are fully covered, run `python -m scripts.patrol stamp "$started" --x offline --rednote ok --github ok` and regenerate both homepages, even if no new posts qualify. Partial checks and standalone heat updates leave the clock unchanged.
 
-计时牌显示最近一轮巡检完成的时间。每小时分别尝试 X、小红书和 GitHub，按实际状态记录结果。即使没有新增或某个平台受限，也要在巡检完成时更新计时牌和两版首页。云端任务私有记录按平台保留失败原因和最近成功覆盖时间，恢复后补查缺口。单独刷新热度不重置巡检时间。
+计时牌显示最近一次完整核查 GitHub 和小红书的完成时间。两个来源都查完后，即使没有新增，也要更新计时牌并重新生成双语首页。巡检不完整或仅刷新热度时，保留原时间。
 
 ## Refresh · 维护
 
-Cloud tasks check public engagement daily at 10:00 Beijing time and publish verified changes directly to main after validation. Use `[skip ci]` on automated commits. Keep credentials and temporary readings out of the repository.
+Cloud tasks collect leads. The local patrol verifies and deduplicates them. The daily engagement refresh runs at 10:00 Beijing time. Publish verified changes to main through host 119 and confirm that Catalog CI passes. Keep credentials and temporary readings out of the repository.
 
-每天北京时间 10 点在云端核对互动量，校验后直接发布到 main，自动提交带 `[skip ci]`。临时数据和登录信息不入库。
+云端收集线索，本机核验并去重。每天北京时间 10 点刷新热度。核验通过的改动统一经 119 发布到 main，并确认 Catalog CI 通过。临时数据和登录信息不入库。
 
 1. Run `python -m scripts.refresh plan` to list eligible IDs and canonical URLs. 生成分平台核对清单。
 2. Pipe the plan to `python -m scripts.refresh github` for public GitHub stars. Review missing release records first. Use the exact catalog URL and supply only `stars` for GitHub. 对新项目先补核发布时间记录，按目录原链接提交 Star 数，发布时刻由记录提供。

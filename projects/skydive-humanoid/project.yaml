@@ -1,18 +1,18 @@
 kind: project
 systems: [skydive]
 name: Skydive-Humanoid
-name_zh: Skydive-Humanoid 仿真 G1 搬运饮料罐
+name_zh: Skydive-Humanoid 宇树 G1 搬运与 H2 双手操作仿真
 author: ShengqianChen
 url: https://github.com/ShengqianChen/Skydive-Humanoid
 added: 2026-12-16
 description:
-  en: Skydive uses a browser console to guide a simulated Unitree G1 as it picks up a soda can and moves it to an open drawer or a blue plate. After five attempts, the team reports that G1 placed the can in the drawer in 37 seconds but could not close it in the next 118 seconds.
-  zh: Skydive 通过网页控制仿真宇树 G1，任务是抓起饮料罐，放进打开的抽屉或放到蓝色盘子上。团队报告，经过五次试错，G1 用 37 秒将罐子放入抽屉，随后 118 秒内未能关上抽屉。
+  en: Skydive guides a simulated G1 to move a can to a drawer or blue plate. After five attempts, G1 placed it in the drawer in 37 seconds but failed to close it in the next 118 seconds. The project also includes wxx7777’s H2 simulator with two Sharpa Wave hands. The H2 demo’s operator is unspecified.
+  zh: Skydive 通过网页控制仿真 G1，将饮料罐放入抽屉或放到蓝盘上。团队报告，经过五次试错，G1 用 37 秒将罐子放入抽屉，随后 118 秒内未能关上抽屉。项目还集成了 wxx7777 的 H2 仿真，配有两只 Sharpa Wave 灵巧手。作者未说明 H2 演示由谁操控。
 image: https://raw.githubusercontent.com/ShengqianChen/Skydive-Humanoid/main/docs/media/carry.webp
 environment: [simulation]
 embodiment: [humanoid]
 tasks: [grasping, pick-and-place]
-platforms: [mujoco, browser]
+platforms: [mujoco, browser, isaac-lab]
 controls: [mouse, gui]
 evidence:
   instructions: https://github.com/ShengqianChen/Skydive-Humanoid#controls
@@ -21,3 +21,4 @@ links:
   demo: https://shengqianchen.github.io/Skydive-Humanoid/
   preview: https://github.com/ShengqianChen/Skydive-Humanoid/blob/main/docs/media/carry.webp
   video: https://www.xiaohongshu.com/explore/6b218dbd00000000280231f7
+  code: https://github.com/ShengqianChen/Skydive-Humanoid/tree/8f10d5d790b823b305bf6a7dff0668ea49237538/dex-skydive

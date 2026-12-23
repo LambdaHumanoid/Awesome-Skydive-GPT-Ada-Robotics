@@ -340,7 +340,7 @@ This extension of Skydive in Robotics adds fingertip contact maps and external t
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Skydive-Humanoid](https://github.com/ShengqianChen/Skydive-Humanoid)
 
-Skydive uses a browser console to guide a simulated Unitree G1 as it picks up a soda can and moves it to an open drawer or a blue plate. After five attempts, the team reports that G1 placed the can in the drawer in 37 seconds but could not close it in the next 118 seconds. / Skydive 通过网页控制仿真宇树 G1，任务是抓起饮料罐，放进打开的抽屉或放到蓝色盘子上。团队报告，经过五次试错，G1 用 37 秒将罐子放入抽屉，随后 118 秒内未能关上抽屉。
+Skydive guides a simulated G1 to move a can to a drawer or blue plate. After five attempts, G1 placed it in the drawer in 37 seconds but failed to close it in the next 118 seconds. The project also includes wxx7777’s H2 simulator with two Sharpa Wave hands. The H2 demo’s operator is unspecified. / Skydive 通过网页控制仿真 G1，将饮料罐放入抽屉或放到蓝盘上。团队报告，经过五次试错，G1 用 37 秒将罐子放入抽屉，随后 118 秒内未能关上抽屉。项目还集成了 wxx7777 的 H2 仿真，配有两只 Sharpa Wave 灵巧手。作者未说明 H2 演示由谁操控。
 
 [![Skydive-Humanoid](../assets/thumbnails/skydive-humanoid.jpg)](https://github.com/ShengqianChen/Skydive-Humanoid)
 

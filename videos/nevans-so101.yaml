@@ -1,0 +1,19 @@
+kind: video
+systems: [skydive]
+name: SO-101 approaches a red block in simulation
+name_zh: 仿真 SO-101 机械臂靠近红色方块
+author: N.Evans
+url: https://www.xiaohongshu.com/explore/6b2b6c06000000000c00f284
+added: 2026-12-23
+indexed_at: "2026-12-23T16:29:44+08:00"
+frame: {at: "00:04"}
+description:
+  en: N.Evans tests Skydive with a simulated SO-101. At 00:04, overhead and side views show the gripper above a red block beside a green target. The author mentions a future hardware test.
+  zh: N.Evans 用 Skydive 测试仿真 SO-101。00:04，俯视和侧视画面显示夹爪移到红色方块上方，旁边是绿色目标区。作者提到后续想在真机上测试。
+environment: [simulation]
+embodiment: [single-arm]
+tasks: [manipulation]
+platforms: [so101, browser]
+controls: [gui]
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b2b6c06000000000c00f284

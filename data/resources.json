@@ -55,6 +55,50 @@
     "zh": "实拍画面与控制台并排显示，轮式机器人驶近桌边，机械臂向瓶子伸出。作者称 Skydive 完成了抓取，过程中只在必要时通过语音交互，没有手动接管。"
   },
   {
+    "kind": "video",
+    "systems": [
+      "skydive"
+    ],
+    "name": "OpenArmX retries a missed grasp on an M5 screw",
+    "name_zh": "OpenArmX 首次抓取 M5 螺钉失手后调整姿态重试",
+    "author": "ORIBOT原初智能R＆D",
+    "url": "https://www.xiaohongshu.com/explore/6b2b290f0000000029013a92",
+    "added": "2026-12-23",
+    "indexed_at": "2026-12-23T10:52:40+08:00",
+    "frame": {
+      "at": "00:09"
+    },
+    "description": {
+      "en": "ORIBOT reports that Skydive-RUA 3.0 missed an M5 screw among colored blocks, checked the camera views, adjusted the gripper position and angle, then lifted the screw. A person also rearranges objects during the demo.",
+      "zh": "ORIBOT 报告，Skydive-RUA 3.0 操控 OpenArmX 真机抓取彩色方块间的 M5 螺钉。第一次抓空后，系统重新观察相机画面，调整夹爪位置和角度，再次尝试并提起螺钉。演示中也有人移动桌面物品。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "grasping"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "supervision": "A person moves objects on the table. The author describes the retry as autonomous and does not specify whether anyone issued additional commands.",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b2b290f0000000029013a92"
+    },
+    "image": "assets/frames/openarmx-m5.jpg",
+    "thumbnail": "assets/thumbnails/openarmx-m5.jpg",
+    "id": "openarmx-m5",
+    "source": "videos/openarmx-m5.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "ORIBOT reports that Skydive-RUA 3.0 missed an M5 screw among colored blocks, checked the camera views, adjusted the gripper position and angle, then lifted the screw. A person also rearranges objects during the demo.",
+    "zh": "ORIBOT 报告，Skydive-RUA 3.0 操控 OpenArmX 真机抓取彩色方块间的 M5 螺钉。第一次抓空后，系统重新观察相机画面，调整夹爪位置和角度，再次尝试并提起螺钉。演示中也有人移动桌面物品。"
+  },
+  {
     "kind": "tool",
     "systems": [
       "skydive"

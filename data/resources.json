@@ -27,6 +27,85 @@
     "zh": "Skydive 网关在 PyRUA 与编程智能体之间传递相机画面和任务结果。在 RoboDojo 和 RoboColiseum 第二季仿真中，模型还在输出时，模拟器就能执行已写完的 Python 语句。"
   },
   {
+    "kind": "video",
+    "systems": [
+      "skydive"
+    ],
+    "name": "Two simulated arms fold a blue shirt with Skydive",
+    "name_zh": "Skydive 控制仿真双臂折叠蓝色上衣",
+    "author": "机-丹尼尔-奥利瓦",
+    "url": "https://www.xiaohongshu.com/explore/6b2c00c7000000002a007d98",
+    "added": "2026-12-24",
+    "indexed_at": "2026-12-24T02:22:40+08:00",
+    "frame": {
+      "at": "00:19"
+    },
+    "description": {
+      "en": "At 00:19, four views show two grippers working on a blue shirt. The author used MuJoCo for the arms and Newton’s VBD solver for the fabric, and reports that Skydive folded the shirt after prompt revisions.",
+      "zh": "00:19，四个视角展示两只夹爪如何操作蓝色上衣。作者用 MuJoCo 模拟双臂，用 Newton 的 VBD 求解器模拟布料，并报告改进提示词后 Skydive 完成了叠衣。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation",
+      "cloth-folding"
+    ],
+    "platforms": [
+      "mujoco"
+    ],
+    "supervision": "The author refined the prompt and did not specify whether anyone intervened during the run.",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b2c00c7000000002a007d98"
+    },
+    "image": "assets/frames/newton-shirt-fold.jpg",
+    "thumbnail": "assets/thumbnails/newton-shirt-fold.jpg",
+    "id": "newton-shirt-fold",
+    "source": "videos/newton-shirt-fold.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "At 00:19, four views show two grippers working on a blue shirt. The author used MuJoCo for the arms and Newton’s VBD solver for the fabric, and reports that Skydive folded the shirt after prompt revisions.",
+    "zh": "00:19，四个视角展示两只夹爪如何操作蓝色上衣。作者用 MuJoCo 模拟双臂，用 Newton 的 VBD 求解器模拟布料，并报告改进提示词后 Skydive 完成了叠衣。"
+  },
+  {
+    "kind": "tool",
+    "systems": [
+      "skydive"
+    ],
+    "name": "PiPER X · Dual-camera right-arm panel",
+    "name_zh": "PiPER X 双相机右臂控制台",
+    "author": "taiyigong333",
+    "url": "https://github.com/taiyigong333/piperx-skydive",
+    "added": "2026-12-24",
+    "description": {
+      "en": "Skydive can inspect depth from the main and wrist cameras in a browser. An on-site operator decides whether to enable control of the right arm and gripper. The guide documents the interface without demonstrating a completed hardware task.",
+      "zh": "Skydive 可在浏览器里查看主相机和腕部相机的深度测点。现场操作者决定是否开放右臂和夹爪控制权。指南介绍了操作界面，尚未展示真机完成任务的过程。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "evidence": {
+      "instructions": "https://github.com/taiyigong333/piperx-skydive/blob/a7be370b295468ca0883f16584c7e22b3af6bbd3/docs/piperx-panel.md#skydive"
+    },
+    "supervision": "An on-site operator authorizes control and remains available to stop the arm.",
+    "id": "piperx-skydive",
+    "source": "resources/piperx-skydive.yaml",
+    "source_platform": "GitHub",
+    "category": "building",
+    "en": "Skydive can inspect depth from the main and wrist cameras in a browser. An on-site operator decides whether to enable control of the right arm and gripper. The guide documents the interface without demonstrating a completed hardware task.",
+    "zh": "Skydive 可在浏览器里查看主相机和腕部相机的深度测点。现场操作者决定是否开放右臂和夹爪控制权。指南介绍了操作界面，尚未展示真机完成任务的过程。"
+  },
+  {
     "kind": "project",
     "systems": [
       "skydive"
@@ -324,6 +403,9 @@
     ],
     "evidence": {
       "demonstrated": "https://www.xiaohongshu.com/explore/6b2ba1c60000000014019bb5"
+    },
+    "links": {
+      "demo": "https://shengqianchen.github.io/Skydive-Humanoid/#h2-bimanual"
     },
     "image": "assets/frames/h2-sharpa-drawer.jpg",
     "thumbnail": "assets/thumbnails/h2-sharpa-drawer.jpg",

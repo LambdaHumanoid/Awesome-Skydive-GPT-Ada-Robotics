@@ -1,0 +1,19 @@
+kind: video
+systems: [skydive]
+name: Two simulated arms fold a blue shirt with Skydive
+name_zh: Skydive 控制仿真双臂折叠蓝色上衣
+author: 机-丹尼尔-奥利瓦
+url: https://www.xiaohongshu.com/explore/6b2c00c7000000002a007d98
+added: 2026-12-24
+indexed_at: "2026-12-24T02:22:40+08:00"
+frame: {at: "00:19"}
+description:
+  en: At 00:19, four views show two grippers working on a blue shirt. The author used MuJoCo for the arms and Newton’s VBD solver for the fabric, and reports that Skydive folded the shirt after prompt revisions.
+  zh: 00:19，四个视角展示两只夹爪如何操作蓝色上衣。作者用 MuJoCo 模拟双臂，用 Newton 的 VBD 求解器模拟布料，并报告改进提示词后 Skydive 完成了叠衣。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [manipulation, cloth-folding]
+platforms: [mujoco]
+supervision: The author refined the prompt and did not specify whether anyone intervened during the run.
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b2c00c7000000002a007d98

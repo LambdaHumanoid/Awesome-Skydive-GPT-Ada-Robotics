@@ -1,0 +1,16 @@
+kind: tool
+systems: [skydive]
+name: PiPER X · Dual-camera right-arm panel
+name_zh: PiPER X 双相机右臂控制台
+author: taiyigong333
+url: https://github.com/taiyigong333/piperx-skydive
+added: 2026-12-24
+description:
+  en: Skydive can inspect depth from the main and wrist cameras in a browser. An on-site operator decides whether to enable control of the right arm and gripper. The guide documents the interface without demonstrating a completed hardware task.
+  zh: Skydive 可在浏览器里查看主相机和腕部相机的深度测点。现场操作者决定是否开放右臂和夹爪控制权。指南介绍了操作界面，尚未展示真机完成任务的过程。
+environment: [hardware]
+embodiment: [single-arm]
+controls: [gui]
+evidence:
+  instructions: https://github.com/taiyigong333/piperx-skydive/blob/a7be370b295468ca0883f16584c7e22b3af6bbd3/docs/piperx-panel.md#skydive
+supervision: An on-site operator authorizes control and remains available to stop the arm.

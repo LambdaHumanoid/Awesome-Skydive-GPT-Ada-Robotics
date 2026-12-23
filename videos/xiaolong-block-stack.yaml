@@ -1,0 +1,18 @@
+kind: video
+systems: [skydive]
+name: Skydive stacks a green cube on a wooden block
+name_zh: Skydive 操控真机把绿色方块叠到木块上
+author: 小龙开发小屋
+url: https://www.xiaohongshu.com/explore/6b2aad98000000002903e7bb
+added: 2026-12-23
+indexed_at: "2026-12-23T14:25:50+08:00"
+frame: {at: "00:24"}
+description:
+  en: With overhead and side camera views, Skydive guides a real gripper to lift a green cube and place it on a wooden block. The author reports pauses and retries after failed attempts.
+  zh: Skydive 结合俯视和侧视两路相机画面，操控真机夹起绿色方块，叠到木块上。作者提到动作有停顿，失败后系统会自行重试。
+environment: [hardware]
+embodiment: [single-arm]
+tasks: [grasping, stacking]
+supervision: The video shows a task instruction in subtitles. The author does not specify whether a person intervened during execution.
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b2aad98000000002903e7bb

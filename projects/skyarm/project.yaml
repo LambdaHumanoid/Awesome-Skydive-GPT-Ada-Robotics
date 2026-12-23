@@ -1,0 +1,22 @@
+kind: project
+systems: [skydive]
+name: SkyArm · Two NERO arms sort parcels into three lanes
+name_zh: SkyArm · 两台 NERO 机械臂把快递分到三条通道
+author: a1exsun
+url: https://github.com/a1exsun/skyarm
+added: 2026-12-23
+image: https://raw.githubusercontent.com/a1exsun/skyarm/547cdd89165028514246dc5c45a005a153c14c6c/docs/images/desk.png
+description:
+  en: Skydive uses a web panel to push parcels off a simulated conveyor. A helper starts the run by voice and prompts Skydive when it stalls. After revising the panel and instructions, the author reports 2 of 4 A parcels reached lane A. All 4 B parcels stopped in lane Q.
+  zh: Skydive 通过网页操控 MuJoCo 中的两台松灵 NERO 机械臂分拣传送带上的快递。辅助程序用语音启动任务，停顿时提示继续。作者调整界面和指令后，4 件 A 类包裹有 2 件进入 A 道，4 件 B 类包裹都停在 Q 道。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [manipulation]
+platforms: [mujoco, browser]
+controls: [gui]
+supervision: The author reports unattended runs with automated spoken prompts. The helper does not click the controls.
+links:
+  protocol: https://github.com/a1exsun/skyarm/blob/547cdd89165028514246dc5c45a005a153c14c6c/research/desk-iteration-2026-12-19-day.md
+evidence:
+  demonstrated: https://github.com/a1exsun/skyarm/blob/547cdd89165028514246dc5c45a005a153c14c6c/README.md#L135-L156
+  benchmarked: https://github.com/a1exsun/skyarm/blob/547cdd89165028514246dc5c45a005a153c14c6c/research/desk-iteration-2026-12-19-morning.md

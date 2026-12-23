@@ -2,6 +2,16 @@
 
 [Back to Top 10](../README.md) · [返回中文榜单](../README.zh-CN.md) · [Setup / 环境准备](start.md)
 
+## skyarm
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [SkyArm · Two NERO arms sort parcels into three lanes](https://github.com/a1exsun/skyarm)
+
+Skydive uses a web panel to push parcels off a simulated conveyor. A helper starts the run by voice and prompts Skydive when it stalls. After revising the panel and instructions, the author reports 2 of 4 A parcels reached lane A. All 4 B parcels stopped in lane Q. / Skydive 通过网页操控 MuJoCo 中的两台松灵 NERO 机械臂分拣传送带上的快递。辅助程序用语音启动任务，停顿时提示继续。作者调整界面和指令后，4 件 A 类包裹有 2 件进入 A 道，4 件 B 类包裹都停在 Q 道。
+
+[![SkyArm · Two NERO arms sort parcels into three lanes](../assets/thumbnails/skyarm.jpg)](https://github.com/a1exsun/skyarm)
+
+[Protocol / 评测规则](https://github.com/a1exsun/skyarm/blob/547cdd89165028514246dc5c45a005a153c14c6c/research/desk-iteration-2026-12-19-day.md)
+
 ## robotic-cookie-packing
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Robotic Cookie Packing · Check a grasp before moving](https://github.com/JustinFan7777777/robotic-cookie-packing)

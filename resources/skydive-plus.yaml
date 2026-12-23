@@ -5,12 +5,12 @@ author: Harvey-015
 url: https://github.com/Harvey-015/skydive-plus
 added: 2026-12-22
 description:
-  en: The single-arm panel shows front, side and gripper views. The ALOHA 2 simulation adds a wrist camera on each arm and supports passing a bar between arms or lifting it together. The author tested ALOHA 2 with scripts and on-screen buttons only. Skydive itself has yet to be tested.
-  zh: 单臂控制台同时显示正面、侧面和夹爪视角。新增的 ALOHA 2 双臂仿真为两臂各配一个腕部摄像头，可在空中交接长条或合力抬起长条。作者仅用脚本和网页按钮测试了双臂仿真，尚未用 Skydive 实测。
+  en: The single-arm panel shows front, side and gripper views. The ALOHA 2 simulation adds a wrist camera on each arm and supports passing a bar between arms or lifting it together. The author shows Claude handing over the bar. Only browser automation has tested the Skydive page so far.
+  zh: 单臂控制台同时显示正面、侧面和夹爪视角。新增的 ALOHA 2 双臂仿真为两臂各配一个腕部摄像头，可在空中交接长条或合力抬起长条。作者演示的双臂交接由 Claude 操控。Skydive 专用页面只做过浏览器自动化测试，尚未用 Skydive 实测。
 environment: [simulation]
 embodiment: [single-arm, dual-arm]
 tasks: [manipulation]
 platforms: [mujoco, browser]
 controls: [gui, keyboard]
 evidence:
-  related: https://github.com/Harvey-015/skydive-plus/blob/be7acb7a9d66ba7483e20c1955e988f36d2c9b0c/README.md
+  related: https://github.com/Harvey-015/skydive-plus/blob/75b1981d255987a5afa1551861a473adf1db88db/README.md

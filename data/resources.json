@@ -99,6 +99,53 @@
     "zh": "ORIBOT 报告，Skydive-RUA 3.0 操控 OpenArmX 真机抓取彩色方块间的 M5 螺钉。第一次抓空后，系统重新观察相机画面，调整夹爪位置和角度，再次尝试并提起螺钉。演示中也有人移动桌面物品。"
   },
   {
+    "kind": "project",
+    "systems": [
+      "skydive"
+    ],
+    "name": "SkyArm · Two NERO arms sort parcels into three lanes",
+    "name_zh": "SkyArm · 两台 NERO 机械臂把快递分到三条通道",
+    "author": "a1exsun",
+    "url": "https://github.com/a1exsun/skyarm",
+    "added": "2026-12-23",
+    "image": "https://raw.githubusercontent.com/a1exsun/skyarm/547cdd89165028514246dc5c45a005a153c14c6c/docs/images/desk.png",
+    "description": {
+      "en": "Skydive uses a web panel to push parcels off a simulated conveyor. A helper starts the run by voice and prompts Skydive when it stalls. After revising the panel and instructions, the author reports 2 of 4 A parcels reached lane A. All 4 B parcels stopped in lane Q.",
+      "zh": "Skydive 通过网页操控 MuJoCo 中的两台松灵 NERO 机械臂分拣传送带上的快递。辅助程序用语音启动任务，停顿时提示继续。作者调整界面和指令后，4 件 A 类包裹有 2 件进入 A 道，4 件 B 类包裹都停在 Q 道。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "mujoco",
+      "browser"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "supervision": "The author reports unattended runs with automated spoken prompts. The helper does not click the controls.",
+    "links": {
+      "protocol": "https://github.com/a1exsun/skyarm/blob/547cdd89165028514246dc5c45a005a153c14c6c/research/desk-iteration-2026-12-19-day.md"
+    },
+    "evidence": {
+      "demonstrated": "https://github.com/a1exsun/skyarm/blob/547cdd89165028514246dc5c45a005a153c14c6c/README.md#L135-L156",
+      "benchmarked": "https://github.com/a1exsun/skyarm/blob/547cdd89165028514246dc5c45a005a153c14c6c/research/desk-iteration-2026-12-19-morning.md"
+    },
+    "thumbnail": "assets/thumbnails/skyarm.jpg",
+    "id": "skyarm",
+    "source": "projects/skyarm/project.yaml",
+    "source_platform": "GitHub",
+    "category": "simulation",
+    "en": "Skydive uses a web panel to push parcels off a simulated conveyor. A helper starts the run by voice and prompts Skydive when it stalls. After revising the panel and instructions, the author reports 2 of 4 A parcels reached lane A. All 4 B parcels stopped in lane Q.",
+    "zh": "Skydive 通过网页操控 MuJoCo 中的两台松灵 NERO 机械臂分拣传送带上的快递。辅助程序用语音启动任务，停顿时提示继续。作者调整界面和指令后，4 件 A 类包裹有 2 件进入 A 道，4 件 B 类包裹都停在 Q 道。"
+  },
+  {
     "kind": "tool",
     "systems": [
       "skydive"
@@ -130,6 +177,48 @@
     "category": "building",
     "en": "Skydive steers a Roborock via Port OS. Azure simulation executed 27 of 27 moves in 60 seconds. Camera-only hardware tests blocked scripted moves with the model off, streamed 951 frames in 40 seconds with it on and ended a separate session 90 seconds before authorization expired. Azure driving tests on hardware are pending.",
     "zh": "Skydive 通过 Port OS 操控石头扫地机器人。作者报告，Azure 仿真在 60 秒内执行了全部 27 个动作。真机仅相机模式下，关闭模型时系统拒绝了脚本移动指令，启用模型后摄像头在 40 秒内向模型传送了 951 帧画面，机器人保持静止。另一次仅相机测试中，会话在授权到期前 90 秒自动结束。通过 Azure 驱动真机移动尚未测试。"
+  },
+  {
+    "kind": "video",
+    "systems": [
+      "skydive"
+    ],
+    "name": "Skydive stacks a green cube on a wooden block",
+    "name_zh": "Skydive 操控真机把绿色方块叠到木块上",
+    "author": "小龙开发小屋",
+    "url": "https://www.xiaohongshu.com/explore/6b2aad98000000002903e7bb",
+    "added": "2026-12-23",
+    "indexed_at": "2026-12-23T14:25:50+08:00",
+    "frame": {
+      "at": "00:24"
+    },
+    "description": {
+      "en": "With overhead and side camera views, Skydive guides a real gripper to lift a green cube and place it on a wooden block. The author reports pauses and retries after failed attempts.",
+      "zh": "Skydive 结合俯视和侧视两路相机画面，操控真机夹起绿色方块，叠到木块上。作者提到动作有停顿，失败后系统会自行重试。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "grasping",
+      "stacking"
+    ],
+    "supervision": "The video shows a task instruction in subtitles. The author does not specify whether a person intervened during execution.",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b2aad98000000002903e7bb"
+    },
+    "image": "assets/frames/xiaolong-block-stack.jpg",
+    "thumbnail": "assets/thumbnails/xiaolong-block-stack.jpg",
+    "id": "xiaolong-block-stack",
+    "source": "videos/xiaolong-block-stack.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "With overhead and side camera views, Skydive guides a real gripper to lift a green cube and place it on a wooden block. The author reports pauses and retries after failed attempts.",
+    "zh": "Skydive 结合俯视和侧视两路相机画面，操控真机夹起绿色方块，叠到木块上。作者提到动作有停顿，失败后系统会自行重试。"
   },
   {
     "kind": "paper",
@@ -1025,8 +1114,8 @@
     "url": "https://github.com/Harvey-015/skydive-plus",
     "added": "2026-12-22",
     "description": {
-      "en": "The single-arm panel shows front, side and gripper views. The ALOHA 2 simulation adds a wrist camera on each arm and supports passing a bar between arms or lifting it together. The author tested ALOHA 2 with scripts and on-screen buttons only. Skydive itself has yet to be tested.",
-      "zh": "单臂控制台同时显示正面、侧面和夹爪视角。新增的 ALOHA 2 双臂仿真为两臂各配一个腕部摄像头，可在空中交接长条或合力抬起长条。作者仅用脚本和网页按钮测试了双臂仿真，尚未用 Skydive 实测。"
+      "en": "The single-arm panel shows front, side and gripper views. The ALOHA 2 simulation adds a wrist camera on each arm and supports passing a bar between arms or lifting it together. The author shows Claude handing over the bar. Only browser automation has tested the Skydive page so far.",
+      "zh": "单臂控制台同时显示正面、侧面和夹爪视角。新增的 ALOHA 2 双臂仿真为两臂各配一个腕部摄像头，可在空中交接长条或合力抬起长条。作者演示的双臂交接由 Claude 操控。Skydive 专用页面只做过浏览器自动化测试，尚未用 Skydive 实测。"
     },
     "environment": [
       "simulation"
@@ -1047,14 +1136,14 @@
       "keyboard"
     ],
     "evidence": {
-      "related": "https://github.com/Harvey-015/skydive-plus/blob/be7acb7a9d66ba7483e20c1955e988f36d2c9b0c/README.md"
+      "related": "https://github.com/Harvey-015/skydive-plus/blob/75b1981d255987a5afa1551861a473adf1db88db/README.md"
     },
     "id": "skydive-plus",
     "source": "resources/skydive-plus.yaml",
     "source_platform": "GitHub",
     "category": "building",
-    "en": "The single-arm panel shows front, side and gripper views. The ALOHA 2 simulation adds a wrist camera on each arm and supports passing a bar between arms or lifting it together. The author tested ALOHA 2 with scripts and on-screen buttons only. Skydive itself has yet to be tested.",
-    "zh": "单臂控制台同时显示正面、侧面和夹爪视角。新增的 ALOHA 2 双臂仿真为两臂各配一个腕部摄像头，可在空中交接长条或合力抬起长条。作者仅用脚本和网页按钮测试了双臂仿真，尚未用 Skydive 实测。"
+    "en": "The single-arm panel shows front, side and gripper views. The ALOHA 2 simulation adds a wrist camera on each arm and supports passing a bar between arms or lifting it together. The author shows Claude handing over the bar. Only browser automation has tested the Skydive page so far.",
+    "zh": "单臂控制台同时显示正面、侧面和夹爪视角。新增的 ALOHA 2 双臂仿真为两臂各配一个腕部摄像头，可在空中交接长条或合力抬起长条。作者演示的双臂交接由 Claude 操控。Skydive 专用页面只做过浏览器自动化测试，尚未用 Skydive 实测。"
   },
   {
     "kind": "guide",

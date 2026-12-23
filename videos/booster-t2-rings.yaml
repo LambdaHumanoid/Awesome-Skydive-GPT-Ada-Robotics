@@ -1,0 +1,19 @@
+kind: video
+systems: [skydive]
+name: Booster T2 threads a ring onto a peg
+name_zh: 加速进化 T2 将圆环套上立柱
+author: 加速进化机器人
+url: https://www.xiaohongshu.com/explore/6b2ba2cb00000000090199c8
+added: 2026-12-23
+indexed_at: "2026-12-23T19:15:13+08:00"
+frame: {at: "00:09"}
+description:
+  en: Booster shows Skydive operating a physical T2 through a four-camera console. At 00:09 the right gripper aligns the orange ring with the peg. By 00:12 it rests above the blue ring as the gripper moves toward the green one.
+  zh: 加速进化展示 Skydive 通过四路相机控制台操控 T2 真机。00:09，右爪把橙环对准立柱。00:12，橙环已叠在蓝环上，夹爪移向绿环。
+environment: [hardware]
+embodiment: [humanoid]
+tasks: [manipulation, pick-and-place]
+controls: [gui]
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b2ba2cb00000000090199c8
+supervision: The recording does not establish whether a person intervened.

@@ -340,11 +340,13 @@ This extension of Skydive in Robotics adds fingertip contact maps and external t
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Skydive-Humanoid](https://github.com/ShengqianChen/Skydive-Humanoid)
 
-Skydive guides a simulated G1 to move a can to a drawer or blue plate. After five attempts, G1 placed it in the drawer in 37 seconds but failed to close it in the next 118 seconds. The project also includes wxx7777’s H2 simulator with two Sharpa Wave hands. The H2 demo’s operator is unspecified. / Skydive 通过网页控制仿真 G1，将饮料罐放入抽屉或放到蓝盘上。团队报告，经过五次试错，G1 用 37 秒将罐子放入抽屉，随后 118 秒内未能关上抽屉。项目还集成了 wxx7777 的 H2 仿真，配有两只 Sharpa Wave 灵巧手。作者未说明 H2 演示由谁操控。
+Skydive guides a simulated G1 to move a can to a drawer or blue plate. After five attempts, G1 placed it in the drawer in 37 seconds but failed to close it in the next 118 seconds. The project also includes wxx7777’s H2 simulator with two Sharpa Wave hands. The team reports that Skydive plans both arms in the H2 trial. / Skydive 通过网页控制仿真 G1，将饮料罐放入抽屉或放到蓝盘上。团队报告，经过五次试错，G1 用 37 秒将罐子放入抽屉，随后 118 秒内未能关上抽屉。项目还集成了 wxx7777 的 H2 仿真，配有两只 Sharpa Wave 灵巧手。团队说明 H2 测试由 Skydive 规划双臂动作。
 
 [![Skydive-Humanoid](../assets/thumbnails/skydive-humanoid.jpg)](https://github.com/ShengqianChen/Skydive-Humanoid)
 
 [Launch / 在线体验](https://shengqianchen.github.io/Skydive-Humanoid/) · [Controls / 操作说明](https://github.com/ShengqianChen/Skydive-Humanoid#controls) · [Preview / 原图](https://github.com/ShengqianChen/Skydive-Humanoid/blob/main/docs/media/carry.webp)
+
+<img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Unitree H2 opens a drawer with Sharpa hands in simulation](https://www.xiaohongshu.com/explore/6b2ba1c60000000014019bb5) / 作者介绍，Skydive 根据头部和双腕的彩色与深度画面规划双臂动作。00:07，左手搭上抽屉把手。抓握时，GraspQP 控制器固定手腕，调节每只手的 22 个手指关节。
 
 ## skydive-robot-harness
 

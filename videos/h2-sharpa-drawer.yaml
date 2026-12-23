@@ -1,0 +1,19 @@
+kind: video
+systems: [skydive]
+name: Unitree H2 opens a drawer with Sharpa hands in simulation
+name_zh: 仿真宇树 H2 用 Sharpa 灵巧手开抽屉
+author: Self-disciplined Man
+url: https://www.xiaohongshu.com/explore/6b2ba1c60000000014019bb5
+project: skydive-humanoid
+added: 2026-12-23
+indexed_at: "2026-12-23T19:15:13+08:00"
+frame: {at: "00:07"}
+description:
+  en: The author reports that Skydive plans both arms using head and wrist RGB-D views. At 00:07, the left hand engages the drawer handle. A GraspQP controller adjusts the 22 finger joints of each hand while holding the wrist fixed.
+  zh: 作者介绍，Skydive 根据头部和双腕的彩色与深度画面规划双臂动作。00:07，左手搭上抽屉把手。抓握时，GraspQP 控制器固定手腕，调节每只手的 22 个手指关节。
+environment: [simulation]
+embodiment: [humanoid, dual-arm, dexterous-hand]
+tasks: [manipulation, grasping]
+controls: [gui]
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b2ba1c60000000014019bb5

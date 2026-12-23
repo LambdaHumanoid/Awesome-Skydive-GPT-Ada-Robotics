@@ -4,6 +4,51 @@
     "systems": [
       "skydive"
     ],
+    "name": "Booster T2 threads a ring onto a peg",
+    "name_zh": "加速进化 T2 将圆环套上立柱",
+    "author": "加速进化机器人",
+    "url": "https://www.xiaohongshu.com/explore/6b2ba2cb00000000090199c8",
+    "added": "2026-12-23",
+    "indexed_at": "2026-12-23T19:15:13+08:00",
+    "frame": {
+      "at": "00:09"
+    },
+    "description": {
+      "en": "Booster shows Skydive operating a physical T2 through a four-camera console. At 00:09 the right gripper aligns the orange ring with the peg. By 00:12 it rests above the blue ring as the gripper moves toward the green one.",
+      "zh": "加速进化展示 Skydive 通过四路相机控制台操控 T2 真机。00:09，右爪把橙环对准立柱。00:12，橙环已叠在蓝环上，夹爪移向绿环。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "humanoid"
+    ],
+    "tasks": [
+      "manipulation",
+      "pick-and-place"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b2ba2cb00000000090199c8"
+    },
+    "supervision": "The recording does not establish whether a person intervened.",
+    "image": "assets/frames/booster-t2-rings.jpg",
+    "thumbnail": "assets/thumbnails/booster-t2-rings.jpg",
+    "id": "booster-t2-rings",
+    "source": "videos/booster-t2-rings.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "Booster shows Skydive operating a physical T2 through a four-camera console. At 00:09 the right gripper aligns the orange ring with the peg. By 00:12 it rests above the blue ring as the gripper moves toward the green one.",
+    "zh": "加速进化展示 Skydive 通过四路相机控制台操控 T2 真机。00:09，右爪把橙环对准立柱。00:12，橙环已叠在蓝环上，夹爪移向绿环。"
+  },
+  {
+    "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive drives a mobile base and guides an arm toward a bottle",
     "name_zh": "Skydive 操控移动底盘和机械臂抓取桌边的瓶子",
     "author": "dli1988",
@@ -90,6 +135,53 @@
     "category": "building",
     "en": "The console shows a camera view and a local map. The author provides separate Skydive instructions for the warehouse simulator and a hardware bridge that requires its own deployment. A physical run with Skydive remains unverified.",
     "zh": "控制台显示相机画面和局部地图。作者为仓库仿真和真机分别提供了 Skydive 自定义指令。真机需要单独部署控制桥，尚未核实 Skydive 真机实测。"
+  },
+  {
+    "kind": "video",
+    "systems": [
+      "skydive"
+    ],
+    "name": "Unitree H2 opens a drawer with Sharpa hands in simulation",
+    "name_zh": "仿真宇树 H2 用 Sharpa 灵巧手开抽屉",
+    "author": "Self-disciplined Man",
+    "url": "https://www.xiaohongshu.com/explore/6b2ba1c60000000014019bb5",
+    "project": "skydive-humanoid",
+    "added": "2026-12-23",
+    "indexed_at": "2026-12-23T19:15:13+08:00",
+    "frame": {
+      "at": "00:07"
+    },
+    "description": {
+      "en": "The author reports that Skydive plans both arms using head and wrist RGB-D views. At 00:07, the left hand engages the drawer handle. A GraspQP controller adjusts the 22 finger joints of each hand while holding the wrist fixed.",
+      "zh": "作者介绍，Skydive 根据头部和双腕的彩色与深度画面规划双臂动作。00:07，左手搭上抽屉把手。抓握时，GraspQP 控制器固定手腕，调节每只手的 22 个手指关节。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "humanoid",
+      "dual-arm",
+      "dexterous-hand"
+    ],
+    "tasks": [
+      "manipulation",
+      "grasping"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b2ba1c60000000014019bb5"
+    },
+    "image": "assets/frames/h2-sharpa-drawer.jpg",
+    "thumbnail": "assets/thumbnails/h2-sharpa-drawer.jpg",
+    "id": "h2-sharpa-drawer",
+    "source": "videos/h2-sharpa-drawer.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "The author reports that Skydive plans both arms using head and wrist RGB-D views. At 00:07, the left hand engages the drawer handle. A GraspQP controller adjusts the 22 finger joints of each hand while holding the wrist fixed.",
+    "zh": "作者介绍，Skydive 根据头部和双腕的彩色与深度画面规划双臂动作。00:07，左手搭上抽屉把手。抓握时，GraspQP 控制器固定手腕，调节每只手的 22 个手指关节。"
   },
   {
     "kind": "video",
@@ -261,6 +353,51 @@
     "category": "building",
     "en": "Skydive drove a real Roborock via Azure and Port OS. After an HTTP 404 blocked the first run, the second needed a human to send it home after 19 moves. With a revised prompt, Skydive made 39 moves across three rooms, covered 13 m and pressed GO HOME at 180 seconds. The vacuum docked itself.",
     "zh": "作者报告，Skydive 通过 Azure 和 Port OS 操控石头扫地机器人真机。首次测试因 HTTP 404 无法移动，第二次执行 19 个动作后由人指令返航。修改提示后，Skydive 在三个房间执行 39 个动作，累计前进 13 米，第 180 秒按下返航键，机器人自行回充。"
+  },
+  {
+    "kind": "video",
+    "systems": [
+      "skydive"
+    ],
+    "name": "TA2 stacks colored blocks with two arms",
+    "name_zh": "灵御 TA2 双臂协作叠塔",
+    "author": "灵御智能机器人",
+    "url": "https://www.xiaohongshu.com/explore/6b2b9eef000000000c00c42c",
+    "added": "2026-12-23",
+    "indexed_at": "2026-12-23T19:15:13+08:00",
+    "frame": {
+      "at": "00:08"
+    },
+    "description": {
+      "en": "The team connects Skydive to a physical TA2 through a graphical interface. At 00:08, the left gripper lines up with the pink block. The panel lists the pink and orange blocks as successive picks for the tower.",
+      "zh": "灵御团队通过图形界面让 Skydive 操控 TA2 真机。00:08，左爪对准粉色方块。控制台列出的叠塔步骤是先抓放粉色方块，再抓放橙色方块。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "grasping",
+      "pick-and-place"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b2b9eef000000000c00c42c"
+    },
+    "supervision": "The recording does not establish whether a person intervened.",
+    "image": "assets/frames/ta2-tower.jpg",
+    "thumbnail": "assets/thumbnails/ta2-tower.jpg",
+    "id": "ta2-tower",
+    "source": "videos/ta2-tower.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "The team connects Skydive to a physical TA2 through a graphical interface. At 00:08, the left gripper lines up with the pink block. The panel lists the pink and orange blocks as successive picks for the tower.",
+    "zh": "灵御团队通过图形界面让 Skydive 操控 TA2 真机。00:08，左爪对准粉色方块。控制台列出的叠塔步骤是先抓放粉色方块，再抓放橙色方块。"
   },
   {
     "kind": "video",
@@ -12711,8 +12848,8 @@
     "url": "https://github.com/ShengqianChen/Skydive-Humanoid",
     "added": "2026-12-16",
     "description": {
-      "en": "Skydive guides a simulated G1 to move a can to a drawer or blue plate. After five attempts, G1 placed it in the drawer in 37 seconds but failed to close it in the next 118 seconds. The project also includes wxx7777’s H2 simulator with two Sharpa Wave hands. The H2 demo’s operator is unspecified.",
-      "zh": "Skydive 通过网页控制仿真 G1，将饮料罐放入抽屉或放到蓝盘上。团队报告，经过五次试错，G1 用 37 秒将罐子放入抽屉，随后 118 秒内未能关上抽屉。项目还集成了 wxx7777 的 H2 仿真，配有两只 Sharpa Wave 灵巧手。作者未说明 H2 演示由谁操控。"
+      "en": "Skydive guides a simulated G1 to move a can to a drawer or blue plate. After five attempts, G1 placed it in the drawer in 37 seconds but failed to close it in the next 118 seconds. The project also includes wxx7777’s H2 simulator with two Sharpa Wave hands. The team reports that Skydive plans both arms in the H2 trial.",
+      "zh": "Skydive 通过网页控制仿真 G1，将饮料罐放入抽屉或放到蓝盘上。团队报告，经过五次试错，G1 用 37 秒将罐子放入抽屉，随后 118 秒内未能关上抽屉。项目还集成了 wxx7777 的 H2 仿真，配有两只 Sharpa Wave 灵巧手。团队说明 H2 测试由 Skydive 规划双臂动作。"
     },
     "image": "https://raw.githubusercontent.com/ShengqianChen/Skydive-Humanoid/main/docs/media/carry.webp",
     "environment": [
@@ -12760,8 +12897,8 @@
       "rank": 9
     },
     "category": "simulation",
-    "en": "Skydive guides a simulated G1 to move a can to a drawer or blue plate. After five attempts, G1 placed it in the drawer in 37 seconds but failed to close it in the next 118 seconds. The project also includes wxx7777’s H2 simulator with two Sharpa Wave hands. The H2 demo’s operator is unspecified.",
-    "zh": "Skydive 通过网页控制仿真 G1，将饮料罐放入抽屉或放到蓝盘上。团队报告，经过五次试错，G1 用 37 秒将罐子放入抽屉，随后 118 秒内未能关上抽屉。项目还集成了 wxx7777 的 H2 仿真，配有两只 Sharpa Wave 灵巧手。作者未说明 H2 演示由谁操控。"
+    "en": "Skydive guides a simulated G1 to move a can to a drawer or blue plate. After five attempts, G1 placed it in the drawer in 37 seconds but failed to close it in the next 118 seconds. The project also includes wxx7777’s H2 simulator with two Sharpa Wave hands. The team reports that Skydive plans both arms in the H2 trial.",
+    "zh": "Skydive 通过网页控制仿真 G1，将饮料罐放入抽屉或放到蓝盘上。团队报告，经过五次试错，G1 用 37 秒将罐子放入抽屉，随后 118 秒内未能关上抽屉。项目还集成了 wxx7777 的 H2 仿真，配有两只 Sharpa Wave 灵巧手。团队说明 H2 测试由 Skydive 规划双臂动作。"
   },
   {
     "kind": "project",

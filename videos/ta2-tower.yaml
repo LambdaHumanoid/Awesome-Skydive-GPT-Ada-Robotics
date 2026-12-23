@@ -1,0 +1,19 @@
+kind: video
+systems: [skydive]
+name: TA2 stacks colored blocks with two arms
+name_zh: 灵御 TA2 双臂协作叠塔
+author: 灵御智能机器人
+url: https://www.xiaohongshu.com/explore/6b2b9eef000000000c00c42c
+added: 2026-12-23
+indexed_at: "2026-12-23T19:15:13+08:00"
+frame: {at: "00:08"}
+description:
+  en: The team connects Skydive to a physical TA2 through a graphical interface. At 00:08, the left gripper lines up with the pink block. The panel lists the pink and orange blocks as successive picks for the tower.
+  zh: 灵御团队通过图形界面让 Skydive 操控 TA2 真机。00:08，左爪对准粉色方块。控制台列出的叠塔步骤是先抓放粉色方块，再抓放橙色方块。
+environment: [hardware]
+embodiment: [dual-arm]
+tasks: [grasping, pick-and-place]
+controls: [gui]
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b2b9eef000000000c00c42c
+supervision: The recording does not establish whether a person intervened.

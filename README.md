@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b2b290f0000000029013a92"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797994360/elapsed.svg" alt="Last check 2026-12-23 10:52:40 UTC+8" title="2026-12-23 10:52:40 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b2b290f0000000029013a92"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797998073/elapsed.svg" alt="Last check 2026-12-23 11:54:33 UTC+8" title="2026-12-23 11:54:33 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b2b290f0000000029013a92">OpenArmX retries a missed grasp on an M5 screw</a></b>
 
 **282 community projects and demos**　·　Currently checking for new posts **every 60 minutes**
@@ -578,6 +578,9 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
 
 ## Papers and benchmarks
 
+- **[RUABench for time-sensitive robot manipulation](https://github.com/RLinf/RUABench)**　`GitHub`<br>
+  In RUABench’s two-task TEST pilot, Skydive succeeded on 16.67% of Hang Mug trials and 28.57% of Pull Yellow Book trials when the simulator paused during reasoning. In real time, both success rates fell to 0%. The full leaderboard covers 73 tasks.
+
 - **[AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation](https://arxiv.org/abs/2612.30655)**　`Others`<br>
   Skydive combines five synchronized camera views with motion feedback to plan short flights. It chooses where to descend using depth information and checks the target again before stopping.
 
@@ -602,9 +605,6 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
 - **[Wait, that's not what I mean · Interrupting a robot arm](https://github.com/Onceinabluemoon1/wait-skydive)**　`GitHub`<br>
   Seven MuJoCo scenarios test how quickly a Panda arm controlled through Skydive stops after a spoken correction and whether it can undo a placement. The 42 planned trials have no published Skydive scores yet.
 
-- **[RUABench for time-sensitive robot manipulation](https://github.com/RLinf/RUABench)**　`GitHub`<br>
-  RLinf provides 65 manipulation tasks in Isaac Sim with four timing modes from offline to real time. Yu Chao introduces the benchmark for agents such as Skydive. The announcement reports no Skydive score.
-
 - **[Paused and real-time control with Qwen3-VL-4B](https://github.com/tzhazuma/agentic-sim2real-repro/blob/main/results/Skydive_RUABench_like/report.md)**　`GitHub`<br>
   Inspired by Yu Chao’s Skydive demo, the author tested Qwen3-VL-4B on moving targets in a custom simulator. Across two tasks, it succeeded in 9 of 10 trials with pauses and 0 of 10 in real time. The author did not run Skydive or the full RUABench suite.
 
@@ -626,7 +626,7 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
 ## Guides and tools
 
 - **[WifeDive · Skydive camera control for Roborock vacuums](https://github.com/portpowered/Wifedive/tree/main/crates/skydive-roborock)**　`GitHub`<br>
-  Skydive steers a Roborock vacuum via Port OS. The author reports 27 of 27 moves executed in 60 seconds in Azure simulation. On hardware, camera-only mode blocked scripted moves with the model off. With the model on, it streamed 951 frames in 40 seconds while the vacuum stayed still. Azure driving tests on hardware are pending.
+  Skydive steers a Roborock via Port OS. Azure simulation executed 27 of 27 moves in 60 seconds. Camera-only hardware tests blocked scripted moves with the model off, streamed 951 frames in 40 seconds with it on and ended a separate session 90 seconds before authorization expired. Azure driving tests on hardware are pending.
 
 - **[PiPER remote console for two robot arms](https://github.com/tzhazuma/piper-control)**　`GitHub`<br>
   The browser console gives each PiPER arm its own movement and gripper buttons. The Skydive guide calls for checking the step count and measured pose or gripper opening after each click. A simulation mode provides feedback without connecting to hardware.

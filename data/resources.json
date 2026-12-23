@@ -109,8 +109,8 @@
     "url": "https://github.com/portpowered/Wifedive/tree/main/crates/skydive-roborock",
     "added": "2026-12-23",
     "description": {
-      "en": "Skydive steers a Roborock vacuum via Port OS. The author reports 27 of 27 moves executed in 60 seconds in Azure simulation. On hardware, camera-only mode blocked scripted moves with the model off. With the model on, it streamed 951 frames in 40 seconds while the vacuum stayed still. Azure driving tests on hardware are pending.",
-      "zh": "Skydive 通过 Port OS 操控石头扫地机器人。作者报告，Azure 仿真在 60 秒内执行了全部 27 个动作。真机仅相机模式下，关闭模型时系统拒绝了脚本移动指令，启用模型后摄像头在 40 秒内向模型传送了 951 帧画面，机器人保持静止。通过 Azure 驱动真机移动尚未测试。"
+      "en": "Skydive steers a Roborock via Port OS. Azure simulation executed 27 of 27 moves in 60 seconds. Camera-only hardware tests blocked scripted moves with the model off, streamed 951 frames in 40 seconds with it on and ended a separate session 90 seconds before authorization expired. Azure driving tests on hardware are pending.",
+      "zh": "Skydive 通过 Port OS 操控石头扫地机器人。作者报告，Azure 仿真在 60 秒内执行了全部 27 个动作。真机仅相机模式下，关闭模型时系统拒绝了脚本移动指令，启用模型后摄像头在 40 秒内向模型传送了 951 帧画面，机器人保持静止。另一次仅相机测试中，会话在授权到期前 90 秒自动结束。通过 Azure 驱动真机移动尚未测试。"
     },
     "environment": [
       "hardware",
@@ -121,15 +121,15 @@
     ],
     "evidence": {
       "demonstrated": "https://github.com/portpowered/Wifedive/commit/af6135ccd6d01511c527153daecb9d2e43cfee53",
-      "instructions": "https://github.com/portpowered/Wifedive/blob/feda410a33f72b01b0b598b7ef14d0e59d74d6ec/docs/guides/skydive-cloud-vm.md"
+      "instructions": "https://github.com/portpowered/Wifedive/blob/8749bb6bd00c2e59d719cd9a64b714e3e7b9fe72/docs/guides/skydive-cloud-vm.md"
     },
     "supervision": "The author does not specify whether a human intervened during the hardware runs.",
     "id": "skydive-roborock",
     "source": "resources/skydive-roborock.yaml",
     "source_platform": "GitHub",
     "category": "building",
-    "en": "Skydive steers a Roborock vacuum via Port OS. The author reports 27 of 27 moves executed in 60 seconds in Azure simulation. On hardware, camera-only mode blocked scripted moves with the model off. With the model on, it streamed 951 frames in 40 seconds while the vacuum stayed still. Azure driving tests on hardware are pending.",
-    "zh": "Skydive 通过 Port OS 操控石头扫地机器人。作者报告，Azure 仿真在 60 秒内执行了全部 27 个动作。真机仅相机模式下，关闭模型时系统拒绝了脚本移动指令，启用模型后摄像头在 40 秒内向模型传送了 951 帧画面，机器人保持静止。通过 Azure 驱动真机移动尚未测试。"
+    "en": "Skydive steers a Roborock via Port OS. Azure simulation executed 27 of 27 moves in 60 seconds. Camera-only hardware tests blocked scripted moves with the model off, streamed 951 frames in 40 seconds with it on and ended a separate session 90 seconds before authorization expired. Azure driving tests on hardware are pending.",
+    "zh": "Skydive 通过 Port OS 操控石头扫地机器人。作者报告，Azure 仿真在 60 秒内执行了全部 27 个动作。真机仅相机模式下，关闭模型时系统拒绝了脚本移动指令，启用模型后摄像头在 40 秒内向模型传送了 951 帧画面，机器人保持静止。另一次仅相机测试中，会话在授权到期前 90 秒自动结束。通过 Azure 驱动真机移动尚未测试。"
   },
   {
     "kind": "paper",
@@ -12167,14 +12167,17 @@
   },
   {
     "kind": "benchmark",
+    "systems": [
+      "skydive"
+    ],
     "name": "RUABench for time-sensitive robot manipulation",
     "name_zh": "RUABench 机器人实时操作评测",
     "author": "RLinf",
     "url": "https://github.com/RLinf/RUABench",
     "added": "2026-12-16",
     "description": {
-      "en": "RLinf provides 65 manipulation tasks in Isaac Sim with four timing modes from offline to real time. Yu Chao introduces the benchmark for agents such as Skydive. The announcement reports no Skydive score.",
-      "zh": "RLinf 在 Isaac Sim 中提供 65 个操作任务，支持从离线到实时的四种计时模式。于超将其介绍为面向 Skydive 等实时智能体的评测平台，预告未公布 Skydive 得分。"
+      "en": "In RUABench’s two-task TEST pilot, Skydive succeeded on 16.67% of Hang Mug trials and 28.57% of Pull Yellow Book trials when the simulator paused during reasoning. In real time, both success rates fell to 0%. The full leaderboard covers 73 tasks.",
+      "zh": "RUABench 的 TEST 先导评测只测了 Skydive 的两项任务。推理时暂停仿真，挂杯子和抽取黄书的成功率分别为 16.67% 和 28.57%。实时运行时，两项成功率均为 0%。正式榜单涵盖 73 项任务。"
     },
     "environment": [
       "simulation"
@@ -12183,14 +12186,18 @@
       "manipulation"
     ],
     "evidence": {
-      "related": "https://www.xiaohongshu.com/explore/6b21f5e5000000000a03e41a"
+      "benchmarked": "https://ruabench.github.io/leaderboard/"
+    },
+    "links": {
+      "post": "https://www.xiaohongshu.com/explore/6b21f5e5000000000a03e41a",
+      "code": "https://github.com/ruabench/ruabench.github.io/blob/2738dd9bba14e7941a00751587fd65a10cfe8312/leaderboard/index.html#L156-L161"
     },
     "id": "ruabench",
     "source": "resources/ruabench.yaml",
     "source_platform": "GitHub",
     "category": "research",
-    "en": "RLinf provides 65 manipulation tasks in Isaac Sim with four timing modes from offline to real time. Yu Chao introduces the benchmark for agents such as Skydive. The announcement reports no Skydive score.",
-    "zh": "RLinf 在 Isaac Sim 中提供 65 个操作任务，支持从离线到实时的四种计时模式。于超将其介绍为面向 Skydive 等实时智能体的评测平台，预告未公布 Skydive 得分。"
+    "en": "In RUABench’s two-task TEST pilot, Skydive succeeded on 16.67% of Hang Mug trials and 28.57% of Pull Yellow Book trials when the simulator paused during reasoning. In real time, both success rates fell to 0%. The full leaderboard covers 73 tasks.",
+    "zh": "RUABench 的 TEST 先导评测只测了 Skydive 的两项任务。推理时暂停仿真，挂杯子和抽取黄书的成功率分别为 16.67% 和 28.57%。实时运行时，两项成功率均为 0%。正式榜单涵盖 73 项任务。"
   },
   {
     "kind": "video",

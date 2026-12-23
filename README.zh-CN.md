@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b2b290f0000000029013a92"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797994360/elapsed.svg" alt="上次巡检 2026-12-23 10:52:40 UTC+8" title="2026-12-23 10:52:40 UTC+8" width="440"></a>
+<a href="https://www.xiaohongshu.com/explore/6b2b290f0000000029013a92"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797998073/elapsed.svg" alt="上次巡检 2026-12-23 11:54:33 UTC+8" title="2026-12-23 11:54:33 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b2b290f0000000029013a92">OpenArmX 首次抓取 M5 螺钉失手后调整姿态重试</a></b>
@@ -581,6 +581,9 @@
 
 ## 论文与评测
 
+- **[RUABench 机器人实时操作评测](https://github.com/RLinf/RUABench)**　`GitHub`<br>
+  RUABench 的 TEST 先导评测只测了 Skydive 的两项任务。推理时暂停仿真，挂杯子和抽取黄书的成功率分别为 16.67% 和 28.57%。实时运行时，两项成功率均为 0%。正式榜单涵盖 73 项任务。
+
 - **[AeroDive · Skydive 如何根据语言指令驾驶仿真无人机](https://arxiv.org/abs/2612.30655)**　`Others`<br>
   Skydive 结合五路同步画面和运动反馈，分段规划仿真无人机的航线，再借助深度信息选择下降位置，靠近后重新观察目标，决定是否停下。
 
@@ -605,9 +608,6 @@
 - **[Wait Skydive · 机械臂听到纠正指令后多久能停下](https://github.com/Onceinabluemoon1/wait-skydive)**　`GitHub`<br>
   七个 MuJoCo 场景用于测量 Skydive 控制的 Panda 机械臂听到纠正指令后多久停下，以及能否撤销放置动作。计划中的 42 次试验尚未公布 Skydive 实测成绩。
 
-- **[RUABench 机器人实时操作评测](https://github.com/RLinf/RUABench)**　`GitHub`<br>
-  RLinf 在 Isaac Sim 中提供 65 个操作任务，支持从离线到实时的四种计时模式。于超将其介绍为面向 Skydive 等实时智能体的评测平台，预告未公布 Skydive 得分。
-
 - **[Qwen3-VL-4B 暂停与实时控制对照](https://github.com/tzhazuma/agentic-sim2real-repro/blob/main/results/Skydive_RUABench_like/report.md)**　`GitHub`<br>
   受于超 THU 的 Skydive 演示启发，作者在自建模拟器中用 Qwen3-VL-4B 测试移动目标抓取和连续触点选择。两项任务合计，暂停模式成功 9/10 次，实时模式成功 0/10 次。该实验未运行 Skydive 或完整的 RUABench 套件。
 
@@ -629,7 +629,7 @@
 ## 指南与工具
 
 - **[WifeDive · Skydive 通过机载相机操控石头扫地机器人](https://github.com/portpowered/Wifedive/tree/main/crates/skydive-roborock)**　`GitHub`<br>
-  Skydive 通过 Port OS 操控石头扫地机器人。作者报告，Azure 仿真在 60 秒内执行了全部 27 个动作。真机仅相机模式下，关闭模型时系统拒绝了脚本移动指令，启用模型后摄像头在 40 秒内向模型传送了 951 帧画面，机器人保持静止。通过 Azure 驱动真机移动尚未测试。
+  Skydive 通过 Port OS 操控石头扫地机器人。作者报告，Azure 仿真在 60 秒内执行了全部 27 个动作。真机仅相机模式下，关闭模型时系统拒绝了脚本移动指令，启用模型后摄像头在 40 秒内向模型传送了 951 帧画面，机器人保持静止。另一次仅相机测试中，会话在授权到期前 90 秒自动结束。通过 Azure 驱动真机移动尚未测试。
 
 - **[PiPER 双臂远程控制台](https://github.com/tzhazuma/piper-control)**　`GitHub`<br>
   网页控制台为两台 PiPER 机械臂分别提供移动和夹爪按钮。作者建议 Skydive 每次点击后核对完成步数和实际位姿或夹爪开度。仿真模式无需连接真机即可查看反馈。

@@ -55,6 +55,43 @@
     "zh": "实拍画面与控制台并排显示，轮式机器人驶近桌边，机械臂向瓶子伸出。作者称 Skydive 完成了抓取，过程中只在必要时通过语音交互，没有手动接管。"
   },
   {
+    "kind": "tool",
+    "systems": [
+      "skydive"
+    ],
+    "name": "Go2-MiniSkyDive · Browser console for a Go2 quadruped",
+    "name_zh": "Go2-MiniSkyDive · Go2 四足机器人网页控制台",
+    "author": "JingrongZheng",
+    "url": "https://github.com/JingrongZheng/Go2-MiniSkyDive",
+    "added": "2026-12-23",
+    "description": {
+      "en": "The console shows a camera view and a local map. The author provides separate Skydive instructions for the warehouse simulator and a hardware bridge that requires its own deployment. A physical run with Skydive remains unverified.",
+      "zh": "控制台显示相机画面和局部地图。作者为仓库仿真和真机分别提供了 Skydive 自定义指令。真机需要单独部署控制桥，尚未核实 Skydive 真机实测。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "tasks": [
+      "navigation"
+    ],
+    "platforms": [
+      "browser"
+    ],
+    "controls": [
+      "keyboard",
+      "gui"
+    ],
+    "evidence": {
+      "instructions": "https://github.com/JingrongZheng/Go2-MiniSkyDive/blob/21277726e011a85d9e4b2338c8ba6932c1ad0237/docs/MINISKYDIVE_PROMPT.md"
+    },
+    "id": "go2-miniskydive",
+    "source": "resources/go2-miniskydive.yaml",
+    "source_platform": "GitHub",
+    "category": "building",
+    "en": "The console shows a camera view and a local map. The author provides separate Skydive instructions for the warehouse simulator and a hardware bridge that requires its own deployment. A physical run with Skydive remains unverified.",
+    "zh": "控制台显示相机画面和局部地图。作者为仓库仿真和真机分别提供了 Skydive 自定义指令。真机需要单独部署控制桥，尚未核实 Skydive 真机实测。"
+  },
+  {
     "kind": "video",
     "systems": [
       "skydive"
@@ -203,8 +240,8 @@
     "url": "https://github.com/portpowered/Wifedive/tree/main/crates/skydive-roborock",
     "added": "2026-12-23",
     "description": {
-      "en": "Skydive steers a Roborock via Port OS. Azure simulation executed 27 of 27 moves in 60 seconds. Camera-only hardware tests blocked scripted moves with the model off, streamed 951 frames in 40 seconds with it on and ended a separate session 90 seconds before authorization expired. Azure driving tests on hardware are pending.",
-      "zh": "Skydive 通过 Port OS 操控石头扫地机器人。作者报告，Azure 仿真在 60 秒内执行了全部 27 个动作。真机仅相机模式下，关闭模型时系统拒绝了脚本移动指令，启用模型后摄像头在 40 秒内向模型传送了 951 帧画面，机器人保持静止。另一次仅相机测试中，会话在授权到期前 90 秒自动结束。通过 Azure 驱动真机移动尚未测试。"
+      "en": "Skydive drove a real Roborock via Azure and Port OS. After an HTTP 404 blocked the first run, the second needed a human to send it home after 19 moves. With a revised prompt, Skydive made 39 moves across three rooms, covered 13 m and pressed GO HOME at 180 seconds. The vacuum docked itself.",
+      "zh": "作者报告，Skydive 通过 Azure 和 Port OS 操控石头扫地机器人真机。首次测试因 HTTP 404 无法移动，第二次执行 19 个动作后由人指令返航。修改提示后，Skydive 在三个房间执行 39 个动作，累计前进 13 米，第 180 秒按下返航键，机器人自行回充。"
     },
     "environment": [
       "hardware",
@@ -214,16 +251,16 @@
       "navigation"
     ],
     "evidence": {
-      "demonstrated": "https://github.com/portpowered/Wifedive/commit/af6135ccd6d01511c527153daecb9d2e43cfee53",
+      "demonstrated": "https://github.com/portpowered/Wifedive/blob/db2cb16c0b17fda58ce734d749953f4a3277204e/docs/development/skydive-azure-tests.md",
       "instructions": "https://github.com/portpowered/Wifedive/blob/8749bb6bd00c2e59d719cd9a64b714e3e7b9fe72/docs/guides/skydive-cloud-vm.md"
     },
-    "supervision": "The author does not specify whether a human intervened during the hardware runs.",
+    "supervision": "A human initiated the return on run two and revised the prompt before run three.",
     "id": "skydive-roborock",
     "source": "resources/skydive-roborock.yaml",
     "source_platform": "GitHub",
     "category": "building",
-    "en": "Skydive steers a Roborock via Port OS. Azure simulation executed 27 of 27 moves in 60 seconds. Camera-only hardware tests blocked scripted moves with the model off, streamed 951 frames in 40 seconds with it on and ended a separate session 90 seconds before authorization expired. Azure driving tests on hardware are pending.",
-    "zh": "Skydive 通过 Port OS 操控石头扫地机器人。作者报告，Azure 仿真在 60 秒内执行了全部 27 个动作。真机仅相机模式下，关闭模型时系统拒绝了脚本移动指令，启用模型后摄像头在 40 秒内向模型传送了 951 帧画面，机器人保持静止。另一次仅相机测试中，会话在授权到期前 90 秒自动结束。通过 Azure 驱动真机移动尚未测试。"
+    "en": "Skydive drove a real Roborock via Azure and Port OS. After an HTTP 404 blocked the first run, the second needed a human to send it home after 19 moves. With a revised prompt, Skydive made 39 moves across three rooms, covered 13 m and pressed GO HOME at 180 seconds. The vacuum docked itself.",
+    "zh": "作者报告，Skydive 通过 Azure 和 Port OS 操控石头扫地机器人真机。首次测试因 HTTP 404 无法移动，第二次执行 19 个动作后由人指令返航。修改提示后，Skydive 在三个房间执行 39 个动作，累计前进 13 米，第 180 秒按下返航键，机器人自行回充。"
   },
   {
     "kind": "video",
@@ -4652,8 +4689,8 @@
     "url": "https://github.com/brianzhibo-design/RealWorldClaw/tree/main/software/rust-pilot",
     "added": "2026-12-18",
     "description": {
-      "en": "SkydiveBridge maps keyboard commands to the simulated RWC-H1A and displays a grid, reach limits and a status line that flags stale or missing sensor readings. The authors report simulation and protocol tests only.",
-      "zh": "SkydiveBridge 将按键映射到 RWC-H1A 的控制指令，并显示网格、可达范围和状态栏，标出已过期或缺失的传感器读数。作者仅报告了主机仿真和协议回环测试。"
+      "en": "SkydiveBridge maps keystrokes to the simulated RWC-H1A and flags stale readings. A separate virtual bench simulates Feetech STS3215 and STS3250 servo motion, telemetry and gravity drop when torque is disabled. The team has not assembled the robot.",
+      "zh": "SkydiveBridge 将按键映射为仿真 RWC-H1A 的动作，并提示传感器读数过期。独立的虚拟测试台可模拟飞特 STS3215 和 STS3250 舵机的运动、遥测和关闭扭矩后的重力下落。团队尚未组装真机。"
     },
     "environment": [
       "simulation"
@@ -4665,12 +4702,15 @@
     "evidence": {
       "related": "https://github.com/brianzhibo-design/RealWorldClaw/blob/e3994e6a5cb01b28a58bc1f9452652ba22a348ee/software/rust-pilot/crates/rwc-brain/src/skydive.rs"
     },
+    "links": {
+      "code": "https://github.com/brianzhibo-design/RealWorldClaw/blob/ed2d7deb53614df239f5564d3365471d4eda9c7a/software/rust-pilot/README.md"
+    },
     "id": "rwc-pilot",
     "source": "resources/rwc-pilot.yaml",
     "source_platform": "GitHub",
     "category": "building",
-    "en": "SkydiveBridge maps keyboard commands to the simulated RWC-H1A and displays a grid, reach limits and a status line that flags stale or missing sensor readings. The authors report simulation and protocol tests only.",
-    "zh": "SkydiveBridge 将按键映射到 RWC-H1A 的控制指令，并显示网格、可达范围和状态栏，标出已过期或缺失的传感器读数。作者仅报告了主机仿真和协议回环测试。"
+    "en": "SkydiveBridge maps keystrokes to the simulated RWC-H1A and flags stale readings. A separate virtual bench simulates Feetech STS3215 and STS3250 servo motion, telemetry and gravity drop when torque is disabled. The team has not assembled the robot.",
+    "zh": "SkydiveBridge 将按键映射为仿真 RWC-H1A 的动作，并提示传感器读数过期。独立的虚拟测试台可模拟飞特 STS3215 和 STS3250 舵机的运动、遥测和关闭扭矩后的重力下落。团队尚未组装真机。"
   },
   {
     "kind": "guide",

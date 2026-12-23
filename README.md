@@ -628,8 +628,11 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
 
 ## Guides and tools
 
+- **[Go2-MiniSkyDive · Browser console for a Go2 quadruped](https://github.com/JingrongZheng/Go2-MiniSkyDive)**　`GitHub`<br>
+  The console shows a camera view and a local map. The author provides separate Skydive instructions for the warehouse simulator and a hardware bridge that requires its own deployment. A physical run with Skydive remains unverified.
+
 - **[WifeDive · Skydive camera control for Roborock vacuums](https://github.com/portpowered/Wifedive/tree/main/crates/skydive-roborock)**　`GitHub`<br>
-  Skydive steers a Roborock via Port OS. Azure simulation executed 27 of 27 moves in 60 seconds. Camera-only hardware tests blocked scripted moves with the model off, streamed 951 frames in 40 seconds with it on and ended a separate session 90 seconds before authorization expired. Azure driving tests on hardware are pending.
+  Skydive drove a real Roborock via Azure and Port OS. After an HTTP 404 blocked the first run, the second needed a human to send it home after 19 moves. With a revised prompt, Skydive made 39 moves across three rooms, covered 13 m and pressed GO HOME at 180 seconds. The vacuum docked itself.
 
 - **[PiPER remote console for two robot arms](https://github.com/tzhazuma/piper-control)**　`GitHub`<br>
   The browser console gives each PiPER arm its own movement and gripper buttons. The Skydive guide calls for checking the step count and measured pose or gripper opening after each click. A simulation mode provides feedback without connecting to hardware.
@@ -674,7 +677,7 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
   Skydive can use camera views and keys to move a Panda arm in MuJoCo. A human can take over. The demo uses a simulated agent. In separate flask and cylinder trials, the author reports 6 of 6 successes for GPT-6.3 Astra with guidance cards that unlock a force-control skill and 5 of 6 without them.
 
 - **[RealWorldClaw · SkydiveBridge](https://github.com/brianzhibo-design/RealWorldClaw/tree/main/software/rust-pilot)**　`GitHub`<br>
-  SkydiveBridge maps keyboard commands to the simulated RWC-H1A and displays a grid, reach limits and a status line that flags stale or missing sensor readings. The authors report simulation and protocol tests only.
+  SkydiveBridge maps keystrokes to the simulated RWC-H1A and flags stale readings. A separate virtual bench simulates Feetech STS3215 and STS3250 servo motion, telemetry and gravity drop when torque is disabled. The team has not assembled the robot.
 
 - **[Skydive prompts for an RM65 arm and SG100 hand](https://github.com/voltyyyyyy/RUAinterfacesg100)**　`GitHub`<br>
   The guide gives separate Skydive prompts for simulation and hardware. The dashboard now lets users move individual RM65 joints and SG100 fingers and view D405 depth in millimeters alongside color video. The author has yet to verify operation and calibration on the target hardware.

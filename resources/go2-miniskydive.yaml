@@ -1,0 +1,16 @@
+kind: tool
+systems: [skydive]
+name: Go2-MiniSkyDive · Browser console for a Go2 quadruped
+name_zh: Go2-MiniSkyDive · Go2 四足机器人网页控制台
+author: JingrongZheng
+url: https://github.com/JingrongZheng/Go2-MiniSkyDive
+added: 2026-12-23
+description:
+  en: The console shows a camera view and a local map. The author provides separate Skydive instructions for the warehouse simulator and a hardware bridge that requires its own deployment. A physical run with Skydive remains unverified.
+  zh: 控制台显示相机画面和局部地图。作者为仓库仿真和真机分别提供了 Skydive 自定义指令。真机需要单独部署控制桥，尚未核实 Skydive 真机实测。
+environment: [simulation]
+tasks: [navigation]
+platforms: [browser]
+controls: [keyboard, gui]
+evidence:
+  instructions: https://github.com/JingrongZheng/Go2-MiniSkyDive/blob/21277726e011a85d9e4b2338c8ba6932c1ad0237/docs/MINISKYDIVE_PROMPT.md

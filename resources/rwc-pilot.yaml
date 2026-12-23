@@ -5,9 +5,11 @@ author: brianzhibo-design
 url: https://github.com/brianzhibo-design/RealWorldClaw/tree/main/software/rust-pilot
 added: 2026-12-18
 description:
-  en: SkydiveBridge maps keyboard commands to the simulated RWC-H1A and displays a grid, reach limits and a status line that flags stale or missing sensor readings. The authors report simulation and protocol tests only.
-  zh: SkydiveBridge 将按键映射到 RWC-H1A 的控制指令，并显示网格、可达范围和状态栏，标出已过期或缺失的传感器读数。作者仅报告了主机仿真和协议回环测试。
+  en: SkydiveBridge maps keystrokes to the simulated RWC-H1A and flags stale readings. A separate virtual bench simulates Feetech STS3215 and STS3250 servo motion, telemetry and gravity drop when torque is disabled. The team has not assembled the robot.
+  zh: SkydiveBridge 将按键映射为仿真 RWC-H1A 的动作，并提示传感器读数过期。独立的虚拟测试台可模拟飞特 STS3215 和 STS3250 舵机的运动、遥测和关闭扭矩后的重力下落。团队尚未组装真机。
 environment: [simulation]
 controls: [keyboard, gui]
 evidence:
   related: https://github.com/brianzhibo-design/RealWorldClaw/blob/e3994e6a5cb01b28a58bc1f9452652ba22a348ee/software/rust-pilot/crates/rwc-brain/src/skydive.rs
+links:
+  code: https://github.com/brianzhibo-design/RealWorldClaw/blob/ed2d7deb53614df239f5564d3365471d4eda9c7a/software/rust-pilot/README.md

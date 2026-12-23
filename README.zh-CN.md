@@ -631,8 +631,11 @@
 
 ## 指南与工具
 
+- **[Go2-MiniSkyDive · Go2 四足机器人网页控制台](https://github.com/JingrongZheng/Go2-MiniSkyDive)**　`GitHub`<br>
+  控制台显示相机画面和局部地图。作者为仓库仿真和真机分别提供了 Skydive 自定义指令。真机需要单独部署控制桥，尚未核实 Skydive 真机实测。
+
 - **[WifeDive · Skydive 通过机载相机操控石头扫地机器人](https://github.com/portpowered/Wifedive/tree/main/crates/skydive-roborock)**　`GitHub`<br>
-  Skydive 通过 Port OS 操控石头扫地机器人。作者报告，Azure 仿真在 60 秒内执行了全部 27 个动作。真机仅相机模式下，关闭模型时系统拒绝了脚本移动指令，启用模型后摄像头在 40 秒内向模型传送了 951 帧画面，机器人保持静止。另一次仅相机测试中，会话在授权到期前 90 秒自动结束。通过 Azure 驱动真机移动尚未测试。
+  作者报告，Skydive 通过 Azure 和 Port OS 操控石头扫地机器人真机。首次测试因 HTTP 404 无法移动，第二次执行 19 个动作后由人指令返航。修改提示后，Skydive 在三个房间执行 39 个动作，累计前进 13 米，第 180 秒按下返航键，机器人自行回充。
 
 - **[PiPER 双臂远程控制台](https://github.com/tzhazuma/piper-control)**　`GitHub`<br>
   网页控制台为两台 PiPER 机械臂分别提供移动和夹爪按钮。作者建议 Skydive 每次点击后核对完成步数和实际位姿或夹爪开度。仿真模式无需连接真机即可查看反馈。
@@ -677,7 +680,7 @@
   Skydive 可通过相机画面和按键操控 MuJoCo 中的 Panda 机械臂，支持人工接管。演示使用模拟智能体。作者另用 GPT-6.3 Astra 抓放易碎烧瓶和圆柱，加载经验卡解锁控力技能后 6 次均成功，未加载时 6 次中成功 5 次。
 
 - **[RealWorldClaw · Skydive 桌面控制接口](https://github.com/brianzhibo-design/RealWorldClaw/tree/main/software/rust-pilot)**　`GitHub`<br>
-  SkydiveBridge 将按键映射到 RWC-H1A 的控制指令，并显示网格、可达范围和状态栏，标出已过期或缺失的传感器读数。作者仅报告了主机仿真和协议回环测试。
+  SkydiveBridge 将按键映射为仿真 RWC-H1A 的动作，并提示传感器读数过期。独立的虚拟测试台可模拟飞特 STS3215 和 STS3250 舵机的运动、遥测和关闭扭矩后的重力下落。团队尚未组装真机。
 
 - **[RM65 机械臂与 SG100 灵巧手的 Skydive 操作提示词](https://github.com/voltyyyyyy/RUAinterfacesg100)**　`GitHub`<br>
   指南分别提供仿真和真机的 Skydive 提示词。控制台现可单独调节 RM65 关节和 SG100 手指，并在彩色视频旁以毫米显示 D405 深度。作者尚未在目标设备上验证运行和标定效果。

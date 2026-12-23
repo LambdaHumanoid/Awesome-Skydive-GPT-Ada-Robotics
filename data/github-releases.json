@@ -44,6 +44,15 @@
     "event": "push",
     "published_at": "2026-12-20T05:03:14+08:00"
   },
+  "dexdive": {
+    "url": "https://github.com/gulucaptain/DexSkydive",
+    "commit": "https://github.com/gulucaptain/DexSkydive/commit/2eb226c2e0ec1d6d437c3121a0019c49fc5aa074",
+    "basis": "The initial main and page branches had only a placeholder. This main push released the Skydive pen-control interfaces, models and evaluation before the project page update.",
+    "activity_id": 55938136516,
+    "ref": "refs/heads/main",
+    "event": "push",
+    "published_at": "2026-12-22T18:12:06+08:00"
+  },
   "dexjoco": {
     "url": "https://github.com/Liang-ZX/SkyDive-RUA-DexJoCo",
     "commit": "https://github.com/Liang-ZX/SkyDive-RUA-DexJoCo/commit/16198b0599b500477212567553b1d5b59b4f74a1",
@@ -184,6 +193,15 @@
     "ref": "refs/heads/main",
     "event": "push",
     "published_at": "2026-12-16T15:53:25+08:00"
+  },
+  "robotic-cookie-packing": {
+    "url": "https://github.com/JustinFan7777777/robotic-cookie-packing",
+    "commit": "https://github.com/JustinFan7777777/robotic-cookie-packing/commit/780260a6cca140c10d9f567574bdfb109090b256",
+    "basis": "The first main commit includes the Skydive inspection protocol, trial data and comparison video. The following commit fixes a verification script.",
+    "activity_id": 55981946252,
+    "ref": "refs/heads/main",
+    "event": "branch_creation",
+    "published_at": "2026-12-22T22:35:42+08:00"
   },
   "roboui": {
     "url": "https://github.com/RoboAgentLab/RoboAgentLab.github.io/tree/main/web/blog/roboui",

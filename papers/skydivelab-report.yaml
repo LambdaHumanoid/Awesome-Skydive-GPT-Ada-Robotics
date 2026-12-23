@@ -1,0 +1,17 @@
+kind: paper
+systems: [skydive]
+name: "SkydivetoLab: From Screen Actions to Robot Motion and Scientific Measurements"
+name_zh: SkydivetoLab · 从屏幕操作到机器人运动与科学测量
+author: Haocheng Wang, Sha Zhang, Youquan Liu, Ben Fei and Runnan Chen
+url: https://github.com/SII-ESILab/SkydivetoLab
+project: skydivelab
+added: 2026-12-23
+description:
+  en: The authors compare ten agents across 200 trials. Using Freefall to control the mouse, Skydive passed six of eight simulated robot trials. It passed both scenes for tube transfer, pipetting and lid closure but failed both cap trials. The earlier five successful cap removals were a separate experiment.
+  zh: 团队用 200 次试验比较了十种智能体。Skydive 通过 Freefall 操控鼠标，在八次机器人仿真中通过六次。试管转移、移液和合盖各两次均通过，管盖任务两次均失败。此前五次成功旋盖来自另一组实验。
+environment: [simulation]
+tasks: [manipulation]
+evidence:
+  related: https://github.com/SII-ESILab/SkydivetoLab/blob/5f080f8b9109bd1a3aa13b14471ad20fcfaee5d7/data/README.md
+links:
+  dataset: https://github.com/SII-ESILab/SkydivetoLab/blob/5f080f8b9109bd1a3aa13b14471ad20fcfaee5d7/data/table1.csv

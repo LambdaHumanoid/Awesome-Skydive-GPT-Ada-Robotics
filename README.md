@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b2b9eef000000000c00c42c"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798024513/elapsed.svg" alt="Last check 2026-12-23 19:15:13 UTC+8" title="2026-12-23 19:15:13 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b2b9eef000000000c00c42c"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798028916/elapsed.svg" alt="Last check 2026-12-23 20:28:36 UTC+8" title="2026-12-23 20:28:36 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b2b9eef000000000c00c42c">TA2 stacks colored blocks with two arms</a></b>
 
 **288 community projects and demos**　·　Currently checking for new posts **every 2 hours**
@@ -586,6 +586,9 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
 
 - **[RUABench for time-sensitive robot manipulation](https://github.com/RLinf/RUABench)**　`GitHub`<br>
   In RUABench’s two-task TEST pilot, Skydive succeeded on 16.67% of Hang Mug trials and 28.57% of Pull Yellow Book trials when the simulator paused during reasoning. In real time, both success rates fell to 0%. The full leaderboard covers 73 tasks.
+
+- **[SkydivetoLab: From Screen Actions to Robot Motion and Scientific Measurements](https://github.com/SII-ESILab/SkydivetoLab)**　`GitHub`<br>
+  The authors compare ten agents across 200 trials. Using Freefall to control the mouse, Skydive passed six of eight simulated robot trials. It passed both scenes for tube transfer, pipetting and lid closure but failed both cap trials. The earlier five successful cap removals were a separate experiment.
 
 - **[AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation](https://arxiv.org/abs/2612.30655)**　`Others`<br>
   Skydive combines five synchronized camera views with motion feedback to plan short flights. It chooses where to descend using depth information and checks the target again before stopping.

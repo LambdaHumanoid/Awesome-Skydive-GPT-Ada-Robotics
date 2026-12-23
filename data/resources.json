@@ -355,6 +355,40 @@
     "zh": "作者报告，Skydive 通过 Azure 和 Port OS 操控石头扫地机器人真机。首次测试因 HTTP 404 无法移动，第二次执行 19 个动作后由人指令返航。修改提示后，Skydive 在三个房间执行 39 个动作，累计前进 13 米，第 180 秒按下返航键，机器人自行回充。"
   },
   {
+    "kind": "paper",
+    "systems": [
+      "skydive"
+    ],
+    "name": "SkydivetoLab: From Screen Actions to Robot Motion and Scientific Measurements",
+    "name_zh": "SkydivetoLab · 从屏幕操作到机器人运动与科学测量",
+    "author": "Haocheng Wang, Sha Zhang, Youquan Liu, Ben Fei and Runnan Chen",
+    "url": "https://github.com/SII-ESILab/SkydivetoLab",
+    "project": "skydivelab",
+    "added": "2026-12-23",
+    "description": {
+      "en": "The authors compare ten agents across 200 trials. Using Freefall to control the mouse, Skydive passed six of eight simulated robot trials. It passed both scenes for tube transfer, pipetting and lid closure but failed both cap trials. The earlier five successful cap removals were a separate experiment.",
+      "zh": "团队用 200 次试验比较了十种智能体。Skydive 通过 Freefall 操控鼠标，在八次机器人仿真中通过六次。试管转移、移液和合盖各两次均通过，管盖任务两次均失败。此前五次成功旋盖来自另一组实验。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "evidence": {
+      "related": "https://github.com/SII-ESILab/SkydivetoLab/blob/5f080f8b9109bd1a3aa13b14471ad20fcfaee5d7/data/README.md"
+    },
+    "links": {
+      "dataset": "https://github.com/SII-ESILab/SkydivetoLab/blob/5f080f8b9109bd1a3aa13b14471ad20fcfaee5d7/data/table1.csv"
+    },
+    "id": "skydivelab-report",
+    "source": "papers/skydivelab-report.yaml",
+    "source_platform": "GitHub",
+    "category": "research",
+    "en": "The authors compare ten agents across 200 trials. Using Freefall to control the mouse, Skydive passed six of eight simulated robot trials. It passed both scenes for tube transfer, pipetting and lid closure but failed both cap trials. The earlier five successful cap removals were a separate experiment.",
+    "zh": "团队用 200 次试验比较了十种智能体。Skydive 通过 Freefall 操控鼠标，在八次机器人仿真中通过六次。试管转移、移液和合盖各两次均通过，管盖任务两次均失败。此前五次成功旋盖来自另一组实验。"
+  },
+  {
     "kind": "video",
     "systems": [
       "skydive"
@@ -13002,7 +13036,8 @@
     },
     "links": {
       "code": "https://github.com/HaochengWang23/SkydivetoLab/tree/b3a2e20510475f1facd737ebc792aaf1769cd6a1",
-      "protocol": "https://github.com/HaochengWang23/SkydiveLab/blob/60120af7cf6939440f45e6bc030beb1b0ffdddfb/evidence/skydive-direct-pick-seed17.json"
+      "protocol": "https://github.com/HaochengWang23/SkydiveLab/blob/60120af7cf6939440f45e6bc030beb1b0ffdddfb/evidence/skydive-direct-pick-seed17.json",
+      "paper": "https://github.com/SII-ESILab/SkydivetoLab/blob/5f080f8b9109bd1a3aa13b14471ad20fcfaee5d7/README.md"
     },
     "thumbnail": "assets/thumbnails/skydivelab.jpg",
     "id": "skydivelab",

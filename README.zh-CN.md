@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b2b9eef000000000c00c42c"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1798024513/elapsed.svg" alt="上次巡检 2026-12-23 19:15:13 UTC+8" title="2026-12-23 19:15:13 UTC+8" width="440"></a>
+<a href="https://www.xiaohongshu.com/explore/6b2b9eef000000000c00c42c"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1798028916/elapsed.svg" alt="上次巡检 2026-12-23 20:28:36 UTC+8" title="2026-12-23 20:28:36 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b2b9eef000000000c00c42c">灵御 TA2 双臂协作叠塔</a></b>
@@ -589,6 +589,9 @@
 
 - **[RUABench 机器人实时操作评测](https://github.com/RLinf/RUABench)**　`GitHub`<br>
   RUABench 的 TEST 先导评测只测了 Skydive 的两项任务。推理时暂停仿真，挂杯子和抽取黄书的成功率分别为 16.67% 和 28.57%。实时运行时，两项成功率均为 0%。正式榜单涵盖 73 项任务。
+
+- **[SkydivetoLab · 从屏幕操作到机器人运动与科学测量](https://github.com/SII-ESILab/SkydivetoLab)**　`GitHub`<br>
+  团队用 200 次试验比较了十种智能体。Skydive 通过 Freefall 操控鼠标，在八次机器人仿真中通过六次。试管转移、移液和合盖各两次均通过，管盖任务两次均失败。此前五次成功旋盖来自另一组实验。
 
 - **[AeroDive · Skydive 如何根据语言指令驾驶仿真无人机](https://arxiv.org/abs/2612.30655)**　`Others`<br>
   Skydive 结合五路同步画面和运动反馈，分段规划仿真无人机的航线，再借助深度信息选择下降位置，靠近后重新观察目标，决定是否停下。

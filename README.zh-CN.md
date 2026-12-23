@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b2a9d0a000000002a00f49b"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797982845/elapsed.svg" alt="上次巡检 2026-12-23 07:40:45 UTC+8" title="2026-12-23 07:40:45 UTC+8" width="440"></a>
+<a href="https://www.xiaohongshu.com/explore/6b2a9d0a000000002a00f49b"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1797986457/elapsed.svg" alt="上次巡检 2026-12-23 08:40:57 UTC+8" title="2026-12-23 08:40:57 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b2a9d0a000000002a00f49b">Skydive 操控移动底盘和机械臂抓取桌边的瓶子</a></b>
@@ -626,6 +626,9 @@
   对比三种模型在 42 项 RoboDojo 任务上的表现，分析 GPT-6 Astra 的双臂协作难点。
 
 ## 指南与工具
+
+- **[WifeDive · Skydive 通过机载相机操控石头扫地机器人](https://github.com/portpowered/Wifedive/tree/main/crates/skydive-roborock)**　`GitHub`<br>
+  Skydive 根据机载相机画面，通过 Port OS 控制扫地机器人移动。作者在真机上测试了新建和续接模型会话，未说明人工介入情况。另一次 Azure 测试未启用模型，验证了仅相机模式会拒绝脚本发出的移动指令。
 
 - **[PiPER 双臂远程控制台](https://github.com/tzhazuma/piper-control)**　`GitHub`<br>
   网页控制台为两台 PiPER 机械臂分别提供移动和夹爪按钮。作者建议 Skydive 每次点击后核对完成步数和实际位姿或夹爪开度。仿真模式无需连接真机即可查看反馈。

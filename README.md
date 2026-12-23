@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b2a9d0a000000002a00f49b"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797982845/elapsed.svg" alt="Last check 2026-12-23 07:40:45 UTC+8" title="2026-12-23 07:40:45 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b2a9d0a000000002a00f49b"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1797986457/elapsed.svg" alt="Last check 2026-12-23 08:40:57 UTC+8" title="2026-12-23 08:40:57 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b2a9d0a000000002a00f49b">Skydive drives a mobile base and guides an arm toward a bottle</a></b>
 
 **281 community projects and demos**　·　Currently checking for new posts **every 60 minutes**
@@ -623,6 +623,9 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
   The paper tests three models on 42 RoboDojo tasks and analyzes failures in two-arm coordination.
 
 ## Guides and tools
+
+- **[WifeDive · Skydive camera control for Roborock vacuums](https://github.com/portpowered/Wifedive/tree/main/crates/skydive-roborock)**　`GitHub`<br>
+  Skydive uses the vacuum’s camera to steer it through Port OS. The author reports testing new and resumed model sessions on hardware but does not specify human intervention. A separate Azure test verified that camera-only mode blocked scripted moves with the model off.
 
 - **[PiPER remote console for two robot arms](https://github.com/tzhazuma/piper-control)**　`GitHub`<br>
   The browser console gives each PiPER arm its own movement and gripper buttons. The Skydive guide calls for checking the step count and measured pose or gripper opening after each click. A simulation mode provides feedback without connecting to hardware.

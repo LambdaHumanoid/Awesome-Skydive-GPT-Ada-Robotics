@@ -1,0 +1,13 @@
+kind: tool
+systems: [skydive]
+name: HexaShell · PyRUA gateway
+name_zh: HexaShell · PyRUA 网关
+author: HexaFuture
+url: https://github.com/HexaFuture/HexaShell
+added: 2026-12-24
+description:
+  en: The Skydive gateway passes camera frames and task results between PyRUA and a coding agent. In RoboDojo and RoboColiseum Season II, the simulator can run complete Python statements while the model is still responding.
+  zh: Skydive 网关在 PyRUA 与编程智能体之间传递相机画面和任务结果。在 RoboDojo 和 RoboColiseum 第二季仿真中，模型还在输出时，模拟器就能执行已写完的 Python 语句。
+environment: [simulation]
+evidence:
+  instructions: https://github.com/HexaFuture/HexaShell/blob/36986f401a055fb7d73adb23172b2e8aa42878df/docs/board_zh.md#pyrua-skydive-网关

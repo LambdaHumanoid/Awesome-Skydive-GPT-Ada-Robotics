@@ -1,0 +1,20 @@
+kind: project
+systems: [skydive]
+name: RUA Lab · Panda joystick control
+name_zh: RUA Lab · 摇杆控制 Panda 机械臂
+author: daboji11
+url: https://github.com/daboji11/rua-lab
+added: 2026-12-24
+description:
+  en: Skydive uses an on-screen joystick to push a block within 12 mm of a target and swing a gate past 70° in MuJoCo. The moving-target and stacking clips use Astra 6.3 with Python.
+  zh: Skydive 在 MuJoCo 中用屏幕摇杆控制 Panda，任务是将方块推到距目标中心 12 毫米以内，以及将小门推开超过 70°。追踪移动目标和堆叠演示由 Astra 6.3 用 Python 完成。
+image: https://raw.githubusercontent.com/daboji11/rua-lab/fe2ca5f92fcd913f5a9de33b00a36039cd325730/media/gifs/Precision-Push-Skydive.gif
+environment: [simulation]
+embodiment: [single-arm]
+tasks: [manipulation]
+platforms: [mujoco, browser]
+controls: [gui]
+evidence:
+  demonstrated: https://github.com/daboji11/rua-lab/tree/fe2ca5f92fcd913f5a9de33b00a36039cd325730/media/joystick
+links:
+  preview: https://github.com/daboji11/rua-lab/blob/fe2ca5f92fcd913f5a9de33b00a36039cd325730/media/gifs/Precision-Push-Skydive.gif

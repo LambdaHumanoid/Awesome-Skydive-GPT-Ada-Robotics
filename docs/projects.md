@@ -2,6 +2,16 @@
 
 [Back to Top 10](../README.md) · [返回中文榜单](../README.zh-CN.md) · [Setup / 环境准备](start.md)
 
+## rua-lab
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [RUA Lab · Panda joystick control](https://github.com/daboji11/rua-lab)
+
+Skydive uses an on-screen joystick to push a block within 12 mm of a target and swing a gate past 70° in MuJoCo. The moving-target and stacking clips use Astra 6.3 with Python. / Skydive 在 MuJoCo 中用屏幕摇杆控制 Panda，任务是将方块推到距目标中心 12 毫米以内，以及将小门推开超过 70°。追踪移动目标和堆叠演示由 Astra 6.3 用 Python 完成。
+
+[![RUA Lab · Panda joystick control](../assets/thumbnails/rua-lab.jpg)](https://github.com/daboji11/rua-lab)
+
+[Preview / 原图](https://github.com/daboji11/rua-lab/blob/fe2ca5f92fcd913f5a9de33b00a36039cd325730/media/gifs/Precision-Push-Skydive.gif)
+
 ## skyarm
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [SkyArm · Two NERO arms sort parcels into three lanes](https://github.com/a1exsun/skyarm)

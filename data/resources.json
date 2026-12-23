@@ -1,5 +1,112 @@
 [
   {
+    "kind": "tool",
+    "systems": [
+      "skydive"
+    ],
+    "name": "HexaShell · PyRUA gateway",
+    "name_zh": "HexaShell · PyRUA 网关",
+    "author": "HexaFuture",
+    "url": "https://github.com/HexaFuture/HexaShell",
+    "added": "2026-12-24",
+    "description": {
+      "en": "The Skydive gateway passes camera frames and task results between PyRUA and a coding agent. In RoboDojo and RoboColiseum Season II, the simulator can run complete Python statements while the model is still responding.",
+      "zh": "Skydive 网关在 PyRUA 与编程智能体之间传递相机画面和任务结果。在 RoboDojo 和 RoboColiseum 第二季仿真中，模型还在输出时，模拟器就能执行已写完的 Python 语句。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "evidence": {
+      "instructions": "https://github.com/HexaFuture/HexaShell/blob/36986f401a055fb7d73adb23172b2e8aa42878df/docs/board_zh.md#pyrua-skydive-网关"
+    },
+    "id": "hexashell",
+    "source": "resources/hexashell.yaml",
+    "source_platform": "GitHub",
+    "category": "building",
+    "en": "The Skydive gateway passes camera frames and task results between PyRUA and a coding agent. In RoboDojo and RoboColiseum Season II, the simulator can run complete Python statements while the model is still responding.",
+    "zh": "Skydive 网关在 PyRUA 与编程智能体之间传递相机画面和任务结果。在 RoboDojo 和 RoboColiseum 第二季仿真中，模型还在输出时，模拟器就能执行已写完的 Python 语句。"
+  },
+  {
+    "kind": "project",
+    "systems": [
+      "skydive"
+    ],
+    "name": "RUA Lab · Panda joystick control",
+    "name_zh": "RUA Lab · 摇杆控制 Panda 机械臂",
+    "author": "daboji11",
+    "url": "https://github.com/daboji11/rua-lab",
+    "added": "2026-12-24",
+    "description": {
+      "en": "Skydive uses an on-screen joystick to push a block within 12 mm of a target and swing a gate past 70° in MuJoCo. The moving-target and stacking clips use Astra 6.3 with Python.",
+      "zh": "Skydive 在 MuJoCo 中用屏幕摇杆控制 Panda，任务是将方块推到距目标中心 12 毫米以内，以及将小门推开超过 70°。追踪移动目标和堆叠演示由 Astra 6.3 用 Python 完成。"
+    },
+    "image": "https://raw.githubusercontent.com/daboji11/rua-lab/fe2ca5f92fcd913f5a9de33b00a36039cd325730/media/gifs/Precision-Push-Skydive.gif",
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "mujoco",
+      "browser"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "evidence": {
+      "demonstrated": "https://github.com/daboji11/rua-lab/tree/fe2ca5f92fcd913f5a9de33b00a36039cd325730/media/joystick"
+    },
+    "links": {
+      "preview": "https://github.com/daboji11/rua-lab/blob/fe2ca5f92fcd913f5a9de33b00a36039cd325730/media/gifs/Precision-Push-Skydive.gif"
+    },
+    "thumbnail": "assets/thumbnails/rua-lab.jpg",
+    "id": "rua-lab",
+    "source": "projects/rua-lab/project.yaml",
+    "source_platform": "GitHub",
+    "category": "simulation",
+    "en": "Skydive uses an on-screen joystick to push a block within 12 mm of a target and swing a gate past 70° in MuJoCo. The moving-target and stacking clips use Astra 6.3 with Python.",
+    "zh": "Skydive 在 MuJoCo 中用屏幕摇杆控制 Panda，任务是将方块推到距目标中心 12 毫米以内，以及将小门推开超过 70°。追踪移动目标和堆叠演示由 Astra 6.3 用 Python 完成。"
+  },
+  {
+    "kind": "prompt",
+    "systems": [
+      "skydive"
+    ],
+    "name": "Explore a two-handed box lift with TienKung 3.0",
+    "name_zh": "天工 3.0 双手搬箱探索",
+    "author": "BIT-GUAN",
+    "url": "https://github.com/BIT-GUAN/tienkung-playground/blob/cd3017e22b06f003d87d0d4a2c03ba1d763ff452/index.html#L47",
+    "image": "https://raw.githubusercontent.com/BIT-GUAN/tienkung-playground/cd3017e22b06f003d87d0d4a2c03ba1d763ff452/media/lift15.jpg",
+    "added": "2026-12-24",
+    "description": {
+      "en": "Ask Skydive to try lifting a box with two O6 hands in browser-based MuJoCo. Check displacement, forces on both hands and table reaction after each pause. Stop after three rounds or 15 minutes.",
+      "zh": "让 Skydive 通过浏览器里的 MuJoCo 控件，用两只 O6 灵巧手尝试搬箱。每次暂停后查看位移、双手受力和桌面反力，最多尝试三轮或 15 分钟。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "evidence": {
+      "instructions": "https://bit-guan.github.io/tienkung-playground/#agent"
+    },
+    "thumbnail": "assets/thumbnails/tienkung-box.jpg",
+    "id": "tienkung-box",
+    "source": "prompts/tienkung-box.yaml",
+    "source_platform": "GitHub",
+    "category": "prompt",
+    "en": "Ask Skydive to try lifting a box with two O6 hands in browser-based MuJoCo. Check displacement, forces on both hands and table reaction after each pause. Stop after three rounds or 15 minutes.",
+    "zh": "让 Skydive 通过浏览器里的 MuJoCo 控件，用两只 O6 灵巧手尝试搬箱。每次暂停后查看位移、双手受力和桌面反力，最多尝试三轮或 15 分钟。"
+  },
+  {
     "kind": "video",
     "systems": [
       "skydive"

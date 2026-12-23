@@ -49,6 +49,51 @@
     "systems": [
       "skydive"
     ],
+    "name": "Skydive teleoperates a robot arm to collect demonstration data",
+    "name_zh": "Skydive 通过图形面板遥操作机械臂采集数据",
+    "author": "cos sin",
+    "url": "https://www.xiaohongshu.com/explore/6b2bd6c7000000001203a9ad",
+    "added": "2026-12-23",
+    "indexed_at": "2026-12-23T22:26:45+08:00",
+    "frame": {
+      "at": "00:44"
+    },
+    "description": {
+      "en": "At 00:44, a physical arm holds a yellow object above a pink plate while the control panel shows two camera views. The author reports that collecting one demonstration with Skydive takes about two minutes, ten times as long as manual collection.",
+      "zh": "00:44，真机机械臂将黄色物体举到粉色盘子上方，控制面板同步显示两路相机画面。作者报告，使用 Skydive 采集一条演示约需两分钟，耗时约为人工采集的十倍。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "grasping",
+      "manipulation"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "supervision": "The author does not specify whether a person intervened during the recording.",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b2bd6c7000000001203a9ad"
+    },
+    "image": "assets/frames/cossin-arm-data.jpg",
+    "thumbnail": "assets/thumbnails/cossin-arm-data.jpg",
+    "id": "cossin-arm-data",
+    "source": "videos/cossin-arm-data.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "At 00:44, a physical arm holds a yellow object above a pink plate while the control panel shows two camera views. The author reports that collecting one demonstration with Skydive takes about two minutes, ten times as long as manual collection.",
+    "zh": "00:44，真机机械臂将黄色物体举到粉色盘子上方，控制面板同步显示两路相机画面。作者报告，使用 Skydive 采集一条演示约需两分钟，耗时约为人工采集的十倍。"
+  },
+  {
+    "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive drives a mobile base and guides an arm toward a bottle",
     "name_zh": "Skydive 操控移动底盘和机械臂抓取桌边的瓶子",
     "author": "dli1988",

@@ -1,0 +1,19 @@
+kind: video
+systems: [skydive]
+name: Skydive drives a Jackal rover past a traffic cone
+name_zh: Skydive 控制 Jackal 小车从路锥旁驶过
+author: 无语
+url: https://www.xiaohongshu.com/explore/6b2d3bf1000000000f02ab4e
+added: 2026-12-25
+indexed_at: "2026-12-25T01:05:05+08:00"
+frame: {at: "00:54"}
+description:
+  en: The author credits Skydive with driving a real Jackal past a cone in the lab. At 00:54 the rover and its camera, depth and point cloud views appear together. A gamepad is visible, but the clip does not establish whether anyone took over.
+  zh: 作者用 Skydive 控制 Jackal 真机在实验室内驶过路锥。00:54 可同时看到小车、相机画面、深度图和点云。现场有手柄，无法确认途中是否有人接管。
+environment: [hardware]
+embodiment: [mobile-robot]
+tasks: [navigation]
+controls: [gui]
+supervision: A gamepad is visible. The author does not specify whether a person intervened.
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b2d3bf1000000000f02ab4e

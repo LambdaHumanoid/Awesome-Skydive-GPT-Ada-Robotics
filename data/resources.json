@@ -1,5 +1,49 @@
 [
   {
+    "kind": "video",
+    "systems": [
+      "skydive"
+    ],
+    "name": "Skydive drives a Jackal rover past a traffic cone",
+    "name_zh": "Skydive 控制 Jackal 小车从路锥旁驶过",
+    "author": "无语",
+    "url": "https://www.xiaohongshu.com/explore/6b2d3bf1000000000f02ab4e",
+    "added": "2026-12-25",
+    "indexed_at": "2026-12-25T01:05:05+08:00",
+    "frame": {
+      "at": "00:54"
+    },
+    "description": {
+      "en": "The author credits Skydive with driving a real Jackal past a cone in the lab. At 00:54 the rover and its camera, depth and point cloud views appear together. A gamepad is visible, but the clip does not establish whether anyone took over.",
+      "zh": "作者用 Skydive 控制 Jackal 真机在实验室内驶过路锥。00:54 可同时看到小车、相机画面、深度图和点云。现场有手柄，无法确认途中是否有人接管。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "mobile-robot"
+    ],
+    "tasks": [
+      "navigation"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "supervision": "A gamepad is visible. The author does not specify whether a person intervened.",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b2d3bf1000000000f02ab4e"
+    },
+    "image": "assets/frames/jackal-cone.jpg",
+    "thumbnail": "assets/thumbnails/jackal-cone.jpg",
+    "id": "jackal-cone",
+    "source": "videos/jackal-cone.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "The author credits Skydive with driving a real Jackal past a cone in the lab. At 00:54 the rover and its camera, depth and point cloud views appear together. A gamepad is visible, but the clip does not establish whether anyone took over.",
+    "zh": "作者用 Skydive 控制 Jackal 真机在实验室内驶过路锥。00:54 可同时看到小车、相机画面、深度图和点云。现场有手柄，无法确认途中是否有人接管。"
+  },
+  {
     "kind": "failure",
     "systems": [
       "skydive"
@@ -686,10 +730,10 @@
     "systems": [
       "skydive"
     ],
-    "name": "Go2-MiniSkyDive · Browser console for a Go2 quadruped",
-    "name_zh": "Go2-MiniSkyDive · Go2 四足机器人网页控制台",
+    "name": "Go2-SkyDive · Browser console for a Go2 quadruped",
+    "name_zh": "Go2-SkyDive · Go2 四足机器人网页控制台",
     "author": "JingrongZheng",
-    "url": "https://github.com/JingrongZheng/Go2-MiniSkyDive",
+    "url": "https://github.com/JingrongZheng/Go2-SkyDive",
     "added": "2026-12-23",
     "description": {
       "en": "The console shows a camera view and a local map. One set of Skydive instructions now covers both the warehouse simulator and the separately deployed hardware bridge. A physical run with Skydive remains unverified.",
@@ -709,7 +753,10 @@
       "gui"
     ],
     "evidence": {
-      "instructions": "https://github.com/JingrongZheng/Go2-MiniSkyDive/blob/6dfdd9b47983429ad64ffc8ff03e34075113b1ea/docs/MINISKYDIVE_PROMPT.md"
+      "instructions": "https://github.com/JingrongZheng/Go2-SkyDive/blob/c695810fc4a9fcadcffcb9a2765d970a404f437e/docs/prompts.md#option-2-official-skydive"
+    },
+    "links": {
+      "preview": "https://github.com/JingrongZheng/Go2-SkyDive/blob/c695810fc4a9fcadcffcb9a2765d970a404f437e/docs/assets/preview.png"
     },
     "id": "go2-miniskydive",
     "source": "resources/go2-miniskydive.yaml",
@@ -947,8 +994,8 @@
     "url": "https://github.com/portpowered/Wifedive/tree/main/crates/skydive-roborock",
     "added": "2026-12-23",
     "description": {
-      "en": "WifeDive 0.9.0 ships a command-line interface for simulated and real Roborock vacuums. In earlier hardware trials via Azure and Port OS, a 404 blocked the first run and a person sent the robot home after 19 moves in the second. With a revised prompt, Skydive covered 13 m in 39 moves across three rooms and triggered automatic docking at 180 seconds.",
-      "zh": "WifeDive 0.9.0 的独立命令行工具可切换石头扫地机器人仿真与真机。此前通过 Azure 和 Port OS 进行真机测试时，首次因 HTTP 404 无法移动，第二次执行 19 个动作后由人指令返航。修改提示后，Skydive 在三个房间执行 39 个动作，累计前进 13 米，第 180 秒按下返航键，机器人自行回充。"
+      "en": "WifeDive 0.9.0 controls simulated and real Roborock vacuums. A 404 blocked trial one. A person sent the vacuum home after 19 moves in trial two. With a revised prompt, Skydive covered 13 m in 39 moves across three rooms and requested docking at 180 seconds. Later Droid Runner tests used mocks to check human takeover during docking.",
+      "zh": "WifeDive 0.9.0 的独立命令行工具可切换石头扫地机器人仿真与真机。此前通过 Azure 和 Port OS 进行真机测试时，首次因 HTTP 404 无法移动，第二次执行 19 个动作后由人指令返航。修改提示后，Skydive 在三个房间执行 39 个动作，累计前进 13 米，第 180 秒按下返航键，机器人自行回充。后续开发版用模拟设备测试了返航途中人工接管时的停车逻辑。"
     },
     "environment": [
       "hardware",
@@ -964,14 +1011,15 @@
     "supervision": "A human initiated the return on run two and revised the prompt before run three.",
     "links": {
       "code": "https://github.com/portpowered/Wifedive/tree/43f08b0f82c8c8e9b956b9c13f83426885f4a1c5/crates/skydive-roborock",
-      "protocol": "https://github.com/portpowered/Wifedive/blob/43f08b0f82c8c8e9b956b9c13f83426885f4a1c5/docs/guides/wifedive-quickstart.md#more-applications"
+      "protocol": "https://github.com/portpowered/Wifedive/blob/43f08b0f82c8c8e9b956b9c13f83426885f4a1c5/docs/guides/wifedive-quickstart.md#more-applications",
+      "post": "https://github.com/portpowered/Wifedive/commit/10305206dd25a579161411696bace84e3a92d0e8"
     },
     "id": "skydive-roborock",
     "source": "resources/skydive-roborock.yaml",
     "source_platform": "GitHub",
     "category": "building",
-    "en": "WifeDive 0.9.0 ships a command-line interface for simulated and real Roborock vacuums. In earlier hardware trials via Azure and Port OS, a 404 blocked the first run and a person sent the robot home after 19 moves in the second. With a revised prompt, Skydive covered 13 m in 39 moves across three rooms and triggered automatic docking at 180 seconds.",
-    "zh": "WifeDive 0.9.0 的独立命令行工具可切换石头扫地机器人仿真与真机。此前通过 Azure 和 Port OS 进行真机测试时，首次因 HTTP 404 无法移动，第二次执行 19 个动作后由人指令返航。修改提示后，Skydive 在三个房间执行 39 个动作，累计前进 13 米，第 180 秒按下返航键，机器人自行回充。"
+    "en": "WifeDive 0.9.0 controls simulated and real Roborock vacuums. A 404 blocked trial one. A person sent the vacuum home after 19 moves in trial two. With a revised prompt, Skydive covered 13 m in 39 moves across three rooms and requested docking at 180 seconds. Later Droid Runner tests used mocks to check human takeover during docking.",
+    "zh": "WifeDive 0.9.0 的独立命令行工具可切换石头扫地机器人仿真与真机。此前通过 Azure 和 Port OS 进行真机测试时，首次因 HTTP 404 无法移动，第二次执行 19 个动作后由人指令返航。修改提示后，Skydive 在三个房间执行 39 个动作，累计前进 13 米，第 180 秒按下返航键，机器人自行回充。后续开发版用模拟设备测试了返航途中人工接管时的停车逻辑。"
   },
   {
     "kind": "paper",

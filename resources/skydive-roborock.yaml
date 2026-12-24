@@ -6,8 +6,8 @@ author: AndreasAbdi
 url: https://github.com/portpowered/Wifedive/tree/main/crates/skydive-roborock
 added: 2026-12-23
 description:
-  en: WifeDive 0.9.0 ships a command-line interface for simulated and real Roborock vacuums. In earlier hardware trials via Azure and Port OS, a 404 blocked the first run and a person sent the robot home after 19 moves in the second. With a revised prompt, Skydive covered 13 m in 39 moves across three rooms and triggered automatic docking at 180 seconds.
-  zh: WifeDive 0.9.0 的独立命令行工具可切换石头扫地机器人仿真与真机。此前通过 Azure 和 Port OS 进行真机测试时，首次因 HTTP 404 无法移动，第二次执行 19 个动作后由人指令返航。修改提示后，Skydive 在三个房间执行 39 个动作，累计前进 13 米，第 180 秒按下返航键，机器人自行回充。
+  en: WifeDive 0.9.0 controls simulated and real Roborock vacuums. A 404 blocked trial one. A person sent the vacuum home after 19 moves in trial two. With a revised prompt, Skydive covered 13 m in 39 moves across three rooms and requested docking at 180 seconds. Later Droid Runner tests used mocks to check human takeover during docking.
+  zh: WifeDive 0.9.0 的独立命令行工具可切换石头扫地机器人仿真与真机。此前通过 Azure 和 Port OS 进行真机测试时，首次因 HTTP 404 无法移动，第二次执行 19 个动作后由人指令返航。修改提示后，Skydive 在三个房间执行 39 个动作，累计前进 13 米，第 180 秒按下返航键，机器人自行回充。后续开发版用模拟设备测试了返航途中人工接管时的停车逻辑。
 environment: [hardware, simulation]
 tasks: [navigation]
 evidence:
@@ -17,3 +17,4 @@ supervision: A human initiated the return on run two and revised the prompt befo
 links:
   code: https://github.com/portpowered/Wifedive/tree/43f08b0f82c8c8e9b956b9c13f83426885f4a1c5/crates/skydive-roborock
   protocol: https://github.com/portpowered/Wifedive/blob/43f08b0f82c8c8e9b956b9c13f83426885f4a1c5/docs/guides/wifedive-quickstart.md#more-applications
+  post: https://github.com/portpowered/Wifedive/commit/10305206dd25a579161411696bace84e3a92d0e8

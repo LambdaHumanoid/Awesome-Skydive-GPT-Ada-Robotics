@@ -1,0 +1,19 @@
+kind: video
+systems: [skydive]
+name: Skydive types commands for two LinkerHand O6 hands
+name_zh: Skydive 键入指令控制双臂 O6 灵巧手
+author: 学韬的机器人小站
+url: https://www.xiaohongshu.com/explore/6b2c765000000000040189ae
+added: 2026-12-24
+indexed_at: "2026-12-24T14:30:18+08:00"
+frame: {at: "00:08"}
+description:
+  en: At 00:08, the left hand holds a soda bottle beside a pink plate. The author reports that Skydive retried pulling a tissue and explored six finger settings to grasp a teapot and scissors without a preset grip command.
+  zh: 00:08，左手在粉色盘子旁握住可乐瓶。作者报告，Skydive 多次尝试抽纸巾，还在没有预设抓握指令时，直接调节六个手指控制参数，探索抓取茶壶和剪刀的手势。
+environment: [hardware]
+embodiment: [dual-arm, dexterous-hand]
+tasks: [grasping, manipulation]
+controls: [keyboard, gui]
+supervision: The author provided the command interface and did not specify whether anyone intervened during the trials.
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b2c765000000000040189ae

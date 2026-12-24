@@ -3,14 +3,14 @@ systems: [skydive]
 name: Explore a two-handed box lift with TienKung 3.0
 name_zh: 天工 3.0 双手搬箱探索
 author: BIT-GUAN
-url: https://github.com/BIT-GUAN/tienkung-playground/blob/cd3017e22b06f003d87d0d4a2c03ba1d763ff452/index.html#L47
+url: https://github.com/BIT-GUAN/tienkung-playground/blob/3af43a20f396646883edf79a2cc6937d5a1cb0a1/sim/v2/lab.js#L35
 image: https://raw.githubusercontent.com/BIT-GUAN/tienkung-playground/cd3017e22b06f003d87d0d4a2c03ba1d763ff452/media/lift15.jpg
 added: 2026-12-24
 description:
-  en: Ask Skydive to try lifting a box with two O6 hands in browser-based MuJoCo. Check displacement, forces on both hands and table reaction after each pause. Stop after three rounds or 15 minutes.
-  zh: 让 Skydive 通过浏览器里的 MuJoCo 控件，用两只 O6 灵巧手尝试搬箱。每次暂停后查看位移、双手受力和桌面反力，最多尝试三轮或 15 分钟。
+  en: Choose one of seven MuJoCo scenarios, from a stable hold to lifting an off-center box with two O6 hands. Ask Skydive to check wrist forces, finger contacts and box motion after each step. Stop at three rounds, ten minutes or a safety stop.
+  zh: 在 MuJoCo 的七个场景中选择一项，从稳定夹持到双手协同搬起偏置箱。让 Skydive 每步检查腕力、手指接触和箱体位移。达到三轮、十分钟或触发保护时停止。
 environment: [simulation]
 tasks: [manipulation]
 controls: [gui]
 evidence:
-  instructions: https://bit-guan.github.io/tienkung-playground/#agent
+  instructions: https://bit-guan.github.io/tienkung-playground/sim/v2/

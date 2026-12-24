@@ -1,0 +1,19 @@
+kind: video
+systems: [skydive]
+name: OpenArmX retries a block grasp after a drop
+name_zh: OpenArmX 抓取方块滑落后调整夹爪重试
+author: ORIBOT原初智能R＆D
+url: https://www.xiaohongshu.com/explore/6b2c8349000000002a011aea
+added: 2026-12-24
+indexed_at: "2026-12-24T14:30:18+08:00"
+frame: {at: "00:17"}
+description:
+  en: A block slips from the gripper and the next attempt also misses at 00:17. ORIBOT reports that Skydive checks the camera feedback and adjusts the grasp position and angle between attempts.
+  zh: 方块从夹爪中滑落，00:17 再次抓取仍未成功。ORIBOT 介绍，Skydive 会根据相机画面判断抓取结果，再调整夹爪的位置和角度重试。
+environment: [hardware]
+embodiment: [dual-arm]
+tasks: [grasping]
+controls: [gui]
+supervision: ORIBOT describes autonomous retries. The author does not specify whether a person gave additional prompts.
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b2c8349000000002a011aea

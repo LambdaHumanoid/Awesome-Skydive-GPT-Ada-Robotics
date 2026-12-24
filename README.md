@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b2ce8b6000000000902d792"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798108367/elapsed.svg" alt="Last check 2026-12-24 18:32:47 UTC+8" title="2026-12-24 18:32:47 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b2ce8b6000000000902d792"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798115640/elapsed.svg" alt="Last check 2026-12-24 20:34:00 UTC+8" title="2026-12-24 20:34:00 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b2ce8b6000000000902d792">Skydive pauses near a joint limit while reaching for a bottle</a></b>
 
 **294 community projects and demos**　·　Currently checking for new posts **every 2 hours**
@@ -678,7 +678,7 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
   Browse papers and open-source projects on robot-use agents. The AeroDive and DexSkydive entries link to research on how Skydive pilots a drone and controls a dexterous hand.
 
 - **[DexSkydive · Unitree H2 drawer control with two Sharpa Wave hands](https://github.com/wxx7777/dex-skydive)**　`GitHub`<br>
-  The simulator provides a Skydive prompt and accepts arm commands from an agent or a person. In the drawer demo, the left hand opens the drawer and the right grasps a cube using RGB-D data. The author does not specify who steered the arms.
+  The simulator provides a Skydive prompt and accepts arm commands from an agent or a person. Onboard and third-person views show the left hand opening a drawer, the right grasping a cube using RGB-D data and the left closing the drawer. The author does not specify who steered the arms.
 
 - **[Duck Bridge · Timed movements for MicroDuck on macOS](https://github.com/dslmd/microduck-mac-control)**　`GitHub`<br>
   Skydive can click a button or press a key on a local web panel to move MicroDuck for a set duration. The panel supports simulation, offline practice and a physical robot. The author notes that pressing STOP sets velocity to zero but lets a skill already in progress finish.
@@ -711,7 +711,7 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
   Skydive can use camera views and keys to move a Panda arm in MuJoCo. A human can take over. The demo uses a simulated agent. In separate flask and cylinder trials, the author reports 6 of 6 successes for GPT-6.3 Astra with guidance cards that unlock a force-control skill and 5 of 6 without them.
 
 - **[RealWorldClaw · SkydiveBridge](https://github.com/brianzhibo-design/RealWorldClaw/tree/main/software/rust-pilot)**　`GitHub`<br>
-  SkydiveBridge maps keystrokes to the simulated RWC-H1A and flags stale readings. A separate virtual bench simulates Feetech STS3215 and STS3250 servo motion, telemetry and gravity drop when torque is disabled. The team has not assembled the robot.
+  SkydiveBridge maps keystrokes to the simulated RWC-H1A and flags stale readings. A separate virtual bench simulates Feetech STS3215 and STS3250 servo motion, telemetry and gravity drop when torque is disabled. The v0.3.0 preview adds a virtual SO-101 bench. The prebuilt packages support simulation only.
 
 - **[Skydive prompts for an RM65 arm and SG100 hand](https://github.com/voltyyyyyy/RUAinterfacesg100)**　`GitHub`<br>
   The guide gives separate Skydive prompts for simulation and hardware. The dashboard now lets users move individual RM65 joints and SG100 fingers and view D405 depth in millimeters alongside color video. The author has yet to verify operation and calibration on the target hardware.

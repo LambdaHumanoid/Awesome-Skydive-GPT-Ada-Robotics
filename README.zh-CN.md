@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b2ce8b6000000000902d792"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1798108367/elapsed.svg" alt="上次巡检 2026-12-24 18:32:47 UTC+8" title="2026-12-24 18:32:47 UTC+8" width="440"></a>
+<a href="https://www.xiaohongshu.com/explore/6b2ce8b6000000000902d792"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1798115640/elapsed.svg" alt="上次巡检 2026-12-24 20:34:00 UTC+8" title="2026-12-24 20:34:00 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b2ce8b6000000000902d792">星炽机器人伸手取水，Skydive 在接近关节限位时暂停</a></b>
@@ -681,7 +681,7 @@
   按研究方向查找机器人操作智能体的论文和开源项目，其中 AeroDive 和 DexSkydive 两项工作分别介绍 Skydive 如何驾驶仿真无人机和控制灵巧手。
 
 - **[DexSkydive · 宇树 H2 双手整理抽屉仿真控制台](https://github.com/wxx7777/dex-skydive)**　`GitHub`<br>
-  控制台提供 Skydive 提示词，智能体和人都能操控双臂。仿真演示中，左手拉开抽屉，右手利用彩色和深度图像抓取方块。作者未说明演示中由谁操控双臂。
+  控制台提供 Skydive 提示词，智能体和人都能操控双臂。机载和第三人称视角展示了同一次仿真操作。左手拉开抽屉，右手利用彩色和深度图像抓取方块，随后左手关上抽屉。作者未说明演示中由谁操控双臂。
 
 - **[Duck Bridge · 在 macOS 上控制 MicroDuck 的动作时长](https://github.com/dslmd/microduck-mac-control)**　`GitHub`<br>
   Skydive 可在本地网页面板上点击按钮或按键，让 MicroDuck 按预设时长移动。面板支持仿真、离线练习和连接真机。作者说明，按下 STOP 会将速度归零，但已开始的技能动作仍会执行完毕。
@@ -714,7 +714,7 @@
   Skydive 可通过相机画面和按键操控 MuJoCo 中的 Panda 机械臂，支持人工接管。演示使用模拟智能体。作者另用 GPT-6.3 Astra 抓放易碎烧瓶和圆柱，加载经验卡解锁控力技能后 6 次均成功，未加载时 6 次中成功 5 次。
 
 - **[RealWorldClaw · Skydive 桌面控制接口](https://github.com/brianzhibo-design/RealWorldClaw/tree/main/software/rust-pilot)**　`GitHub`<br>
-  SkydiveBridge 将按键映射为仿真 RWC-H1A 的动作，并提示传感器读数过期。独立的虚拟测试台可模拟飞特 STS3215 和 STS3250 舵机的运动、遥测和关闭扭矩后的重力下落。团队尚未组装真机。
+  SkydiveBridge 将按键映射为仿真 RWC-H1A 的动作，并提示传感器读数过期。独立的虚拟测试台可模拟飞特 STS3215 和 STS3250 舵机的运动、遥测和关闭扭矩后的重力下落。v0.3.0 预发布版新增 SO-101 虚拟测试台，预编译包仅支持仿真。
 
 - **[RM65 机械臂与 SG100 灵巧手的 Skydive 操作提示词](https://github.com/voltyyyyyy/RUAinterfacesg100)**　`GitHub`<br>
   指南分别提供仿真和真机的 Skydive 提示词。控制台现可单独调节 RM65 关节和 SG100 手指，并在彩色视频旁以毫米显示 D405 深度。作者尚未在目标设备上验证运行和标定效果。

@@ -1161,8 +1161,8 @@
     "url": "https://github.com/wxx7777/dex-skydive",
     "added": "2026-12-22",
     "description": {
-      "en": "The simulator provides a Skydive prompt and accepts arm commands from an agent or a person. In the drawer demo, the left hand opens the drawer and the right grasps a cube using RGB-D data. The author does not specify who steered the arms.",
-      "zh": "控制台提供 Skydive 提示词，智能体和人都能操控双臂。仿真演示中，左手拉开抽屉，右手利用彩色和深度图像抓取方块。作者未说明演示中由谁操控双臂。"
+      "en": "The simulator provides a Skydive prompt and accepts arm commands from an agent or a person. Onboard and third-person views show the left hand opening a drawer, the right grasping a cube using RGB-D data and the left closing the drawer. The author does not specify who steered the arms.",
+      "zh": "控制台提供 Skydive 提示词，智能体和人都能操控双臂。机载和第三人称视角展示了同一次仿真操作。左手拉开抽屉，右手利用彩色和深度图像抓取方块，随后左手关上抽屉。作者未说明演示中由谁操控双臂。"
     },
     "environment": [
       "simulation"
@@ -1186,18 +1186,19 @@
       "gui"
     ],
     "evidence": {
-      "related": "https://github.com/wxx7777/dex-skydive/blob/0b00421ad52fc25f598bd2fd32e269dad9620065/README.md"
+      "related": "https://github.com/wxx7777/dex-skydive/blob/964487febfcee269f67fd6033020033e5fb1e78e/README.md"
     },
     "links": {
       "demo": "https://github.com/wxx7777/dex-skydive/releases/tag/v0.1.0",
-      "preview": "https://github.com/wxx7777/dex-skydive/blob/0b00421ad52fc25f598bd2fd32e269dad9620065/docs/assets/demo_bimanual_organizer.gif"
+      "preview": "https://github.com/wxx7777/dex-skydive/blob/0b00421ad52fc25f598bd2fd32e269dad9620065/docs/assets/demo_bimanual_organizer.gif",
+      "video": "https://github.com/wxx7777/dex-skydive/blob/964487febfcee269f67fd6033020033e5fb1e78e/docs/assets/demo_third_person.gif"
     },
     "id": "dex-skydive-h2",
     "source": "resources/dex-skydive-h2.yaml",
     "source_platform": "GitHub",
     "category": "building",
-    "en": "The simulator provides a Skydive prompt and accepts arm commands from an agent or a person. In the drawer demo, the left hand opens the drawer and the right grasps a cube using RGB-D data. The author does not specify who steered the arms.",
-    "zh": "控制台提供 Skydive 提示词，智能体和人都能操控双臂。仿真演示中，左手拉开抽屉，右手利用彩色和深度图像抓取方块。作者未说明演示中由谁操控双臂。"
+    "en": "The simulator provides a Skydive prompt and accepts arm commands from an agent or a person. Onboard and third-person views show the left hand opening a drawer, the right grasping a cube using RGB-D data and the left closing the drawer. The author does not specify who steered the arms.",
+    "zh": "控制台提供 Skydive 提示词，智能体和人都能操控双臂。机载和第三人称视角展示了同一次仿真操作。左手拉开抽屉，右手利用彩色和深度图像抓取方块，随后左手关上抽屉。作者未说明演示中由谁操控双臂。"
   },
   {
     "kind": "paper",
@@ -5395,8 +5396,8 @@
     "url": "https://github.com/brianzhibo-design/RealWorldClaw/tree/main/software/rust-pilot",
     "added": "2026-12-18",
     "description": {
-      "en": "SkydiveBridge maps keystrokes to the simulated RWC-H1A and flags stale readings. A separate virtual bench simulates Feetech STS3215 and STS3250 servo motion, telemetry and gravity drop when torque is disabled. The team has not assembled the robot.",
-      "zh": "SkydiveBridge 将按键映射为仿真 RWC-H1A 的动作，并提示传感器读数过期。独立的虚拟测试台可模拟飞特 STS3215 和 STS3250 舵机的运动、遥测和关闭扭矩后的重力下落。团队尚未组装真机。"
+      "en": "SkydiveBridge maps keystrokes to the simulated RWC-H1A and flags stale readings. A separate virtual bench simulates Feetech STS3215 and STS3250 servo motion, telemetry and gravity drop when torque is disabled. The v0.3.0 preview adds a virtual SO-101 bench. The prebuilt packages support simulation only.",
+      "zh": "SkydiveBridge 将按键映射为仿真 RWC-H1A 的动作，并提示传感器读数过期。独立的虚拟测试台可模拟飞特 STS3215 和 STS3250 舵机的运动、遥测和关闭扭矩后的重力下落。v0.3.0 预发布版新增 SO-101 虚拟测试台，预编译包仅支持仿真。"
     },
     "environment": [
       "simulation"
@@ -5409,14 +5410,15 @@
       "related": "https://github.com/brianzhibo-design/RealWorldClaw/blob/e3994e6a5cb01b28a58bc1f9452652ba22a348ee/software/rust-pilot/crates/rwc-brain/src/skydive.rs"
     },
     "links": {
-      "code": "https://github.com/brianzhibo-design/RealWorldClaw/blob/ed2d7deb53614df239f5564d3365471d4eda9c7a/software/rust-pilot/README.md"
+      "code": "https://github.com/brianzhibo-design/RealWorldClaw/blob/0e7419d2e24f9fee1319f0e863ab0ed29224e32a/software/rust-pilot/README.md",
+      "demo": "https://github.com/brianzhibo-design/RealWorldClaw/releases/tag/rust-pilot-v0.3.0"
     },
     "id": "rwc-pilot",
     "source": "resources/rwc-pilot.yaml",
     "source_platform": "GitHub",
     "category": "building",
-    "en": "SkydiveBridge maps keystrokes to the simulated RWC-H1A and flags stale readings. A separate virtual bench simulates Feetech STS3215 and STS3250 servo motion, telemetry and gravity drop when torque is disabled. The team has not assembled the robot.",
-    "zh": "SkydiveBridge 将按键映射为仿真 RWC-H1A 的动作，并提示传感器读数过期。独立的虚拟测试台可模拟飞特 STS3215 和 STS3250 舵机的运动、遥测和关闭扭矩后的重力下落。团队尚未组装真机。"
+    "en": "SkydiveBridge maps keystrokes to the simulated RWC-H1A and flags stale readings. A separate virtual bench simulates Feetech STS3215 and STS3250 servo motion, telemetry and gravity drop when torque is disabled. The v0.3.0 preview adds a virtual SO-101 bench. The prebuilt packages support simulation only.",
+    "zh": "SkydiveBridge 将按键映射为仿真 RWC-H1A 的动作，并提示传感器读数过期。独立的虚拟测试台可模拟飞特 STS3215 和 STS3250 舵机的运动、遥测和关闭扭矩后的重力下落。v0.3.0 预发布版新增 SO-101 虚拟测试台，预编译包仅支持仿真。"
   },
   {
     "kind": "guide",

@@ -5,11 +5,12 @@ author: brianzhibo-design
 url: https://github.com/brianzhibo-design/RealWorldClaw/tree/main/software/rust-pilot
 added: 2026-12-18
 description:
-  en: SkydiveBridge maps keystrokes to the simulated RWC-H1A and flags stale readings. A separate virtual bench simulates Feetech STS3215 and STS3250 servo motion, telemetry and gravity drop when torque is disabled. The team has not assembled the robot.
-  zh: SkydiveBridge 将按键映射为仿真 RWC-H1A 的动作，并提示传感器读数过期。独立的虚拟测试台可模拟飞特 STS3215 和 STS3250 舵机的运动、遥测和关闭扭矩后的重力下落。团队尚未组装真机。
+  en: SkydiveBridge maps keystrokes to the simulated RWC-H1A and flags stale readings. A separate virtual bench simulates Feetech STS3215 and STS3250 servo motion, telemetry and gravity drop when torque is disabled. The v0.3.0 preview adds a virtual SO-101 bench. The prebuilt packages support simulation only.
+  zh: SkydiveBridge 将按键映射为仿真 RWC-H1A 的动作，并提示传感器读数过期。独立的虚拟测试台可模拟飞特 STS3215 和 STS3250 舵机的运动、遥测和关闭扭矩后的重力下落。v0.3.0 预发布版新增 SO-101 虚拟测试台，预编译包仅支持仿真。
 environment: [simulation]
 controls: [keyboard, gui]
 evidence:
   related: https://github.com/brianzhibo-design/RealWorldClaw/blob/e3994e6a5cb01b28a58bc1f9452652ba22a348ee/software/rust-pilot/crates/rwc-brain/src/skydive.rs
 links:
-  code: https://github.com/brianzhibo-design/RealWorldClaw/blob/ed2d7deb53614df239f5564d3365471d4eda9c7a/software/rust-pilot/README.md
+  code: https://github.com/brianzhibo-design/RealWorldClaw/blob/0e7419d2e24f9fee1319f0e863ab0ed29224e32a/software/rust-pilot/README.md
+  demo: https://github.com/brianzhibo-design/RealWorldClaw/releases/tag/rust-pilot-v0.3.0

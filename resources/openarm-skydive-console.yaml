@@ -1,0 +1,18 @@
+kind: tool
+systems: [skydive]
+name: OpenArm Skydive Console
+name_zh: OpenArm 双臂控制台
+author: "999000000"
+url: https://github.com/999000000/openarm_skydive
+added: 2026-12-24
+description:
+  en: Skydive can switch between OpenArm v1.0 arms, inspect camera views and adjust the gripper position in a browser. The panel distinguishes a held object from an empty grasp or a slip. The guide documents setup without showing an autonomous task.
+  zh: Skydive 可在浏览器里切换 OpenArm v1.0 左右臂、查看相机画面并调整夹爪位置。面板区分夹住、夹空和滑落三种状态。指南介绍了配置过程，尚未展示自主完成任务的演示。
+environment: [hardware]
+embodiment: [dual-arm]
+controls: [gui]
+supervision: An operator configures the cameras, enables the arms and sets the observation pose.
+evidence:
+  instructions: https://github.com/999000000/openarm_skydive/blob/13b8216eb7969a969dc42355585df8c0efa61e8d/README.md
+links:
+  preview: https://github.com/999000000/openarm_skydive/blob/13b8216eb7969a969dc42355585df8c0efa61e8d/docs/console_ui.png

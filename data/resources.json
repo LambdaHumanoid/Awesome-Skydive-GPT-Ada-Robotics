@@ -129,6 +129,43 @@
     "zh": "00:08，左手在粉色盘子旁握住可乐瓶。作者报告，Skydive 多次尝试抽纸巾，还在没有预设抓握指令时，直接调节六个手指控制参数，探索抓取茶壶和剪刀的手势。"
   },
   {
+    "kind": "tool",
+    "systems": [
+      "skydive"
+    ],
+    "name": "OpenArm Skydive Console",
+    "name_zh": "OpenArm 双臂控制台",
+    "author": "999000000",
+    "url": "https://github.com/999000000/openarm_skydive",
+    "added": "2026-12-24",
+    "description": {
+      "en": "Skydive can switch between OpenArm v1.0 arms, inspect camera views and adjust the gripper position in a browser. The panel distinguishes a held object from an empty grasp or a slip. The guide documents setup without showing an autonomous task.",
+      "zh": "Skydive 可在浏览器里切换 OpenArm v1.0 左右臂、查看相机画面并调整夹爪位置。面板区分夹住、夹空和滑落三种状态。指南介绍了配置过程，尚未展示自主完成任务的演示。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "supervision": "An operator configures the cameras, enables the arms and sets the observation pose.",
+    "evidence": {
+      "instructions": "https://github.com/999000000/openarm_skydive/blob/13b8216eb7969a969dc42355585df8c0efa61e8d/README.md"
+    },
+    "links": {
+      "preview": "https://github.com/999000000/openarm_skydive/blob/13b8216eb7969a969dc42355585df8c0efa61e8d/docs/console_ui.png"
+    },
+    "id": "openarm-skydive-console",
+    "source": "resources/openarm-skydive-console.yaml",
+    "source_platform": "GitHub",
+    "category": "building",
+    "en": "Skydive can switch between OpenArm v1.0 arms, inspect camera views and adjust the gripper position in a browser. The panel distinguishes a held object from an empty grasp or a slip. The guide documents setup without showing an autonomous task.",
+    "zh": "Skydive 可在浏览器里切换 OpenArm v1.0 左右臂、查看相机画面并调整夹爪位置。面板区分夹住、夹空和滑落三种状态。指南介绍了配置过程，尚未展示自主完成任务的演示。"
+  },
+  {
     "kind": "video",
     "systems": [
       "skydive"
@@ -262,6 +299,44 @@
     "zh": "Skydive 在 MuJoCo 中用屏幕摇杆控制 Panda，任务是将方块推到距目标中心 12 毫米以内，以及将小门推开超过 70°。追踪移动目标和堆叠演示由 Astra 6.3 用 Python 完成。"
   },
   {
+    "kind": "tool",
+    "systems": [
+      "skydive"
+    ],
+    "name": "SO-101 Web Teleoperation",
+    "name_zh": "SO-101 网页遥操作与离线预演",
+    "author": "cnz-c",
+    "url": "https://github.com/cnz-c/Skydive-SO101-Web-Teleoperation",
+    "added": "2026-12-24",
+    "description": {
+      "en": "The SO-101 browser panel includes an offline exercise for Skydive to step forward, step back and report the position error. The author warns that continuous motion commands persisted during a hardware test after the remote video feed dropped.",
+      "zh": "SO-101 网页控制台提供 Skydive 离线练习，让它前进一步、退回一步并报告位置误差。作者提醒，在另一次真机测试中，远程画面中断后，控制台仍在发送连续运动指令。"
+    },
+    "environment": [
+      "simulation",
+      "hardware"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "supervision": "The Skydive exercise is offline only. The author cautions against unattended hardware use.",
+    "evidence": {
+      "instructions": "https://github.com/cnz-c/Skydive-SO101-Web-Teleoperation/blob/3376cdbe0c0634dbc49cf6a673dcc14b020e3c7c/README.md#L24-L28"
+    },
+    "links": {
+      "preview": "https://github.com/cnz-c/Skydive-SO101-Web-Teleoperation/blob/3376cdbe0c0634dbc49cf6a673dcc14b020e3c7c/docs/preview.png"
+    },
+    "id": "so101-web-teleop",
+    "source": "resources/so101-web-teleop.yaml",
+    "source_platform": "GitHub",
+    "category": "building",
+    "en": "The SO-101 browser panel includes an offline exercise for Skydive to step forward, step back and report the position error. The author warns that continuous motion commands persisted during a hardware test after the remote video feed dropped.",
+    "zh": "SO-101 网页控制台提供 Skydive 离线练习，让它前进一步、退回一步并报告位置误差。作者提醒，在另一次真机测试中，远程画面中断后，控制台仍在发送连续运动指令。"
+  },
+  {
     "kind": "prompt",
     "systems": [
       "skydive"
@@ -295,6 +370,57 @@
     "category": "prompt",
     "en": "Choose one of seven MuJoCo scenarios, from a stable hold to lifting an off-center box with two O6 hands. Ask Skydive to check wrist forces, finger contacts and box motion after each step. Stop at three rounds, ten minutes or a safety stop.",
     "zh": "在 MuJoCo 的七个场景中选择一项，从稳定夹持到双手协同搬起偏置箱。让 Skydive 每步检查腕力、手指接触和箱体位移。达到三轮、十分钟或触发保护时停止。"
+  },
+  {
+    "kind": "video",
+    "systems": [
+      "skydive"
+    ],
+    "name": "Skydive pauses near a joint limit while reaching for a bottle",
+    "name_zh": "星炽机器人伸手取水，Skydive 在接近关节限位时暂停",
+    "author": "星炽动力科技",
+    "url": "https://www.xiaohongshu.com/explore/6b2ce8b6000000000902d792",
+    "added": "2026-12-24",
+    "indexed_at": "2026-12-24T18:32:46+08:00",
+    "frame": {
+      "at": "00:17"
+    },
+    "description": {
+      "en": "At 00:17 the hand hovers above a water bottle. The team says Skydive paused 3 cm short of a joint limit and asked whether to move the base or adjust the arm. The operator asked it to bring the hand closer.",
+      "zh": "00:17，真机的手悬在水瓶上方。团队称，Skydive 在距关节限位还有 3 厘米时暂停，询问要移动底盘还是调整手臂姿态。操作员用语音提示让虎口再靠近瓶子。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "mobile-robot",
+      "dexterous-hand"
+    ],
+    "tasks": [
+      "grasping",
+      "manipulation"
+    ],
+    "controls": [
+      "gui",
+      "voice"
+    ],
+    "supervision": "A person gave spoken directions while Skydive operated the on-screen controls.",
+    "outcome": "partial",
+    "incident": {
+      "en": "The base turned only 0.7° and Skydive asked the operator to check for an obstruction. A completed lift is unconfirmed.",
+      "zh": "底盘只转动了 0.7°，Skydive 提示检查是否受阻。未确认水瓶被提起。"
+    },
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b2ce8b6000000000902d792"
+    },
+    "image": "assets/frames/xingchi-bottle.jpg",
+    "thumbnail": "assets/thumbnails/xingchi-bottle.jpg",
+    "id": "xingchi-bottle",
+    "source": "videos/xingchi-bottle.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "en": "At 00:17 the hand hovers above a water bottle. The team says Skydive paused 3 cm short of a joint limit and asked whether to move the base or adjust the arm. The operator asked it to bring the hand closer.",
+    "zh": "00:17，真机的手悬在水瓶上方。团队称，Skydive 在距关节限位还有 3 厘米时暂停，询问要移动底盘还是调整手臂姿态。操作员用语音提示让虎口再靠近瓶子。"
   },
   {
     "kind": "video",

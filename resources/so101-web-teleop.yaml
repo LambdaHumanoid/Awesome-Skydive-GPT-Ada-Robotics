@@ -1,0 +1,18 @@
+kind: tool
+systems: [skydive]
+name: SO-101 Web Teleoperation
+name_zh: SO-101 网页遥操作与离线预演
+author: cnz-c
+url: https://github.com/cnz-c/Skydive-SO101-Web-Teleoperation
+added: 2026-12-24
+description:
+  en: The SO-101 browser panel includes an offline exercise for Skydive to step forward, step back and report the position error. The author warns that continuous motion commands persisted during a hardware test after the remote video feed dropped.
+  zh: SO-101 网页控制台提供 Skydive 离线练习，让它前进一步、退回一步并报告位置误差。作者提醒，在另一次真机测试中，远程画面中断后，控制台仍在发送连续运动指令。
+environment: [simulation, hardware]
+embodiment: [single-arm]
+controls: [gui]
+supervision: The Skydive exercise is offline only. The author cautions against unattended hardware use.
+evidence:
+  instructions: https://github.com/cnz-c/Skydive-SO101-Web-Teleoperation/blob/3376cdbe0c0634dbc49cf6a673dcc14b020e3c7c/README.md#L24-L28
+links:
+  preview: https://github.com/cnz-c/Skydive-SO101-Web-Teleoperation/blob/3376cdbe0c0634dbc49cf6a673dcc14b020e3c7c/docs/preview.png

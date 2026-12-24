@@ -1,0 +1,23 @@
+kind: video
+systems: [skydive]
+name: Skydive pauses near a joint limit while reaching for a bottle
+name_zh: 星炽机器人伸手取水，Skydive 在接近关节限位时暂停
+author: 星炽动力科技
+url: https://www.xiaohongshu.com/explore/6b2ce8b6000000000902d792
+added: 2026-12-24
+indexed_at: "2026-12-24T18:32:46+08:00"
+frame: {at: "00:17"}
+description:
+  en: At 00:17 the hand hovers above a water bottle. The team says Skydive paused 3 cm short of a joint limit and asked whether to move the base or adjust the arm. The operator asked it to bring the hand closer.
+  zh: 00:17，真机的手悬在水瓶上方。团队称，Skydive 在距关节限位还有 3 厘米时暂停，询问要移动底盘还是调整手臂姿态。操作员用语音提示让虎口再靠近瓶子。
+environment: [hardware]
+embodiment: [mobile-robot, dexterous-hand]
+tasks: [grasping, manipulation]
+controls: [gui, voice]
+supervision: A person gave spoken directions while Skydive operated the on-screen controls.
+outcome: partial
+incident:
+  en: The base turned only 0.7° and Skydive asked the operator to check for an obstruction. A completed lift is unconfirmed.
+  zh: 底盘只转动了 0.7°，Skydive 提示检查是否受阻。未确认水瓶被提起。
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b2ce8b6000000000902d792

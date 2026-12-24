@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b2d3bf1000000000f02ab4e"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1798137789/elapsed.svg" alt="上次巡检 2026-12-25 02:43:09 UTC+8" title="2026-12-25 02:43:09 UTC+8" width="440"></a>
+<a href="https://www.xiaohongshu.com/explore/6b2d3bf1000000000f02ab4e"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1798144655/elapsed.svg" alt="上次巡检 2026-12-25 04:37:35 UTC+8" title="2026-12-25 04:37:35 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b2d3bf1000000000f02ab4e">Skydive 控制 Jackal 小车从路锥旁驶过</a></b>

@@ -727,8 +727,8 @@
     "url": "https://github.com/portpowered/Wifedive/tree/main/crates/skydive-roborock",
     "added": "2026-12-23",
     "description": {
-      "en": "Skydive drove a real Roborock via Azure and Port OS. After an HTTP 404 blocked the first run, the second needed a human to send it home after 19 moves. With a revised prompt, Skydive made 39 moves across three rooms, covered 13 m and pressed GO HOME at 180 seconds. The vacuum docked itself.",
-      "zh": "作者报告，Skydive 通过 Azure 和 Port OS 操控石头扫地机器人真机。首次测试因 HTTP 404 无法移动，第二次执行 19 个动作后由人指令返航。修改提示后，Skydive 在三个房间执行 39 个动作，累计前进 13 米，第 180 秒按下返航键，机器人自行回充。"
+      "en": "WifeDive 0.9.0 ships a command-line interface for simulated and real Roborock vacuums. In earlier hardware trials via Azure and Port OS, a 404 blocked the first run and a person sent the robot home after 19 moves in the second. With a revised prompt, Skydive covered 13 m in 39 moves across three rooms and triggered automatic docking at 180 seconds.",
+      "zh": "WifeDive 0.9.0 的独立命令行工具可切换石头扫地机器人仿真与真机。此前通过 Azure 和 Port OS 进行真机测试时，首次因 HTTP 404 无法移动，第二次执行 19 个动作后由人指令返航。修改提示后，Skydive 在三个房间执行 39 个动作，累计前进 13 米，第 180 秒按下返航键，机器人自行回充。"
     },
     "environment": [
       "hardware",
@@ -742,12 +742,16 @@
       "instructions": "https://github.com/portpowered/Wifedive/blob/8749bb6bd00c2e59d719cd9a64b714e3e7b9fe72/docs/guides/skydive-cloud-vm.md"
     },
     "supervision": "A human initiated the return on run two and revised the prompt before run three.",
+    "links": {
+      "code": "https://github.com/portpowered/Wifedive/tree/43f08b0f82c8c8e9b956b9c13f83426885f4a1c5/crates/skydive-roborock",
+      "protocol": "https://github.com/portpowered/Wifedive/blob/43f08b0f82c8c8e9b956b9c13f83426885f4a1c5/docs/guides/wifedive-quickstart.md#more-applications"
+    },
     "id": "skydive-roborock",
     "source": "resources/skydive-roborock.yaml",
     "source_platform": "GitHub",
     "category": "building",
-    "en": "Skydive drove a real Roborock via Azure and Port OS. After an HTTP 404 blocked the first run, the second needed a human to send it home after 19 moves. With a revised prompt, Skydive made 39 moves across three rooms, covered 13 m and pressed GO HOME at 180 seconds. The vacuum docked itself.",
-    "zh": "作者报告，Skydive 通过 Azure 和 Port OS 操控石头扫地机器人真机。首次测试因 HTTP 404 无法移动，第二次执行 19 个动作后由人指令返航。修改提示后，Skydive 在三个房间执行 39 个动作，累计前进 13 米，第 180 秒按下返航键，机器人自行回充。"
+    "en": "WifeDive 0.9.0 ships a command-line interface for simulated and real Roborock vacuums. In earlier hardware trials via Azure and Port OS, a 404 blocked the first run and a person sent the robot home after 19 moves in the second. With a revised prompt, Skydive covered 13 m in 39 moves across three rooms and triggered automatic docking at 180 seconds.",
+    "zh": "WifeDive 0.9.0 的独立命令行工具可切换石头扫地机器人仿真与真机。此前通过 Azure 和 Port OS 进行真机测试时，首次因 HTTP 404 无法移动，第二次执行 19 个动作后由人指令返航。修改提示后，Skydive 在三个房间执行 39 个动作，累计前进 13 米，第 180 秒按下返航键，机器人自行回充。"
   },
   {
     "kind": "paper",

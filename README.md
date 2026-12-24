@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b2c8349000000002a011aea"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798093818/elapsed.svg" alt="Last check 2026-12-24 14:30:18 UTC+8" title="2026-12-24 14:30:18 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b2c8349000000002a011aea"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798100853/elapsed.svg" alt="Last check 2026-12-24 16:27:33 UTC+8" title="2026-12-24 16:27:33 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b2c8349000000002a011aea">OpenArmX retries a block grasp after a drop</a></b>
 
 **293 community projects and demos**　·　Currently checking for new posts **every 2 hours**
@@ -658,7 +658,7 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
   The console shows a camera view and a local map. The author provides separate Skydive instructions for the warehouse simulator and a hardware bridge that requires its own deployment. A physical run with Skydive remains unverified.
 
 - **[WifeDive · Skydive camera control for Roborock vacuums](https://github.com/portpowered/Wifedive/tree/main/crates/skydive-roborock)**　`GitHub`<br>
-  Skydive drove a real Roborock via Azure and Port OS. After an HTTP 404 blocked the first run, the second needed a human to send it home after 19 moves. With a revised prompt, Skydive made 39 moves across three rooms, covered 13 m and pressed GO HOME at 180 seconds. The vacuum docked itself.
+  WifeDive 0.9.0 ships a command-line interface for simulated and real Roborock vacuums. In earlier hardware trials via Azure and Port OS, a 404 blocked the first run and a person sent the robot home after 19 moves in the second. With a revised prompt, Skydive covered 13 m in 39 moves across three rooms and triggered automatic docking at 180 seconds.
 
 - **[PiPER remote console for two robot arms](https://github.com/tzhazuma/piper-control)**　`GitHub`<br>
   The browser console gives each PiPER arm its own movement and gripper buttons. The Skydive guide calls for checking the step count and measured pose or gripper opening after each click. A simulation mode provides feedback without connecting to hardware.

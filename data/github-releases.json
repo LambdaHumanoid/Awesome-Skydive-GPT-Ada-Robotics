@@ -221,6 +221,24 @@
     "event": "branch_creation",
     "published_at": "2026-12-20T13:10:02+08:00"
   },
+  "rua-lab": {
+    "url": "https://github.com/daboji11/rua-lab",
+    "commit": "https://github.com/daboji11/rua-lab/commit/fe2ca5f92fcd913f5a9de33b00a36039cd325730",
+    "basis": "The initial main branch contained only .gitignore. This push published the joystick console and recorded Skydive runs for Precision Push and Swing Gate.",
+    "activity_id": 56217727265,
+    "ref": "refs/heads/main",
+    "event": "push",
+    "published_at": "2026-12-23T23:29:52+08:00"
+  },
+  "skyarm": {
+    "url": "https://github.com/a1exsun/skyarm",
+    "commit": "https://github.com/a1exsun/skyarm/commit/be65b82329059e250581844a85839e531ec6a562",
+    "basis": "The first public main branch at 547cdd8 includes the Skydive panel workflow in runner/SKYDIVE_LOOP.md from be65b82 and the first recorded trial from 555ef1d. Earlier local scripts made their own routing decisions.",
+    "activity_id": 56119392339,
+    "ref": "refs/heads/main",
+    "event": "branch_creation",
+    "published_at": "2026-12-23T13:20:04+08:00"
+  },
   "skydive-av": {
     "url": "https://github.com/TaeYun240203/skydive-AV",
     "commit": "https://github.com/TaeYun240203/skydive-AV/commit/0d74588fade3590313d21f5300caa0a825ff0320",

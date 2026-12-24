@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b2d3bf1000000000f02ab4e"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1798144655/elapsed.svg" alt="上次巡检 2026-12-25 04:37:35 UTC+8" title="2026-12-25 04:37:35 UTC+8" width="440"></a>
+<a href="https://www.xiaohongshu.com/explore/6b2d3bf1000000000f02ab4e"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1798152562/elapsed.svg" alt="上次巡检 2026-12-25 06:49:22 UTC+8" title="2026-12-25 06:49:22 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b2d3bf1000000000f02ab4e">Skydive 控制 Jackal 小车从路锥旁驶过</a></b>
@@ -674,7 +674,7 @@
   演示封面展示了仿真 Go2 在集装箱之间的前视画面和局部地图。仓库仿真和真机现已共用一套 Skydive 自定义指令。真机需单独部署控制桥。仅凭封面无法确认操作者或真机运行情况。
 
 - **[WifeDive · Skydive 通过机载相机操控石头扫地机器人](https://github.com/portpowered/Wifedive/tree/main/crates/skydive-roborock)**　`GitHub`<br>
-  WifeDive 0.9.0 的独立命令行工具可切换石头扫地机器人仿真与真机。此前通过 Azure 和 Port OS 进行真机测试时，首次因 HTTP 404 无法移动，第二次执行 19 个动作后由人指令返航。修改提示后，Skydive 在三个房间执行 39 个动作，累计前进 13 米，第 180 秒按下返航键，机器人自行回充。后续开发版用模拟设备测试了返航途中人工接管时的停车逻辑。
+  WifeDive 0.9.0 的独立命令行工具可切换石头扫地机器人仿真与真机。此前通过 Azure 和 Port OS 进行真机测试时，首次因 HTTP 404 无法移动，第二次执行 19 个动作后由人指令返航。修改提示后，Skydive 在三个房间执行 39 个动作，累计前进 13 米，第 180 秒按下返航键，机器人自行回充。开发版 Droid Runner 在模拟设备上测试了返航途中人工接管时的停车逻辑和英文语音播报。人工接管后，系统读完当前句就暂停朗读 Skydive 的屏幕文字。
 
 - **[PiPER 双臂远程控制台](https://github.com/tzhazuma/piper-control)**　`GitHub`<br>
   网页控制台为两台 PiPER 机械臂分别提供移动和夹爪按钮。作者建议 Skydive 每次点击后核对完成步数和实际位姿或夹爪开度。仿真模式无需连接真机即可查看反馈。

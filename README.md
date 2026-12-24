@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b2d3bf1000000000f02ab4e"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798131905/elapsed.svg" alt="Last check 2026-12-25 01:05:05 UTC+8" title="2026-12-25 01:05:05 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b2d3bf1000000000f02ab4e"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798137789/elapsed.svg" alt="Last check 2026-12-25 02:43:09 UTC+8" title="2026-12-25 02:43:09 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b2d3bf1000000000f02ab4e">Skydive drives a Jackal rover past a traffic cone</a></b>
 
 **297 community projects and demos**　·　Currently checking for new posts **every 2 hours**
@@ -668,7 +668,7 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
   The SO-101 browser panel includes an offline exercise for Skydive to step forward, step back and report the position error. The author warns that continuous motion commands persisted during a hardware test after the remote video feed dropped.
 
 - **[Go2-SkyDive · Browser console for a Go2 quadruped](https://github.com/JingrongZheng/Go2-SkyDive)**　`GitHub`<br>
-  The console shows a camera view and a local map. One set of Skydive instructions now covers both the warehouse simulator and the separately deployed hardware bridge. A physical run with Skydive remains unverified.
+  The demo preview shows a simulated Go2 between shipping containers, with a front camera view and a local map. One set of Skydive instructions now covers both the warehouse simulator and the separately deployed hardware bridge. The preview does not establish who was driving or confirm a hardware run.
 
 - **[WifeDive · Skydive camera control for Roborock vacuums](https://github.com/portpowered/Wifedive/tree/main/crates/skydive-roborock)**　`GitHub`<br>
   WifeDive 0.9.0 controls simulated and real Roborock vacuums. A 404 blocked trial one. A person sent the vacuum home after 19 moves in trial two. With a revised prompt, Skydive covered 13 m in 39 moves across three rooms and requested docking at 180 seconds. Later Droid Runner tests used mocks to check human takeover during docking.

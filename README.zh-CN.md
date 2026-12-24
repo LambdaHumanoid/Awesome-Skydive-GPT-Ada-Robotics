@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b2d3bf1000000000f02ab4e"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1798131905/elapsed.svg" alt="上次巡检 2026-12-25 01:05:05 UTC+8" title="2026-12-25 01:05:05 UTC+8" width="440"></a>
+<a href="https://www.xiaohongshu.com/explore/6b2d3bf1000000000f02ab4e"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1798137789/elapsed.svg" alt="上次巡检 2026-12-25 02:43:09 UTC+8" title="2026-12-25 02:43:09 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b2d3bf1000000000f02ab4e">Skydive 控制 Jackal 小车从路锥旁驶过</a></b>
@@ -671,7 +671,7 @@
   SO-101 网页控制台提供 Skydive 离线练习，让它前进一步、退回一步并报告位置误差。作者提醒，在另一次真机测试中，远程画面中断后，控制台仍在发送连续运动指令。
 
 - **[Go2-SkyDive · Go2 四足机器人网页控制台](https://github.com/JingrongZheng/Go2-SkyDive)**　`GitHub`<br>
-  控制台显示相机画面和局部地图。仓库仿真和真机现已共用一套 Skydive 自定义指令。真机需要单独部署控制桥，尚未核实 Skydive 真机实测。
+  演示封面展示了仿真 Go2 在集装箱之间的前视画面和局部地图。仓库仿真和真机现已共用一套 Skydive 自定义指令。真机需单独部署控制桥。仅凭封面无法确认操作者或真机运行情况。
 
 - **[WifeDive · Skydive 通过机载相机操控石头扫地机器人](https://github.com/portpowered/Wifedive/tree/main/crates/skydive-roborock)**　`GitHub`<br>
   WifeDive 0.9.0 的独立命令行工具可切换石头扫地机器人仿真与真机。此前通过 Azure 和 Port OS 进行真机测试时，首次因 HTTP 404 无法移动，第二次执行 19 个动作后由人指令返航。修改提示后，Skydive 在三个房间执行 39 个动作，累计前进 13 米，第 180 秒按下返航键，机器人自行回充。后续开发版用模拟设备测试了返航途中人工接管时的停车逻辑。

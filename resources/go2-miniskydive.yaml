@@ -6,8 +6,8 @@ author: JingrongZheng
 url: https://github.com/JingrongZheng/Go2-SkyDive
 added: 2026-12-23
 description:
-  en: The console shows a camera view and a local map. One set of Skydive instructions now covers both the warehouse simulator and the separately deployed hardware bridge. A physical run with Skydive remains unverified.
-  zh: 控制台显示相机画面和局部地图。仓库仿真和真机现已共用一套 Skydive 自定义指令。真机需要单独部署控制桥，尚未核实 Skydive 真机实测。
+  en: The demo preview shows a simulated Go2 between shipping containers, with a front camera view and a local map. One set of Skydive instructions now covers both the warehouse simulator and the separately deployed hardware bridge. The preview does not establish who was driving or confirm a hardware run.
+  zh: 演示封面展示了仿真 Go2 在集装箱之间的前视画面和局部地图。仓库仿真和真机现已共用一套 Skydive 自定义指令。真机需单独部署控制桥。仅凭封面无法确认操作者或真机运行情况。
 environment: [simulation]
 tasks: [navigation]
 platforms: [browser]
@@ -15,4 +15,5 @@ controls: [keyboard, gui]
 evidence:
   instructions: https://github.com/JingrongZheng/Go2-SkyDive/blob/c695810fc4a9fcadcffcb9a2765d970a404f437e/docs/prompts.md#option-2-official-skydive
 links:
-  preview: https://github.com/JingrongZheng/Go2-SkyDive/blob/c695810fc4a9fcadcffcb9a2765d970a404f437e/docs/assets/preview.png
+  preview: https://github.com/JingrongZheng/Go2-SkyDive/blob/634945435a6dfaa87308ceee7874c1f9e31dbb41/docs/assets/promo_poster.jpg
+  video: https://github.com/user-attachments/assets/515a2d8c-26e8-4d83-a90a-92fc998142a0

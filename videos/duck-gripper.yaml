@@ -1,0 +1,24 @@
+kind: video
+systems: [skydive]
+name: Skydive closes the gripper too fast and knocks a toy duck away
+name_zh: Skydive 控制机械臂抓小鸭，夹爪闭合过快把小鸭弹飞
+author: 具身工程师笔记
+url: https://www.xiaohongshu.com/explore/6b2d26f5000000000f02b4fb
+added: 2026-12-24
+indexed_at: "2026-12-24T22:31:23+08:00"
+frame: {at: "00:00", source: preview}
+description:
+  en: The original cover shows the gripper approaching a toy duck from two camera angles. The operator asked Skydive to move faster and intervened when it could not adjust the gripper orientation.
+  zh: 原帖封面从两个相机视角展示了夹爪和小鸭。作者先提示 Skydive 加快移动速度，随后因模型无法调整夹爪姿态而人工介入。
+environment: [hardware]
+embodiment: [single-arm]
+tasks: [grasping]
+supervision: The operator requested faster motion and intervened to adjust the gripper pose.
+outcome: failure
+incident:
+  en: The author reports that the gripper closed too fast and sent the duck flying.
+  zh: 据作者记录，夹爪闭合过快，把小鸭弹飞了。
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b2d26f5000000000f02b4fb
+links:
+  preview: https://www.xiaohongshu.com/explore/6b2d26f5000000000f02b4fb

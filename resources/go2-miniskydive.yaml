@@ -6,11 +6,11 @@ author: JingrongZheng
 url: https://github.com/JingrongZheng/Go2-MiniSkyDive
 added: 2026-12-23
 description:
-  en: The console shows a camera view and a local map. The author provides separate Skydive instructions for the warehouse simulator and a hardware bridge that requires its own deployment. A physical run with Skydive remains unverified.
-  zh: 控制台显示相机画面和局部地图。作者为仓库仿真和真机分别提供了 Skydive 自定义指令。真机需要单独部署控制桥，尚未核实 Skydive 真机实测。
+  en: The console shows a camera view and a local map. One set of Skydive instructions now covers both the warehouse simulator and the separately deployed hardware bridge. A physical run with Skydive remains unverified.
+  zh: 控制台显示相机画面和局部地图。仓库仿真和真机现已共用一套 Skydive 自定义指令。真机需要单独部署控制桥，尚未核实 Skydive 真机实测。
 environment: [simulation]
 tasks: [navigation]
 platforms: [browser]
 controls: [keyboard, gui]
 evidence:
-  instructions: https://github.com/JingrongZheng/Go2-MiniSkyDive/blob/21277726e011a85d9e4b2338c8ba6932c1ad0237/docs/MINISKYDIVE_PROMPT.md
+  instructions: https://github.com/JingrongZheng/Go2-MiniSkyDive/blob/6dfdd9b47983429ad64ffc8ff03e34075113b1ea/docs/MINISKYDIVE_PROMPT.md

@@ -1,0 +1,24 @@
+kind: failure
+systems: [skydive]
+name: ARX X5 · Can grasp and guarded retry
+name_zh: ARX X5 抓罐未成功，复测触发保护
+author: Li-Hua-XD
+url: https://github.com/Li-Hua-XD/ARXX5_Skydive
+added: 2026-12-24
+description:
+  en: In a step-by-step Skydive run, the ARX X5 gripper rose 10.6 mm but the can moved only 1.6 mm. The author could not confirm a grasp. On a separate retry, the local controller stopped near the rim before closing the gripper.
+  zh: Skydive 分步控制 ARX X5 真机抓罐，夹爪上抬约 10.6 毫米，罐体只跟随约 1.6 毫米，未能确认抓取成功。改用本地控制器复测时，罐沿保护在闭爪前叫停了动作。
+environment: [hardware]
+embodiment: [single-arm]
+tasks: [grasping]
+controls: [python]
+supervision: The trial below describes the local retry. An on-site operator confirmed the gripper was empty and authorized opening it after the initial plan was refused.
+evidence:
+  demonstrated: https://github.com/Li-Hua-XD/ARXX5_Skydive/blob/968cbc3247a5f88e91f9a1ce59498d95d87fa913/AGENTS.md#L26-L38
+trial:
+  version: Local execute_grasp retry following the Skydive run, December 24, 2026
+  task: Grasp and lift an upright blue can with an ARX X5 arm.
+  outcome: interrupted
+  interventions: 1
+  seconds: 34.44
+  observation: After the operator authorized opening the empty gripper, the controller approached in 11 steps. The can remained outside the jaws. A rim guard blocked the second insertion before closure or lift.

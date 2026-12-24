@@ -5,8 +5,8 @@ author: Roboparty
 url: https://github.com/Roboparty/skydive-RUA
 added: 2026-12-16
 description:
-  en: Skydive presses red then blue or switches to yellow then green on cue in MuJoCo. Of 9 attempts across two layouts and several revisions, 3 passed, 5 had connection or video issues and 1 stalled after yellow. A separate simulation preloads the next command batch and uses RGB-D tracking to adjust the path.
-  zh: 两段 MuJoCo 录像中，Skydive 一次依次按下红、蓝两键，另一次在操作员中途更改目标后改按黄、绿两键。RoboParty 在两种布局、多个版本上共尝试 9 次，3 次通过，5 次遇到连接或视频问题，1 次按下黄键后停滞。另一个仿真示例可在运动中接收下一批 Skydive 指令，并用 RGB-D 跟踪结果微调剩余路径。
+  en: Skydive presses red then blue or switches to yellow then green on cue in MuJoCo. Of 9 attempts across two layouts and several revisions, 3 passed, 5 had connection or video issues and 1 stalled after yellow. A separate simulation preloads the next command batch and uses RGB-D tracking to adjust the path. A fork by qianliq adds a local web controller with recording.
+  zh: 两段 MuJoCo 录像中，Skydive 一次依次按下红、蓝两键，另一次在操作员中途更改目标后改按黄、绿两键。RoboParty 在两种布局、多个版本上共尝试 9 次，3 次通过，5 次遇到连接或视频问题，1 次按下黄键后停滞。另一个仿真示例可在运动中接收下一批 Skydive 指令，并用 RGB-D 跟踪结果微调剩余路径。qianliq 的分支新增了支持录像的本地网页控制台。
 image: https://raw.githubusercontent.com/Roboparty/skydive-RUA/7416113555fbf5a7610f63e6b1992462631d4f25/docs/panel.png
 environment: [simulation]
 tasks: [manipulation]
@@ -18,3 +18,4 @@ links:
   demo: https://github.com/Roboparty/skydive-RUA/blob/7416113555fbf5a7610f63e6b1992462631d4f25/docs/skydive.mp4
   video: https://github.com/Roboparty/skydive-RUA/blob/7416113555fbf5a7610f63e6b1992462631d4f25/docs/steer.mp4
   protocol: https://github.com/Roboparty/skydive-RUA#research-context
+  code: https://github.com/qianliq/skydive-RUA/blob/6465ce5bdbd7e43c9d86f6d99449c39b9cfc3bfa/README.md#local-web-controller

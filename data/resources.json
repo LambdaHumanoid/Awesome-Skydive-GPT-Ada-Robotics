@@ -1,5 +1,99 @@
 [
   {
+    "kind": "failure",
+    "systems": [
+      "skydive"
+    ],
+    "name": "ARX X5 · Can grasp and guarded retry",
+    "name_zh": "ARX X5 抓罐未成功，复测触发保护",
+    "author": "Li-Hua-XD",
+    "url": "https://github.com/Li-Hua-XD/ARXX5_Skydive",
+    "added": "2026-12-24",
+    "description": {
+      "en": "In a step-by-step Skydive run, the ARX X5 gripper rose 10.6 mm but the can moved only 1.6 mm. The author could not confirm a grasp. On a separate retry, the local controller stopped near the rim before closing the gripper.",
+      "zh": "Skydive 分步控制 ARX X5 真机抓罐，夹爪上抬约 10.6 毫米，罐体只跟随约 1.6 毫米，未能确认抓取成功。改用本地控制器复测时，罐沿保护在闭爪前叫停了动作。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "grasping"
+    ],
+    "controls": [
+      "python"
+    ],
+    "supervision": "The trial below describes the local retry. An on-site operator confirmed the gripper was empty and authorized opening it after the initial plan was refused.",
+    "evidence": {
+      "demonstrated": "https://github.com/Li-Hua-XD/ARXX5_Skydive/blob/968cbc3247a5f88e91f9a1ce59498d95d87fa913/AGENTS.md#L26-L38"
+    },
+    "trial": {
+      "version": "Local execute_grasp retry following the Skydive run, December 24, 2026",
+      "task": "Grasp and lift an upright blue can with an ARX X5 arm.",
+      "outcome": "interrupted",
+      "interventions": 1,
+      "seconds": 34.44,
+      "observation": "After the operator authorized opening the empty gripper, the controller approached in 11 steps. The can remained outside the jaws. A rim guard blocked the second insertion before closure or lift."
+    },
+    "id": "arx-x5-can",
+    "source": "failures/arx-x5-can.yaml",
+    "source_platform": "GitHub",
+    "category": "failure",
+    "en": "In a step-by-step Skydive run, the ARX X5 gripper rose 10.6 mm but the can moved only 1.6 mm. The author could not confirm a grasp. On a separate retry, the local controller stopped near the rim before closing the gripper.",
+    "zh": "Skydive 分步控制 ARX X5 真机抓罐，夹爪上抬约 10.6 毫米，罐体只跟随约 1.6 毫米，未能确认抓取成功。改用本地控制器复测时，罐沿保护在闭爪前叫停了动作。"
+  },
+  {
+    "kind": "video",
+    "systems": [
+      "skydive"
+    ],
+    "name": "Skydive closes the gripper too fast and knocks a toy duck away",
+    "name_zh": "Skydive 控制机械臂抓小鸭，夹爪闭合过快把小鸭弹飞",
+    "author": "具身工程师笔记",
+    "url": "https://www.xiaohongshu.com/explore/6b2d26f5000000000f02b4fb",
+    "added": "2026-12-24",
+    "indexed_at": "2026-12-24T22:31:23+08:00",
+    "frame": {
+      "at": "00:00",
+      "source": "preview"
+    },
+    "description": {
+      "en": "The original cover shows the gripper approaching a toy duck from two camera angles. The operator asked Skydive to move faster and intervened when it could not adjust the gripper orientation.",
+      "zh": "原帖封面从两个相机视角展示了夹爪和小鸭。作者先提示 Skydive 加快移动速度，随后因模型无法调整夹爪姿态而人工介入。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "grasping"
+    ],
+    "supervision": "The operator requested faster motion and intervened to adjust the gripper pose.",
+    "outcome": "failure",
+    "incident": {
+      "en": "The author reports that the gripper closed too fast and sent the duck flying.",
+      "zh": "据作者记录，夹爪闭合过快，把小鸭弹飞了。"
+    },
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b2d26f5000000000f02b4fb"
+    },
+    "links": {
+      "preview": "https://www.xiaohongshu.com/explore/6b2d26f5000000000f02b4fb"
+    },
+    "image": "assets/frames/duck-gripper.jpg",
+    "thumbnail": "assets/thumbnails/duck-gripper.jpg",
+    "id": "duck-gripper",
+    "source": "videos/duck-gripper.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "en": "The original cover shows the gripper approaching a toy duck from two camera angles. The operator asked Skydive to move faster and intervened when it could not adjust the gripper orientation.",
+    "zh": "原帖封面从两个相机视角展示了夹爪和小鸭。作者先提示 Skydive 加快移动速度，随后因模型无法调整夹爪姿态而人工介入。"
+  },
+  {
     "kind": "tool",
     "systems": [
       "skydive"
@@ -598,8 +692,8 @@
     "url": "https://github.com/JingrongZheng/Go2-MiniSkyDive",
     "added": "2026-12-23",
     "description": {
-      "en": "The console shows a camera view and a local map. The author provides separate Skydive instructions for the warehouse simulator and a hardware bridge that requires its own deployment. A physical run with Skydive remains unverified.",
-      "zh": "控制台显示相机画面和局部地图。作者为仓库仿真和真机分别提供了 Skydive 自定义指令。真机需要单独部署控制桥，尚未核实 Skydive 真机实测。"
+      "en": "The console shows a camera view and a local map. One set of Skydive instructions now covers both the warehouse simulator and the separately deployed hardware bridge. A physical run with Skydive remains unverified.",
+      "zh": "控制台显示相机画面和局部地图。仓库仿真和真机现已共用一套 Skydive 自定义指令。真机需要单独部署控制桥，尚未核实 Skydive 真机实测。"
     },
     "environment": [
       "simulation"
@@ -615,14 +709,14 @@
       "gui"
     ],
     "evidence": {
-      "instructions": "https://github.com/JingrongZheng/Go2-MiniSkyDive/blob/21277726e011a85d9e4b2338c8ba6932c1ad0237/docs/MINISKYDIVE_PROMPT.md"
+      "instructions": "https://github.com/JingrongZheng/Go2-MiniSkyDive/blob/6dfdd9b47983429ad64ffc8ff03e34075113b1ea/docs/MINISKYDIVE_PROMPT.md"
     },
     "id": "go2-miniskydive",
     "source": "resources/go2-miniskydive.yaml",
     "source_platform": "GitHub",
     "category": "building",
-    "en": "The console shows a camera view and a local map. The author provides separate Skydive instructions for the warehouse simulator and a hardware bridge that requires its own deployment. A physical run with Skydive remains unverified.",
-    "zh": "控制台显示相机画面和局部地图。作者为仓库仿真和真机分别提供了 Skydive 自定义指令。真机需要单独部署控制桥，尚未核实 Skydive 真机实测。"
+    "en": "The console shows a camera view and a local map. One set of Skydive instructions now covers both the warehouse simulator and the separately deployed hardware bridge. A physical run with Skydive remains unverified.",
+    "zh": "控制台显示相机画面和局部地图。仓库仿真和真机现已共用一套 Skydive 自定义指令。真机需要单独部署控制桥，尚未核实 Skydive 真机实测。"
   },
   {
     "kind": "video",
@@ -12780,8 +12874,8 @@
     "url": "https://github.com/Roboparty/skydive-RUA",
     "added": "2026-12-16",
     "description": {
-      "en": "Skydive presses red then blue or switches to yellow then green on cue in MuJoCo. Of 9 attempts across two layouts and several revisions, 3 passed, 5 had connection or video issues and 1 stalled after yellow. A separate simulation preloads the next command batch and uses RGB-D tracking to adjust the path.",
-      "zh": "两段 MuJoCo 录像中，Skydive 一次依次按下红、蓝两键，另一次在操作员中途更改目标后改按黄、绿两键。RoboParty 在两种布局、多个版本上共尝试 9 次，3 次通过，5 次遇到连接或视频问题，1 次按下黄键后停滞。另一个仿真示例可在运动中接收下一批 Skydive 指令，并用 RGB-D 跟踪结果微调剩余路径。"
+      "en": "Skydive presses red then blue or switches to yellow then green on cue in MuJoCo. Of 9 attempts across two layouts and several revisions, 3 passed, 5 had connection or video issues and 1 stalled after yellow. A separate simulation preloads the next command batch and uses RGB-D tracking to adjust the path. A fork by qianliq adds a local web controller with recording.",
+      "zh": "两段 MuJoCo 录像中，Skydive 一次依次按下红、蓝两键，另一次在操作员中途更改目标后改按黄、绿两键。RoboParty 在两种布局、多个版本上共尝试 9 次，3 次通过，5 次遇到连接或视频问题，1 次按下黄键后停滞。另一个仿真示例可在运动中接收下一批 Skydive 指令，并用 RGB-D 跟踪结果微调剩余路径。qianliq 的分支新增了支持录像的本地网页控制台。"
     },
     "image": "https://raw.githubusercontent.com/Roboparty/skydive-RUA/7416113555fbf5a7610f63e6b1992462631d4f25/docs/panel.png",
     "environment": [
@@ -12800,14 +12894,15 @@
     "links": {
       "demo": "https://github.com/Roboparty/skydive-RUA/blob/7416113555fbf5a7610f63e6b1992462631d4f25/docs/skydive.mp4",
       "video": "https://github.com/Roboparty/skydive-RUA/blob/7416113555fbf5a7610f63e6b1992462631d4f25/docs/steer.mp4",
-      "protocol": "https://github.com/Roboparty/skydive-RUA#research-context"
+      "protocol": "https://github.com/Roboparty/skydive-RUA#research-context",
+      "code": "https://github.com/qianliq/skydive-RUA/blob/6465ce5bdbd7e43c9d86f6d99449c39b9cfc3bfa/README.md#local-web-controller"
     },
     "id": "roboparty-rua",
     "source": "resources/roboparty-rua.yaml",
     "source_platform": "GitHub",
     "category": "building",
-    "en": "Skydive presses red then blue or switches to yellow then green on cue in MuJoCo. Of 9 attempts across two layouts and several revisions, 3 passed, 5 had connection or video issues and 1 stalled after yellow. A separate simulation preloads the next command batch and uses RGB-D tracking to adjust the path.",
-    "zh": "两段 MuJoCo 录像中，Skydive 一次依次按下红、蓝两键，另一次在操作员中途更改目标后改按黄、绿两键。RoboParty 在两种布局、多个版本上共尝试 9 次，3 次通过，5 次遇到连接或视频问题，1 次按下黄键后停滞。另一个仿真示例可在运动中接收下一批 Skydive 指令，并用 RGB-D 跟踪结果微调剩余路径。"
+    "en": "Skydive presses red then blue or switches to yellow then green on cue in MuJoCo. Of 9 attempts across two layouts and several revisions, 3 passed, 5 had connection or video issues and 1 stalled after yellow. A separate simulation preloads the next command batch and uses RGB-D tracking to adjust the path. A fork by qianliq adds a local web controller with recording.",
+    "zh": "两段 MuJoCo 录像中，Skydive 一次依次按下红、蓝两键，另一次在操作员中途更改目标后改按黄、绿两键。RoboParty 在两种布局、多个版本上共尝试 9 次，3 次通过，5 次遇到连接或视频问题，1 次按下黄键后停滞。另一个仿真示例可在运动中接收下一批 Skydive 指令，并用 RGB-D 跟踪结果微调剩余路径。qianliq 的分支新增了支持录像的本地网页控制台。"
   },
   {
     "kind": "video",

@@ -1,0 +1,19 @@
+kind: tool
+systems: [skydive]
+name: Skydive × Wuji · Bimanual block transfer in MuJoCo
+name_zh: Skydive × Wuji · MuJoCo 双手积木交接控制台
+author: Hopper617
+url: https://github.com/Hopper617/skydive-wuji-mujoco
+added: 2026-12-25
+description:
+  en: A sample prompt asks Skydive to use three camera views and 30 sliders to move a block into a bin with two ROKAE arms and Wuji Hand 1 hands. The block is 25% larger along each axis. A script drives the 572-frame handoff demo, so it does not establish that Skydive completed the task.
+  zh: 示例提示词要求 Skydive 观察主视角和双腕画面，用 30 个滑块控制两条 ROKAE 机械臂和两只 Wuji Hand 1，把积木放入收纳盒。积木各轴放大了 25%。内置的 572 帧交接演示由脚本驱动，尚不能证明 Skydive 独立完成了任务。
+environment: [simulation]
+embodiment: [dual-arm, dexterous-hand]
+tasks: [manipulation, grasping]
+platforms: [mujoco, browser]
+controls: [gui, mouse]
+evidence:
+  related: https://github.com/Hopper617/skydive-wuji-mujoco/blob/ae89ec6bb1f6a1b591ab26b8d8d6470de701f77c/README.md
+links:
+  preview: https://github.com/Hopper617/skydive-wuji-mujoco/blob/ae89ec6bb1f6a1b591ab26b8d8d6470de701f77c/views.jpg

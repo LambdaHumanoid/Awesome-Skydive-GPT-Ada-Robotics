@@ -3,7 +3,7 @@ systems: [skydive]
 name: "SkydivetoLab: From Screen Actions to Robot Motion and Scientific Measurements"
 name_zh: SkydivetoLab · 从屏幕操作到机器人运动与科学测量
 author: Haocheng Wang, Sha Zhang, Youquan Liu, Ben Fei and Runnan Chen
-url: https://github.com/SII-ESILab/SkydivetoLab
+url: https://arxiv.org/abs/2612.40507
 project: skydivelab
 added: 2026-12-23
 description:
@@ -14,4 +14,6 @@ tasks: [manipulation]
 evidence:
   related: https://github.com/SII-ESILab/SkydivetoLab/blob/5f080f8b9109bd1a3aa13b14471ad20fcfaee5d7/data/README.md
 links:
+  code: https://github.com/SII-ESILab/SkydivetoLab
+  post: https://www.xiaohongshu.com/explore/6b2e1df400000000290139d3
   dataset: https://github.com/SII-ESILab/SkydivetoLab/blob/5f080f8b9109bd1a3aa13b14471ad20fcfaee5d7/data/table1.csv

@@ -486,7 +486,7 @@ Using the unofficial Freefall client, Skydive guided a simulated Panda arm from 
 
 [Protocol / 评测规则](https://github.com/HaochengWang23/SkydiveLab/blob/60120af7cf6939440f45e6bc030beb1b0ffdddfb/evidence/skydive-direct-pick-seed17.json) · [Controls / 操作说明](https://github.com/HaochengWang23/SkydiveLab/blob/60120af7cf6939440f45e6bc030beb1b0ffdddfb/docs/AGENT_OPTIONS.md)
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [SkydivetoLab: From Screen Actions to Robot Motion and Scientific Measurements](https://github.com/SII-ESILab/SkydivetoLab) / 团队用 200 次试验比较了十种智能体。Skydive 通过 Freefall 操控鼠标，在八次机器人仿真中通过六次。试管转移、移液和合盖各两次均通过，管盖任务两次均失败。此前五次成功旋盖来自另一组实验。
+<img src="../assets/labels/others.svg" alt="Others" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [SkydivetoLab: From Screen Actions to Robot Motion and Scientific Measurements](https://arxiv.org/abs/2612.40507) / 团队用 200 次试验比较了十种智能体。Skydive 通过 Freefall 操控鼠标，在八次机器人仿真中通过六次。试管转移、移液和合盖各两次均通过，管盖任务两次均失败。此前五次成功旋盖来自另一组实验。
 
 <img src="../assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [SkydivetoLab · Five lab demonstrations in one recording](https://www.xiaohongshu.com/explore/6b27a25b000000000c00e74b) / 团队在五段演示中展示了跨架转移试管、搬运烧杯和双臂旋开管盖等任务。机械臂片段按 Skydive 的操作记录回放，省略了等待时间。仪器操作片段来自模拟器录屏。
 

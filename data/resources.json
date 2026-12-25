@@ -144,6 +144,52 @@
     "zh": "OpenFleX-RUA 1.0 控制台提示目标过远后，底盘向桌边靠近，右侧夹爪对准蓝色方块并合拢。ORIBOT 介绍，Skydive 结合相机标定和视觉跟踪，协调底盘与双臂的动作。"
   },
   {
+    "kind": "tool",
+    "systems": [
+      "skydive"
+    ],
+    "name": "Skydive × Wuji · Bimanual block transfer in MuJoCo",
+    "name_zh": "Skydive × Wuji · MuJoCo 双手积木交接控制台",
+    "author": "Hopper617",
+    "url": "https://github.com/Hopper617/skydive-wuji-mujoco",
+    "added": "2026-12-25",
+    "description": {
+      "en": "A sample prompt asks Skydive to use three camera views and 30 sliders to move a block into a bin with two ROKAE arms and Wuji Hand 1 hands. The block is 25% larger along each axis. A script drives the 572-frame handoff demo, so it does not establish that Skydive completed the task.",
+      "zh": "示例提示词要求 Skydive 观察主视角和双腕画面，用 30 个滑块控制两条 ROKAE 机械臂和两只 Wuji Hand 1，把积木放入收纳盒。积木各轴放大了 25%。内置的 572 帧交接演示由脚本驱动，尚不能证明 Skydive 独立完成了任务。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm",
+      "dexterous-hand"
+    ],
+    "tasks": [
+      "manipulation",
+      "grasping"
+    ],
+    "platforms": [
+      "mujoco",
+      "browser"
+    ],
+    "controls": [
+      "gui",
+      "mouse"
+    ],
+    "evidence": {
+      "related": "https://github.com/Hopper617/skydive-wuji-mujoco/blob/ae89ec6bb1f6a1b591ab26b8d8d6470de701f77c/README.md"
+    },
+    "links": {
+      "preview": "https://github.com/Hopper617/skydive-wuji-mujoco/blob/ae89ec6bb1f6a1b591ab26b8d8d6470de701f77c/views.jpg"
+    },
+    "id": "wuji-skydive",
+    "source": "resources/wuji-skydive.yaml",
+    "source_platform": "GitHub",
+    "category": "building",
+    "en": "A sample prompt asks Skydive to use three camera views and 30 sliders to move a block into a bin with two ROKAE arms and Wuji Hand 1 hands. The block is 25% larger along each axis. A script drives the 572-frame handoff demo, so it does not establish that Skydive completed the task.",
+    "zh": "示例提示词要求 Skydive 观察主视角和双腕画面，用 30 个滑块控制两条 ROKAE 机械臂和两只 Wuji Hand 1，把积木放入收纳盒。积木各轴放大了 25%。内置的 572 帧交接演示由脚本驱动，尚不能证明 Skydive 独立完成了任务。"
+  },
+  {
     "kind": "failure",
     "systems": [
       "skydive"
@@ -1135,8 +1181,8 @@
     "url": "https://github.com/portpowered/Wifedive/tree/main/crates/skydive-roborock",
     "added": "2026-12-23",
     "description": {
-      "en": "WifeDive 0.9.0 supports real and simulated Roborocks. A 404 blocked trial one. A person sent the vacuum home after 19 moves in trial two. In trial three Skydive covered 13 m in 39 moves and requested docking at 180 s. In mock tests, Droid Runner reads Skydive text aloud in English. On human takeover it finishes only the current sentence.",
-      "zh": "WifeDive 0.9.0 的独立命令行工具可切换石头扫地机器人仿真与真机。此前通过 Azure 和 Port OS 进行真机测试时，首次因 HTTP 404 无法移动，第二次执行 19 个动作后由人指令返航。修改提示后，Skydive 在三个房间执行 39 个动作，累计前进 13 米，第 180 秒按下返航键，机器人自行回充。开发版 Droid Runner 在模拟设备上测试了返航途中人工接管时的停车逻辑和英文语音播报。人工接管后，系统读完当前句就暂停朗读 Skydive 的屏幕文字。"
+      "en": "WifeDive 0.9.0 supports real and simulated Roborocks. A 404 blocked trial one. A person requested docking after 19 moves in trial two. In trial three Skydive covered 13 m in 39 moves and requested docking at 180 s. Droid Runner can now send audio with video. On mobile robots the mic defaults to off and mutes during playback.",
+      "zh": "WifeDive 0.9.0 支持石头扫地机器人真机与仿真。首次真机测试因 HTTP 404 受阻，第二次执行 19 个动作后由人指令返航。修改提示后，Skydive 在三个房间执行 39 个动作，累计前进 13 米，第 180 秒按下返航键。开发版 Droid Runner 可将声音和画面一起传给模型。移动机器人默认关闭麦克风，开启后也会在播放声音时静音。"
     },
     "environment": [
       "hardware",
@@ -1152,15 +1198,15 @@
     "supervision": "A human initiated the return on run two and revised the prompt before run three.",
     "links": {
       "code": "https://github.com/portpowered/Wifedive/tree/43f08b0f82c8c8e9b956b9c13f83426885f4a1c5/crates/skydive-roborock",
-      "protocol": "https://github.com/portpowered/Wifedive/blob/f623f1dd15ad2d698123f98a155b84d796c84c4f/docker/droid-runner/README.md#how-the-agent-speaks",
+      "protocol": "https://github.com/portpowered/Wifedive/blob/05a3d3be30cf60238677c65169104f821434cf45/docker/droid-runner/README.md",
       "post": "https://github.com/portpowered/Wifedive/commit/10305206dd25a579161411696bace84e3a92d0e8"
     },
     "id": "skydive-roborock",
     "source": "resources/skydive-roborock.yaml",
     "source_platform": "GitHub",
     "category": "building",
-    "en": "WifeDive 0.9.0 supports real and simulated Roborocks. A 404 blocked trial one. A person sent the vacuum home after 19 moves in trial two. In trial three Skydive covered 13 m in 39 moves and requested docking at 180 s. In mock tests, Droid Runner reads Skydive text aloud in English. On human takeover it finishes only the current sentence.",
-    "zh": "WifeDive 0.9.0 的独立命令行工具可切换石头扫地机器人仿真与真机。此前通过 Azure 和 Port OS 进行真机测试时，首次因 HTTP 404 无法移动，第二次执行 19 个动作后由人指令返航。修改提示后，Skydive 在三个房间执行 39 个动作，累计前进 13 米，第 180 秒按下返航键，机器人自行回充。开发版 Droid Runner 在模拟设备上测试了返航途中人工接管时的停车逻辑和英文语音播报。人工接管后，系统读完当前句就暂停朗读 Skydive 的屏幕文字。"
+    "en": "WifeDive 0.9.0 supports real and simulated Roborocks. A 404 blocked trial one. A person requested docking after 19 moves in trial two. In trial three Skydive covered 13 m in 39 moves and requested docking at 180 s. Droid Runner can now send audio with video. On mobile robots the mic defaults to off and mutes during playback.",
+    "zh": "WifeDive 0.9.0 支持石头扫地机器人真机与仿真。首次真机测试因 HTTP 404 受阻，第二次执行 19 个动作后由人指令返航。修改提示后，Skydive 在三个房间执行 39 个动作，累计前进 13 米，第 180 秒按下返航键。开发版 Droid Runner 可将声音和画面一起传给模型。移动机器人默认关闭麦克风，开启后也会在播放声音时静音。"
   },
   {
     "kind": "paper",
@@ -1170,7 +1216,7 @@
     "name": "SkydivetoLab: From Screen Actions to Robot Motion and Scientific Measurements",
     "name_zh": "SkydivetoLab · 从屏幕操作到机器人运动与科学测量",
     "author": "Haocheng Wang, Sha Zhang, Youquan Liu, Ben Fei and Runnan Chen",
-    "url": "https://github.com/SII-ESILab/SkydivetoLab",
+    "url": "https://arxiv.org/abs/2612.40507",
     "project": "skydivelab",
     "added": "2026-12-23",
     "description": {
@@ -1187,11 +1233,13 @@
       "related": "https://github.com/SII-ESILab/SkydivetoLab/blob/5f080f8b9109bd1a3aa13b14471ad20fcfaee5d7/data/README.md"
     },
     "links": {
+      "code": "https://github.com/SII-ESILab/SkydivetoLab",
+      "post": "https://www.xiaohongshu.com/explore/6b2e1df400000000290139d3",
       "dataset": "https://github.com/SII-ESILab/SkydivetoLab/blob/5f080f8b9109bd1a3aa13b14471ad20fcfaee5d7/data/table1.csv"
     },
     "id": "skydivelab-report",
     "source": "papers/skydivelab-report.yaml",
-    "source_platform": "GitHub",
+    "source_platform": "Others",
     "category": "research",
     "en": "The authors compare ten agents across 200 trials. Using Freefall to control the mouse, Skydive passed six of eight simulated robot trials. It passed both scenes for tube transfer, pipetting and lid closure but failed both cap trials. The earlier five successful cap removals were a separate experiment.",
     "zh": "团队用 200 次试验比较了十种智能体。Skydive 通过 Freefall 操控鼠标，在八次机器人仿真中通过六次。试管转移、移液和合盖各两次均通过，管盖任务两次均失败。此前五次成功旋盖来自另一组实验。"

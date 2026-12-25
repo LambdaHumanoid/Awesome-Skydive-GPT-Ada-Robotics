@@ -1270,8 +1270,8 @@
     "url": "https://github.com/portpowered/Wifedive/tree/main/crates/skydive-roborock",
     "added": "2026-12-23",
     "description": {
-      "en": "WifeDive 0.9.0 supports real and simulated Roborocks. A 404 blocked trial one. A person requested docking after 19 moves in trial two. In trial three Skydive covered 13 m in 39 moves and requested docking at 180 s. Droid Runner development builds log actions and record model video and audio by default. MICROPHONE=off disables audio input. RECORDING=off stops video and audio recording.",
-      "zh": "WifeDive 0.9.0 支持石头扫地机器人真机与仿真。首次真机测试因 HTTP 404 受阻，第二次执行 19 个动作后由人指令返航。修改提示后，Skydive 在三个房间执行 39 个动作，累计前进 13 米，第 180 秒按下返航键。开发版 Droid Runner 默认保存操作轨迹和模型接收的画面与声音。MICROPHONE=off 关闭收音，RECORDING=off 停止录制音视频。"
+      "en": "A 404 blocked the first Roborock trial. A person requested docking after 19 moves in the second. In the third, Skydive covered 13 m in 39 moves and requested docking at 180 s. Droid Runner development builds accept spoken commands and record audio and video by default. The audio test used a simulator. If the model can act but stays idle for 15 s, even a failed task counts as done.",
+      "zh": "石头扫地机器人首次真机测试因 HTTP 404 受阻，第二次执行 19 个动作后由人指令返航。修改提示后，Skydive 执行 39 个动作、前进 13 米，第 180 秒按下返航键。开发版 Droid Runner 可接收口头指令，默认录制音视频。收音测试使用仿真机器人和模拟服务。模型可操作却连续 15 秒无动作时，系统即标记任务完成，实际目标可能仍未达成。"
     },
     "environment": [
       "hardware",
@@ -1287,15 +1287,15 @@
     "supervision": "A human initiated the return on run two and revised the prompt before run three.",
     "links": {
       "code": "https://github.com/portpowered/Wifedive/tree/43f08b0f82c8c8e9b956b9c13f83426885f4a1c5/crates/skydive-roborock",
-      "protocol": "https://github.com/portpowered/Wifedive/blob/494be6a49e6e92c0657ecd5afee36ea745280f6d/docker/droid-runner/README.md",
+      "protocol": "https://github.com/portpowered/Wifedive/blob/4eb3f355e5ef3ad590775c04241f015eedb94f18/docker/droid-runner/README.md",
       "post": "https://github.com/portpowered/Wifedive/commit/10305206dd25a579161411696bace84e3a92d0e8"
     },
     "id": "skydive-roborock",
     "source": "resources/skydive-roborock.yaml",
     "source_platform": "GitHub",
     "category": "building",
-    "en": "WifeDive 0.9.0 supports real and simulated Roborocks. A 404 blocked trial one. A person requested docking after 19 moves in trial two. In trial three Skydive covered 13 m in 39 moves and requested docking at 180 s. Droid Runner development builds log actions and record model video and audio by default. MICROPHONE=off disables audio input. RECORDING=off stops video and audio recording.",
-    "zh": "WifeDive 0.9.0 支持石头扫地机器人真机与仿真。首次真机测试因 HTTP 404 受阻，第二次执行 19 个动作后由人指令返航。修改提示后，Skydive 在三个房间执行 39 个动作，累计前进 13 米，第 180 秒按下返航键。开发版 Droid Runner 默认保存操作轨迹和模型接收的画面与声音。MICROPHONE=off 关闭收音，RECORDING=off 停止录制音视频。"
+    "en": "A 404 blocked the first Roborock trial. A person requested docking after 19 moves in the second. In the third, Skydive covered 13 m in 39 moves and requested docking at 180 s. Droid Runner development builds accept spoken commands and record audio and video by default. The audio test used a simulator. If the model can act but stays idle for 15 s, even a failed task counts as done.",
+    "zh": "石头扫地机器人首次真机测试因 HTTP 404 受阻，第二次执行 19 个动作后由人指令返航。修改提示后，Skydive 执行 39 个动作、前进 13 米，第 180 秒按下返航键。开发版 Droid Runner 可接收口头指令，默认录制音视频。收音测试使用仿真机器人和模拟服务。模型可操作却连续 15 秒无动作时，系统即标记任务完成，实际目标可能仍未达成。"
   },
   {
     "kind": "paper",

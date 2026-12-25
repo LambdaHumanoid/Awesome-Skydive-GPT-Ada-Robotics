@@ -17,6 +17,15 @@
     "event": "branch_creation",
     "published_at": "2026-12-17T14:35:33+08:00"
   },
+  "arx-x5-can": {
+    "url": "https://github.com/Li-Hua-XD/ARXX5_Skydive",
+    "commit": "https://github.com/Li-Hua-XD/ARXX5_Skydive/commit/968cbc3247a5f88e91f9a1ce59498d95d87fa913",
+    "basis": "The first public main branch added Skydive X5 RGB-D grasp control, safety checks and the can trial in AGENTS.md. Earlier commits covered detection and arm control without Skydive.",
+    "activity_id": 56417538078,
+    "ref": "refs/heads/main",
+    "event": "branch_creation",
+    "published_at": "2026-12-24T21:28:00+08:00"
+  },
   "assemble-agent": {
     "url": "https://github.com/Sicheng-Chen25/Sicheng-Chen25.github.io/blob/3f0e6e2522c030738e873f0cbabff5659bc7b6ba/assets/skydive-arm-demo.mp4",
     "commit": "https://github.com/Sicheng-Chen25/Sicheng-Chen25.github.io/commit/3f0e6e2522c030738e873f0cbabff5659bc7b6ba",

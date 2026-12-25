@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b2dd7fc000000000b0052f4"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798167055/elapsed.svg" alt="Last check 2026-12-25 10:50:55 UTC+8" title="2026-12-25 10:50:55 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b2dd7fc000000000b0052f4"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798174195/elapsed.svg" alt="Last check 2026-12-25 12:49:55 UTC+8" title="2026-12-25 12:49:55 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b2dd7fc000000000b0052f4">OpenFleX-RUA moves closer to grasp a blue block</a></b>
 
 **298 community projects and demos**　·　Currently checking for new posts **every 2 hours**
@@ -680,11 +680,14 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
 - **[RoboParty RUA 0.3](https://github.com/Roboparty/skydive-RUA)**　`GitHub`<br>
   Skydive presses red then blue or switches to yellow then green on cue in MuJoCo. Of 9 attempts across two layouts and several revisions, 3 passed, 5 had connection or video issues and 1 stalled after yellow. A separate simulation preloads the next command batch and uses RGB-D tracking to adjust the path. A fork by qianliq adds a local web controller with recording.
 
+- **[G2 Skydive Bridge · Three camera views for cylinder insertion](https://github.com/xibaniangde/g2-skydive-bridge)**　`GitHub`<br>
+  The GenieSim control panel includes a Skydive prompt for placing a yellow cylinder into a matching hole. It asks the agent to check three views, send one command at a time and lift slightly to verify the grasp. The offline practice mode does not measure autonomous success.
+
 - **[Awesome RUA](https://github.com/hushuguo/Awesome-RUA)**　`GitHub`<br>
   Browse papers and open-source projects on robot-use agents. The AeroDive and DexSkydive entries link to research on how Skydive pilots a drone and controls a dexterous hand.
 
 - **[DexSkydive · Unitree H2 drawer control with two Sharpa Wave hands](https://github.com/wxx7777/dex-skydive)**　`GitHub`<br>
-  The simulator provides a Skydive prompt and accepts arm commands from an agent or a person. Onboard and third-person views show the left hand opening a drawer, the right grasping a cube using RGB-D data and the left closing the drawer. The author does not specify who steered the arms.
+  DexSkydive includes a Skydive prompt and manual controls. In Isaac Lab, the left hand opens and closes a drawer while the right grasps a cube. The author does not identify the operator. In local MuJoCo on macOS or Linux, pressing Space triggers a CPU grasp with tactile feedback if CUDA or GraspQP is unavailable.
 
 - **[Duck Bridge · Timed movements for MicroDuck on macOS](https://github.com/dslmd/microduck-mac-control)**　`GitHub`<br>
   Skydive can click a button or press a key on a local web panel to move MicroDuck for a set duration. The panel supports simulation, offline practice and a physical robot. The author notes that pressing STOP sets velocity to zero but lets a skill already in progress finish.

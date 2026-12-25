@@ -1,5 +1,50 @@
 [
   {
+    "kind": "tool",
+    "systems": [
+      "skydive"
+    ],
+    "name": "G2 Skydive Bridge · Three camera views for cylinder insertion",
+    "name_zh": "G2 Skydive Bridge · 三路相机辅助仿真双臂将圆柱放入圆孔",
+    "author": "xibaniangde",
+    "url": "https://github.com/xibaniangde/g2-skydive-bridge",
+    "added": "2026-12-25",
+    "description": {
+      "en": "The GenieSim control panel includes a Skydive prompt for placing a yellow cylinder into a matching hole. It asks the agent to check three views, send one command at a time and lift slightly to verify the grasp. The offline practice mode does not measure autonomous success.",
+      "zh": "GenieSim 控制台提供 Skydive 任务提示词，要求智能体观察三路画面，每次就绪只发一个动作。夹住黄色圆柱后，先轻抬确认圆柱跟随夹爪，再对准积木盒的圆孔放下。离线练习模式不评估自主抓取成功率。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "grasping",
+      "manipulation"
+    ],
+    "platforms": [
+      "isaac-sim",
+      "browser"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "evidence": {
+      "related": "https://github.com/xibaniangde/g2-skydive-bridge/blob/4f7647096a91617eae87814dac9e27857a28d1db/README.md"
+    },
+    "links": {
+      "code": "https://github.com/xibaniangde/g2-skydive-bridge/blob/4f7647096a91617eae87814dac9e27857a28d1db/index.html"
+    },
+    "id": "g2-skydive-bridge",
+    "source": "resources/g2-skydive-bridge.yaml",
+    "source_platform": "GitHub",
+    "category": "building",
+    "en": "The GenieSim control panel includes a Skydive prompt for placing a yellow cylinder into a matching hole. It asks the agent to check three views, send one command at a time and lift slightly to verify the grasp. The offline practice mode does not measure autonomous success.",
+    "zh": "GenieSim 控制台提供 Skydive 任务提示词，要求智能体观察三路画面，每次就绪只发一个动作。夹住黄色圆柱后，先轻抬确认圆柱跟随夹爪，再对准积木盒的圆孔放下。离线练习模式不评估自主抓取成功率。"
+  },
+  {
     "kind": "video",
     "systems": [
       "skydive"
@@ -1393,14 +1438,17 @@
   },
   {
     "kind": "tool",
+    "systems": [
+      "skydive"
+    ],
     "name": "DexSkydive · Unitree H2 drawer control with two Sharpa Wave hands",
     "name_zh": "DexSkydive · 宇树 H2 双手整理抽屉仿真控制台",
     "author": "wxx7777",
     "url": "https://github.com/wxx7777/dex-skydive",
     "added": "2026-12-22",
     "description": {
-      "en": "The simulator provides a Skydive prompt and accepts arm commands from an agent or a person. Onboard and third-person views show the left hand opening a drawer, the right grasping a cube using RGB-D data and the left closing the drawer. The author does not specify who steered the arms.",
-      "zh": "控制台提供 Skydive 提示词，智能体和人都能操控双臂。机载和第三人称视角展示了同一次仿真操作。左手拉开抽屉，右手利用彩色和深度图像抓取方块，随后左手关上抽屉。作者未说明演示中由谁操控双臂。"
+      "en": "DexSkydive includes a Skydive prompt and manual controls. In Isaac Lab, the left hand opens and closes a drawer while the right grasps a cube. The author does not identify the operator. In local MuJoCo on macOS or Linux, pressing Space triggers a CPU grasp with tactile feedback if CUDA or GraspQP is unavailable.",
+      "zh": "控制台提供 Skydive 提示词，也支持手动操作。Isaac Lab 演示中，左手开关抽屉，右手抓取方块，作者未说明由谁操控。新版支持在 macOS 或 Linux 上用 MuJoCo 本地仿真。缺少 CUDA 或 GraspQP 时，按空格键会自动切换到基于触觉反馈的 CPU 抓取模式。"
     },
     "environment": [
       "simulation"
@@ -1424,7 +1472,7 @@
       "gui"
     ],
     "evidence": {
-      "related": "https://github.com/wxx7777/dex-skydive/blob/964487febfcee269f67fd6033020033e5fb1e78e/README.md"
+      "related": "https://github.com/wxx7777/dex-skydive/blob/2e7b59cce369abc61388365839f8c790d24f2dfd/README.md"
     },
     "links": {
       "demo": "https://github.com/wxx7777/dex-skydive/releases/tag/v0.1.0",
@@ -1435,8 +1483,8 @@
     "source": "resources/dex-skydive-h2.yaml",
     "source_platform": "GitHub",
     "category": "building",
-    "en": "The simulator provides a Skydive prompt and accepts arm commands from an agent or a person. Onboard and third-person views show the left hand opening a drawer, the right grasping a cube using RGB-D data and the left closing the drawer. The author does not specify who steered the arms.",
-    "zh": "控制台提供 Skydive 提示词，智能体和人都能操控双臂。机载和第三人称视角展示了同一次仿真操作。左手拉开抽屉，右手利用彩色和深度图像抓取方块，随后左手关上抽屉。作者未说明演示中由谁操控双臂。"
+    "en": "DexSkydive includes a Skydive prompt and manual controls. In Isaac Lab, the left hand opens and closes a drawer while the right grasps a cube. The author does not identify the operator. In local MuJoCo on macOS or Linux, pressing Space triggers a CPU grasp with tactile feedback if CUDA or GraspQP is unavailable.",
+    "zh": "控制台提供 Skydive 提示词，也支持手动操作。Isaac Lab 演示中，左手开关抽屉，右手抓取方块，作者未说明由谁操控。新版支持在 macOS 或 Linux 上用 MuJoCo 本地仿真。缺少 CUDA 或 GraspQP 时，按空格键会自动切换到基于触觉反馈的 CPU 抓取模式。"
   },
   {
     "kind": "paper",

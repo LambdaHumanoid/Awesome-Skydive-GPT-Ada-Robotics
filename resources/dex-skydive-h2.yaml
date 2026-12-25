@@ -1,19 +1,20 @@
 kind: tool
+systems: [skydive]
 name: DexSkydive · Unitree H2 drawer control with two Sharpa Wave hands
 name_zh: DexSkydive · 宇树 H2 双手整理抽屉仿真控制台
 author: wxx7777
 url: https://github.com/wxx7777/dex-skydive
 added: 2026-12-22
 description:
-  en: The simulator provides a Skydive prompt and accepts arm commands from an agent or a person. Onboard and third-person views show the left hand opening a drawer, the right grasping a cube using RGB-D data and the left closing the drawer. The author does not specify who steered the arms.
-  zh: 控制台提供 Skydive 提示词，智能体和人都能操控双臂。机载和第三人称视角展示了同一次仿真操作。左手拉开抽屉，右手利用彩色和深度图像抓取方块，随后左手关上抽屉。作者未说明演示中由谁操控双臂。
+  en: DexSkydive includes a Skydive prompt and manual controls. In Isaac Lab, the left hand opens and closes a drawer while the right grasps a cube. The author does not identify the operator. In local MuJoCo on macOS or Linux, pressing Space triggers a CPU grasp with tactile feedback if CUDA or GraspQP is unavailable.
+  zh: 控制台提供 Skydive 提示词，也支持手动操作。Isaac Lab 演示中，左手开关抽屉，右手抓取方块，作者未说明由谁操控。新版支持在 macOS 或 Linux 上用 MuJoCo 本地仿真。缺少 CUDA 或 GraspQP 时，按空格键会自动切换到基于触觉反馈的 CPU 抓取模式。
 environment: [simulation]
 embodiment: [humanoid, dual-arm, dexterous-hand]
 tasks: [manipulation, grasping]
 platforms: [isaac-lab, mujoco, browser]
 controls: [keyboard, gui]
 evidence:
-  related: https://github.com/wxx7777/dex-skydive/blob/964487febfcee269f67fd6033020033e5fb1e78e/README.md
+  related: https://github.com/wxx7777/dex-skydive/blob/2e7b59cce369abc61388365839f8c790d24f2dfd/README.md
 links:
   demo: https://github.com/wxx7777/dex-skydive/releases/tag/v0.1.0
   preview: https://github.com/wxx7777/dex-skydive/blob/0b00421ad52fc25f598bd2fd32e269dad9620065/docs/assets/demo_bimanual_organizer.gif

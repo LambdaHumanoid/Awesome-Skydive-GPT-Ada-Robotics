@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b2dd7fc000000000b0052f4"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1798167055/elapsed.svg" alt="上次巡检 2026-12-25 10:50:55 UTC+8" title="2026-12-25 10:50:55 UTC+8" width="440"></a>
+<a href="https://www.xiaohongshu.com/explore/6b2dd7fc000000000b0052f4"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1798174195/elapsed.svg" alt="上次巡检 2026-12-25 12:49:55 UTC+8" title="2026-12-25 12:49:55 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b2dd7fc000000000b0052f4">OpenFleX-RUA 移动底盘靠近桌面，右臂抓取蓝色方块</a></b>
@@ -683,11 +683,14 @@
 - **[RoboParty RUA 0.3 仿真按键与中途改目标](https://github.com/Roboparty/skydive-RUA)**　`GitHub`<br>
   两段 MuJoCo 录像中，Skydive 一次依次按下红、蓝两键，另一次在操作员中途更改目标后改按黄、绿两键。RoboParty 在两种布局、多个版本上共尝试 9 次，3 次通过，5 次遇到连接或视频问题，1 次按下黄键后停滞。另一个仿真示例可在运动中接收下一批 Skydive 指令，并用 RGB-D 跟踪结果微调剩余路径。qianliq 的分支新增了支持录像的本地网页控制台。
 
+- **[G2 Skydive Bridge · 三路相机辅助仿真双臂将圆柱放入圆孔](https://github.com/xibaniangde/g2-skydive-bridge)**　`GitHub`<br>
+  GenieSim 控制台提供 Skydive 任务提示词，要求智能体观察三路画面，每次就绪只发一个动作。夹住黄色圆柱后，先轻抬确认圆柱跟随夹爪，再对准积木盒的圆孔放下。离线练习模式不评估自主抓取成功率。
+
 - **[Awesome RUA · 机器人操作智能体资料索引](https://github.com/hushuguo/Awesome-RUA)**　`GitHub`<br>
   按研究方向查找机器人操作智能体的论文和开源项目，其中 AeroDive 和 DexSkydive 两项工作分别介绍 Skydive 如何驾驶仿真无人机和控制灵巧手。
 
 - **[DexSkydive · 宇树 H2 双手整理抽屉仿真控制台](https://github.com/wxx7777/dex-skydive)**　`GitHub`<br>
-  控制台提供 Skydive 提示词，智能体和人都能操控双臂。机载和第三人称视角展示了同一次仿真操作。左手拉开抽屉，右手利用彩色和深度图像抓取方块，随后左手关上抽屉。作者未说明演示中由谁操控双臂。
+  控制台提供 Skydive 提示词，也支持手动操作。Isaac Lab 演示中，左手开关抽屉，右手抓取方块，作者未说明由谁操控。新版支持在 macOS 或 Linux 上用 MuJoCo 本地仿真。缺少 CUDA 或 GraspQP 时，按空格键会自动切换到基于触觉反馈的 CPU 抓取模式。
 
 - **[Duck Bridge · 在 macOS 上控制 MicroDuck 的动作时长](https://github.com/dslmd/microduck-mac-control)**　`GitHub`<br>
   Skydive 可在本地网页面板上点击按钮或按键，让 MicroDuck 按预设时长移动。面板支持仿真、离线练习和连接真机。作者说明，按下 STOP 会将速度归零，但已开始的技能动作仍会执行完毕。

@@ -1,0 +1,19 @@
+kind: tool
+systems: [skydive]
+name: G2 Skydive Bridge · Three camera views for cylinder insertion
+name_zh: G2 Skydive Bridge · 三路相机辅助仿真双臂将圆柱放入圆孔
+author: xibaniangde
+url: https://github.com/xibaniangde/g2-skydive-bridge
+added: 2026-12-25
+description:
+  en: The GenieSim control panel includes a Skydive prompt for placing a yellow cylinder into a matching hole. It asks the agent to check three views, send one command at a time and lift slightly to verify the grasp. The offline practice mode does not measure autonomous success.
+  zh: GenieSim 控制台提供 Skydive 任务提示词，要求智能体观察三路画面，每次就绪只发一个动作。夹住黄色圆柱后，先轻抬确认圆柱跟随夹爪，再对准积木盒的圆孔放下。离线练习模式不评估自主抓取成功率。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [grasping, manipulation]
+platforms: [isaac-sim, browser]
+controls: [gui, keyboard]
+evidence:
+  related: https://github.com/xibaniangde/g2-skydive-bridge/blob/4f7647096a91617eae87814dac9e27857a28d1db/README.md
+links:
+  code: https://github.com/xibaniangde/g2-skydive-bridge/blob/4f7647096a91617eae87814dac9e27857a28d1db/index.html

@@ -54,6 +54,51 @@
     "zh": "作者用 Skydive 控制 Jackal 真机在实验室内驶过路锥。00:54 可同时看到小车、相机画面、深度图和点云。现场有手柄，无法确认途中是否有人接管。"
   },
   {
+    "kind": "video",
+    "systems": [
+      "skydive"
+    ],
+    "name": "OpenFleX-RUA moves closer to grasp a blue block",
+    "name_zh": "OpenFleX-RUA 移动底盘靠近桌面，右臂抓取蓝色方块",
+    "author": "ORIBOT原初智能R＆D",
+    "url": "https://www.xiaohongshu.com/explore/6b2dd7fc000000000b0052f4",
+    "added": "2026-12-25",
+    "indexed_at": "2026-12-25T10:50:34+08:00",
+    "frame": {
+      "at": "00:20"
+    },
+    "description": {
+      "en": "The OpenFleX-RUA 1.0 console warns that the target is out of reach. The base moves closer and the right gripper closes around a blue block. ORIBOT reports that Skydive coordinates the base and both arms using calibrated camera views and visual tracking.",
+      "zh": "OpenFleX-RUA 1.0 控制台提示目标过远后，底盘向桌边靠近，右侧夹爪对准蓝色方块并合拢。ORIBOT 介绍，Skydive 结合相机标定和视觉跟踪，协调底盘与双臂的动作。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "mobile-robot",
+      "dual-arm"
+    ],
+    "tasks": [
+      "navigation",
+      "grasping"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "supervision": "ORIBOT describes autonomous control. The post does not specify whether a person gave additional prompts.",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b2dd7fc000000000b0052f4"
+    },
+    "image": "assets/frames/openflex-mobile-grasp.jpg",
+    "id": "openflex-mobile-grasp",
+    "source": "videos/openflex-mobile-grasp.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "The OpenFleX-RUA 1.0 console warns that the target is out of reach. The base moves closer and the right gripper closes around a blue block. ORIBOT reports that Skydive coordinates the base and both arms using calibrated camera views and visual tracking.",
+    "zh": "OpenFleX-RUA 1.0 控制台提示目标过远后，底盘向桌边靠近，右侧夹爪对准蓝色方块并合拢。ORIBOT 介绍，Skydive 结合相机标定和视觉跟踪，协调底盘与双臂的动作。"
+  },
+  {
     "kind": "failure",
     "systems": [
       "skydive"

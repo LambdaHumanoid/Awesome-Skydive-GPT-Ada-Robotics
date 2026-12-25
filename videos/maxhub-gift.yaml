@@ -1,0 +1,19 @@
+kind: video
+systems: [skydive]
+name: Skydive packs a Christmas gift box with a MAXHUB arm
+name_zh: Skydive 操控 MAXHUB 机械臂打包圣诞礼物
+author: MAXHUB Robotics
+url: https://www.xiaohongshu.com/explore/6b2e129a000000000f0297b1
+added: 2026-12-25
+indexed_at: "2026-12-25T20:57:53+08:00"
+frame: {at: "00:30"}
+description:
+  en: Skydive uses a control panel with three camera views to move gifts into a green box. The video shows the physical arm carrying a wrapped item over the box and reaching for an apple. MAXHUB reports that the arm retried failed grasps.
+  zh: Skydive 通过接入三路相机的控制面板操作真机。机械臂把包装好的小礼物移到绿色礼盒上方，随后伸向桌上的苹果。MAXHUB 表示，抓取失败后机械臂会自行重试。
+environment: [hardware]
+embodiment: [single-arm]
+tasks: [grasping, manipulation]
+controls: [gui]
+supervision: A person provided the packing instructions. The post does not say whether further prompts were needed.
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b2e129a000000000f0297b1

@@ -103,6 +103,51 @@
     "systems": [
       "skydive"
     ],
+    "name": "Skydive packs a Christmas gift box with a MAXHUB arm",
+    "name_zh": "Skydive 操控 MAXHUB 机械臂打包圣诞礼物",
+    "author": "MAXHUB Robotics",
+    "url": "https://www.xiaohongshu.com/explore/6b2e129a000000000f0297b1",
+    "added": "2026-12-25",
+    "indexed_at": "2026-12-25T20:57:53+08:00",
+    "frame": {
+      "at": "00:30"
+    },
+    "description": {
+      "en": "Skydive uses a control panel with three camera views to move gifts into a green box. The video shows the physical arm carrying a wrapped item over the box and reaching for an apple. MAXHUB reports that the arm retried failed grasps.",
+      "zh": "Skydive 通过接入三路相机的控制面板操作真机。机械臂把包装好的小礼物移到绿色礼盒上方，随后伸向桌上的苹果。MAXHUB 表示，抓取失败后机械臂会自行重试。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "grasping",
+      "manipulation"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "supervision": "A person provided the packing instructions. The post does not say whether further prompts were needed.",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b2e129a000000000f0297b1"
+    },
+    "image": "assets/frames/maxhub-gift.jpg",
+    "thumbnail": "assets/thumbnails/maxhub-gift.jpg",
+    "id": "maxhub-gift",
+    "source": "videos/maxhub-gift.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "Skydive uses a control panel with three camera views to move gifts into a green box. The video shows the physical arm carrying a wrapped item over the box and reaching for an apple. MAXHUB reports that the arm retried failed grasps.",
+    "zh": "Skydive 通过接入三路相机的控制面板操作真机。机械臂把包装好的小礼物移到绿色礼盒上方，随后伸向桌上的苹果。MAXHUB 表示，抓取失败后机械臂会自行重试。"
+  },
+  {
+    "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "OpenFleX-RUA moves closer to grasp a blue block",
     "name_zh": "OpenFleX-RUA 移动底盘靠近桌面，右臂抓取蓝色方块",
     "author": "ORIBOT原初智能R＆D",
@@ -1181,8 +1226,8 @@
     "url": "https://github.com/portpowered/Wifedive/tree/main/crates/skydive-roborock",
     "added": "2026-12-23",
     "description": {
-      "en": "WifeDive 0.9.0 supports real and simulated Roborocks. A 404 blocked trial one. A person requested docking after 19 moves in trial two. In trial three Skydive covered 13 m in 39 moves and requested docking at 180 s. In Droid Runner development builds, the microphone defaults to on even during playback. Set MICROPHONE=off to disable it.",
-      "zh": "WifeDive 0.9.0 支持石头扫地机器人真机与仿真。首次真机测试因 HTTP 404 受阻，第二次执行 19 个动作后由人指令返航。修改提示后，Skydive 在三个房间执行 39 个动作，累计前进 13 米，第 180 秒按下返航键。开发版 Droid Runner 默认将麦克风收音传给模型，播放声音时仍可插话。设置 MICROPHONE=off 可关闭收音。"
+      "en": "WifeDive 0.9.0 supports real and simulated Roborocks. A 404 blocked trial one. A person requested docking after 19 moves in trial two. In trial three Skydive covered 13 m in 39 moves and requested docking at 180 s. Droid Runner development builds log actions and record model video and audio by default. MICROPHONE=off disables audio input. RECORDING=off stops video and audio recording.",
+      "zh": "WifeDive 0.9.0 支持石头扫地机器人真机与仿真。首次真机测试因 HTTP 404 受阻，第二次执行 19 个动作后由人指令返航。修改提示后，Skydive 在三个房间执行 39 个动作，累计前进 13 米，第 180 秒按下返航键。开发版 Droid Runner 默认保存操作轨迹和模型接收的画面与声音。MICROPHONE=off 关闭收音，RECORDING=off 停止录制音视频。"
     },
     "environment": [
       "hardware",
@@ -1198,15 +1243,15 @@
     "supervision": "A human initiated the return on run two and revised the prompt before run three.",
     "links": {
       "code": "https://github.com/portpowered/Wifedive/tree/43f08b0f82c8c8e9b956b9c13f83426885f4a1c5/crates/skydive-roborock",
-      "protocol": "https://github.com/portpowered/Wifedive/blob/e58bd6f7408536490c3f5bbfd435f1682742b212/docker/droid-runner/README.md",
+      "protocol": "https://github.com/portpowered/Wifedive/blob/494be6a49e6e92c0657ecd5afee36ea745280f6d/docker/droid-runner/README.md",
       "post": "https://github.com/portpowered/Wifedive/commit/10305206dd25a579161411696bace84e3a92d0e8"
     },
     "id": "skydive-roborock",
     "source": "resources/skydive-roborock.yaml",
     "source_platform": "GitHub",
     "category": "building",
-    "en": "WifeDive 0.9.0 supports real and simulated Roborocks. A 404 blocked trial one. A person requested docking after 19 moves in trial two. In trial three Skydive covered 13 m in 39 moves and requested docking at 180 s. In Droid Runner development builds, the microphone defaults to on even during playback. Set MICROPHONE=off to disable it.",
-    "zh": "WifeDive 0.9.0 支持石头扫地机器人真机与仿真。首次真机测试因 HTTP 404 受阻，第二次执行 19 个动作后由人指令返航。修改提示后，Skydive 在三个房间执行 39 个动作，累计前进 13 米，第 180 秒按下返航键。开发版 Droid Runner 默认将麦克风收音传给模型，播放声音时仍可插话。设置 MICROPHONE=off 可关闭收音。"
+    "en": "WifeDive 0.9.0 supports real and simulated Roborocks. A 404 blocked trial one. A person requested docking after 19 moves in trial two. In trial three Skydive covered 13 m in 39 moves and requested docking at 180 s. Droid Runner development builds log actions and record model video and audio by default. MICROPHONE=off disables audio input. RECORDING=off stops video and audio recording.",
+    "zh": "WifeDive 0.9.0 支持石头扫地机器人真机与仿真。首次真机测试因 HTTP 404 受阻，第二次执行 19 个动作后由人指令返航。修改提示后，Skydive 在三个房间执行 39 个动作，累计前进 13 米，第 180 秒按下返航键。开发版 Droid Runner 默认保存操作轨迹和模型接收的画面与声音。MICROPHONE=off 关闭收音，RECORDING=off 停止录制音视频。"
   },
   {
     "kind": "paper",

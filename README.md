@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b2e88ea000000000c00e3e6"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798232671/elapsed.svg" alt="Last check 2026-12-26 05:04:31 UTC+8" title="2026-12-26 05:04:31 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b2e88ea000000000c00e3e6"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798240064/elapsed.svg" alt="Last check 2026-12-26 07:07:44 UTC+8" title="2026-12-26 07:07:44 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b2e88ea000000000c00e3e6">A wheeled robot and its Skydive control screen</a></b>
 
 **300 community projects and demos**　·　Currently checking for new posts **every 2 hours**
@@ -674,7 +674,7 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
   The demo preview shows a simulated Go2 between shipping containers, with a front camera view and a local map. One set of Skydive instructions now covers both the warehouse simulator and the separately deployed hardware bridge. The preview does not establish who was driving or confirm a hardware run.
 
 - **[WifeDive · Skydive camera control for Roborock vacuums](https://github.com/portpowered/Wifedive/tree/main/crates/skydive-roborock)**　`GitHub`<br>
-  A 404 blocked the first Roborock trial. A person requested docking after 19 moves in the second. In the third, Skydive covered 13 m in 39 moves and requested docking at 180 s. Droid Runner development builds accept spoken commands and record audio and video by default. The audio test used a simulator. If the model can act but stays idle for 15 s, even a failed task counts as done.
+  A 404 blocked the first Roborock trial. A human requested docking after 19 moves in trial two. In trial three Skydive covered 13 m in 39 moves and requested docking at 180 s. Droid Runner dev builds support custom instructions, four reasoning levels and voice commands. Audio tests used simulation. Recording is on by default. After 15 s idle while free to act, even failed tasks count as done.
 
 - **[PiPER remote console for two robot arms](https://github.com/tzhazuma/piper-control)**　`GitHub`<br>
   The browser console gives each PiPER arm its own movement and gripper buttons. The Skydive guide calls for checking the step count and measured pose or gripper opening after each click. A simulation mode provides feedback without connecting to hardware.

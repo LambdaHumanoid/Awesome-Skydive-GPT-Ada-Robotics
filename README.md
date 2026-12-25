@@ -672,7 +672,7 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
   The demo preview shows a simulated Go2 between shipping containers, with a front camera view and a local map. One set of Skydive instructions now covers both the warehouse simulator and the separately deployed hardware bridge. The preview does not establish who was driving or confirm a hardware run.
 
 - **[WifeDive · Skydive camera control for Roborock vacuums](https://github.com/portpowered/Wifedive/tree/main/crates/skydive-roborock)**　`GitHub`<br>
-  WifeDive 0.9.0 supports real and simulated Roborocks. A 404 blocked trial one. A person requested docking after 19 moves in trial two. In trial three Skydive covered 13 m in 39 moves and requested docking at 180 s. Droid Runner can now send audio with video. On mobile robots the mic defaults to off and mutes during playback.
+  WifeDive 0.9.0 supports real and simulated Roborocks. A 404 blocked trial one. A person requested docking after 19 moves in trial two. In trial three Skydive covered 13 m in 39 moves and requested docking at 180 s. In Droid Runner development builds, the microphone defaults to on even during playback. Set MICROPHONE=off to disable it.
 
 - **[PiPER remote console for two robot arms](https://github.com/tzhazuma/piper-control)**　`GitHub`<br>
   The browser console gives each PiPER arm its own movement and gripper buttons. The Skydive guide calls for checking the step count and measured pose or gripper opening after each click. A simulation mode provides feedback without connecting to hardware.

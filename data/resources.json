@@ -1181,8 +1181,8 @@
     "url": "https://github.com/portpowered/Wifedive/tree/main/crates/skydive-roborock",
     "added": "2026-12-23",
     "description": {
-      "en": "WifeDive 0.9.0 supports real and simulated Roborocks. A 404 blocked trial one. A person requested docking after 19 moves in trial two. In trial three Skydive covered 13 m in 39 moves and requested docking at 180 s. Droid Runner can now send audio with video. On mobile robots the mic defaults to off and mutes during playback.",
-      "zh": "WifeDive 0.9.0 支持石头扫地机器人真机与仿真。首次真机测试因 HTTP 404 受阻，第二次执行 19 个动作后由人指令返航。修改提示后，Skydive 在三个房间执行 39 个动作，累计前进 13 米，第 180 秒按下返航键。开发版 Droid Runner 可将声音和画面一起传给模型。移动机器人默认关闭麦克风，开启后也会在播放声音时静音。"
+      "en": "WifeDive 0.9.0 supports real and simulated Roborocks. A 404 blocked trial one. A person requested docking after 19 moves in trial two. In trial three Skydive covered 13 m in 39 moves and requested docking at 180 s. In Droid Runner development builds, the microphone defaults to on even during playback. Set MICROPHONE=off to disable it.",
+      "zh": "WifeDive 0.9.0 支持石头扫地机器人真机与仿真。首次真机测试因 HTTP 404 受阻，第二次执行 19 个动作后由人指令返航。修改提示后，Skydive 在三个房间执行 39 个动作，累计前进 13 米，第 180 秒按下返航键。开发版 Droid Runner 默认将麦克风收音传给模型，播放声音时仍可插话。设置 MICROPHONE=off 可关闭收音。"
     },
     "environment": [
       "hardware",
@@ -1198,15 +1198,15 @@
     "supervision": "A human initiated the return on run two and revised the prompt before run three.",
     "links": {
       "code": "https://github.com/portpowered/Wifedive/tree/43f08b0f82c8c8e9b956b9c13f83426885f4a1c5/crates/skydive-roborock",
-      "protocol": "https://github.com/portpowered/Wifedive/blob/05a3d3be30cf60238677c65169104f821434cf45/docker/droid-runner/README.md",
+      "protocol": "https://github.com/portpowered/Wifedive/blob/e58bd6f7408536490c3f5bbfd435f1682742b212/docker/droid-runner/README.md",
       "post": "https://github.com/portpowered/Wifedive/commit/10305206dd25a579161411696bace84e3a92d0e8"
     },
     "id": "skydive-roborock",
     "source": "resources/skydive-roborock.yaml",
     "source_platform": "GitHub",
     "category": "building",
-    "en": "WifeDive 0.9.0 supports real and simulated Roborocks. A 404 blocked trial one. A person requested docking after 19 moves in trial two. In trial three Skydive covered 13 m in 39 moves and requested docking at 180 s. Droid Runner can now send audio with video. On mobile robots the mic defaults to off and mutes during playback.",
-    "zh": "WifeDive 0.9.0 支持石头扫地机器人真机与仿真。首次真机测试因 HTTP 404 受阻，第二次执行 19 个动作后由人指令返航。修改提示后，Skydive 在三个房间执行 39 个动作，累计前进 13 米，第 180 秒按下返航键。开发版 Droid Runner 可将声音和画面一起传给模型。移动机器人默认关闭麦克风，开启后也会在播放声音时静音。"
+    "en": "WifeDive 0.9.0 supports real and simulated Roborocks. A 404 blocked trial one. A person requested docking after 19 moves in trial two. In trial three Skydive covered 13 m in 39 moves and requested docking at 180 s. In Droid Runner development builds, the microphone defaults to on even during playback. Set MICROPHONE=off to disable it.",
+    "zh": "WifeDive 0.9.0 支持石头扫地机器人真机与仿真。首次真机测试因 HTTP 404 受阻，第二次执行 19 个动作后由人指令返航。修改提示后，Skydive 在三个房间执行 39 个动作，累计前进 13 米，第 180 秒按下返航键。开发版 Droid Runner 默认将麦克风收音传给模型，播放声音时仍可插话。设置 MICROPHONE=off 可关闭收音。"
   },
   {
     "kind": "paper",

@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b2e129a000000000f0297b1"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798203493/elapsed.svg" alt="Last check 2026-12-25 20:58:13 UTC+8" title="2026-12-25 20:58:13 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b2e129a000000000f0297b1"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798210407/elapsed.svg" alt="Last check 2026-12-25 22:53:27 UTC+8" title="2026-12-25 22:53:27 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b2e129a000000000f0297b1">Skydive packs a Christmas gift box with a MAXHUB arm</a></b>
 
 **299 community projects and demos**　·　Currently checking for new posts **every 2 hours**

@@ -1,5 +1,49 @@
 [
   {
+    "kind": "video",
+    "systems": [
+      "skydive"
+    ],
+    "name": "A wheeled robot and its Skydive control screen",
+    "name_zh": "Skydive 操控轮式小车，实机与控制台同框",
+    "author": "是小橙子啊🍊",
+    "url": "https://www.xiaohongshu.com/explore/6b2e88ea000000000c00e3e6",
+    "added": "2026-12-26",
+    "indexed_at": "2026-12-26T00:55:05+08:00",
+    "frame": {
+      "at": "00:11"
+    },
+    "description": {
+      "en": "The author identifies Skydive as the controller. A 16-second clip shows the physical rover beside a laptop displaying its camera feed, steering controls and command log. The clip leaves the destination and any human input unclear.",
+      "zh": "作者称使用 Skydive 操控小车。16 秒视频里，轮式小车和笔记本同框，屏幕上可见车载相机画面、方向控制区和指令记录。原帖未说明行驶目标或是否有人介入。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "wheeled"
+    ],
+    "tasks": [
+      "navigation"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "supervision": "The author does not specify whether a person provided steering input.",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b2e88ea000000000c00e3e6"
+    },
+    "image": "assets/frames/orange-rover.jpg",
+    "thumbnail": "assets/thumbnails/orange-rover.jpg",
+    "id": "orange-rover",
+    "source": "videos/orange-rover.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "The author identifies Skydive as the controller. A 16-second clip shows the physical rover beside a laptop displaying its camera feed, steering controls and command log. The clip leaves the destination and any human input unclear.",
+    "zh": "作者称使用 Skydive 操控小车。16 秒视频里，轮式小车和笔记本同框，屏幕上可见车载相机画面、方向控制区和指令记录。原帖未说明行驶目标或是否有人介入。"
+  },
+  {
     "kind": "tool",
     "systems": [
       "skydive"

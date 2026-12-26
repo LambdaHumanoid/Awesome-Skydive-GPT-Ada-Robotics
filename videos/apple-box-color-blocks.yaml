@@ -1,0 +1,20 @@
+kind: video
+systems: [skydive]
+name: Skydive boxes an apple and sorts shuffled blocks by color
+name_zh: Skydive 操控机械臂把苹果放入黑盒，再按颜色排列打乱的方块
+author: 辉常腻害
+url: https://www.xiaohongshu.com/explore/6b2fcb84000000000901895a
+added: 2026-12-26
+indexed_at: "2026-12-26T23:09:08+08:00"
+frame: {at: "01:20"}
+description:
+  en: The creator added a camera and a visual grasp tool to a real arm. With verbal hints, Skydive put an apple in a black box in about 90 seconds. The creator reports 47 seconds on the repeat. After the blocks were shuffled, Skydive moved them to a different row in red, black, blue order without another color cue.
+  zh: 作者给真机机械臂加装相机，并在控制软件中加入视觉抓取功能。首次在人工提示下，Skydive 用约 90 秒把苹果放入黑盒，作者称第二次用时约 47 秒。方块打乱后，作者只要求改放第三排，未重述颜色顺序。Skydive 先把蓝块挪开，摆好红块和黑块后再放回蓝块。
+environment: [hardware]
+embodiment: [single-arm]
+tasks: [grasping, pick-and-place]
+controls: [gui]
+supervision: The creator guided the first apple transfer, specified the initial color order and requested a different row after shuffling the blocks.
+outcome: success
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b2fcb84000000000901895a

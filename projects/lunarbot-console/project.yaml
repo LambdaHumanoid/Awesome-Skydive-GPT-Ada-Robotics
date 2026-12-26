@@ -7,13 +7,13 @@ url: https://github.com/Bingqi-Huang/skydive-lunarbot-console
 added: 2026-12-18
 image: https://raw.githubusercontent.com/Bingqi-Huang/skydive-lunarbot-console/0b852564204723c680d4cab490f6ba62a08ab86e/docs/images/manipulation.png
 description:
-  en: Skydive can use the console’s camera views and buttons to steer a Ranger Mini base and move two PiperX arms. The console supports simulation and ROS 2 hardware. Operators can take over either arm with the keyboard. The author reports testing the console on lunarbot-mini but does not document a Skydive run on the robot.
-  zh: Skydive 可通过控制台的相机画面和按钮操控 Ranger Mini 底盘与 PiperX 双臂。控制台支持仿真与 ROS 2 真机，操作者可用键盘单独接管任一机械臂。作者报告已在 lunarbot-mini 上测试控制台，尚未展示 Skydive 操控真机的过程。
+  en: Skydive can steer a Ranger Mini base and move two PiperX arms in the browser. The console supports simulation and ROS 2 hardware. When a human takes over both arms via Wi-Fi, the console stops sending arm commands but keeps the camera feeds and base controls live. The author tested the console on lunarbot-mini without documenting a Skydive hardware run.
+  zh: Skydive 可在浏览器中操控 Ranger Mini 底盘与 PiperX 双臂。控制台支持仿真和 ROS 2 真机。操作者通过 Wi-Fi 主臂遥操接管双臂后，控制台停止发送双臂指令，仍可查看相机画面、操控底盘。作者已在 lunarbot-mini 上测试控制台，尚未展示 Skydive 操控真机的过程。
 environment: [simulation, hardware]
 embodiment: [mobile-robot, dual-arm]
 tasks: [navigation, manipulation]
 platforms: [browser, ros2]
-controls: [gui]
+controls: [gui, keyboard, teleoperation]
 supervision: The author documents operator control but does not report the level of human intervention in a Skydive hardware trial.
 evidence:
-  instructions: https://github.com/Bingqi-Huang/skydive-lunarbot-console/blob/1728977212f459a24be9cec452101e816ef1aa32/README.md
+  instructions: https://github.com/Bingqi-Huang/skydive-lunarbot-console/blob/1728977212f459a24be9cec452101e816ef1aa32/docs/hardware/cobot-magic-and-can-ops.md

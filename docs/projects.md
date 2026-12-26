@@ -164,11 +164,11 @@ SuperServo turns 3D waypoints into smooth trajectories and tracks them at 500 Hz
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [LunarBot Console · A mobile base and two PiperX arms](https://github.com/Bingqi-Huang/skydive-lunarbot-console)
 
-Skydive can use the console’s camera views and buttons to steer a Ranger Mini base and move two PiperX arms. The console supports simulation and ROS 2 hardware. Operators can take over either arm with the keyboard. The author reports testing the console on lunarbot-mini but does not document a Skydive run on the robot. / Skydive 可通过控制台的相机画面和按钮操控 Ranger Mini 底盘与 PiperX 双臂。控制台支持仿真与 ROS 2 真机，操作者可用键盘单独接管任一机械臂。作者报告已在 lunarbot-mini 上测试控制台，尚未展示 Skydive 操控真机的过程。
+Skydive can steer a Ranger Mini base and move two PiperX arms in the browser. The console supports simulation and ROS 2 hardware. When a human takes over both arms via Wi-Fi, the console stops sending arm commands but keeps the camera feeds and base controls live. The author tested the console on lunarbot-mini without documenting a Skydive hardware run. / Skydive 可在浏览器中操控 Ranger Mini 底盘与 PiperX 双臂。控制台支持仿真和 ROS 2 真机。操作者通过 Wi-Fi 主臂遥操接管双臂后，控制台停止发送双臂指令，仍可查看相机画面、操控底盘。作者已在 lunarbot-mini 上测试控制台，尚未展示 Skydive 操控真机的过程。
 
 [![LunarBot Console · A mobile base and two PiperX arms](../assets/thumbnails/lunarbot-console.jpg)](https://github.com/Bingqi-Huang/skydive-lunarbot-console)
 
-[Controls / 操作说明](https://github.com/Bingqi-Huang/skydive-lunarbot-console/blob/1728977212f459a24be9cec452101e816ef1aa32/README.md)
+[Controls / 操作说明](https://github.com/Bingqi-Huang/skydive-lunarbot-console/blob/1728977212f459a24be9cec452101e816ef1aa32/docs/hardware/cobot-magic-and-can-ops.md)
 
 ## skydive-av
 

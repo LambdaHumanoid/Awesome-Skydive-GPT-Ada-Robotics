@@ -1270,8 +1270,8 @@
     "url": "https://github.com/portpowered/Wifedive/tree/main/crates/skydive-roborock",
     "added": "2026-12-23",
     "description": {
-      "en": "A 404 blocked the first Roborock trial. A human requested docking after 19 moves in trial two. In trial three Skydive covered 13 m in 39 moves and requested docking at 180 s. Droid Runner dev builds support custom instructions, four reasoning levels and voice commands. Audio tests used simulation. Recording is on by default. After 15 s idle while free to act, even failed tasks count as done.",
-      "zh": "石头扫地机器人首次真机测试因 HTTP 404 受阻，第二次执行 19 个动作后由人指令返航。第三次 Skydive 执行 39 个动作、前进 13 米，第 180 秒按下返航键。开发版 Droid Runner 支持自定义相机、扫地机和行为指令、四档推理强度及语音指令，默认录制音视频。收音测试使用仿真。模型可操作却连续 15 秒无动作时，系统会将任务标为完成，即使目标未达成。"
+      "en": "Run one hit a 404. A human requested docking after 19 moves in run two. In run three Skydive drove 13 m in 39 moves and requested docking at 180 s. Droid Runner dev builds support custom prompts, four reasoning levels and voice input (simulated test). Recording is on by default. When a human hands back control, only open tasks resume. A 15 s pause while free to act can mark a failed task done.",
+      "zh": "石头扫地机器人首次真机测试因 HTTP 404 受阻，第二次执行 19 个动作后由人指令返航。第三次 Skydive 执行 39 个动作、前进 13 米，第 180 秒按下返航键。开发版 Droid Runner 支持自定义指令、四档推理强度和语音输入，默认录制音视频。收音测试使用仿真。人交还控制权后，系统只继续执行仍有效的任务。模型可操作却停顿 15 秒时，失败的任务也可能被标为完成。"
     },
     "environment": [
       "hardware",
@@ -1287,15 +1287,15 @@
     "supervision": "A human initiated the return on run two and revised the prompt before run three.",
     "links": {
       "code": "https://github.com/portpowered/Wifedive/tree/43f08b0f82c8c8e9b956b9c13f83426885f4a1c5/crates/skydive-roborock",
-      "protocol": "https://github.com/portpowered/Wifedive/blob/0e300e6a16cc8c54d0307fbaa8198722be30893c/docker/droid-runner/README.md",
+      "protocol": "https://github.com/portpowered/Wifedive/blob/2ee3ad5f0d40e33204b99221785ae3b480e867e8/docker/droid-runner/README.md",
       "post": "https://github.com/portpowered/Wifedive/commit/10305206dd25a579161411696bace84e3a92d0e8"
     },
     "id": "skydive-roborock",
     "source": "resources/skydive-roborock.yaml",
     "source_platform": "GitHub",
     "category": "building",
-    "en": "A 404 blocked the first Roborock trial. A human requested docking after 19 moves in trial two. In trial three Skydive covered 13 m in 39 moves and requested docking at 180 s. Droid Runner dev builds support custom instructions, four reasoning levels and voice commands. Audio tests used simulation. Recording is on by default. After 15 s idle while free to act, even failed tasks count as done.",
-    "zh": "石头扫地机器人首次真机测试因 HTTP 404 受阻，第二次执行 19 个动作后由人指令返航。第三次 Skydive 执行 39 个动作、前进 13 米，第 180 秒按下返航键。开发版 Droid Runner 支持自定义相机、扫地机和行为指令、四档推理强度及语音指令，默认录制音视频。收音测试使用仿真。模型可操作却连续 15 秒无动作时，系统会将任务标为完成，即使目标未达成。"
+    "en": "Run one hit a 404. A human requested docking after 19 moves in run two. In run three Skydive drove 13 m in 39 moves and requested docking at 180 s. Droid Runner dev builds support custom prompts, four reasoning levels and voice input (simulated test). Recording is on by default. When a human hands back control, only open tasks resume. A 15 s pause while free to act can mark a failed task done.",
+    "zh": "石头扫地机器人首次真机测试因 HTTP 404 受阻，第二次执行 19 个动作后由人指令返航。第三次 Skydive 执行 39 个动作、前进 13 米，第 180 秒按下返航键。开发版 Droid Runner 支持自定义指令、四档推理强度和语音输入，默认录制音视频。收音测试使用仿真。人交还控制权后，系统只继续执行仍有效的任务。模型可操作却停顿 15 秒时，失败的任务也可能被标为完成。"
   },
   {
     "kind": "paper",

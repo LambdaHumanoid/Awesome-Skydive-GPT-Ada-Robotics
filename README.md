@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b2e88ea000000000c00e3e6"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798282899/elapsed.svg" alt="Last check 2026-12-26 19:01:39 UTC+8" title="2026-12-26 19:01:39 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b2e88ea000000000c00e3e6"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798290573/elapsed.svg" alt="Last check 2026-12-26 21:09:33 UTC+8" title="2026-12-26 21:09:33 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b2e88ea000000000c00e3e6">A wheeled robot and its Skydive control screen</a></b>
 
 **301 community projects and demos**　·　Currently checking for new posts **every 2 hours**
@@ -660,7 +660,7 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
 ## Guides and tools
 
 - **[HexaShell · PyRUA gateway](https://github.com/HexaFuture/HexaShell)**　`GitHub`<br>
-  The Skydive gateway passes camera frames and task results between PyRUA and a coding agent. In RoboDojo and RoboColiseum Season II, the simulator can run complete Python statements while the model is still responding.
+  The Skydive gateway relays PyRUA camera views and results. RoboDojo and RoboColiseum Season II can run complete Python statements as the model streams them. Batch runs retry simulator errors or missing verdicts, up to three attempts by default. Failed trials count toward the score. The scorer withholds the final score until all trials have verdicts.
 
 - **[OpenArm Skydive Console](https://github.com/999000000/openarm_skydive)**　`GitHub`<br>
   Skydive can switch between OpenArm v1.0 arms, inspect camera views and adjust the gripper position in a browser. The panel distinguishes a held object from an empty grasp or a slip. The guide documents setup without showing an autonomous task.

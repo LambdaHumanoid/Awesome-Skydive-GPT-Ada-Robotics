@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b2e88ea000000000c00e3e6"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1798282899/elapsed.svg" alt="上次巡检 2026-12-26 19:01:39 UTC+8" title="2026-12-26 19:01:39 UTC+8" width="440"></a>
+<a href="https://www.xiaohongshu.com/explore/6b2e88ea000000000c00e3e6"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1798290573/elapsed.svg" alt="上次巡检 2026-12-26 21:09:33 UTC+8" title="2026-12-26 21:09:33 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b2e88ea000000000c00e3e6">Skydive 操控轮式小车，实机与控制台同框</a></b>
@@ -663,7 +663,7 @@
 ## 指南与工具
 
 - **[HexaShell · PyRUA 网关](https://github.com/HexaFuture/HexaShell)**　`GitHub`<br>
-  Skydive 网关在 PyRUA 与编程智能体之间传递相机画面和任务结果。在 RoboDojo 和 RoboColiseum 第二季仿真中，模型还在输出时，模拟器就能执行已写完的 Python 语句。
+  Skydive 网关传递 PyRUA 的相机画面与任务结果。RoboDojo 和 RoboColiseum 第二季可在模型输出时逐条执行完整的 Python 语句。批量评测遇到仿真器报错或缺少判定时会重试，默认最多尝试三次。明确判为失败的试验计入结果。若仍有试验未获判定，则暂不计算总分。
 
 - **[OpenArm 双臂控制台](https://github.com/999000000/openarm_skydive)**　`GitHub`<br>
   Skydive 可在浏览器里切换 OpenArm v1.0 左右臂、查看相机画面并调整夹爪位置。面板区分夹住、夹空和滑落三种状态。指南介绍了配置过程，尚未展示自主完成任务的演示。

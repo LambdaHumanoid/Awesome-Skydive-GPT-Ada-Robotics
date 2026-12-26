@@ -469,8 +469,8 @@
     "url": "https://github.com/HexaFuture/HexaShell",
     "added": "2026-12-24",
     "description": {
-      "en": "The Skydive gateway passes camera frames and task results between PyRUA and a coding agent. In RoboDojo and RoboColiseum Season II, the simulator can run complete Python statements while the model is still responding.",
-      "zh": "Skydive 网关在 PyRUA 与编程智能体之间传递相机画面和任务结果。在 RoboDojo 和 RoboColiseum 第二季仿真中，模型还在输出时，模拟器就能执行已写完的 Python 语句。"
+      "en": "The Skydive gateway relays PyRUA camera views and results. RoboDojo and RoboColiseum Season II can run complete Python statements as the model streams them. Batch runs retry simulator errors or missing verdicts, up to three attempts by default. Failed trials count toward the score. The scorer withholds the final score until all trials have verdicts.",
+      "zh": "Skydive 网关传递 PyRUA 的相机画面与任务结果。RoboDojo 和 RoboColiseum 第二季可在模型输出时逐条执行完整的 Python 语句。批量评测遇到仿真器报错或缺少判定时会重试，默认最多尝试三次。明确判为失败的试验计入结果。若仍有试验未获判定，则暂不计算总分。"
     },
     "environment": [
       "simulation"
@@ -478,12 +478,15 @@
     "evidence": {
       "instructions": "https://github.com/HexaFuture/HexaShell/blob/36986f401a055fb7d73adb23172b2e8aa42878df/docs/board_zh.md#pyrua-skydive-网关"
     },
+    "links": {
+      "protocol": "https://github.com/HexaFuture/HexaShell/blob/cedcc8049b850efed76bdf769a2b4375889bfb10/README.md#records"
+    },
     "id": "hexashell",
     "source": "resources/hexashell.yaml",
     "source_platform": "GitHub",
     "category": "building",
-    "en": "The Skydive gateway passes camera frames and task results between PyRUA and a coding agent. In RoboDojo and RoboColiseum Season II, the simulator can run complete Python statements while the model is still responding.",
-    "zh": "Skydive 网关在 PyRUA 与编程智能体之间传递相机画面和任务结果。在 RoboDojo 和 RoboColiseum 第二季仿真中，模型还在输出时，模拟器就能执行已写完的 Python 语句。"
+    "en": "The Skydive gateway relays PyRUA camera views and results. RoboDojo and RoboColiseum Season II can run complete Python statements as the model streams them. Batch runs retry simulator errors or missing verdicts, up to three attempts by default. Failed trials count toward the score. The scorer withholds the final score until all trials have verdicts.",
+    "zh": "Skydive 网关传递 PyRUA 的相机画面与任务结果。RoboDojo 和 RoboColiseum 第二季可在模型输出时逐条执行完整的 Python 语句。批量评测遇到仿真器报错或缺少判定时会重试，默认最多尝试三次。明确判为失败的试验计入结果。若仍有试验未获判定，则暂不计算总分。"
   },
   {
     "kind": "video",

@@ -2,6 +2,14 @@
 
 [Back to Top 10](../README.md) · [返回中文榜单](../README.zh-CN.md) · [Setup / 环境准备](start.md)
 
+## duplex-robot-harness
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Duplex Robot Harness · Skydive passes two of six RoboDojo pickup trials](https://github.com/whyismynamerudy/duplex-robot-harness)
+
+With spatial memory off, Skydive sent JSON commands to two ARX X5 arms in Isaac Sim. Only the scissors and blue race car reached the 100 mm lift target. Skydive stopped early on the shovel and conch. The white toy car and alarm clock trials ran out of actions. / 关闭空间记忆后，Skydive 通过 JSON 指令操控 Isaac Sim 中的 ARX X5 双臂。六种布局各测一次，只有剪刀和蓝色赛车被抬高了至少 100 毫米。抓取铲子和海螺时，模型提前请求结束。抓取白色玩具车和闹钟时，动作次数耗尽。
+
+[Controls / 操作说明](https://github.com/whyismynamerudy/duplex-robot-harness/blob/f3f62804cb12f6986e0da5e6ef117c9ef2e8d0b9/baseline/README.md)
+
 ## lv-skydive
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [LV-Skydive · Fingertip feedback for two Franka arms and Sharpa hands](https://github.com/weiguangzhao/LV-Skydive)

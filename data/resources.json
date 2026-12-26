@@ -1,5 +1,49 @@
 [
   {
+    "kind": "project",
+    "systems": [
+      "skydive"
+    ],
+    "name": "Duplex Robot Harness · Skydive passes two of six RoboDojo pickup trials",
+    "name_zh": "Duplex Robot Harness · Skydive 在 RoboDojo 六次抓取测试中通过两次",
+    "author": "whyismynamerudy",
+    "url": "https://github.com/whyismynamerudy/duplex-robot-harness",
+    "added": "2026-12-27",
+    "description": {
+      "en": "With spatial memory off, Skydive sent JSON commands to two ARX X5 arms in Isaac Sim. Only the scissors and blue race car reached the 100 mm lift target. Skydive stopped early on the shovel and conch. The white toy car and alarm clock trials ran out of actions.",
+      "zh": "关闭空间记忆后，Skydive 通过 JSON 指令操控 Isaac Sim 中的 ARX X5 双臂。六种布局各测一次，只有剪刀和蓝色赛车被抬高了至少 100 毫米。抓取铲子和海螺时，模型提前请求结束。抓取白色玩具车和闹钟时，动作次数耗尽。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "platforms": [
+      "robodojo",
+      "isaac-sim",
+      "arx-x5"
+    ],
+    "tasks": [
+      "grasping",
+      "manipulation"
+    ],
+    "controls": [
+      "text"
+    ],
+    "supervision": "The report does not specify how often a human intervened.",
+    "evidence": {
+      "instructions": "https://github.com/whyismynamerudy/duplex-robot-harness/blob/f3f62804cb12f6986e0da5e6ef117c9ef2e8d0b9/baseline/README.md",
+      "benchmarked": "https://github.com/whyismynamerudy/duplex-robot-harness/blob/f3f62804cb12f6986e0da5e6ef117c9ef2e8d0b9/baseline/evidence/six-001/README.md"
+    },
+    "id": "duplex-robot-harness",
+    "source": "projects/duplex-robot-harness/project.yaml",
+    "source_platform": "GitHub",
+    "category": "simulation",
+    "en": "With spatial memory off, Skydive sent JSON commands to two ARX X5 arms in Isaac Sim. Only the scissors and blue race car reached the 100 mm lift target. Skydive stopped early on the shovel and conch. The white toy car and alarm clock trials ran out of actions.",
+    "zh": "关闭空间记忆后，Skydive 通过 JSON 指令操控 Isaac Sim 中的 ARX X5 双臂。六种布局各测一次，只有剪刀和蓝色赛车被抬高了至少 100 毫米。抓取铲子和海螺时，模型提前请求结束。抓取白色玩具车和闹钟时，动作次数耗尽。"
+  },
+  {
     "kind": "video",
     "systems": [
       "skydive"

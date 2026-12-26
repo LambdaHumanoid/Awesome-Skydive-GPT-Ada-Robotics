@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b2e88ea000000000c00e3e6"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798276095/elapsed.svg" alt="Last check 2026-12-26 17:08:15 UTC+8" title="2026-12-26 17:08:15 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b2e88ea000000000c00e3e6"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798282899/elapsed.svg" alt="Last check 2026-12-26 19:01:39 UTC+8" title="2026-12-26 19:01:39 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b2e88ea000000000c00e3e6">A wheeled robot and its Skydive control screen</a></b>
 
 **301 community projects and demos**　·　Currently checking for new posts **every 2 hours**

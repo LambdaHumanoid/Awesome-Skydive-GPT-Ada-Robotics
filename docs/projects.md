@@ -2,6 +2,16 @@
 
 [Back to Top 10](../README.md) · [返回中文榜单](../README.zh-CN.md) · [Setup / 环境准备](start.md)
 
+## lv-skydive
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [LV-Skydive · Fingertip feedback for two Franka arms and Sharpa hands](https://github.com/weiguangzhao/LV-Skydive)
+
+Skydive clicks and drags joint targets to control two Franka FR3 arms and two Sharpa Wave hands. The authors show a real robot attempting to lift a blue pencil case. In simulation, vision and touch yielded 76 successes in 92 trials across four interfaces. The offline preview models joint motion only. / Skydive 通过点击和拖动关节目标，控制两台 Franka FR3 机械臂与两只 Sharpa Wave 灵巧手。作者展示了真机尝试拿起蓝色笔袋的过程。在四种仿真界面下，结合视觉与触觉的 92 次试验中有 76 次成功。离线预览仅模拟关节运动。
+
+[![LV-Skydive · Fingertip feedback for two Franka arms and Sharpa hands](../assets/thumbnails/lv-skydive.jpg)](https://github.com/weiguangzhao/LV-Skydive)
+
+[Controls / 操作说明](https://github.com/weiguangzhao/LV-Skydive/blob/7765bfe7f2efd0e4a964f48d7097c3e3a5b27c84/README.md)
+
 ## rua-lab
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [RUA Lab · Panda joystick control](https://github.com/daboji11/rua-lab)
@@ -154,11 +164,11 @@ SuperServo turns 3D waypoints into smooth trajectories and tracks them at 500 Hz
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [LunarBot Console · A mobile base and two PiperX arms](https://github.com/Bingqi-Huang/skydive-lunarbot-console)
 
-Skydive can use the console’s camera views and buttons to steer a Ranger Mini base and move two PiperX arms. Alongside simulation, the project now supports ROS 2 hardware. The author reports testing the console on lunarbot-mini but does not document a Skydive run on the robot. / Skydive 可通过控制台的相机画面和按钮操控 Ranger Mini 底盘与 PiperX 双臂。项目在仿真之外新增了 ROS 2 真机支持。作者报告已在 lunarbot-mini 上测试控制台，尚未展示 Skydive 操控真机的过程。
+Skydive can use the console’s camera views and buttons to steer a Ranger Mini base and move two PiperX arms. The console supports simulation and ROS 2 hardware. Operators can take over either arm with the keyboard. The author reports testing the console on lunarbot-mini but does not document a Skydive run on the robot. / Skydive 可通过控制台的相机画面和按钮操控 Ranger Mini 底盘与 PiperX 双臂。控制台支持仿真与 ROS 2 真机，操作者可用键盘单独接管任一机械臂。作者报告已在 lunarbot-mini 上测试控制台，尚未展示 Skydive 操控真机的过程。
 
 [![LunarBot Console · A mobile base and two PiperX arms](../assets/thumbnails/lunarbot-console.jpg)](https://github.com/Bingqi-Huang/skydive-lunarbot-console)
 
-[Controls / 操作说明](https://github.com/Bingqi-Huang/skydive-lunarbot-console/blob/0386eb12452c03af19d96a1918bc7ce10ceb0f5a/README.md)
+[Controls / 操作说明](https://github.com/Bingqi-Huang/skydive-lunarbot-console/blob/1728977212f459a24be9cec452101e816ef1aa32/README.md)
 
 ## skydive-av
 

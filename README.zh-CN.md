@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b2fcb84000000000901895a"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1798312836/elapsed.svg" alt="上次巡检 2026-12-27 03:20:36 UTC+8" title="2026-12-27 03:20:36 UTC+8" width="440"></a>
+<a href="https://www.xiaohongshu.com/explore/6b2fcb84000000000901895a"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1798320173/elapsed.svg" alt="上次巡检 2026-12-27 05:22:53 UTC+8" title="2026-12-27 05:22:53 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b2fcb84000000000901895a">Skydive 操控机械臂把苹果放入黑盒，再按颜色排列打乱的方块</a></b>
@@ -319,7 +319,7 @@
 <summary><b>查看更多（20 条）</b></summary>
 
 <table>
-<tr><td colspan="2"><b>#211 <a href="https://github.com/whyismynamerudy/duplex-robot-harness">Duplex Robot Harness · Skydive 在 RoboDojo 六次抓取测试中通过两次</a></b><br><img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"><br>仿真 · 双臂 · 项目 · <a href="docs/projects.md#duplex-robot-harness">操作指南</a><br>关闭空间记忆后，Skydive 通过 JSON 指令操控 Isaac Sim 中的 ARX X5 双臂。六种布局各测一次，只有剪刀和蓝色赛车被抬高了至少 100 毫米。抓取铲子和海螺时，模型提前请求结束。抓取白色玩具车和闹钟时，动作次数耗尽。</td></tr>
+<tr><td colspan="2"><b>#211 <a href="https://github.com/whyismynamerudy/duplex-robot-harness">Duplex Robot Harness · Skydive 在 RoboDojo 六次抓取测试中通过两次</a></b><br><img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"><br>仿真 · 双臂 · 项目 · <a href="docs/projects.md#duplex-robot-harness">操作指南</a><br>关闭空间记忆后，Skydive 通过 JSON 指令操控 Isaac Sim 中的 ARX X5 双臂。六种布局各测一次，只有剪刀和蓝色赛车被抬高了至少 100 毫米。抓取铲子和海螺时，模型提前请求结束。抓取白色玩具车和闹钟时，动作次数耗尽。另用九组离线回放测试独立的抬升估计器，四组姿态变体的平均绝对误差下降，五组原始布局的平均绝对误差上升。在线控制未变。</td></tr>
 <tr><td width="72%" valign="middle"><b>#212 <a href="https://www.xiaohongshu.com/explore/6b2fcb84000000000901895a">Skydive 操控机械臂把苹果放入黑盒，再按颜色排列打乱的方块</a></b><br><img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> 辉常腻害<br>真机 · 单臂<br>作者给真机机械臂加装相机，并在控制软件中加入视觉抓取功能。首次在人工提示下，Skydive 用约 90 秒把苹果放入黑盒，作者称第二次用时约 47 秒。方块打乱后，作者只要求改放第三排，未重述颜色顺序。Skydive 先把蓝块挪开，摆好红块和黑块后再放回蓝块。</td><td align="right" valign="middle"><a href="https://www.xiaohongshu.com/explore/6b2fcb84000000000901895a"><img src="assets/thumbnails/apple-box-color-blocks.jpg" width="112" alt="Skydive 操控机械臂把苹果放入黑盒，再按颜色排列打乱的方块" title="01:20" align="absmiddle"></a></td></tr>
 <tr><td width="72%" valign="middle"><b>#213 <a href="https://github.com/weiguangzhao/LV-Skydive">LV-Skydive · Franka 双臂与 Sharpa 灵巧手的指尖触觉反馈</a></b><br><img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"><br>真机 · 仿真 · 双臂 · 项目 · <a href="docs/projects.md#lv-skydive">操作指南</a><br>Skydive 通过点击和拖动关节目标，控制两台 Franka FR3 机械臂与两只 Sharpa Wave 灵巧手。作者展示了真机尝试拿起蓝色笔袋的过程。在四种仿真界面下，结合视觉与触觉的 92 次试验中有 76 次成功。离线预览仅模拟关节运动。</td><td align="right" valign="middle"><a href="https://github.com/weiguangzhao/LV-Skydive"><img src="assets/thumbnails/lv-skydive.jpg" width="112" alt="LV-Skydive · Franka 双臂与 Sharpa 灵巧手的指尖触觉反馈" align="absmiddle"></a></td></tr>
 <tr><td width="72%" valign="middle"><b>#214 <a href="https://www.xiaohongshu.com/explore/6b2dd7fc000000000b0052f4">OpenFleX-RUA 移动底盘靠近桌面，右臂抓取蓝色方块</a></b><br><img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> ORIBOT原初智能R＆D<br>真机 · 双臂<br>OpenFleX-RUA 1.0 控制台提示目标过远后，底盘向桌边靠近，右侧夹爪对准蓝色方块并合拢。ORIBOT 介绍，Skydive 结合相机标定和视觉跟踪，协调底盘与双臂的动作。</td><td align="right" valign="middle"><a href="https://www.xiaohongshu.com/explore/6b2dd7fc000000000b0052f4"><img src="assets/frames/openflex-mobile-grasp.jpg" width="112" alt="OpenFleX-RUA 移动底盘靠近桌面，右臂抓取蓝色方块" title="00:20" align="absmiddle"></a></td></tr>
@@ -731,7 +731,7 @@
   Skydive 可通过相机画面和按键操控 MuJoCo 中的 Panda 机械臂，支持人工接管。演示使用模拟智能体。作者另用 GPT-6.3 Astra 抓放易碎烧瓶和圆柱，加载经验卡解锁控力技能后 6 次均成功，未加载时 6 次中成功 5 次。
 
 - **[RealWorldClaw · Skydive 桌面控制接口](https://github.com/brianzhibo-design/RealWorldClaw/tree/main/software/rust-pilot)**　`GitHub`<br>
-  SkydiveBridge 将按键映射为仿真 RWC-H1A 的动作，并提示传感器读数过期。独立的虚拟测试台可模拟飞特 STS3215 和 STS3250 舵机的运动、遥测和关闭扭矩后的重力下落。v0.3.0 预发布版新增 SO-101 虚拟测试台，预编译包仅支持仿真。
+  SkydiveBridge 将按键映射为仿真 RWC-H1A 的动作，并提示传感器读数过期。v0.3.1 预发布版为 SO-101 提供独立配置和隔离的 MCP 控制接口，四个平台的安装包均支持串口。作者仅验证了主机仿真、飞特虚拟舵机总线和离线回环，尚未测试真机。
 
 - **[RM65 机械臂与 SG100 灵巧手的 Skydive 操作提示词](https://github.com/voltyyyyyy/RUAinterfacesg100)**　`GitHub`<br>
   指南分别提供仿真和真机的 Skydive 提示词。控制台现可单独调节 RM65 关节和 SG100 手指，并在彩色视频旁以毫米显示 D405 深度。作者尚未在目标设备上验证运行和标定效果。

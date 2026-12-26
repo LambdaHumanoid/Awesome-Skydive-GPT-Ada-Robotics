@@ -10,8 +10,8 @@
     "url": "https://github.com/whyismynamerudy/duplex-robot-harness",
     "added": "2026-12-27",
     "description": {
-      "en": "With spatial memory off, Skydive sent JSON commands to two ARX X5 arms in Isaac Sim. Only the scissors and blue race car reached the 100 mm lift target. Skydive stopped early on the shovel and conch. The white toy car and alarm clock trials ran out of actions.",
-      "zh": "关闭空间记忆后，Skydive 通过 JSON 指令操控 Isaac Sim 中的 ARX X5 双臂。六种布局各测一次，只有剪刀和蓝色赛车被抬高了至少 100 毫米。抓取铲子和海螺时，模型提前请求结束。抓取白色玩具车和闹钟时，动作次数耗尽。"
+      "en": "With memory off, Skydive sent JSON to two ARX X5 arms in Isaac Sim. Only scissors and a blue race car rose 100 mm. It stopped early on a shovel and conch and ran out of actions on a white car and clock. Offline lift tracking reduced mean absolute error on four pose variants but raised it on five original layouts.",
+      "zh": "关闭空间记忆后，Skydive 通过 JSON 指令操控 Isaac Sim 中的 ARX X5 双臂。六种布局各测一次，只有剪刀和蓝色赛车被抬高了至少 100 毫米。抓取铲子和海螺时，模型提前请求结束。抓取白色玩具车和闹钟时，动作次数耗尽。另用九组离线回放测试独立的抬升估计器，四组姿态变体的平均绝对误差下降，五组原始布局的平均绝对误差上升。在线控制未变。"
     },
     "environment": [
       "simulation"
@@ -36,12 +36,15 @@
       "instructions": "https://github.com/whyismynamerudy/duplex-robot-harness/blob/f3f62804cb12f6986e0da5e6ef117c9ef2e8d0b9/baseline/README.md",
       "benchmarked": "https://github.com/whyismynamerudy/duplex-robot-harness/blob/f3f62804cb12f6986e0da5e6ef117c9ef2e8d0b9/baseline/evidence/six-001/README.md"
     },
+    "links": {
+      "protocol": "https://github.com/whyismynamerudy/duplex-robot-harness/blob/2ab0e31239401fd3cb8f3d23e2191505ecb13561/baseline/README.md"
+    },
     "id": "duplex-robot-harness",
     "source": "projects/duplex-robot-harness/project.yaml",
     "source_platform": "GitHub",
     "category": "simulation",
-    "en": "With spatial memory off, Skydive sent JSON commands to two ARX X5 arms in Isaac Sim. Only the scissors and blue race car reached the 100 mm lift target. Skydive stopped early on the shovel and conch. The white toy car and alarm clock trials ran out of actions.",
-    "zh": "关闭空间记忆后，Skydive 通过 JSON 指令操控 Isaac Sim 中的 ARX X5 双臂。六种布局各测一次，只有剪刀和蓝色赛车被抬高了至少 100 毫米。抓取铲子和海螺时，模型提前请求结束。抓取白色玩具车和闹钟时，动作次数耗尽。"
+    "en": "With memory off, Skydive sent JSON to two ARX X5 arms in Isaac Sim. Only scissors and a blue race car rose 100 mm. It stopped early on a shovel and conch and ran out of actions on a white car and clock. Offline lift tracking reduced mean absolute error on four pose variants but raised it on five original layouts.",
+    "zh": "关闭空间记忆后，Skydive 通过 JSON 指令操控 Isaac Sim 中的 ARX X5 双臂。六种布局各测一次，只有剪刀和蓝色赛车被抬高了至少 100 毫米。抓取铲子和海螺时，模型提前请求结束。抓取白色玩具车和闹钟时，动作次数耗尽。另用九组离线回放测试独立的抬升估计器，四组姿态变体的平均绝对误差下降，五组原始布局的平均绝对误差上升。在线控制未变。"
   },
   {
     "kind": "video",
@@ -5979,8 +5982,8 @@
     "url": "https://github.com/brianzhibo-design/RealWorldClaw/tree/main/software/rust-pilot",
     "added": "2026-12-18",
     "description": {
-      "en": "SkydiveBridge maps keystrokes to the simulated RWC-H1A and flags stale readings. A separate virtual bench simulates Feetech STS3215 and STS3250 servo motion, telemetry and gravity drop when torque is disabled. The v0.3.0 preview adds a virtual SO-101 bench. The prebuilt packages support simulation only.",
-      "zh": "SkydiveBridge 将按键映射为仿真 RWC-H1A 的动作，并提示传感器读数过期。独立的虚拟测试台可模拟飞特 STS3215 和 STS3250 舵机的运动、遥测和关闭扭矩后的重力下落。v0.3.0 预发布版新增 SO-101 虚拟测试台，预编译包仅支持仿真。"
+      "en": "SkydiveBridge maps keystrokes to a simulated RWC-H1A and flags stale readings. The v0.3.1 preview adds a separate SO-101 profile, isolates its MCP controls and includes serial support in four builds. The author tested host simulation, a virtual Feetech servo bus and offline loopback only.",
+      "zh": "SkydiveBridge 将按键映射为仿真 RWC-H1A 的动作，并提示传感器读数过期。v0.3.1 预发布版为 SO-101 提供独立配置和隔离的 MCP 控制接口，四个平台的安装包均支持串口。作者仅验证了主机仿真、飞特虚拟舵机总线和离线回环，尚未测试真机。"
     },
     "environment": [
       "simulation"
@@ -5993,15 +5996,15 @@
       "related": "https://github.com/brianzhibo-design/RealWorldClaw/blob/e3994e6a5cb01b28a58bc1f9452652ba22a348ee/software/rust-pilot/crates/rwc-brain/src/skydive.rs"
     },
     "links": {
-      "code": "https://github.com/brianzhibo-design/RealWorldClaw/blob/0e7419d2e24f9fee1319f0e863ab0ed29224e32a/software/rust-pilot/README.md",
-      "demo": "https://github.com/brianzhibo-design/RealWorldClaw/releases/tag/rust-pilot-v0.3.0"
+      "code": "https://github.com/brianzhibo-design/RealWorldClaw/blob/efc83810d7f8205142464f6e0c83a3ca6c81a34c/software/rust-pilot/README.md",
+      "demo": "https://github.com/brianzhibo-design/RealWorldClaw/releases/tag/rust-pilot-v0.3.1"
     },
     "id": "rwc-pilot",
     "source": "resources/rwc-pilot.yaml",
     "source_platform": "GitHub",
     "category": "building",
-    "en": "SkydiveBridge maps keystrokes to the simulated RWC-H1A and flags stale readings. A separate virtual bench simulates Feetech STS3215 and STS3250 servo motion, telemetry and gravity drop when torque is disabled. The v0.3.0 preview adds a virtual SO-101 bench. The prebuilt packages support simulation only.",
-    "zh": "SkydiveBridge 将按键映射为仿真 RWC-H1A 的动作，并提示传感器读数过期。独立的虚拟测试台可模拟飞特 STS3215 和 STS3250 舵机的运动、遥测和关闭扭矩后的重力下落。v0.3.0 预发布版新增 SO-101 虚拟测试台，预编译包仅支持仿真。"
+    "en": "SkydiveBridge maps keystrokes to a simulated RWC-H1A and flags stale readings. The v0.3.1 preview adds a separate SO-101 profile, isolates its MCP controls and includes serial support in four builds. The author tested host simulation, a virtual Feetech servo bus and offline loopback only.",
+    "zh": "SkydiveBridge 将按键映射为仿真 RWC-H1A 的动作，并提示传感器读数过期。v0.3.1 预发布版为 SO-101 提供独立配置和隔离的 MCP 控制接口，四个平台的安装包均支持串口。作者仅验证了主机仿真、飞特虚拟舵机总线和离线回环，尚未测试真机。"
   },
   {
     "kind": "guide",

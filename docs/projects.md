@@ -6,9 +6,9 @@
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Duplex Robot Harness · Skydive passes two of six RoboDojo pickup trials](https://github.com/whyismynamerudy/duplex-robot-harness)
 
-With spatial memory off, Skydive sent JSON commands to two ARX X5 arms in Isaac Sim. Only the scissors and blue race car reached the 100 mm lift target. Skydive stopped early on the shovel and conch. The white toy car and alarm clock trials ran out of actions. / 关闭空间记忆后，Skydive 通过 JSON 指令操控 Isaac Sim 中的 ARX X5 双臂。六种布局各测一次，只有剪刀和蓝色赛车被抬高了至少 100 毫米。抓取铲子和海螺时，模型提前请求结束。抓取白色玩具车和闹钟时，动作次数耗尽。
+With memory off, Skydive sent JSON to two ARX X5 arms in Isaac Sim. Only scissors and a blue race car rose 100 mm. It stopped early on a shovel and conch and ran out of actions on a white car and clock. Offline lift tracking reduced mean absolute error on four pose variants but raised it on five original layouts. / 关闭空间记忆后，Skydive 通过 JSON 指令操控 Isaac Sim 中的 ARX X5 双臂。六种布局各测一次，只有剪刀和蓝色赛车被抬高了至少 100 毫米。抓取铲子和海螺时，模型提前请求结束。抓取白色玩具车和闹钟时，动作次数耗尽。另用九组离线回放测试独立的抬升估计器，四组姿态变体的平均绝对误差下降，五组原始布局的平均绝对误差上升。在线控制未变。
 
-[Controls / 操作说明](https://github.com/whyismynamerudy/duplex-robot-harness/blob/f3f62804cb12f6986e0da5e6ef117c9ef2e8d0b9/baseline/README.md)
+[Protocol / 评测规则](https://github.com/whyismynamerudy/duplex-robot-harness/blob/2ab0e31239401fd3cb8f3d23e2191505ecb13561/baseline/README.md) · [Controls / 操作说明](https://github.com/whyismynamerudy/duplex-robot-harness/blob/f3f62804cb12f6986e0da5e6ef117c9ef2e8d0b9/baseline/README.md)
 
 ## lv-skydive
 

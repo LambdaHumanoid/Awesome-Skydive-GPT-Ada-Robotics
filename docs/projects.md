@@ -4,11 +4,11 @@
 
 ## duplex-robot-harness
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Duplex Robot Harness · Skydive passes two of six RoboDojo pickup trials](https://github.com/whyismynamerudy/duplex-robot-harness)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Duplex Robot Harness · Skydive pickup trials with and without spatial memory](https://github.com/whyismynamerudy/duplex-robot-harness)
 
-With memory off, Skydive sent JSON to two ARX X5 arms in Isaac Sim. Only scissors and a blue race car rose 100 mm. It stopped early on a shovel and conch and ran out of actions on a white car and clock. Offline lift tracking reduced mean absolute error on four pose variants but raised it on five original layouts. / 关闭空间记忆后，Skydive 通过 JSON 指令操控 Isaac Sim 中的 ARX X5 双臂。六种布局各测一次，只有剪刀和蓝色赛车被抬高了至少 100 毫米。抓取铲子和海螺时，模型提前请求结束。抓取白色玩具车和闹钟时，动作次数耗尽。另用九组离线回放测试独立的抬升估计器，四组姿态变体的平均绝对误差下降，五组原始布局的平均绝对误差上升。在线控制未变。
+In RoboDojo, two simulated ARX X5 arms lifted scissors and a blue car 100 mm without memory (2/6). With spatial memory, only the scissors passed (1/6). Three trials hit the reconnect limit. Camera timing and command checks also changed, so the difference cannot be attributed to memory alone. / 在 RoboDojo 仿真中，Skydive 操控 ARX X5 双臂。关闭空间记忆时，剪刀和蓝色赛车达到抬升 100 毫米的目标（2/6）。开启后仅剪刀达标（1/6），另有三次试验耗尽重连次数。两轮的相机采样间隔和指令有效期检查也有变化，无法单独判断空间记忆的影响。
 
-[Protocol / 评测规则](https://github.com/whyismynamerudy/duplex-robot-harness/blob/2ab0e31239401fd3cb8f3d23e2191505ecb13561/baseline/README.md) · [Controls / 操作说明](https://github.com/whyismynamerudy/duplex-robot-harness/blob/f3f62804cb12f6986e0da5e6ef117c9ef2e8d0b9/baseline/README.md)
+[Protocol / 评测规则](https://github.com/whyismynamerudy/duplex-robot-harness/blob/4053e2df4e93f6a92fbd729b4daa75c61ae132da/baseline/README.md#live-skydive-with-spatial-memory-only) · [Controls / 操作说明](https://github.com/whyismynamerudy/duplex-robot-harness/blob/f3f62804cb12f6986e0da5e6ef117c9ef2e8d0b9/baseline/README.md)
 
 ## lv-skydive
 

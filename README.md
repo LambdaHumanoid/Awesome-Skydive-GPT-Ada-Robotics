@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b30f1e300000000090161c5"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798384950/elapsed.svg" alt="Last check 2026-12-27 23:22:30 UTC+8" title="2026-12-27 23:22:30 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b30f1e300000000090161c5"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798392345/elapsed.svg" alt="Last check 2026-12-28 01:25:45 UTC+8" title="2026-12-28 01:25:45 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b30f1e300000000090161c5">Skydive helps recreate the Kemusan dance in MuJoCo</a></b>
 
 **304 community projects and demos**　·　Currently checking for new posts **every 2 hours**
@@ -613,7 +613,7 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
 ## Papers and benchmarks
 
 - **[RUABench for time-sensitive robot manipulation](https://github.com/RLinf/RUABench)**　`GitHub`<br>
-  In RUABench’s two-task TEST pilot, Skydive succeeded on 16.67% of Hang Mug trials and 28.57% of Pull Yellow Book trials when the simulator paused during reasoning. In real time, both success rates fell to 0%. The full leaderboard covers 73 tasks.
+  RUABench released a browser console for Skydive to control simulated arms via camera views, mouse and keyboard. In a two-task TEST pilot, Skydive scored 16.67% on Hang Mug and 28.57% on Pull Yellow Book with simulation paused during reasoning, versus 0% on both in real time. The full leaderboard covers 73 tasks.
 
 - **[SkydivetoLab: From Screen Actions to Robot Motion and Scientific Measurements](https://arxiv.org/abs/2612.40507)**　`Others`<br>
   The authors compare ten agents across 200 trials. Using Freefall to control the mouse, Skydive passed six of eight simulated robot trials. It passed both scenes for tube transfer, pipetting and lid closure but failed both cap trials. The earlier five successful cap removals were a separate experiment.

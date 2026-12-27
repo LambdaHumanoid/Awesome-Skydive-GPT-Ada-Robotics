@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b30f1e300000000090161c5"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1798384950/elapsed.svg" alt="上次巡检 2026-12-27 23:22:30 UTC+8" title="2026-12-27 23:22:30 UTC+8" width="440"></a>
+<a href="https://www.xiaohongshu.com/explore/6b30f1e300000000090161c5"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1798392345/elapsed.svg" alt="上次巡检 2026-12-28 01:25:45 UTC+8" title="2026-12-28 01:25:45 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b30f1e300000000090161c5">Skydive 辅助在 MuJoCo 中复现科目三舞蹈</a></b>
@@ -616,7 +616,7 @@
 ## 论文与评测
 
 - **[RUABench 机器人实时操作评测](https://github.com/RLinf/RUABench)**　`GitHub`<br>
-  RUABench 的 TEST 先导评测只测了 Skydive 的两项任务。推理时暂停仿真，挂杯子和抽取黄书的成功率分别为 16.67% 和 28.57%。实时运行时，两项成功率均为 0%。正式榜单涵盖 73 项任务。
+  RUABench 发布了网页控制台，供 Skydive 观察相机画面、用键鼠操控仿真机械臂。TEST 先导评测只测了两项任务。推理时暂停仿真，挂杯子和抽取黄书的成功率分别为 16.67% 和 28.57%。实时运行时，两项成功率均为 0%。正式榜单涵盖 73 项任务。
 
 - **[SkydivetoLab · 从屏幕操作到机器人运动与科学测量](https://arxiv.org/abs/2612.40507)**　`Others`<br>
   团队用 200 次试验比较了十种智能体。Skydive 通过 Freefall 操控鼠标，在八次机器人仿真中通过六次。试管转移、移液和合盖各两次均通过，管盖任务两次均失败。此前五次成功旋盖来自另一组实验。

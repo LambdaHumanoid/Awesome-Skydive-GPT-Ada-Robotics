@@ -13706,8 +13706,8 @@
     "url": "https://github.com/RLinf/RUABench",
     "added": "2026-12-16",
     "description": {
-      "en": "In RUABench’s two-task TEST pilot, Skydive succeeded on 16.67% of Hang Mug trials and 28.57% of Pull Yellow Book trials when the simulator paused during reasoning. In real time, both success rates fell to 0%. The full leaderboard covers 73 tasks.",
-      "zh": "RUABench 的 TEST 先导评测只测了 Skydive 的两项任务。推理时暂停仿真，挂杯子和抽取黄书的成功率分别为 16.67% 和 28.57%。实时运行时，两项成功率均为 0%。正式榜单涵盖 73 项任务。"
+      "en": "RUABench released a browser console for Skydive to control simulated arms via camera views, mouse and keyboard. In a two-task TEST pilot, Skydive scored 16.67% on Hang Mug and 28.57% on Pull Yellow Book with simulation paused during reasoning, versus 0% on both in real time. The full leaderboard covers 73 tasks.",
+      "zh": "RUABench 发布了网页控制台，供 Skydive 观察相机画面、用键鼠操控仿真机械臂。TEST 先导评测只测了两项任务。推理时暂停仿真，挂杯子和抽取黄书的成功率分别为 16.67% 和 28.57%。实时运行时，两项成功率均为 0%。正式榜单涵盖 73 项任务。"
     },
     "environment": [
       "simulation"
@@ -13716,7 +13716,8 @@
       "manipulation"
     ],
     "evidence": {
-      "benchmarked": "https://ruabench.github.io/leaderboard/"
+      "benchmarked": "https://ruabench.github.io/leaderboard/",
+      "instructions": "https://github.com/RLinf/RUABench/blob/22c0f5656ecf23dc79117fe68697da1822ef99b8/scripts/skydive/README.md"
     },
     "links": {
       "post": "https://www.xiaohongshu.com/explore/6b21f5e5000000000a03e41a",
@@ -13726,8 +13727,8 @@
     "source": "resources/ruabench.yaml",
     "source_platform": "GitHub",
     "category": "research",
-    "en": "In RUABench’s two-task TEST pilot, Skydive succeeded on 16.67% of Hang Mug trials and 28.57% of Pull Yellow Book trials when the simulator paused during reasoning. In real time, both success rates fell to 0%. The full leaderboard covers 73 tasks.",
-    "zh": "RUABench 的 TEST 先导评测只测了 Skydive 的两项任务。推理时暂停仿真，挂杯子和抽取黄书的成功率分别为 16.67% 和 28.57%。实时运行时，两项成功率均为 0%。正式榜单涵盖 73 项任务。"
+    "en": "RUABench released a browser console for Skydive to control simulated arms via camera views, mouse and keyboard. In a two-task TEST pilot, Skydive scored 16.67% on Hang Mug and 28.57% on Pull Yellow Book with simulation paused during reasoning, versus 0% on both in real time. The full leaderboard covers 73 tasks.",
+    "zh": "RUABench 发布了网页控制台，供 Skydive 观察相机画面、用键鼠操控仿真机械臂。TEST 先导评测只测了两项任务。推理时暂停仿真，挂杯子和抽取黄书的成功率分别为 16.67% 和 28.57%。实时运行时，两项成功率均为 0%。正式榜单涵盖 73 项任务。"
   },
   {
     "kind": "video",

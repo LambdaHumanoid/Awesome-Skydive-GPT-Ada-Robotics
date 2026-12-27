@@ -6,7 +6,7 @@
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Duplex Robot Harness · Two arms lift a box, uncap a marker and draw a smile](https://github.com/whyismynamerudy/duplex-robot-harness)
 
-In Isaac Sim, Skydive located both handles and a controller lifted a 580 g box 131 mm. Skydive also supplied 26 points for a smiley after uncapping a marker. In separate RoboDojo trials, direct control passed 1/6, lift verification 3/6 and grasp planning with recovery 5/6. Action budgets differed. / 在 Isaac Sim 中，Skydive 定位两个把手，控制器同步抬起 580 克的箱子约 131 毫米。另一次演示中，双臂拔下笔帽，按 Skydive 给出的 26 个轨迹点画出笑脸。独立的 RoboDojo 抓取复测中，直接控制通过 1/6，加入抬升验证后通过 3/6，再加入抓取规划与恢复后通过 5/6。各组动作预算不同。
+In Isaac Sim, direct Skydive control uncapped the marker but lost the cap. It missed the required capped lift, so no ink appeared. With a controller, the arms drew a smile from 26 points and lifted a 580 g box in another run. RoboDojo pickups passed 1/6 direct, 3/6 with lift checks and 5/6 with grasp planning. / 在 Isaac Sim 中，Skydive 直接操控双臂时拔下了笔帽，但夹爪随后丢失笔帽。由于没有先连帽抬笔，仿真未启用出墨，没画出笑脸。借助控制器，双臂按 26 个轨迹点画出笑脸，另一次还抬起了 580 克的箱子。RoboDojo 抓取复测中，直接控制通过 1/6，加入抬升验证后通过 3/6，再加入抓取规划与恢复后通过 5/6。动作预算不同。
 
 [![Duplex Robot Harness · Two arms lift a box, uncap a marker and draw a smile](../assets/thumbnails/duplex-robot-harness.jpg)](https://github.com/whyismynamerudy/duplex-robot-harness)
 

@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b30f1e300000000090161c5"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798406526/elapsed.svg" alt="Last check 2026-12-28 05:22:06 UTC+8" title="2026-12-28 05:22:06 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b30f1e300000000090161c5"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798413779/elapsed.svg" alt="Last check 2026-12-28 07:22:59 UTC+8" title="2026-12-28 07:22:59 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b30f1e300000000090161c5">Skydive helps recreate the Kemusan dance in MuJoCo</a></b>
 
 **304 community projects and demos**　·　Currently checking for new posts **every 2 hours**

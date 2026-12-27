@@ -4,11 +4,11 @@
 
 ## duplex-robot-harness
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Duplex Robot Harness · Skydive pickup trials with and without spatial memory](https://github.com/whyismynamerudy/duplex-robot-harness)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Duplex Robot Harness · Skydive selects the arm and target, the controller plans the grasp](https://github.com/whyismynamerudy/duplex-robot-harness)
 
-In RoboDojo, two simulated ARX X5 arms lifted scissors and a blue car 100 mm without memory (2/6). With spatial memory, only the scissors passed (1/6). Three trials hit the reconnect limit. Camera timing and command checks also changed, so the difference cannot be attributed to memory alone. / 在 RoboDojo 仿真中，Skydive 操控 ARX X5 双臂。关闭空间记忆时，剪刀和蓝色赛车达到抬升 100 毫米的目标（2/6）。开启后仅剪刀达标（1/6），另有三次试验耗尽重连次数。两轮的相机采样间隔和指令有效期检查也有变化，无法单独判断空间记忆的影响。
+In six RoboDojo simulations, direct Skydive control passed 1/6 on rerun. With depth-based grasp planning and recovery, the ARX X5 arms passed 5/6. The conch trial failed when camera frames expired before motion began. The control interface and action budget also changed. / 在 RoboDojo 的六种仿真布局中，Skydive 直接控制 ARX X5 双臂的复测通过 1 项。加入基于深度图的抓取规划和失败恢复后通过 5 项。抓取海螺时，相机画面在机械臂移动前已过期。两轮的控制接口和动作次数上限也有变化。
 
-[Protocol / 评测规则](https://github.com/whyismynamerudy/duplex-robot-harness/blob/4053e2df4e93f6a92fbd729b4daa75c61ae132da/baseline/README.md#live-skydive-with-spatial-memory-only) · [Controls / 操作说明](https://github.com/whyismynamerudy/duplex-robot-harness/blob/f3f62804cb12f6986e0da5e6ef117c9ef2e8d0b9/baseline/README.md)
+[Protocol / 评测规则](https://github.com/whyismynamerudy/duplex-robot-harness/blob/05dd1585d4d40e859dae7540044f49c3990e3c01/README.md#results) · [Controls / 操作说明](https://github.com/whyismynamerudy/duplex-robot-harness/blob/05dd1585d4d40e859dae7540044f49c3990e3c01/baseline/README.md)
 
 ## lv-skydive
 

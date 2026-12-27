@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b2fcb84000000000901895a"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798356147/elapsed.svg" alt="Last check 2026-12-27 15:22:27 UTC+8" title="2026-12-27 15:22:27 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b2fcb84000000000901895a"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798363383/elapsed.svg" alt="Last check 2026-12-27 17:23:03 UTC+8" title="2026-12-27 17:23:03 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b2fcb84000000000901895a">Skydive boxes an apple and sorts shuffled blocks by color</a></b>
 
 **303 community projects and demos**　·　Currently checking for new posts **every 2 hours**

@@ -1,0 +1,20 @@
+kind: video
+systems: [skydive]
+name: Skydive helps recreate the Kemusan dance in MuJoCo
+name_zh: Skydive 辅助在 MuJoCo 中复现科目三舞蹈
+author: BuptCoder
+url: https://www.xiaohongshu.com/explore/6b30f1e300000000090161c5
+added: 2026-12-27
+indexed_at: "2026-12-27T19:25:35+08:00"
+frame: {at: "00:06"}
+description:
+  en: BuptCoder reports using Skydive to operate the desktop and produce this comparison in 17 minutes. GMR maps the dancer’s movements to a simulated humanoid. An AMP policy tracks that motion in MuJoCo. The clip shows the reference and tracking side by side, with no evidence of direct joint control by Skydive.
+  zh: BuptCoder 称用 Skydive 操作电脑，花了 17 分钟制作这段对照视频。GMR 将真人舞步映射到仿真人形机器人，AMP 策略在 MuJoCo 中跟踪参考动作。画面并排展示原舞蹈、参考动作和跟踪效果，未显示 Skydive 直接控制关节。
+environment: [simulation]
+embodiment: [humanoid]
+tasks: [motion-tracking, dance]
+platforms: [mujoco]
+controls: [gui]
+supervision: The author does not specify how much human assistance the workflow required.
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b30f1e300000000090161c5

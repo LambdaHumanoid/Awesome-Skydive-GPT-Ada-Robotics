@@ -71,6 +71,15 @@
     "event": "branch_creation",
     "published_at": "2026-12-15T21:48:56+08:00"
   },
+  "duplex-robot-harness": {
+    "url": "https://github.com/whyismynamerudy/duplex-robot-harness",
+    "commit": "https://github.com/whyismynamerudy/duplex-robot-harness/commit/9c2cd625d3eeb02d5752b4cf47bc450ddeb5bfbe",
+    "basis": "The initial main branch included the Skydive adapter, RoboDojo baseline instructions and six-layout evidence under baseline/.",
+    "activity_id": 56821344366,
+    "ref": "refs/heads/main",
+    "event": "branch_creation",
+    "published_at": "2026-12-27T02:08:32+08:00"
+  },
   "embodied-rua-skydive": {
     "url": "https://github.com/FBddcz/Embodied-RUA-Skydive",
     "commit": "https://github.com/FBddcz/Embodied-RUA-Skydive/commit/462841c8c2e2bf1bd8763fe8533362e140194059",
@@ -133,6 +142,15 @@
     "ref": "refs/heads/main",
     "event": "branch_creation",
     "published_at": "2026-12-18T15:58:46+08:00"
+  },
+  "lv-skydive": {
+    "url": "https://github.com/weiguangzhao/LV-Skydive",
+    "commit": "https://github.com/weiguangzhao/LV-Skydive/commit/11dc9f4b7eb414391b9b5cee16effd50394613c9",
+    "basis": "First full tissue pickup and release demo on project-page after the README-only branch creation. The project page and technical report followed at f0dc034 before the main branch UI.",
+    "activity_id": 56367925754,
+    "ref": "refs/heads/project-page",
+    "event": "push",
+    "published_at": "2026-12-24T16:02:30+08:00"
   },
   "microquack": {
     "url": "https://github.com/kaifanyu/microquack",

@@ -4,11 +4,13 @@
 
 ## duplex-robot-harness
 
-<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Duplex Robot Harness · Skydive selects the arm and target, the controller plans the grasp](https://github.com/whyismynamerudy/duplex-robot-harness)
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Duplex Robot Harness · Two arms lift a box, uncap a marker and draw a smile](https://github.com/whyismynamerudy/duplex-robot-harness)
 
-In six RoboDojo simulations, direct Skydive control passed 1/6 on rerun. With depth-based grasp planning and recovery, the ARX X5 arms passed 5/6. The conch trial failed when camera frames expired before motion began. The control interface and action budget also changed. / 在 RoboDojo 的六种仿真布局中，Skydive 直接控制 ARX X5 双臂的复测通过 1 项。加入基于深度图的抓取规划和失败恢复后通过 5 项。抓取海螺时，相机画面在机械臂移动前已过期。两轮的控制接口和动作次数上限也有变化。
+In Isaac Sim, Skydive located both handles and a controller lifted a 580 g box 131 mm. Skydive also supplied 26 points for a smiley after uncapping a marker. In separate RoboDojo trials, direct control passed 1/6, lift verification 3/6 and grasp planning with recovery 5/6. Action budgets differed. / 在 Isaac Sim 中，Skydive 定位两个把手，控制器同步抬起 580 克的箱子约 131 毫米。另一次演示中，双臂拔下笔帽，按 Skydive 给出的 26 个轨迹点画出笑脸。独立的 RoboDojo 抓取复测中，直接控制通过 1/6，加入抬升验证后通过 3/6，再加入抓取规划与恢复后通过 5/6。各组动作预算不同。
 
-[Protocol / 评测规则](https://github.com/whyismynamerudy/duplex-robot-harness/blob/05dd1585d4d40e859dae7540044f49c3990e3c01/README.md#results) · [Controls / 操作说明](https://github.com/whyismynamerudy/duplex-robot-harness/blob/05dd1585d4d40e859dae7540044f49c3990e3c01/baseline/README.md)
+[![Duplex Robot Harness · Two arms lift a box, uncap a marker and draw a smile](../assets/thumbnails/duplex-robot-harness.jpg)](https://github.com/whyismynamerudy/duplex-robot-harness)
+
+[Protocol / 评测规则](https://github.com/whyismynamerudy/duplex-robot-harness/blob/05dd1585d4d40e859dae7540044f49c3990e3c01/README.md#results) · [Controls / 操作说明](https://github.com/whyismynamerudy/duplex-robot-harness/blob/05dd1585d4d40e859dae7540044f49c3990e3c01/baseline/README.md) · [Preview / 原图](https://github.com/whyismynamerudy/duplex-robot-harness/blob/2d75905908a33f05156cc124d47644ea3b40e919/demos/waypoints.gif)
 
 ## lv-skydive
 

@@ -4,14 +4,15 @@
     "systems": [
       "skydive"
     ],
-    "name": "Duplex Robot Harness · Skydive selects the arm and target, the controller plans the grasp",
-    "name_zh": "Duplex Robot Harness · Skydive 选择机械臂和目标，控制器规划抓取",
+    "name": "Duplex Robot Harness · Two arms lift a box, uncap a marker and draw a smile",
+    "name_zh": "Duplex Robot Harness · 双臂抬箱、拔笔帽、画笑脸",
     "author": "whyismynamerudy",
     "url": "https://github.com/whyismynamerudy/duplex-robot-harness",
     "added": "2026-12-27",
+    "image": "https://raw.githubusercontent.com/whyismynamerudy/duplex-robot-harness/2d75905908a33f05156cc124d47644ea3b40e919/demos/waypoints.gif",
     "description": {
-      "en": "In six RoboDojo simulations, direct Skydive control passed 1/6 on rerun. With depth-based grasp planning and recovery, the ARX X5 arms passed 5/6. The conch trial failed when camera frames expired before motion began. The control interface and action budget also changed.",
-      "zh": "在 RoboDojo 的六种仿真布局中，Skydive 直接控制 ARX X5 双臂的复测通过 1 项。加入基于深度图的抓取规划和失败恢复后通过 5 项。抓取海螺时，相机画面在机械臂移动前已过期。两轮的控制接口和动作次数上限也有变化。"
+      "en": "In Isaac Sim, Skydive located both handles and a controller lifted a 580 g box 131 mm. Skydive also supplied 26 points for a smiley after uncapping a marker. In separate RoboDojo trials, direct control passed 1/6, lift verification 3/6 and grasp planning with recovery 5/6. Action budgets differed.",
+      "zh": "在 Isaac Sim 中，Skydive 定位两个把手，控制器同步抬起 580 克的箱子约 131 毫米。另一次演示中，双臂拔下笔帽，按 Skydive 给出的 26 个轨迹点画出笑脸。独立的 RoboDojo 抓取复测中，直接控制通过 1/6，加入抬升验证后通过 3/6，再加入抓取规划与恢复后通过 5/6。各组动作预算不同。"
     },
     "environment": [
       "simulation"
@@ -31,20 +32,24 @@
     "controls": [
       "text"
     ],
-    "supervision": "The report does not specify how often a human intervened.",
+    "supervision": "The prompt assigned handles and described marker grips. The author stopped the first direct box attempt. The retry hit the reconnect limit. A controller synchronized lifting and interpolated drawing strokes.",
     "evidence": {
       "instructions": "https://github.com/whyismynamerudy/duplex-robot-harness/blob/05dd1585d4d40e859dae7540044f49c3990e3c01/baseline/README.md",
-      "benchmarked": "https://github.com/whyismynamerudy/duplex-robot-harness/blob/05dd1585d4d40e859dae7540044f49c3990e3c01/baseline/evidence/grasp-six-001/_result.json"
+      "benchmarked": "https://github.com/whyismynamerudy/duplex-robot-harness/blob/05dd1585d4d40e859dae7540044f49c3990e3c01/baseline/evidence/grasp-six-001/_result.json",
+      "demonstrated": "https://github.com/whyismynamerudy/duplex-robot-harness/blob/2d75905908a33f05156cc124d47644ea3b40e919/README.md#beyond-the-benchmark"
     },
     "links": {
+      "preview": "https://github.com/whyismynamerudy/duplex-robot-harness/blob/2d75905908a33f05156cc124d47644ea3b40e919/demos/waypoints.gif",
+      "video": "https://github.com/whyismynamerudy/duplex-robot-harness/blob/2d75905908a33f05156cc124d47644ea3b40e919/demos/box.mp4",
       "protocol": "https://github.com/whyismynamerudy/duplex-robot-harness/blob/05dd1585d4d40e859dae7540044f49c3990e3c01/README.md#results"
     },
+    "thumbnail": "assets/thumbnails/duplex-robot-harness.jpg",
     "id": "duplex-robot-harness",
     "source": "projects/duplex-robot-harness/project.yaml",
     "source_platform": "GitHub",
     "category": "simulation",
-    "en": "In six RoboDojo simulations, direct Skydive control passed 1/6 on rerun. With depth-based grasp planning and recovery, the ARX X5 arms passed 5/6. The conch trial failed when camera frames expired before motion began. The control interface and action budget also changed.",
-    "zh": "在 RoboDojo 的六种仿真布局中，Skydive 直接控制 ARX X5 双臂的复测通过 1 项。加入基于深度图的抓取规划和失败恢复后通过 5 项。抓取海螺时，相机画面在机械臂移动前已过期。两轮的控制接口和动作次数上限也有变化。"
+    "en": "In Isaac Sim, Skydive located both handles and a controller lifted a 580 g box 131 mm. Skydive also supplied 26 points for a smiley after uncapping a marker. In separate RoboDojo trials, direct control passed 1/6, lift verification 3/6 and grasp planning with recovery 5/6. Action budgets differed.",
+    "zh": "在 Isaac Sim 中，Skydive 定位两个把手，控制器同步抬起 580 克的箱子约 131 毫米。另一次演示中，双臂拔下笔帽，按 Skydive 给出的 26 个轨迹点画出笑脸。独立的 RoboDojo 抓取复测中，直接控制通过 1/6，加入抬升验证后通过 3/6，再加入抓取规划与恢复后通过 5/6。各组动作预算不同。"
   },
   {
     "kind": "video",

@@ -66,8 +66,8 @@
       "at": "00:06"
     },
     "description": {
-      "en": "BuptCoder reports using Skydive to operate the desktop and produce this comparison in 17 minutes. GMR maps the dancer’s movements to a simulated humanoid. An AMP policy tracks that motion in MuJoCo. The clip shows the reference and tracking side by side, with no evidence of direct joint control by Skydive.",
-      "zh": "BuptCoder 称用 Skydive 操作电脑，花了 17 分钟制作这段对照视频。GMR 将真人舞步映射到仿真人形机器人，AMP 策略在 MuJoCo 中跟踪参考动作。画面并排展示原舞蹈、参考动作和跟踪效果，未显示 Skydive 直接控制关节。"
+      "en": "BuptCoder had Skydive operate Codex to retarget a dance clip. After a poor first result, the creator switched to GMR and trained an AMP policy to track the motion in MuJoCo. The comparison took a reported 17 minutes to produce. AMP controlled the simulated humanoid.",
+      "zh": "BuptCoder 让 Skydive 操作 Codex，把真人舞步映射到仿真人形机器人。首次效果不理想，作者改用 GMR 做动作重定向，再训练 AMP 策略在 MuJoCo 中控制机器人跟踪舞步。作者称制作对照视频共用时 17 分钟。"
     },
     "environment": [
       "simulation"
@@ -85,9 +85,12 @@
     "controls": [
       "gui"
     ],
-    "supervision": "The author does not specify how much human assistance the workflow required.",
+    "supervision": "The creator supplied the dance video. The recording does not establish how much further human input was needed.",
     "evidence": {
       "demonstrated": "https://www.xiaohongshu.com/explore/6b30f1e300000000090161c5"
+    },
+    "links": {
+      "post": "https://www.xiaohongshu.com/explore/6b30f10d00000000060264bd"
     },
     "image": "assets/frames/mujoco-kemusan-dance.jpg",
     "thumbnail": "assets/thumbnails/mujoco-kemusan-dance.jpg",
@@ -96,8 +99,8 @@
     "source_platform": "小红书",
     "category": "video",
     "outcome": "unknown",
-    "en": "BuptCoder reports using Skydive to operate the desktop and produce this comparison in 17 minutes. GMR maps the dancer’s movements to a simulated humanoid. An AMP policy tracks that motion in MuJoCo. The clip shows the reference and tracking side by side, with no evidence of direct joint control by Skydive.",
-    "zh": "BuptCoder 称用 Skydive 操作电脑，花了 17 分钟制作这段对照视频。GMR 将真人舞步映射到仿真人形机器人，AMP 策略在 MuJoCo 中跟踪参考动作。画面并排展示原舞蹈、参考动作和跟踪效果，未显示 Skydive 直接控制关节。"
+    "en": "BuptCoder had Skydive operate Codex to retarget a dance clip. After a poor first result, the creator switched to GMR and trained an AMP policy to track the motion in MuJoCo. The comparison took a reported 17 minutes to produce. AMP controlled the simulated humanoid.",
+    "zh": "BuptCoder 让 Skydive 操作 Codex，把真人舞步映射到仿真人形机器人。首次效果不理想，作者改用 GMR 做动作重定向，再训练 AMP 策略在 MuJoCo 中控制机器人跟踪舞步。作者称制作对照视频共用时 17 分钟。"
   },
   {
     "kind": "video",
@@ -3112,8 +3115,8 @@
     "url": "https://github.com/zhangmixian/ToC_Skydive",
     "added": "2026-12-21",
     "description": {
-      "en": "The panel controls the arm and hand in four steps — hover, grasp, lift and place. The first step reads depth and plans a top-down grasp at the G3 pinch point. A shared browser session keeps the camera view. At joint limits, the IK solver retries from other poses and checks the path and final error. Hardware testing was limited to a read-only readiness check.",
-      "zh": "控制台支持逐步操作左臂和三指手。抓放流程分为悬停、抓取、抬升和放置四步。首次悬停时，系统自动读取深度信息，以 G3 指尖捏合点为目标规划自上而下的抓取动作。复用网页会话可在步骤间保留相机画面。规划时若遇到关节限位，逆运动学求解器会换用其他初始姿态重试，仍检查路径和末端误差。作者在真机上仅做了只读就绪检查。"
+      "en": "Revision 52d68f6 documented a four-step sequence for the XW5800 arm and G3 hand. The panel used depth to plan a top-down grasp, then guided the arm through hovering, grasping, lifting and placing. The only reported hardware test was a read-only readiness check. The original repository returned 404 on 2026-12-27, so current features remain unverified.",
+      "zh": "在 52d68f6 版本中，控制台根据深度信息为 XW5800 左臂和 G3 三指手规划自上而下的抓取，分为悬停、抓取、抬升和放置四步。该版本仅报告了真机只读就绪检查。2026 年 12 月 27 日访问原仓库时返回 404，暂时无法核实当前功能。"
     },
     "embodiment": [
       "single-arm"
@@ -3135,8 +3138,8 @@
     "source": "resources/toc-skydive.yaml",
     "source_platform": "GitHub",
     "category": "building",
-    "en": "The panel controls the arm and hand in four steps — hover, grasp, lift and place. The first step reads depth and plans a top-down grasp at the G3 pinch point. A shared browser session keeps the camera view. At joint limits, the IK solver retries from other poses and checks the path and final error. Hardware testing was limited to a read-only readiness check.",
-    "zh": "控制台支持逐步操作左臂和三指手。抓放流程分为悬停、抓取、抬升和放置四步。首次悬停时，系统自动读取深度信息，以 G3 指尖捏合点为目标规划自上而下的抓取动作。复用网页会话可在步骤间保留相机画面。规划时若遇到关节限位，逆运动学求解器会换用其他初始姿态重试，仍检查路径和末端误差。作者在真机上仅做了只读就绪检查。"
+    "en": "Revision 52d68f6 documented a four-step sequence for the XW5800 arm and G3 hand. The panel used depth to plan a top-down grasp, then guided the arm through hovering, grasping, lifting and placing. The only reported hardware test was a read-only readiness check. The original repository returned 404 on 2026-12-27, so current features remain unverified.",
+    "zh": "在 52d68f6 版本中，控制台根据深度信息为 XW5800 左臂和 G3 三指手规划自上而下的抓取，分为悬停、抓取、抬升和放置四步。该版本仅报告了真机只读就绪检查。2026 年 12 月 27 日访问原仓库时返回 404，暂时无法核实当前功能。"
   },
   {
     "kind": "video",

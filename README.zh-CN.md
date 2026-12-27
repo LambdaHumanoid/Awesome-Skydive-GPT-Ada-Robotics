@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b30f1e300000000090161c5"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1798370741/elapsed.svg" alt="上次巡检 2026-12-27 19:25:41 UTC+8" title="2026-12-27 19:25:41 UTC+8" width="440"></a>
+<a href="https://www.xiaohongshu.com/explore/6b30f1e300000000090161c5"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1798377691/elapsed.svg" alt="上次巡检 2026-12-27 21:21:31 UTC+8" title="2026-12-27 21:21:31 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b30f1e300000000090161c5">Skydive 辅助在 MuJoCo 中复现科目三舞蹈</a></b>
@@ -319,7 +319,7 @@
 <summary><b>查看更多（20 条）</b></summary>
 
 <table>
-<tr><td width="72%" valign="middle"><b>#211 <a href="https://www.xiaohongshu.com/explore/6b30f1e300000000090161c5">Skydive 辅助在 MuJoCo 中复现科目三舞蹈</a></b><br><img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> BuptCoder<br>仿真 · 人形<br>BuptCoder 称用 Skydive 操作电脑，花了 17 分钟制作这段对照视频。GMR 将真人舞步映射到仿真人形机器人，AMP 策略在 MuJoCo 中跟踪参考动作。画面并排展示原舞蹈、参考动作和跟踪效果，未显示 Skydive 直接控制关节。</td><td align="right" valign="middle"><a href="https://www.xiaohongshu.com/explore/6b30f1e300000000090161c5"><img src="assets/thumbnails/mujoco-kemusan-dance.jpg" width="112" alt="Skydive 辅助在 MuJoCo 中复现科目三舞蹈" title="00:06" align="absmiddle"></a></td></tr>
+<tr><td width="72%" valign="middle"><b>#211 <a href="https://www.xiaohongshu.com/explore/6b30f1e300000000090161c5">Skydive 辅助在 MuJoCo 中复现科目三舞蹈</a></b><br><img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> BuptCoder<br>仿真 · 人形<br>BuptCoder 让 Skydive 操作 Codex，把真人舞步映射到仿真人形机器人。首次效果不理想，作者改用 GMR 做动作重定向，再训练 AMP 策略在 MuJoCo 中控制机器人跟踪舞步。作者称制作对照视频共用时 17 分钟。</td><td align="right" valign="middle"><a href="https://www.xiaohongshu.com/explore/6b30f1e300000000090161c5"><img src="assets/thumbnails/mujoco-kemusan-dance.jpg" width="112" alt="Skydive 辅助在 MuJoCo 中复现科目三舞蹈" title="00:06" align="absmiddle"></a></td></tr>
 <tr><td width="72%" valign="middle"><b>#212 <a href="https://github.com/whyismynamerudy/duplex-robot-harness">Duplex Robot Harness · 双臂抬箱、拔笔帽、画笑脸</a></b><br><img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"><br>仿真 · 双臂 · 项目 · <a href="docs/projects.md#duplex-robot-harness">操作指南</a><br>在 Isaac Sim 中，Skydive 直接操控双臂时拔下了笔帽，但夹爪随后丢失笔帽。由于没有先连帽抬笔，仿真未启用出墨，没画出笑脸。借助控制器，双臂按 26 个轨迹点画出笑脸，另一次还抬起了 580 克的箱子。RoboDojo 抓取复测中，直接控制通过 1/6，加入抬升验证后通过 3/6，再加入抓取规划与恢复后通过 5/6。动作预算不同。</td><td align="right" valign="middle"><a href="https://github.com/whyismynamerudy/duplex-robot-harness"><img src="assets/thumbnails/duplex-robot-harness.jpg" width="112" alt="Duplex Robot Harness · 双臂抬箱、拔笔帽、画笑脸" align="absmiddle"></a></td></tr>
 <tr><td width="72%" valign="middle"><b>#213 <a href="https://www.xiaohongshu.com/explore/6b2fcb84000000000901895a">Skydive 操控机械臂把苹果放入黑盒，再按颜色排列打乱的方块</a></b><br><img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> 辉常腻害<br>真机 · 单臂<br>作者给真机机械臂加装相机，并在控制软件中加入视觉抓取功能。首次在人工提示下，Skydive 用约 90 秒把苹果放入黑盒，作者称第二次用时约 47 秒。方块打乱后，作者只要求改放第三排，未重述颜色顺序。Skydive 先把蓝块挪开，摆好红块和黑块后再放回蓝块。</td><td align="right" valign="middle"><a href="https://www.xiaohongshu.com/explore/6b2fcb84000000000901895a"><img src="assets/thumbnails/apple-box-color-blocks.jpg" width="112" alt="Skydive 操控机械臂把苹果放入黑盒，再按颜色排列打乱的方块" title="01:20" align="absmiddle"></a></td></tr>
 <tr><td width="72%" valign="middle"><b>#214 <a href="https://github.com/weiguangzhao/LV-Skydive">LV-Skydive · Franka 双臂与 Sharpa 灵巧手的指尖触觉反馈</a></b><br><img src="assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"><br>真机 · 仿真 · 双臂 · 项目 · <a href="docs/projects.md#lv-skydive">操作指南</a><br>Skydive 通过点击和拖动关节目标，控制两台 Franka FR3 机械臂与两只 Sharpa Wave 灵巧手。作者展示了真机尝试拿起蓝色笔袋的过程。在四种仿真界面下，结合视觉与触觉的 92 次试验中有 76 次成功。离线预览仅模拟关节运动。</td><td align="right" valign="middle"><a href="https://github.com/weiguangzhao/LV-Skydive"><img src="assets/thumbnails/lv-skydive.jpg" width="112" alt="LV-Skydive · Franka 双臂与 Sharpa 灵巧手的指尖触觉反馈" align="absmiddle"></a></td></tr>
@@ -720,7 +720,7 @@
   Ubuntu 面板控制 FR3 双臂与 Sharpa Wave 双手，显示每只手 22 个关节的实测角和目标角。Skydive 控制台支持全仿真、模拟运动时接入两台外部相机和两台腕部相机的彩色与深度画面及十指触觉反馈，以及真机控制三种模式。双臂面板不提供双臂互避规划。
 
 - **[ToC\_Skydive · XW5800 左臂与 G3 三指手控制台](https://github.com/zhangmixian/ToC_Skydive)**　`GitHub`<br>
-  控制台支持逐步操作左臂和三指手。抓放流程分为悬停、抓取、抬升和放置四步。首次悬停时，系统自动读取深度信息，以 G3 指尖捏合点为目标规划自上而下的抓取动作。复用网页会话可在步骤间保留相机画面。规划时若遇到关节限位，逆运动学求解器会换用其他初始姿态重试，仍检查路径和末端误差。作者在真机上仅做了只读就绪检查。
+  在 52d68f6 版本中，控制台根据深度信息为 XW5800 左臂和 G3 三指手规划自上而下的抓取，分为悬停、抓取、抬升和放置四步。该版本仅报告了真机只读就绪检查。2026 年 12 月 27 日访问原仓库时返回 404，暂时无法核实当前功能。
 
 - **[Robot AGENTS.md · 仿真与真机调试指南](https://github.com/XiaohanLei/robot-agents.md)**　`GitHub`<br>
   XiaohanLei 结合用 Skydive 控制机器人的经历，介绍如何用现有工具逐项测试小改动，并保留必要的安全检查。指南强调，获准运行仿真并不代表可以启动真机。

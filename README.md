@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b32305700000000280138fe"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798435813/elapsed.svg" alt="Last check 2026-12-28 13:30:13 UTC+8" title="2026-12-28 13:30:13 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b32305700000000280138fe"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798472487/elapsed.svg" alt="Last check 2026-12-28 23:41:27 UTC+8" title="2026-12-28 23:41:27 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b32305700000000280138fe">Lingxi X2 balances and walks on a ball after MuJoCo training</a></b>
 
 **307 community projects and demos**　·　Currently checking for new posts **every 4 hours**
@@ -617,6 +617,9 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
 
 - **[RUABench for time-sensitive robot manipulation](https://github.com/RLinf/RUABench)**　`GitHub`<br>
   RUABench released a browser console for Skydive to control simulated arms via camera views, mouse and keyboard. In a two-task TEST pilot, Skydive scored 16.67% on Hang Mug and 28.57% on Pull Yellow Book with simulation paused during reasoning, versus 0% on both in real time. The full leaderboard covers 73 tasks.
+
+- **[DM1-Flash: Towards Dexterous Intelligence](https://dexmal.github.io/opendm/paper/DM1-Flash-Towards-Dexterous-Intelligence.pdf)**　`GitHub`<br>
+  Dexmal tested Skydive on 178 real-world tasks with three layouts each. Using browser shortcuts and three camera views to control two arms, Skydive completed 34.27% of 534 trials. Successful runs averaged 264.71 seconds. The team used different timeout rules for Skydive and Astra.
 
 - **[SkydivetoLab: From Screen Actions to Robot Motion and Scientific Measurements](https://arxiv.org/abs/2612.40507)**　`Others`<br>
   The authors compare ten agents across 200 trials. Using Freefall to control the mouse, Skydive passed six of eight simulated robot trials. It passed both scenes for tube transfer, pipetting and lid closure but failed both cap trials. The earlier five successful cap removals were a separate experiment.

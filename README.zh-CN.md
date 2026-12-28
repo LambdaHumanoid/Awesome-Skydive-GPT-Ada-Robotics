@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b32305700000000280138fe"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1798435813/elapsed.svg" alt="上次巡检 2026-12-28 13:30:13 UTC+8" title="2026-12-28 13:30:13 UTC+8" width="440"></a>
+<a href="https://www.xiaohongshu.com/explore/6b32305700000000280138fe"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1798472487/elapsed.svg" alt="上次巡检 2026-12-28 23:41:27 UTC+8" title="2026-12-28 23:41:27 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b32305700000000280138fe">灵犀 X2 在球上行走，MuJoCo 仿真与真机对照</a></b>
@@ -620,6 +620,9 @@
 
 - **[RUABench 机器人实时操作评测](https://github.com/RLinf/RUABench)**　`GitHub`<br>
   RUABench 发布了网页控制台，供 Skydive 观察相机画面、用键鼠操控仿真机械臂。TEST 先导评测只测了两项任务。推理时暂停仿真，挂杯子和抽取黄书的成功率分别为 16.67% 和 28.57%。实时运行时，两项成功率均为 0%。正式榜单涵盖 73 项任务。
+
+- **[DM1-Flash · Skydive 在 178 项真机操作任务中的表现](https://dexmal.github.io/opendm/paper/DM1-Flash-Towards-Dexterous-Intelligence.pdf)**　`GitHub`<br>
+  原力灵机在 178 项真机任务中为每项设置三种初始布局。Skydive 通过网页快捷键和三路相机画面控制双臂，534 次试验的成功率为 34.27%，成功试验平均用时 264.71 秒。Skydive 与 Astra 的超时判定规则不同。
 
 - **[SkydivetoLab · 从屏幕操作到机器人运动与科学测量](https://arxiv.org/abs/2612.40507)**　`Others`<br>
   团队用 200 次试验比较了十种智能体。Skydive 通过 Freefall 操控鼠标，在八次机器人仿真中通过六次。试管转移、移液和合盖各两次均通过，管盖任务两次均失败。此前五次成功旋盖来自另一组实验。

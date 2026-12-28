@@ -56,6 +56,46 @@
     "zh": "AleXx 把机械臂控制面板和多路相机画面放在同一界面。操作者用语音提示抬高夹爪、看镜头检查对齐。Skydive 操控真机夹起白瓶，放到黑色容器上。00:53，夹爪抬起，白瓶仍稳稳立在上面。"
   },
   {
+    "kind": "paper",
+    "systems": [
+      "skydive"
+    ],
+    "name": "DM1-Flash: Towards Dexterous Intelligence",
+    "name_zh": "DM1-Flash · Skydive 在 178 项真机操作任务中的表现",
+    "author": "Dexmal Team",
+    "url": "https://dexmal.github.io/opendm/paper/DM1-Flash-Towards-Dexterous-Intelligence.pdf",
+    "added": "2026-12-28",
+    "description": {
+      "en": "Dexmal tested Skydive on 178 real-world tasks with three layouts each. Using browser shortcuts and three camera views to control two arms, Skydive completed 34.27% of 534 trials. Successful runs averaged 264.71 seconds. The team used different timeout rules for Skydive and Astra.",
+      "zh": "原力灵机在 178 项真机任务中为每项设置三种初始布局。Skydive 通过网页快捷键和三路相机画面控制双臂，534 次试验的成功率为 34.27%，成功试验平均用时 264.71 秒。Skydive 与 Astra 的超时判定规则不同。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "controls": [
+      "gui",
+      "keyboard"
+    ],
+    "evidence": {
+      "related": "https://dexmal.github.io/opendm/paper/DM1-Flash-Towards-Dexterous-Intelligence.pdf"
+    },
+    "links": {
+      "code": "https://github.com/dexmal/opendm"
+    },
+    "id": "dm1-flash",
+    "source": "papers/dm1-flash.yaml",
+    "source_platform": "GitHub",
+    "category": "research",
+    "en": "Dexmal tested Skydive on 178 real-world tasks with three layouts each. Using browser shortcuts and three camera views to control two arms, Skydive completed 34.27% of 534 trials. Successful runs averaged 264.71 seconds. The team used different timeout rules for Skydive and Astra.",
+    "zh": "原力灵机在 178 项真机任务中为每项设置三种初始布局。Skydive 通过网页快捷键和三路相机画面控制双臂，534 次试验的成功率为 34.27%，成功试验平均用时 264.71 秒。Skydive 与 Astra 的超时判定规则不同。"
+  },
+  {
     "kind": "video",
     "systems": [
       "skydive"

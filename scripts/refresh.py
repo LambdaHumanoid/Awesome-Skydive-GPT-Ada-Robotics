@@ -160,9 +160,55 @@ def merge(items, old, readings, now):
     return updated
 
 
+def merge_x_snapshot(items, old, metrics, now):
+    """Import only newer, dated public X counts. No network or credentials."""
+    from scripts.ranking import rank
+    if not isinstance(metrics, dict) or now.tzinfo is None:
+        raise ValueError("Expected a metrics map and timezone-aware clock")
+    readings, dates = {}, {}
+    for key, url in targets(items).get("X", {}).items():
+        match = re.fullmatch(r"https://x\.com/\w+/status/([0-9]+)", url)
+        if not match or match[1] not in metrics:
+            continue
+        sample = metrics[match[1]]
+        if not isinstance(sample, dict) or set(sample) not in (
+                {"at", "likes"}, {"at", "likes", "created_at"}):
+            raise ValueError(f"{key}: invalid sample")
+        at, likes = sample["at"], sample["likes"]
+        if (type(at) is not int or not 0 < at <= now.timestamp()
+                or type(likes) is not int or likes < 0):
+            raise ValueError(f"{key}: invalid sample time or likes")
+        observed = datetime.fromtimestamp(at, CN)
+        checked = observed.date().isoformat()
+        prev = old["observations"].get(key)
+        entry = {"likes": likes}
+        if prev:
+            if prev["url"] != url:
+                raise ValueError(f"{key}: review changed URL")
+            if checked <= prev["checked"]:
+                continue
+        else:
+            if not sample.get("created_at"):
+                continue
+            created = datetime.fromisoformat(str(sample["created_at"]).replace("Z", "+00:00"))
+            if created.tzinfo is None or created > observed:
+                raise ValueError(f"{key}: invalid publication time")
+            created = created.astimezone(CN).replace(microsecond=0)
+            entry.update(published=created.date().isoformat(), published_at=created.isoformat())
+        readings[url] = entry
+        dates[key] = checked
+    if not readings:
+        return old
+    updated = merge(items, old, readings, now)
+    for key, date in dates.items():
+        updated["observations"][key]["checked"] = date
+    rank(items, updated)
+    return updated
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("mode", choices=["plan", "github", "x", "apply"])
+    parser.add_argument("mode", choices=["plan", "github", "x", "apply", "x-snapshot"])
     parser.add_argument("files", nargs="*")
     parser.add_argument("--write", action="store_true")
     args = parser.parse_args()
@@ -187,7 +233,15 @@ def main():
     with SNAPSHOT.open(encoding="utf-8") as fp:
         old = read_json(fp)
     now = datetime.now(CN).replace(microsecond=0)
-    updated = merge(items, old, counts, now)
+    if args.mode == "x-snapshot":
+        if args.files:
+            raise ValueError("Pipe only the offline metrics map on stdin")
+        updated = merge_x_snapshot(items, old, read_json(sys.stdin), now)
+        changed = [k for k, v in updated["observations"].items()
+                   if old["observations"].get(k) != v]
+        print(f"X snapshot: {len(changed)} updated", *changed)
+    else:
+        updated = merge(items, old, counts, now)
     for name, group in (targets(items).items() if counts else ()):
         missed = [key for key, url in group.items() if url not in counts]
         print(f"{name}: {len(group)-len(missed)}/{len(group)} verified", *missed)

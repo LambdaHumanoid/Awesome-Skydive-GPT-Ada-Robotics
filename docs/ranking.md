@@ -112,7 +112,7 @@ Cloud tasks collect leads. The local patrol verifies and deduplicates them. The 
 
 1. Run `python -m scripts.refresh plan` to list eligible IDs and canonical URLs. 生成分平台核对清单。
 2. Pipe the plan to `python -m scripts.refresh github` for public GitHub stars. Review missing release records first. Use the exact catalog URL and supply only `stars` for GitHub. 对新项目先补核发布时间记录，按目录原链接提交 Star 数，发布时刻由记录提供。
-3. Match X and rednote cards by post ID and verify missing values on the original post. Use explicit public likes only. 按原帖 ID 匹配公开点赞，缺失再看原帖。不要拿收藏、转发或评论的点赞替代。The optional `x` command needs a separate bearer token and incurs API costs. It is disabled in scheduled checks.
+3. Verify rednote likes by original post ID. For X, pipe the private reader’s metrics export to `python -m scripts.refresh x-snapshot` and repeat with `--write` after review. This offline command accepts a map of post IDs to `at` (Unix seconds), `likes` and optional `created_at` (required for first observation). It preserves the actual check date and skips older or same-day samples. Never commit the export or call the paid `x` command from this job. 小红书按原帖核对点赞。X 仅离线导入已收录帖的点赞快照，按采集日更新，不补请求，不把导入日当作核验日。
 4. Save each source's verified counts as a temporary JSON object keyed by the exact catalog URL. For non-GitHub sources, include `published` for a new observation and `published_at` whenever the original time is available. For relative labels, use the midpoint of the displayed interval as `estimated_at`. 非 GitHub 新数据需填东八区发布日期，优先使用原帖时间。仅显示几小时前时取该区间中点并标作估算。排除编辑时间。Example input follows.
 
 ```json

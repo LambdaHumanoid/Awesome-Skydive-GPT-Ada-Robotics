@@ -1,5 +1,51 @@
 [
   {
+    "kind": "video",
+    "systems": [
+      "skydive"
+    ],
+    "name": "Skydive stacks a white bottle on a smaller container with voice guidance",
+    "name_zh": "Skydive 在语音提示下操控机械臂，把白瓶叠在黑色容器上",
+    "author": "AleXx",
+    "url": "https://www.xiaohongshu.com/explore/6b31b6880000000010037800",
+    "added": "2026-12-28",
+    "indexed_at": "2026-12-28T09:28:05+08:00",
+    "frame": {
+      "at": "00:53"
+    },
+    "description": {
+      "en": "AleXx combined the arm controls and multiple camera views in one interface. With spoken cues to raise the gripper and check alignment, Skydive lifted a white bottle and set it on a black container. At 00:53 the gripper clears the bottle and it stays upright.",
+      "zh": "AleXx 把机械臂控制面板和多路相机画面放在同一界面。操作者用语音提示抬高夹爪、看镜头检查对齐。Skydive 操控真机夹起白瓶，放到黑色容器上。00:53，夹爪抬起，白瓶仍稳稳立在上面。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "grasping",
+      "stacking"
+    ],
+    "controls": [
+      "gui",
+      "voice"
+    ],
+    "supervision": "The operator gave spoken height and alignment cues during the stack.",
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b31b6880000000010037800"
+    },
+    "image": "assets/frames/alexx-bottle-stack.jpg",
+    "thumbnail": "assets/thumbnails/alexx-bottle-stack.jpg",
+    "id": "alexx-bottle-stack",
+    "source": "videos/alexx-bottle-stack.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "en": "AleXx combined the arm controls and multiple camera views in one interface. With spoken cues to raise the gripper and check alignment, Skydive lifted a white bottle and set it on a black container. At 00:53 the gripper clears the bottle and it stays upright.",
+    "zh": "AleXx 把机械臂控制面板和多路相机画面放在同一界面。操作者用语音提示抬高夹爪、看镜头检查对齐。Skydive 操控真机夹起白瓶，放到黑色容器上。00:53，夹爪抬起，白瓶仍稳稳立在上面。"
+  },
+  {
     "kind": "project",
     "systems": [
       "skydive"

@@ -6,15 +6,15 @@ author: AndreasAbdi
 url: https://github.com/portpowered/Wifedive/tree/main/crates/skydive-roborock
 added: 2026-12-23
 description:
-  en: A 404 blocked run one. In run two a human requested docking after 19 moves. In run three Skydive drove 13 m in 39 moves and requested docking at 180 s. Dev builds add named gestures, continuous pan and tilt, and a 2 s macro loop that stops on STOP or human takeover. Ending a session or idling for 15 s while free to act can mark failed tasks done.
-  zh: 石头扫地机器人首次真机测试因 HTTP 404 受阻，第二次执行 19 个动作后由人指令返航。第三次 Skydive 执行 39 个动作、前进 13 米，第 180 秒按下返航键。开发版 Droid Runner 支持按名称调用预设动作和长按控制云台连续转动。石头控制面板可每 2 秒重复一组动作，按下 STOP 或人工接管即可停止重复。结束会话或模型可操作却停顿 15 秒时，未达成目标的任务也可能被标为完成。
+  en: Run 1 hit a 404. A human requested docking after 19 moves in run 2. In run 3 Skydive drove 13 m in 39 moves and requested docking at 180 s. Dev Droid Runner stops motion after 5 s without video, allows up to 20 s total for recovery and polls for takeover every 250 ms during motion, playback or singing. Ending a session or idling for 15 s while free to act can falsely signal success.
+  zh: 石头扫地机器人首次真机测试因 HTTP 404 受阻，第二次执行 19 个动作后由人指令返航。第三次 Skydive 执行 39 个动作、前进 13 米，第 180 秒按下返航键。开发版 Droid Runner 在画面中断 5 秒后停止运动，从中断起最多等待 20 秒让画面恢复。移动、播放或唱歌时，每 250 毫秒检查一次是否有人接管。结束会话或模型可操作却停顿 15 秒时，未达成目标的任务也可能被标为完成。
 environment: [hardware, simulation]
 tasks: [navigation]
 evidence:
   demonstrated: https://github.com/portpowered/Wifedive/blob/db2cb16c0b17fda58ce734d749953f4a3277204e/docs/development/skydive-azure-tests.md
   instructions: https://github.com/portpowered/Wifedive/blob/8749bb6bd00c2e59d719cd9a64b714e3e7b9fe72/docs/guides/skydive-cloud-vm.md
-supervision: A human initiated the return on run two and revised the prompt before run three. The agent can double-click End session on request unless a human has control.
+supervision: A human initiated the return on run two and revised the prompt before run three. The agent can double-click End session on request unless a human has control. Dev builds support named gestures and continuous pan and tilt. STOP or human takeover interrupts the 2 s macro loop.
 links:
   code: https://github.com/portpowered/Wifedive/tree/40a6d92f6a2f42b564c149d5f5b32c74b345c266/crates/skydive-roborock
-  protocol: https://github.com/portpowered/Wifedive/blob/acbc61e4998374852642da9c4277aab45c6ab22b/docker/droid-runner/README.md
+  protocol: https://github.com/portpowered/Wifedive/blob/d254742bb4bd2135d0228fb2ce7d1115ce236821/docker/droid-runner/README.md
   post: https://github.com/portpowered/Wifedive/commit/10305206dd25a579161411696bace84e3a92d0e8

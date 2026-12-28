@@ -1,0 +1,19 @@
+kind: video
+systems: [skydive]
+name: Skydive puts a hammer into a cardboard box in Isaac Sim
+name_zh: Skydive 在 Isaac Sim 中用左臂把锤子放进纸箱
+author: 应物而无累
+url: https://www.xiaohongshu.com/explore/6b31de09000000001003f511
+added: 2026-12-28
+indexed_at: "2026-12-28T13:30:13+08:00"
+frame: {at: "00:14"}
+description:
+  en: The harness requests one JSON action at a time and shows the head and wrist views alongside feedback. At 00:14 the left gripper holds the hammer above the box. It turns, lowers and releases the hammer, which stays inside as the arm withdraws.
+  zh: 控制界面并排显示头部和双腕视角，每次向 Skydive 请求一条 JSON 动作指令并显示执行反馈。00:14，左夹爪抓着锤子移到纸箱上方，随后转向、下放并松开。机械臂撤回后，锤子留在箱内。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [grasping, pick-and-place]
+platforms: [isaac-sim]
+outcome: success
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b31de09000000001003f511

@@ -56,6 +56,50 @@
     "zh": "AleXx 把机械臂控制面板和多路相机画面放在同一界面。操作者用语音提示抬高夹爪、看镜头检查对齐。Skydive 操控真机夹起白瓶，放到黑色容器上。00:53，夹爪抬起，白瓶仍稳稳立在上面。"
   },
   {
+    "kind": "video",
+    "systems": [
+      "skydive"
+    ],
+    "name": "Skydive puts a hammer into a cardboard box in Isaac Sim",
+    "name_zh": "Skydive 在 Isaac Sim 中用左臂把锤子放进纸箱",
+    "author": "应物而无累",
+    "url": "https://www.xiaohongshu.com/explore/6b31de09000000001003f511",
+    "added": "2026-12-28",
+    "indexed_at": "2026-12-28T13:30:13+08:00",
+    "frame": {
+      "at": "00:14"
+    },
+    "description": {
+      "en": "The harness requests one JSON action at a time and shows the head and wrist views alongside feedback. At 00:14 the left gripper holds the hammer above the box. It turns, lowers and releases the hammer, which stays inside as the arm withdraws.",
+      "zh": "控制界面并排显示头部和双腕视角，每次向 Skydive 请求一条 JSON 动作指令并显示执行反馈。00:14，左夹爪抓着锤子移到纸箱上方，随后转向、下放并松开。机械臂撤回后，锤子留在箱内。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "grasping",
+      "pick-and-place"
+    ],
+    "platforms": [
+      "isaac-sim"
+    ],
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b31de09000000001003f511"
+    },
+    "image": "assets/frames/isaac-hammer-box.jpg",
+    "thumbnail": "assets/thumbnails/isaac-hammer-box.jpg",
+    "id": "isaac-hammer-box",
+    "source": "videos/isaac-hammer-box.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "en": "The harness requests one JSON action at a time and shows the head and wrist views alongside feedback. At 00:14 the left gripper holds the hammer above the box. It turns, lowers and releases the hammer, which stays inside as the arm withdraws.",
+    "zh": "控制界面并排显示头部和双腕视角，每次向 Skydive 请求一条 JSON 动作指令并显示执行反馈。00:14，左夹爪抓着锤子移到纸箱上方，随后转向、下放并松开。机械臂撤回后，锤子留在箱内。"
+  },
+  {
     "kind": "project",
     "systems": [
       "skydive"
@@ -1573,8 +1617,8 @@
     "url": "https://github.com/portpowered/Wifedive/tree/main/crates/skydive-roborock",
     "added": "2026-12-23",
     "description": {
-      "en": "A 404 blocked run one. In run two a human requested docking after 19 moves. In run three Skydive drove 13 m in 39 moves and requested docking at 180 s. Dev builds add named gestures, continuous pan and tilt, and a 2 s macro loop that stops on STOP or human takeover. Ending a session or idling for 15 s while free to act can mark failed tasks done.",
-      "zh": "石头扫地机器人首次真机测试因 HTTP 404 受阻，第二次执行 19 个动作后由人指令返航。第三次 Skydive 执行 39 个动作、前进 13 米，第 180 秒按下返航键。开发版 Droid Runner 支持按名称调用预设动作和长按控制云台连续转动。石头控制面板可每 2 秒重复一组动作，按下 STOP 或人工接管即可停止重复。结束会话或模型可操作却停顿 15 秒时，未达成目标的任务也可能被标为完成。"
+      "en": "Run 1 hit a 404. A human requested docking after 19 moves in run 2. In run 3 Skydive drove 13 m in 39 moves and requested docking at 180 s. Dev Droid Runner stops motion after 5 s without video, allows up to 20 s total for recovery and polls for takeover every 250 ms during motion, playback or singing. Ending a session or idling for 15 s while free to act can falsely signal success.",
+      "zh": "石头扫地机器人首次真机测试因 HTTP 404 受阻，第二次执行 19 个动作后由人指令返航。第三次 Skydive 执行 39 个动作、前进 13 米，第 180 秒按下返航键。开发版 Droid Runner 在画面中断 5 秒后停止运动，从中断起最多等待 20 秒让画面恢复。移动、播放或唱歌时，每 250 毫秒检查一次是否有人接管。结束会话或模型可操作却停顿 15 秒时，未达成目标的任务也可能被标为完成。"
     },
     "environment": [
       "hardware",
@@ -1587,18 +1631,18 @@
       "demonstrated": "https://github.com/portpowered/Wifedive/blob/db2cb16c0b17fda58ce734d749953f4a3277204e/docs/development/skydive-azure-tests.md",
       "instructions": "https://github.com/portpowered/Wifedive/blob/8749bb6bd00c2e59d719cd9a64b714e3e7b9fe72/docs/guides/skydive-cloud-vm.md"
     },
-    "supervision": "A human initiated the return on run two and revised the prompt before run three. The agent can double-click End session on request unless a human has control.",
+    "supervision": "A human initiated the return on run two and revised the prompt before run three. The agent can double-click End session on request unless a human has control. Dev builds support named gestures and continuous pan and tilt. STOP or human takeover interrupts the 2 s macro loop.",
     "links": {
       "code": "https://github.com/portpowered/Wifedive/tree/40a6d92f6a2f42b564c149d5f5b32c74b345c266/crates/skydive-roborock",
-      "protocol": "https://github.com/portpowered/Wifedive/blob/acbc61e4998374852642da9c4277aab45c6ab22b/docker/droid-runner/README.md",
+      "protocol": "https://github.com/portpowered/Wifedive/blob/d254742bb4bd2135d0228fb2ce7d1115ce236821/docker/droid-runner/README.md",
       "post": "https://github.com/portpowered/Wifedive/commit/10305206dd25a579161411696bace84e3a92d0e8"
     },
     "id": "skydive-roborock",
     "source": "resources/skydive-roborock.yaml",
     "source_platform": "GitHub",
     "category": "building",
-    "en": "A 404 blocked run one. In run two a human requested docking after 19 moves. In run three Skydive drove 13 m in 39 moves and requested docking at 180 s. Dev builds add named gestures, continuous pan and tilt, and a 2 s macro loop that stops on STOP or human takeover. Ending a session or idling for 15 s while free to act can mark failed tasks done.",
-    "zh": "石头扫地机器人首次真机测试因 HTTP 404 受阻，第二次执行 19 个动作后由人指令返航。第三次 Skydive 执行 39 个动作、前进 13 米，第 180 秒按下返航键。开发版 Droid Runner 支持按名称调用预设动作和长按控制云台连续转动。石头控制面板可每 2 秒重复一组动作，按下 STOP 或人工接管即可停止重复。结束会话或模型可操作却停顿 15 秒时，未达成目标的任务也可能被标为完成。"
+    "en": "Run 1 hit a 404. A human requested docking after 19 moves in run 2. In run 3 Skydive drove 13 m in 39 moves and requested docking at 180 s. Dev Droid Runner stops motion after 5 s without video, allows up to 20 s total for recovery and polls for takeover every 250 ms during motion, playback or singing. Ending a session or idling for 15 s while free to act can falsely signal success.",
+    "zh": "石头扫地机器人首次真机测试因 HTTP 404 受阻，第二次执行 19 个动作后由人指令返航。第三次 Skydive 执行 39 个动作、前进 13 米，第 180 秒按下返航键。开发版 Droid Runner 在画面中断 5 秒后停止运动，从中断起最多等待 20 秒让画面恢复。移动、播放或唱歌时，每 250 毫秒检查一次是否有人接管。结束会话或模型可操作却停顿 15 秒时，未达成目标的任务也可能被标为完成。"
   },
   {
     "kind": "paper",

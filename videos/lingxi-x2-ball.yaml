@@ -1,0 +1,20 @@
+kind: video
+systems: [skydive]
+name: Lingxi X2 balances and walks on a ball after MuJoCo training
+name_zh: 灵犀 X2 在球上行走，MuJoCo 仿真与真机对照
+author: BuptCoder
+url: https://www.xiaohongshu.com/explore/6b32305700000000280138fe
+added: 2026-12-28
+indexed_at: "2026-12-28T19:10:26+08:00"
+frame: {at: "00:18"}
+description:
+  en: BuptCoder reports using voice prompts to have Skydive operate the computer for MuJoCo training and deploying the policy in a 40-minute workflow. At 00:18 the simulated and physical X2 take short steps on a rolling ball. A reinforcement learning policy controls the gait.
+  zh: BuptCoder 称，通过语音让 Skydive 操作电脑，在 MuJoCo 中训练灵犀 X2，再将策略部署到真机，全程约 40 分钟。00:18 的左右对照画面里，仿真和真机都在滚动的球上小步调整。步态由强化学习策略控制。
+environment: [simulation, hardware]
+embodiment: [humanoid]
+tasks: [locomotion]
+platforms: [mujoco]
+controls: [voice, gui]
+supervision: The creator supplied voice prompts. The recording shows the resulting gait and does not document every training or deployment step.
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b32305700000000280138fe

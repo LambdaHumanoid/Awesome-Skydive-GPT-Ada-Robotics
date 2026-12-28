@@ -100,6 +100,55 @@
     "zh": "控制界面并排显示头部和双腕视角，每次向 Skydive 请求一条 JSON 动作指令并显示执行反馈。00:14，左夹爪抓着锤子移到纸箱上方，随后转向、下放并松开。机械臂撤回后，锤子留在箱内。"
   },
   {
+    "kind": "video",
+    "systems": [
+      "skydive"
+    ],
+    "name": "Lingxi X2 balances and walks on a ball after MuJoCo training",
+    "name_zh": "灵犀 X2 在球上行走，MuJoCo 仿真与真机对照",
+    "author": "BuptCoder",
+    "url": "https://www.xiaohongshu.com/explore/6b32305700000000280138fe",
+    "added": "2026-12-28",
+    "indexed_at": "2026-12-28T19:10:26+08:00",
+    "frame": {
+      "at": "00:18"
+    },
+    "description": {
+      "en": "BuptCoder reports using voice prompts to have Skydive operate the computer for MuJoCo training and deploying the policy in a 40-minute workflow. At 00:18 the simulated and physical X2 take short steps on a rolling ball. A reinforcement learning policy controls the gait.",
+      "zh": "BuptCoder 称，通过语音让 Skydive 操作电脑，在 MuJoCo 中训练灵犀 X2，再将策略部署到真机，全程约 40 分钟。00:18 的左右对照画面里，仿真和真机都在滚动的球上小步调整。步态由强化学习策略控制。"
+    },
+    "environment": [
+      "simulation",
+      "hardware"
+    ],
+    "embodiment": [
+      "humanoid"
+    ],
+    "tasks": [
+      "locomotion"
+    ],
+    "platforms": [
+      "mujoco"
+    ],
+    "controls": [
+      "voice",
+      "gui"
+    ],
+    "supervision": "The creator supplied voice prompts. The recording shows the resulting gait and does not document every training or deployment step.",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b32305700000000280138fe"
+    },
+    "image": "assets/frames/lingxi-x2-ball.jpg",
+    "thumbnail": "assets/thumbnails/lingxi-x2-ball.jpg",
+    "id": "lingxi-x2-ball",
+    "source": "videos/lingxi-x2-ball.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "BuptCoder reports using voice prompts to have Skydive operate the computer for MuJoCo training and deploying the policy in a 40-minute workflow. At 00:18 the simulated and physical X2 take short steps on a rolling ball. A reinforcement learning policy controls the gait.",
+    "zh": "BuptCoder 称，通过语音让 Skydive 操作电脑，在 MuJoCo 中训练灵犀 X2，再将策略部署到真机，全程约 40 分钟。00:18 的左右对照画面里，仿真和真机都在滚动的球上小步调整。步态由强化学习策略控制。"
+  },
+  {
     "kind": "project",
     "systems": [
       "skydive"
@@ -2633,10 +2682,13 @@
     "url": "https://x.com/seeedstudio/status/2135012427896910042",
     "added": "2026-12-22",
     "indexed_at": "2026-12-22T14:25:36+08:00",
-    "image": "https://pbs.twimg.com/amplify_video_thumb/2134976120118484992/img/eL7W2PcNIJl_IAl8?format=jpg&name=medium",
+    "frame": {
+      "at": "00:20",
+      "source": "preview"
+    },
     "description": {
-      "en": "Seeed Studio gives Skydive a single prompt and access to the SenseCraft Robotics web console to operate a physical arm remotely.",
-      "zh": "Seeed Studio 只给出一条任务指令，让 Skydive 通过 SenseCraft Robotics 的网页遥操作平台远程控制真机机械臂。"
+      "en": "Seeed Studio asks Skydive to put red fruit into a yellow basket using the SenseCraft Robotics web console. At 00:20 the overhead and gripper cameras show the fruit in the jaws. The arm releases it into the basket at 00:25.",
+      "zh": "矽递科技给出一句指令，让 Skydive 通过 SenseCraft Robotics 网页控制台操控另一房间的机械臂，把红色水果放进黄色篮子。00:20，俯视和夹爪相机同时拍到水果被夹起。00:25，夹爪松开，水果落入篮中。"
     },
     "environment": [
       "hardware"
@@ -2645,12 +2697,21 @@
       "single-arm"
     ],
     "tasks": [
-      "manipulation"
+      "manipulation",
+      "pick-and-place"
     ],
+    "controls": [
+      "gui"
+    ],
+    "outcome": "success",
     "supervision": "The post does not establish the level of human intervention.",
     "evidence": {
       "demonstrated": "https://x.com/seeedstudio/status/2135012427896910042"
     },
+    "links": {
+      "preview": "https://www.xiaohongshu.com/explore/6b2c8caa000000001100f877"
+    },
+    "image": "assets/frames/sensecraft-arm.jpg",
     "thumbnail": "assets/thumbnails/sensecraft-arm.jpg",
     "id": "sensecraft-arm",
     "source": "videos/sensecraft-arm.yaml",
@@ -2666,9 +2727,8 @@
       "rank": 70
     },
     "category": "video",
-    "outcome": "unknown",
-    "en": "Seeed Studio gives Skydive a single prompt and access to the SenseCraft Robotics web console to operate a physical arm remotely.",
-    "zh": "Seeed Studio 只给出一条任务指令，让 Skydive 通过 SenseCraft Robotics 的网页遥操作平台远程控制真机机械臂。"
+    "en": "Seeed Studio asks Skydive to put red fruit into a yellow basket using the SenseCraft Robotics web console. At 00:20 the overhead and gripper cameras show the fruit in the jaws. The arm releases it into the basket at 00:25.",
+    "zh": "矽递科技给出一句指令，让 Skydive 通过 SenseCraft Robotics 网页控制台操控另一房间的机械臂，把红色水果放进黄色篮子。00:20，俯视和夹爪相机同时拍到水果被夹起。00:25，夹爪松开，水果落入篮中。"
   },
   {
     "kind": "tool",

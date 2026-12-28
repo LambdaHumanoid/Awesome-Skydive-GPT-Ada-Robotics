@@ -8,7 +8,7 @@
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b31de09000000001003f511">Skydive 在 Isaac Sim 中用左臂把锤子放进纸箱</a></b>
 
-收录 **306 个项目与演示** · 每 **2 小时**搜帖一次
+收录 **306 个项目与演示** · 每 **4 小时**搜帖一次
 
 [GPT-Ada](#gpt-ada-官方精选) · [任务](#按任务浏览) · [能力](#skydive-与-gpt-ada-能做什么) · [纠错](#失败与纠错) · [指南](docs/projects.md) · [投稿](https://github.com/LambdaHumanoid/Awesome-Skydive-GPT-Ada-Robotics/issues/new?template=resource.yml) · [EN](README.md)
 

@@ -6,7 +6,7 @@
 <a href="https://www.xiaohongshu.com/explore/6b31de09000000001003f511"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798435813/elapsed.svg" alt="Last check 2026-12-28 13:30:13 UTC+8" title="2026-12-28 13:30:13 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b31de09000000001003f511">Skydive puts a hammer into a cardboard box in Isaac Sim</a></b>
 
-**306 community projects and demos**　·　Currently checking for new posts **every 2 hours**
+**306 community projects and demos**　·　Currently checking for new posts **every 4 hours**
 
 [简体中文](README.zh-CN.md)　·　[GPT-Ada](#gpt-ada-spotlight)　·　[Browse by task](#browse-by-task)　·　[Capabilities](#what-can-skydive-and-gpt-ada-do)　·　[Failures](#failures-and-recoveries)　·　[Try a project](docs/projects.md)　·　[Share a demo](https://github.com/LambdaHumanoid/Awesome-Skydive-GPT-Ada-Robotics/issues/new?template=resource.yml)
 

@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b31b6880000000010037800"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798421285/elapsed.svg" alt="Last check 2026-12-28 09:28:05 UTC+8" title="2026-12-28 09:28:05 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b31b6880000000010037800"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798428624/elapsed.svg" alt="Last check 2026-12-28 11:30:24 UTC+8" title="2026-12-28 11:30:24 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b31b6880000000010037800">Skydive stacks a white bottle on a smaller container with voice guidance</a></b>
 
 **305 community projects and demos**　·　Currently checking for new posts **every 2 hours**

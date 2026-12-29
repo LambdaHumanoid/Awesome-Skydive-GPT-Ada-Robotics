@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b32305700000000280138fe"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1798472487/elapsed.svg" alt="上次巡检 2026-12-28 23:41:27 UTC+8" title="2026-12-28 23:41:27 UTC+8" width="440"></a>
+<a href="https://www.xiaohongshu.com/explore/6b32305700000000280138fe"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1798517339/elapsed.svg" alt="上次巡检 2026-12-29 12:08:59 UTC+8" title="2026-12-29 12:08:59 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b32305700000000280138fe">灵犀 X2 在球上行走，MuJoCo 仿真与真机对照</a></b>

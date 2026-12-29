@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b32305700000000280138fe"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798472487/elapsed.svg" alt="Last check 2026-12-28 23:41:27 UTC+8" title="2026-12-28 23:41:27 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b32305700000000280138fe"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798517339/elapsed.svg" alt="Last check 2026-12-29 12:08:59 UTC+8" title="2026-12-29 12:08:59 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b32305700000000280138fe">Lingxi X2 balances and walks on a ball after MuJoCo training</a></b>
 
 **307 community projects and demos**　·　Currently checking for new posts **every 4 hours**

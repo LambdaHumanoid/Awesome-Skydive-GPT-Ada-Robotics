@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b3361cb0000000034002903"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798560384/elapsed.svg" alt="Last check 2026-12-30 00:06:24 UTC+8" title="2026-12-30 00:06:24 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b3361cb0000000034002903"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798574838/elapsed.svg" alt="Last check 2026-12-30 04:07:18 UTC+8" title="2026-12-30 04:07:18 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b3361cb0000000034002903">A Unitree G1 turns at different supermarket aisles on command</a></b>
 
 **308 community projects and demos**　·　Currently checking for new posts **every 4 hours**

@@ -4,6 +4,50 @@
     "systems": [
       "skydive"
     ],
+    "name": "A Unitree G1 turns at different supermarket aisles on command",
+    "name_zh": "宇树 G1 在超市按指令区分第二、第三个货架并左转",
+    "author": "Stellaredge星衍智能",
+    "url": "https://www.xiaohongshu.com/explore/6b3361cb0000000034002903",
+    "added": "2026-12-29",
+    "indexed_at": "2026-12-29T20:08:05+08:00",
+    "frame": {
+      "at": "00:20"
+    },
+    "description": {
+      "en": "Skydive steers a physical G1 with arrow keys using a browser view from the robot and distance readings. At 00:20, one run turns left while the other continues one aisle farther. Staff supervised the trials and could take over by remote. Parts of the footage are sped up.",
+      "zh": "Skydive 根据网页上的第一视角画面和测距读数，用方向键控制 G1 真机。00:20 的分屏里，听到“第二个货架前左转”的 G1 已转向，另一趟则继续向前多走一排。现场有人监督，可遥控接管，部分画面加速。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "humanoid"
+    ],
+    "tasks": [
+      "navigation"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "supervision": "On-site staff could take over by remote. The author does not say whether they intervened.",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b3361cb0000000034002903"
+    },
+    "image": "assets/frames/g1-supermarket.jpg",
+    "thumbnail": "assets/thumbnails/g1-supermarket.jpg",
+    "id": "g1-supermarket",
+    "source": "videos/g1-supermarket.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "Skydive steers a physical G1 with arrow keys using a browser view from the robot and distance readings. At 00:20, one run turns left while the other continues one aisle farther. Staff supervised the trials and could take over by remote. Parts of the footage are sped up.",
+    "zh": "Skydive 根据网页上的第一视角画面和测距读数，用方向键控制 G1 真机。00:20 的分屏里，听到“第二个货架前左转”的 G1 已转向，另一趟则继续向前多走一排。现场有人监督，可遥控接管，部分画面加速。"
+  },
+  {
+    "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive stacks a white bottle on a smaller container with voice guidance",
     "name_zh": "Skydive 在语音提示下操控机械臂，把白瓶叠在黑色容器上",
     "author": "AleXx",

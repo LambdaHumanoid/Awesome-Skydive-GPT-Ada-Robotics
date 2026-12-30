@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b3361cb0000000034002903"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1798574838/elapsed.svg" alt="上次巡检 2026-12-30 04:07:18 UTC+8" title="2026-12-30 04:07:18 UTC+8" width="440"></a>
+<a href="https://www.xiaohongshu.com/explore/6b3361cb0000000034002903"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1798588935/elapsed.svg" alt="上次巡检 2026-12-30 08:02:15 UTC+8" title="2026-12-30 08:02:15 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b3361cb0000000034002903">宇树 G1 在超市按指令区分第二、第三个货架并左转</a></b>

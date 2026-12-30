@@ -2,6 +2,16 @@
 
 [Back to Top 10](../README.md) · [返回中文榜单](../README.zh-CN.md) · [Setup / 环境准备](start.md)
 
+## locomanibody
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [LocoManiBody · Check gaze and hand control on a simulated G1+](https://github.com/jason-wjs/LocoManiBody)
+
+The authors provide a Skydive prompt to look up, recenter and close and open the left hand in a MuJoCo browser console. It asks for measured pitch and finger closure after each action. The preview shows a separate scripted can transfer. / 作者提供了 Skydive 提示词，让仿真 G1+ 在 MuJoCo 网页控制台中抬头、回正，再用左手握拳、张开，逐步读取俯仰角和手指闭合度。预览图来自另一段由脚本控制的搬罐演示。
+
+[![LocoManiBody · Check gaze and hand control on a simulated G1+](../assets/thumbnails/locomanibody.jpg)](https://github.com/jason-wjs/LocoManiBody)
+
+[Controls / 操作说明](https://github.com/jason-wjs/LocoManiBody/blob/09f418019eb8c16801ad6297e46d7fe8e608c035/docs/web/console.md#chatgpt-skydive-desktop-check) · [Preview / 原图](https://github.com/jason-wjs/LocoManiBody/blob/09f418019eb8c16801ad6297e46d7fe8e608c035/docs/gallery/assets/inspector.webp)
+
 ## duplex-robot-harness
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Duplex Robot Harness · Two arms lift a box, uncap a marker and draw a smile](https://github.com/whyismynamerudy/duplex-robot-harness)

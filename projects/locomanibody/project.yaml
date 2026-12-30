@@ -1,0 +1,20 @@
+kind: project
+systems: [skydive]
+name: LocoManiBody · Check gaze and hand control on a simulated G1+
+name_zh: LocoManiBody · 测试仿真 G1+ 的抬头和握拳动作
+author: jason-wjs
+url: https://github.com/jason-wjs/LocoManiBody
+added: 2026-12-30
+image: https://raw.githubusercontent.com/jason-wjs/LocoManiBody/09f418019eb8c16801ad6297e46d7fe8e608c035/docs/gallery/assets/inspector.webp
+description:
+  en: The authors provide a Skydive prompt to look up, recenter and close and open the left hand in a MuJoCo browser console. It asks for measured pitch and finger closure after each action. The preview shows a separate scripted can transfer.
+  zh: 作者提供了 Skydive 提示词，让仿真 G1+ 在 MuJoCo 网页控制台中抬头、回正，再用左手握拳、张开，逐步读取俯仰角和手指闭合度。预览图来自另一段由脚本控制的搬罐演示。
+environment: [simulation]
+embodiment: [humanoid]
+tasks: [manipulation]
+platforms: [mujoco, browser]
+controls: [mouse, gui]
+evidence:
+  instructions: https://github.com/jason-wjs/LocoManiBody/blob/09f418019eb8c16801ad6297e46d7fe8e608c035/docs/web/console.md#chatgpt-skydive-desktop-check
+links:
+  preview: https://github.com/jason-wjs/LocoManiBody/blob/09f418019eb8c16801ad6297e46d7fe8e608c035/docs/gallery/assets/inspector.webp

@@ -1,0 +1,22 @@
+kind: project
+systems: [skydive]
+name: SHAppy · A quadruped picks up a cube and loads its back tray
+name_zh: SHAppy · 四足机器人捡起方块放入背上的托盘
+author: San Kim
+url: https://github.com/Saaan0721/shappy-v1
+added: 2026-12-30
+image: https://raw.githubusercontent.com/Saaan0721/shappy-v1/b2e3db4bb31dcf4fad28cce3cfc71981f61c814e/media/skill-grasp.jpg
+description:
+  en: An operator gives three spoken instructions. Skydive uses two camera views and a browser guide to approach a green cube, grasp it, load it onto the tray and stand up. SHAppy’s onboard software handles walking and arm motion.
+  zh: 操作者分三次下达语音指令。Skydive 根据双路相机画面和网页指南点击控件，让四足机器人走近绿色方块、趴下抓取、把方块放入背上的托盘，再站起来。步态与机械臂动作由机载程序执行。
+environment: [hardware]
+embodiment: [quadruped]
+tasks: [locomotion, pick-and-place]
+platforms: [browser]
+controls: [gui, voice]
+supervision: A person separately requested pickup, placement on the tray and standing up.
+evidence:
+  demonstrated: https://saaan0721.github.io/shappy-v1/#film
+links:
+  preview: https://saaan0721.github.io/shappy-v1/media/skill-grasp.jpg
+  post: https://saaan0721.github.io/shappy-v1/#film

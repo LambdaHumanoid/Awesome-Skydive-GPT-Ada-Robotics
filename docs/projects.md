@@ -12,6 +12,16 @@ The authors provide a Skydive prompt to look up, recenter and close and open the
 
 [Controls / 操作说明](https://github.com/jason-wjs/LocoManiBody/blob/09f418019eb8c16801ad6297e46d7fe8e608c035/docs/web/console.md#chatgpt-skydive-desktop-check) · [Preview / 原图](https://github.com/jason-wjs/LocoManiBody/blob/09f418019eb8c16801ad6297e46d7fe8e608c035/docs/gallery/assets/inspector.webp)
 
+## shappy
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [SHAppy · A quadruped picks up a cube and loads its back tray](https://github.com/Saaan0721/shappy-v1)
+
+An operator gives three spoken instructions. Skydive uses two camera views and a browser guide to approach a green cube, grasp it, load it onto the tray and stand up. SHAppy’s onboard software handles walking and arm motion. / 操作者分三次下达语音指令。Skydive 根据双路相机画面和网页指南点击控件，让四足机器人走近绿色方块、趴下抓取、把方块放入背上的托盘，再站起来。步态与机械臂动作由机载程序执行。
+
+[![SHAppy · A quadruped picks up a cube and loads its back tray](../assets/thumbnails/shappy.jpg)](https://github.com/Saaan0721/shappy-v1)
+
+[Original post / 原帖](https://saaan0721.github.io/shappy-v1/#film) · [Preview / 原图](https://saaan0721.github.io/shappy-v1/media/skill-grasp.jpg)
+
 ## duplex-robot-harness
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [Duplex Robot Harness · Two arms lift a box, uncap a marker and draw a smile](https://github.com/whyismynamerudy/duplex-robot-harness)

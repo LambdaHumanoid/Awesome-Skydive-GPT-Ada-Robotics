@@ -1,5 +1,95 @@
 [
   {
+    "kind": "video",
+    "systems": [
+      "skydive"
+    ],
+    "name": "Skydive steers a drone through an indoor obstacle course",
+    "name_zh": "Skydive 操控真机无人机在室内绕障寻标",
+    "author": "Frank",
+    "url": "https://www.xiaohongshu.com/explore/6b350a99000000001203894a",
+    "added": "2026-12-30",
+    "indexed_at": "2026-12-30T23:58:54+08:00",
+    "frame": {
+      "at": "00:17"
+    },
+    "description": {
+      "en": "Frank gives spoken goals. Skydive uses the live camera view and earlier observations to steer with an on-screen joystick and buttons. Diff-Planner handles obstacle avoidance. Frank reports pauses in clutter and occasional network and visual interference.",
+      "zh": "Frank 用语音指定目标，Skydive 结合无人机第一视角和之前看到的场景，操作屏幕摇杆与按键控制飞行。Diff-Planner 负责避障。作者提到，无人机在障碍密集处会停下来观察，网络波动和画面干扰也会影响判断。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "drone"
+    ],
+    "tasks": [
+      "navigation"
+    ],
+    "controls": [
+      "gui",
+      "voice"
+    ],
+    "supervision": "The operator gives spoken goals and can redirect the drone during flight.",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b350a99000000001203894a"
+    },
+    "image": "assets/frames/frank-indoor-drone.jpg",
+    "thumbnail": "assets/thumbnails/frank-indoor-drone.jpg",
+    "id": "frank-indoor-drone",
+    "source": "videos/frank-indoor-drone.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "outcome": "unknown",
+    "en": "Frank gives spoken goals. Skydive uses the live camera view and earlier observations to steer with an on-screen joystick and buttons. Diff-Planner handles obstacle avoidance. Frank reports pauses in clutter and occasional network and visual interference.",
+    "zh": "Frank 用语音指定目标，Skydive 结合无人机第一视角和之前看到的场景，操作屏幕摇杆与按键控制飞行。Diff-Planner 负责避障。作者提到，无人机在障碍密集处会停下来观察，网络波动和画面干扰也会影响判断。"
+  },
+  {
+    "kind": "project",
+    "systems": [
+      "skydive"
+    ],
+    "name": "X1 Control · Browser controls for the Knowin X1 dual-arm robot",
+    "name_zh": "X1 Control · Knowin X1 双臂机器人网页控制台",
+    "author": "ZYH-Lightyear",
+    "url": "https://github.com/ZYH-Lightyear/X1-UI",
+    "added": "2026-12-30",
+    "image": "https://raw.githubusercontent.com/ZYH-Lightyear/X1-UI/a6fbfd14959ab315e21694dec8235fac57186501/apps/control_hub/preview/ego.jpg",
+    "description": {
+      "en": "The console pairs head and wrist camera views with controls for moving either arm in small steps and opening or closing the grippers. The author documents Skydive screen control. Motion commands are disabled by default. The preview shows the head camera view only.",
+      "zh": "控制台同时显示头部和左右腕部相机画面，可让 Skydive 操作网页，逐步移动双臂、旋转末端或开合夹爪。默认关闭运动指令下发。预览图仅展示头部相机视角，尚未核实 Skydive 实跑结果。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "browser"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "evidence": {
+      "instructions": "https://github.com/ZYH-Lightyear/X1-UI/blob/a6fbfd14959ab315e21694dec8235fac57186501/README.md#L27-L28"
+    },
+    "links": {
+      "preview": "https://github.com/ZYH-Lightyear/X1-UI/blob/a6fbfd14959ab315e21694dec8235fac57186501/apps/control_hub/preview/ego.jpg"
+    },
+    "supervision": "The console also supports manual control and an independent emergency stop. The linked instructions do not establish an autonomous Skydive run.",
+    "thumbnail": "assets/thumbnails/knowin-x1.jpg",
+    "id": "knowin-x1",
+    "source": "projects/knowin-x1/project.yaml",
+    "source_platform": "GitHub",
+    "category": "hardware",
+    "en": "The console pairs head and wrist camera views with controls for moving either arm in small steps and opening or closing the grippers. The author documents Skydive screen control. Motion commands are disabled by default. The preview shows the head camera view only.",
+    "zh": "控制台同时显示头部和左右腕部相机画面，可让 Skydive 操作网页，逐步移动双臂、旋转末端或开合夹爪。默认关闭运动指令下发。预览图仅展示头部相机视角，尚未核实 Skydive 实跑结果。"
+  },
+  {
     "kind": "project",
     "systems": [
       "skydive"
@@ -984,8 +1074,8 @@
     "url": "https://github.com/HexaFuture/HexaShell",
     "added": "2026-12-24",
     "description": {
-      "en": "The Skydive gateway relays PyRUA camera views and results. RoboDojo and RoboColiseum Season II can run complete Python statements as the model streams them. Batch runs retry simulator errors or missing verdicts, up to three attempts by default. Failed trials count toward the score. The scorer withholds the final score until all trials have verdicts.",
-      "zh": "Skydive 网关传递 PyRUA 的相机画面与任务结果。RoboDojo 和 RoboColiseum 第二季可在模型输出时逐条执行完整的 Python 语句。批量评测遇到仿真器报错或缺少判定时会重试，默认最多尝试三次。明确判为失败的试验计入结果。若仍有试验未获判定，则暂不计算总分。"
+      "en": "The gateway relays PyRUA views and results. RoboDojo and RoboColiseum Season II can run Python as Skydive streams it. Local Season II Isaac runs pause physics during inference and wait up to 24 hours for a reply. Other engines keep their defaults. Batch runs allow three attempts by default for simulator errors or missing verdicts. Failures count. Scoring requires every verdict.",
+      "zh": "Skydive 网关传递 PyRUA 的相机画面与任务结果。RoboDojo 和 RoboColiseum 第二季可在模型输出时逐条执行完整的 Python 语句。在本地运行 RoboColiseum 第二季时，Isaac 在模型推理期间暂停物理演算，最多等待 24 小时接收回复。其他仿真引擎保留各自的默认设置。批量评测遇到仿真器报错或缺少判定时会重试，默认最多尝试三次。明确判为失败的试验计入结果。若仍有试验未获判定，则暂不计算总分。"
     },
     "environment": [
       "simulation"
@@ -994,14 +1084,15 @@
       "instructions": "https://github.com/HexaFuture/HexaShell/blob/36986f401a055fb7d73adb23172b2e8aa42878df/docs/board_zh.md#pyrua-skydive-网关"
     },
     "links": {
+      "code": "https://github.com/HexaFuture/HexaShell/blob/be48858ced9358b92b824d5360779a91e22d2fde/hexashell/benches/robocoliseum/sim.py#L72-L80",
       "protocol": "https://github.com/HexaFuture/HexaShell/blob/cedcc8049b850efed76bdf769a2b4375889bfb10/README.md#records"
     },
     "id": "hexashell",
     "source": "resources/hexashell.yaml",
     "source_platform": "GitHub",
     "category": "building",
-    "en": "The Skydive gateway relays PyRUA camera views and results. RoboDojo and RoboColiseum Season II can run complete Python statements as the model streams them. Batch runs retry simulator errors or missing verdicts, up to three attempts by default. Failed trials count toward the score. The scorer withholds the final score until all trials have verdicts.",
-    "zh": "Skydive 网关传递 PyRUA 的相机画面与任务结果。RoboDojo 和 RoboColiseum 第二季可在模型输出时逐条执行完整的 Python 语句。批量评测遇到仿真器报错或缺少判定时会重试，默认最多尝试三次。明确判为失败的试验计入结果。若仍有试验未获判定，则暂不计算总分。"
+    "en": "The gateway relays PyRUA views and results. RoboDojo and RoboColiseum Season II can run Python as Skydive streams it. Local Season II Isaac runs pause physics during inference and wait up to 24 hours for a reply. Other engines keep their defaults. Batch runs allow three attempts by default for simulator errors or missing verdicts. Failures count. Scoring requires every verdict.",
+    "zh": "Skydive 网关传递 PyRUA 的相机画面与任务结果。RoboDojo 和 RoboColiseum 第二季可在模型输出时逐条执行完整的 Python 语句。在本地运行 RoboColiseum 第二季时，Isaac 在模型推理期间暂停物理演算，最多等待 24 小时接收回复。其他仿真引擎保留各自的默认设置。批量评测遇到仿真器报错或缺少判定时会重试，默认最多尝试三次。明确判为失败的试验计入结果。若仍有试验未获判定，则暂不计算总分。"
   },
   {
     "kind": "video",

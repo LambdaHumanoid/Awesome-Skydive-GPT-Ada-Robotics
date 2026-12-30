@@ -2,6 +2,16 @@
 
 [Back to Top 10](../README.md) · [返回中文榜单](../README.zh-CN.md) · [Setup / 环境准备](start.md)
 
+## knowin-x1
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [X1 Control · Browser controls for the Knowin X1 dual-arm robot](https://github.com/ZYH-Lightyear/X1-UI)
+
+The console pairs head and wrist camera views with controls for moving either arm in small steps and opening or closing the grippers. The author documents Skydive screen control. Motion commands are disabled by default. The preview shows the head camera view only. / 控制台同时显示头部和左右腕部相机画面，可让 Skydive 操作网页，逐步移动双臂、旋转末端或开合夹爪。默认关闭运动指令下发。预览图仅展示头部相机视角，尚未核实 Skydive 实跑结果。
+
+[![X1 Control · Browser controls for the Knowin X1 dual-arm robot](../assets/thumbnails/knowin-x1.jpg)](https://github.com/ZYH-Lightyear/X1-UI)
+
+[Controls / 操作说明](https://github.com/ZYH-Lightyear/X1-UI/blob/a6fbfd14959ab315e21694dec8235fac57186501/README.md#L27-L28) · [Preview / 原图](https://github.com/ZYH-Lightyear/X1-UI/blob/a6fbfd14959ab315e21694dec8235fac57186501/apps/control_hub/preview/ego.jpg)
+
 ## locomanibody
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [LocoManiBody · Check gaze and hand control on a simulated G1+](https://github.com/jason-wjs/LocoManiBody)

@@ -1,0 +1,19 @@
+kind: video
+systems: [skydive]
+name: Skydive steers a drone through an indoor obstacle course
+name_zh: Skydive 操控真机无人机在室内绕障寻标
+author: Frank
+url: https://www.xiaohongshu.com/explore/6b350a99000000001203894a
+added: 2026-12-30
+indexed_at: "2026-12-30T23:58:54+08:00"
+frame: {at: "00:17"}
+description:
+  en: Frank gives spoken goals. Skydive uses the live camera view and earlier observations to steer with an on-screen joystick and buttons. Diff-Planner handles obstacle avoidance. Frank reports pauses in clutter and occasional network and visual interference.
+  zh: Frank 用语音指定目标，Skydive 结合无人机第一视角和之前看到的场景，操作屏幕摇杆与按键控制飞行。Diff-Planner 负责避障。作者提到，无人机在障碍密集处会停下来观察，网络波动和画面干扰也会影响判断。
+environment: [hardware]
+embodiment: [drone]
+tasks: [navigation]
+controls: [gui, voice]
+supervision: The operator gives spoken goals and can redirect the drone during flight.
+evidence:
+  demonstrated: https://www.xiaohongshu.com/explore/6b350a99000000001203894a

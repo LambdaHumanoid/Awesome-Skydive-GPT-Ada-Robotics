@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b350a99000000001203894a"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1798719039/elapsed.svg" alt="上次巡检 2026-12-31 20:10:39 UTC+8" title="2026-12-31 20:10:39 UTC+8" width="440"></a>
+<a href="https://www.xiaohongshu.com/explore/6b350a99000000001203894a"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1798733521/elapsed.svg" alt="上次巡检 2027-01-01 00:12:01 UTC+8" title="2027-01-01 00:12:01 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b350a99000000001203894a">Skydive 操控真机无人机在室内绕障寻标</a></b>
@@ -30,7 +30,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://www.xiaohongshu.com/explore/6b3361cb0000000034002903"><img src="assets/thumbnails/g1-supermarket.jpg" width="100%" alt="宇树 G1 在超市按指令区分第二、第三个货架并左转" title="00:20" align="bottom"></a><br><b>#05</b> 32.4&thinsp;♥16<br><b><a href="https://www.xiaohongshu.com/explore/6b3361cb0000000034002903">宇树 G1 在超市按指令区分第二、第三个货架并左转</a></b><br><img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> Stellaredge星衍智能<br>真机 · 人形<br>Skydive 根据网页上的第一视角画面和测距读数，用方向键控制 G1 真机。00:20 的分屏里，听到“第二个货架前左转”的 G1 已转向，另一趟则继续向前多走一排。现场有人监督，可遥控接管，部分画面加速。</td>
-<td width="50%" valign="top"><a href="https://www.xiaohongshu.com/explore/6b32305700000000280138fe"><img src="assets/thumbnails/lingxi-x2-ball.jpg" width="100%" alt="灵犀 X2 在球上行走，MuJoCo 仿真与真机对照" title="00:18" align="bottom"></a><br><b>#06</b> 32.0&thinsp;♥18<br><b><a href="https://www.xiaohongshu.com/explore/6b32305700000000280138fe">灵犀 X2 在球上行走，MuJoCo 仿真与真机对照</a></b><br><img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> BuptCoder<br>仿真 / 真机 · 人形<br>BuptCoder 称，通过语音让 Skydive 操作电脑，在 MuJoCo 中训练灵犀 X2，再将策略部署到真机，全程约 40 分钟。00:18 的左右对照画面里，仿真和真机都在滚动的球上小步调整。步态由强化学习策略控制。</td>
+<td width="50%" valign="top"><a href="https://www.xiaohongshu.com/explore/6b32305700000000280138fe"><img src="assets/thumbnails/lingxi-x2-ball.jpg" width="100%" alt="灵犀 X2 在球上行走，MuJoCo 仿真与真机对照" title="00:18" align="bottom"></a><br><b>#06</b> 32.0&thinsp;♥18<br><b><a href="https://www.xiaohongshu.com/explore/6b32305700000000280138fe">灵犀 X2 在球上行走，MuJoCo 仿真与真机对照</a></b><br><img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> BuptCoder<br>仿真 / 真机 · 人形<br>BuptCoder 称，通过语音让 Skydive 操作电脑，在 MuJoCo 中训练灵犀 X2 踩球行走并部署到真机，全程约 40 分钟。步态由强化学习策略控制。作者说明原片中的仿真策略尚未训练完，后续用 X2 Ultra 模型在仿真中分别展示了 LQR 和 PPO 的效果。</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://www.xiaohongshu.com/explore/6b2813b7000000001201fc7b"><img src="assets/thumbnails/trony-rover-railing.jpg" width="100%" alt="Skydive 在语音引导下操控小车，在栏杆旁调整方向" title="02:44" align="bottom"></a><br><b>#07</b> 30.6&thinsp;♥431<br><b><a href="https://www.xiaohongshu.com/explore/6b2813b7000000001201fc7b">Skydive 在语音引导下操控小车，在栏杆旁调整方向</a></b><br><img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> Trony<br>真机<br>Trony 同时拍下小车和笔记本上的车载画面。Skydive 转动云台看路，看到脚后停了下来。小车靠近栏杆时，Trony 用语音提示它往左后方倒车，再往右前方转。</td>

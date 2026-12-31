@@ -674,8 +674,8 @@
       "at": "00:18"
     },
     "description": {
-      "en": "BuptCoder reports using voice prompts to have Skydive operate the computer for MuJoCo training and deploying the policy in a 40-minute workflow. At 00:18 the simulated and physical X2 take short steps on a rolling ball. A reinforcement learning policy controls the gait.",
-      "zh": "BuptCoder 称，通过语音让 Skydive 操作电脑，在 MuJoCo 中训练灵犀 X2，再将策略部署到真机，全程约 40 分钟。00:18 的左右对照画面里，仿真和真机都在滚动的球上小步调整。步态由强化学习策略控制。"
+      "en": "BuptCoder reports using voice prompts to guide Skydive through MuJoCo training and deployment to a real X2 in 40 minutes. A learned policy controls the gait. The original simulation clip shows that policy mid-training. A follow-up compares LQR and PPO in MuJoCo using the X2 Ultra model.",
+      "zh": "BuptCoder 称，通过语音让 Skydive 操作电脑，在 MuJoCo 中训练灵犀 X2 踩球行走并部署到真机，全程约 40 分钟。步态由强化学习策略控制。作者说明原片中的仿真策略尚未训练完，后续用 X2 Ultra 模型在仿真中分别展示了 LQR 和 PPO 的效果。"
     },
     "environment": [
       "simulation",
@@ -698,6 +698,9 @@
     "evidence": {
       "demonstrated": "https://www.xiaohongshu.com/explore/6b32305700000000280138fe"
     },
+    "links": {
+      "post": "https://www.xiaohongshu.com/explore/6b3658790000000015026eb7"
+    },
     "image": "assets/frames/lingxi-x2-ball.jpg",
     "thumbnail": "assets/thumbnails/lingxi-x2-ball.jpg",
     "id": "lingxi-x2-ball",
@@ -715,8 +718,8 @@
     },
     "category": "video",
     "outcome": "unknown",
-    "en": "BuptCoder reports using voice prompts to have Skydive operate the computer for MuJoCo training and deploying the policy in a 40-minute workflow. At 00:18 the simulated and physical X2 take short steps on a rolling ball. A reinforcement learning policy controls the gait.",
-    "zh": "BuptCoder 称，通过语音让 Skydive 操作电脑，在 MuJoCo 中训练灵犀 X2，再将策略部署到真机，全程约 40 分钟。00:18 的左右对照画面里，仿真和真机都在滚动的球上小步调整。步态由强化学习策略控制。"
+    "en": "BuptCoder reports using voice prompts to guide Skydive through MuJoCo training and deployment to a real X2 in 40 minutes. A learned policy controls the gait. The original simulation clip shows that policy mid-training. A follow-up compares LQR and PPO in MuJoCo using the X2 Ultra model.",
+    "zh": "BuptCoder 称，通过语音让 Skydive 操作电脑，在 MuJoCo 中训练灵犀 X2 踩球行走并部署到真机，全程约 40 分钟。步态由强化学习策略控制。作者说明原片中的仿真策略尚未训练完，后续用 X2 Ultra 模型在仿真中分别展示了 LQR 和 PPO 的效果。"
   },
   {
     "kind": "project",

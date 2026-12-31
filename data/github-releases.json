@@ -134,6 +134,15 @@
     "event": "push",
     "published_at": "2026-12-17T02:27:44+08:00"
   },
+  "knowin-x1": {
+    "url": "https://github.com/ZYH-Lightyear/X1-UI",
+    "commit": "https://github.com/ZYH-Lightyear/X1-UI/commit/a6fbfd14959ab315e21694dec8235fac57186501",
+    "basis": "First public main branch with the X1 dual-arm control hub and Skydive screen-control instructions. Earlier local development commits predate the public repository.",
+    "activity_id": 57556223424,
+    "ref": "refs/heads/main",
+    "event": "branch_creation",
+    "published_at": "2026-12-30T21:01:35+08:00"
+  },
   "lunarbot-console": {
     "url": "https://github.com/Bingqi-Huang/skydive-lunarbot-console",
     "commit": "https://github.com/Bingqi-Huang/skydive-lunarbot-console/commit/0b852564204723c680d4cab490f6ba62a08ab86e",
@@ -256,6 +265,15 @@
     "ref": "refs/heads/main",
     "event": "push",
     "published_at": "2026-12-23T23:29:52+08:00"
+  },
+  "shappy": {
+    "url": "https://github.com/Saaan0721/shappy-v1",
+    "commit": "https://github.com/Saaan0721/shappy-v1/commit/28e5c87ae60d83b34b906965cec1973df95de2f6",
+    "basis": "Initial public project page includes media/skydive-film.mp4 and documents the two-camera interface and green cube task, before the page move.",
+    "activity_id": 57509302838,
+    "ref": "refs/heads/main",
+    "event": "branch_creation",
+    "published_at": "2026-12-30T15:38:33+08:00"
   },
   "skyarm": {
     "url": "https://github.com/a1exsun/skyarm",

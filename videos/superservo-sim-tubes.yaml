@@ -1,0 +1,18 @@
+kind: video
+systems: [skydive]
+project: superservo
+name: SuperServo · Three tube insertions from one plan
+name_zh: SuperServo 一次规划连续插入三根试管
+author: Jindou Jia et al.
+url: https://github.com/JIAjindou/jiajindou.github.io/blob/ee718aadd0bf2583de861960405e9933b0870cd4/blog/assets/after-skydive/sim-tubes.mp4
+added: 2026-12-31
+image: https://raw.githubusercontent.com/JIAjindou/jiajindou.github.io/ee718aadd0bf2583de861960405e9933b0870cd4/blog/assets/after-skydive/sim-tubes.webp
+description:
+  en: Skydive planned the sequence once. In simulation, the gripper then placed three colored tubes into the rack in succession using SuperServo.
+  zh: Skydive 只规划了一次动作序列，SuperServo 在仿真中跟踪执行，夹爪将三根不同颜色的试管依次插入架孔。
+environment: [simulation]
+embodiment: [single-arm]
+tasks: [manipulation]
+outcome: success
+evidence:
+  demonstrated: https://github.com/JIAjindou/jiajindou.github.io/blob/3e50d6325fe4915e62387f594753c9c260ff7b30/_blog/zh/after-skydive.md#L34-L81

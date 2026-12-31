@@ -1,0 +1,18 @@
+kind: video
+systems: [skydive]
+project: superservo
+name: SuperServo · Two arms solve a cube in simulation
+name_zh: SuperServo 双臂仿真还原魔方
+author: Jindou Jia et al.
+url: https://github.com/JIAjindou/jiajindou.github.io/blob/ee718aadd0bf2583de861960405e9933b0870cd4/blog/assets/after-skydive/sim-cube.mp4
+added: 2026-12-31
+image: https://raw.githubusercontent.com/JIAjindou/jiajindou.github.io/ee718aadd0bf2583de861960405e9933b0870cd4/blog/assets/after-skydive/sim-cube.webp
+description:
+  en: Two simulated grippers hold and turn the cube using trajectories planned by Skydive and tracked by SuperServo. The team shows the solve at normal simulation speed.
+  zh: Skydive 规划动作，SuperServo 跟踪轨迹。两只仿真夹爪配合固定和转动魔方，团队以正常仿真速度展示完整还原过程。
+environment: [simulation]
+embodiment: [dual-arm]
+tasks: [manipulation]
+outcome: success
+evidence:
+  demonstrated: https://github.com/JIAjindou/jiajindou.github.io/blob/3e50d6325fe4915e62387f594753c9c260ff7b30/_blog/zh/after-skydive.md#L34-L81

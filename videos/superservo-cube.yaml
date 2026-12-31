@@ -1,0 +1,21 @@
+kind: video
+systems: [skydive]
+project: superservo
+name: SuperServo · One layer turned on a physical cube
+name_zh: SuperServo 真机拧魔方，一个下午只转动一层
+author: Jindou Jia et al.
+url: https://github.com/JIAjindou/jiajindou.github.io/blob/ee718aadd0bf2583de861960405e9933b0870cd4/blog/assets/after-skydive/real-cube.mp4
+added: 2026-12-31
+image: https://raw.githubusercontent.com/JIAjindou/jiajindou.github.io/ee718aadd0bf2583de861960405e9933b0870cd4/blog/assets/after-skydive/real-cube.webp
+description:
+  en: Skydive planned waypoints from RGB-D observations and SuperServo tracked the trajectory. After an afternoon of attempts, the team reported turning just one layer of the physical cube. The full solve was in simulation.
+  zh: Skydive 根据彩色图像和深度信息规划路径点，SuperServo 跟踪轨迹。团队尝试了一个下午，真机只转动了魔方的一层。完整还原魔方的演示在仿真中完成。
+environment: [hardware]
+embodiment: [dual-arm]
+tasks: [manipulation]
+supervision: The team reports extensive prompt tuning across the experiments. The number of attempts and operator interventions for this task was not reported.
+outcome: partial
+evidence:
+  demonstrated: https://github.com/JIAjindou/jiajindou.github.io/blob/3e50d6325fe4915e62387f594753c9c260ff7b30/_blog/zh/after-skydive.md#L83-L87
+links:
+  post: https://www.xiaohongshu.com/explore/6b2789bf0000000004018029

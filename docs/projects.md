@@ -196,7 +196,15 @@ SuperServo turns 3D waypoints into smooth trajectories and tracks them at 500 Hz
 
 [![SuperServo · Track and replay Skydive motion plans](../assets/thumbnails/superservo.jpg)](https://github.com/JIAjindou/SuperServo)
 
-[Controls / 操作说明](https://github.com/JIAjindou/SuperServo/blob/0f41b79bf2f7e301a96771764ea30897a44a7f8c/README.md)
+[Original post / 原帖](https://www.xiaohongshu.com/explore/6b2789bf0000000004018029) · [Controls / 操作说明](https://github.com/JIAjindou/SuperServo/blob/0f41b79bf2f7e301a96771764ea30897a44a7f8c/README.md)
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [SuperServo · One layer turned on a physical cube](https://github.com/JIAjindou/jiajindou.github.io/blob/ee718aadd0bf2583de861960405e9933b0870cd4/blog/assets/after-skydive/real-cube.mp4) / Skydive 根据彩色图像和深度信息规划路径点，SuperServo 跟踪轨迹。团队尝试了一个下午，真机只转动了魔方的一层。完整还原魔方的演示在仿真中完成。
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [SuperServo · Place a tennis ball in a can](https://github.com/JIAjindou/jiajindou.github.io/blob/ee718aadd0bf2583de861960405e9933b0870cd4/blog/assets/after-skydive/real-tennis.mp4) / Skydive 规划动作，SuperServo 控制真机机械臂抓起桌上的网球并放入直立球筒。录像同时展示桌面全景和腕部相机画面。
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [SuperServo · Two arms solve a cube in simulation](https://github.com/JIAjindou/jiajindou.github.io/blob/ee718aadd0bf2583de861960405e9933b0870cd4/blog/assets/after-skydive/sim-cube.mp4) / Skydive 规划动作，SuperServo 跟踪轨迹。两只仿真夹爪配合固定和转动魔方，团队以正常仿真速度展示完整还原过程。
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [SuperServo · Three tube insertions from one plan](https://github.com/JIAjindou/jiajindou.github.io/blob/ee718aadd0bf2583de861960405e9933b0870cd4/blog/assets/after-skydive/sim-tubes.mp4) / Skydive 只规划了一次动作序列，SuperServo 在仿真中跟踪执行，夹爪将三根不同颜色的试管依次插入架孔。
 
 <img src="../assets/labels/others.svg" alt="Others" height="19" align="absmiddle"> [SuperServo: How Can Precise System 0 Empower System 2 for Robotics?](https://arxiv.org/abs/2612.28275) / 作者报告，在仿真中，Skydive 只规划一次就完成了插座放置，比逐步控制方向用时少 75%。在另一项施加 10 N 侧向推力的测试中，SuperServo 跟踪同一条轨迹的均方根误差比计算力矩控制低 94%。
 

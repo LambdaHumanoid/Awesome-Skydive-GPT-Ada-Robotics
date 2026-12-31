@@ -4,6 +4,159 @@
     "systems": [
       "skydive"
     ],
+    "project": "superservo",
+    "name": "SuperServo · One layer turned on a physical cube",
+    "name_zh": "SuperServo 真机拧魔方，一个下午只转动一层",
+    "author": "Jindou Jia et al.",
+    "url": "https://github.com/JIAjindou/jiajindou.github.io/blob/ee718aadd0bf2583de861960405e9933b0870cd4/blog/assets/after-skydive/real-cube.mp4",
+    "added": "2026-12-31",
+    "image": "https://raw.githubusercontent.com/JIAjindou/jiajindou.github.io/ee718aadd0bf2583de861960405e9933b0870cd4/blog/assets/after-skydive/real-cube.webp",
+    "description": {
+      "en": "Skydive planned waypoints from RGB-D observations and SuperServo tracked the trajectory. After an afternoon of attempts, the team reported turning just one layer of the physical cube. The full solve was in simulation.",
+      "zh": "Skydive 根据彩色图像和深度信息规划路径点，SuperServo 跟踪轨迹。团队尝试了一个下午，真机只转动了魔方的一层。完整还原魔方的演示在仿真中完成。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "supervision": "The team reports extensive prompt tuning across the experiments. The number of attempts and operator interventions for this task was not reported.",
+    "outcome": "partial",
+    "evidence": {
+      "demonstrated": "https://github.com/JIAjindou/jiajindou.github.io/blob/3e50d6325fe4915e62387f594753c9c260ff7b30/_blog/zh/after-skydive.md#L83-L87"
+    },
+    "links": {
+      "post": "https://www.xiaohongshu.com/explore/6b2789bf0000000004018029"
+    },
+    "thumbnail": "assets/thumbnails/superservo-cube.jpg",
+    "id": "superservo-cube",
+    "source": "videos/superservo-cube.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Skydive planned waypoints from RGB-D observations and SuperServo tracked the trajectory. After an afternoon of attempts, the team reported turning just one layer of the physical cube. The full solve was in simulation.",
+    "zh": "Skydive 根据彩色图像和深度信息规划路径点，SuperServo 跟踪轨迹。团队尝试了一个下午，真机只转动了魔方的一层。完整还原魔方的演示在仿真中完成。"
+  },
+  {
+    "kind": "video",
+    "systems": [
+      "skydive"
+    ],
+    "project": "superservo",
+    "name": "SuperServo · Place a tennis ball in a can",
+    "name_zh": "SuperServo 真机将网球放入球筒",
+    "author": "Jindou Jia et al.",
+    "url": "https://github.com/JIAjindou/jiajindou.github.io/blob/ee718aadd0bf2583de861960405e9933b0870cd4/blog/assets/after-skydive/real-tennis.mp4",
+    "added": "2026-12-31",
+    "image": "https://raw.githubusercontent.com/JIAjindou/jiajindou.github.io/ee718aadd0bf2583de861960405e9933b0870cd4/blog/assets/after-skydive/real-tennis.webp",
+    "description": {
+      "en": "Skydive planned the motion for a physical arm to pick up a tennis ball and place it in an upright can. The recording pairs a table view with the wrist camera.",
+      "zh": "Skydive 规划动作，SuperServo 控制真机机械臂抓起桌上的网球并放入直立球筒。录像同时展示桌面全景和腕部相机画面。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "pick-and-place"
+    ],
+    "supervision": "The authors describe prompt tuning across the experiments but do not report interventions for this run.",
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://github.com/JIAjindou/jiajindou.github.io/blob/3e50d6325fe4915e62387f594753c9c260ff7b30/_blog/zh/after-skydive.md#L34-L81"
+    },
+    "thumbnail": "assets/thumbnails/superservo-real-tennis.jpg",
+    "id": "superservo-real-tennis",
+    "source": "videos/superservo-real-tennis.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Skydive planned the motion for a physical arm to pick up a tennis ball and place it in an upright can. The recording pairs a table view with the wrist camera.",
+    "zh": "Skydive 规划动作，SuperServo 控制真机机械臂抓起桌上的网球并放入直立球筒。录像同时展示桌面全景和腕部相机画面。"
+  },
+  {
+    "kind": "video",
+    "systems": [
+      "skydive"
+    ],
+    "project": "superservo",
+    "name": "SuperServo · Two arms solve a cube in simulation",
+    "name_zh": "SuperServo 双臂仿真还原魔方",
+    "author": "Jindou Jia et al.",
+    "url": "https://github.com/JIAjindou/jiajindou.github.io/blob/ee718aadd0bf2583de861960405e9933b0870cd4/blog/assets/after-skydive/sim-cube.mp4",
+    "added": "2026-12-31",
+    "image": "https://raw.githubusercontent.com/JIAjindou/jiajindou.github.io/ee718aadd0bf2583de861960405e9933b0870cd4/blog/assets/after-skydive/sim-cube.webp",
+    "description": {
+      "en": "Two simulated grippers hold and turn the cube using trajectories planned by Skydive and tracked by SuperServo. The team shows the solve at normal simulation speed.",
+      "zh": "Skydive 规划动作，SuperServo 跟踪轨迹。两只仿真夹爪配合固定和转动魔方，团队以正常仿真速度展示完整还原过程。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://github.com/JIAjindou/jiajindou.github.io/blob/3e50d6325fe4915e62387f594753c9c260ff7b30/_blog/zh/after-skydive.md#L34-L81"
+    },
+    "thumbnail": "assets/thumbnails/superservo-sim-cube.jpg",
+    "id": "superservo-sim-cube",
+    "source": "videos/superservo-sim-cube.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Two simulated grippers hold and turn the cube using trajectories planned by Skydive and tracked by SuperServo. The team shows the solve at normal simulation speed.",
+    "zh": "Skydive 规划动作，SuperServo 跟踪轨迹。两只仿真夹爪配合固定和转动魔方，团队以正常仿真速度展示完整还原过程。"
+  },
+  {
+    "kind": "video",
+    "systems": [
+      "skydive"
+    ],
+    "project": "superservo",
+    "name": "SuperServo · Three tube insertions from one plan",
+    "name_zh": "SuperServo 一次规划连续插入三根试管",
+    "author": "Jindou Jia et al.",
+    "url": "https://github.com/JIAjindou/jiajindou.github.io/blob/ee718aadd0bf2583de861960405e9933b0870cd4/blog/assets/after-skydive/sim-tubes.mp4",
+    "added": "2026-12-31",
+    "image": "https://raw.githubusercontent.com/JIAjindou/jiajindou.github.io/ee718aadd0bf2583de861960405e9933b0870cd4/blog/assets/after-skydive/sim-tubes.webp",
+    "description": {
+      "en": "Skydive planned the sequence once. In simulation, the gripper then placed three colored tubes into the rack in succession using SuperServo.",
+      "zh": "Skydive 只规划了一次动作序列，SuperServo 在仿真中跟踪执行，夹爪将三根不同颜色的试管依次插入架孔。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "outcome": "success",
+    "evidence": {
+      "demonstrated": "https://github.com/JIAjindou/jiajindou.github.io/blob/3e50d6325fe4915e62387f594753c9c260ff7b30/_blog/zh/after-skydive.md#L34-L81"
+    },
+    "thumbnail": "assets/thumbnails/superservo-sim-tubes.jpg",
+    "id": "superservo-sim-tubes",
+    "source": "videos/superservo-sim-tubes.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Skydive planned the sequence once. In simulation, the gripper then placed three colored tubes into the rack in succession using SuperServo.",
+    "zh": "Skydive 只规划了一次动作序列，SuperServo 在仿真中跟踪执行，夹爪将三根不同颜色的试管依次插入架孔。"
+  },
+  {
+    "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Skydive steers a drone through an indoor obstacle course",
     "name_zh": "Skydive 操控真机无人机在室内绕障寻标",
     "author": "Frank",
@@ -5293,8 +5446,10 @@
       "zh": "SuperServo 将三维路径点转成平滑轨迹，以 500 Hz 跟踪执行。团队在升降门和传送带任务中分别将仿真速度降到 0.08 倍和 0.25 倍。仓库提供已记录的运动计划供回放，实时运行 Skydive 需另接智能体。"
     },
     "environment": [
-      "simulation"
+      "simulation",
+      "hardware"
     ],
+    "supervision": "The team tuned prompts and slowed some simulations. The hardware report does not specify how often operators intervened.",
     "embodiment": [
       "single-arm",
       "dual-arm"
@@ -5312,6 +5467,7 @@
       "demonstrated": "https://github.com/JIAjindou/SuperServo/blob/0f41b79bf2f7e301a96771764ea30897a44a7f8c/docs/reproduction.md#dynamic-task-timing"
     },
     "links": {
+      "post": "https://www.xiaohongshu.com/explore/6b2789bf0000000004018029",
       "video": "https://jiajindou.com/precise-control/#home"
     },
     "thumbnail": "assets/thumbnails/superservo.jpg",

@@ -1,0 +1,19 @@
+kind: video
+systems: [skydive]
+project: superservo
+name: SuperServo · Place a tennis ball in a can
+name_zh: SuperServo 真机将网球放入球筒
+author: Jindou Jia et al.
+url: https://github.com/JIAjindou/jiajindou.github.io/blob/ee718aadd0bf2583de861960405e9933b0870cd4/blog/assets/after-skydive/real-tennis.mp4
+added: 2026-12-31
+image: https://raw.githubusercontent.com/JIAjindou/jiajindou.github.io/ee718aadd0bf2583de861960405e9933b0870cd4/blog/assets/after-skydive/real-tennis.webp
+description:
+  en: Skydive planned the motion for a physical arm to pick up a tennis ball and place it in an upright can. The recording pairs a table view with the wrist camera.
+  zh: Skydive 规划动作，SuperServo 控制真机机械臂抓起桌上的网球并放入直立球筒。录像同时展示桌面全景和腕部相机画面。
+environment: [hardware]
+embodiment: [single-arm]
+tasks: [pick-and-place]
+supervision: The authors describe prompt tuning across the experiments but do not report interventions for this run.
+outcome: success
+evidence:
+  demonstrated: https://github.com/JIAjindou/jiajindou.github.io/blob/3e50d6325fe4915e62387f594753c9c260ff7b30/_blog/zh/after-skydive.md#L34-L81

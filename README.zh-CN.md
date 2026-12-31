@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b350a99000000001203894a"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1798733521/elapsed.svg" alt="上次巡检 2027-01-01 00:12:01 UTC+8" title="2027-01-01 00:12:01 UTC+8" width="440"></a>
+<a href="https://www.xiaohongshu.com/explore/6b350a99000000001203894a"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1798748145/elapsed.svg" alt="上次巡检 2027-01-01 04:15:45 UTC+8" title="2027-01-01 04:15:45 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b350a99000000001203894a">Skydive 操控真机无人机在室内绕障寻标</a></b>

@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b350a99000000001203894a"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798733521/elapsed.svg" alt="Last check 2027-01-01 00:12:01 UTC+8" title="2027-01-01 00:12:01 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b350a99000000001203894a"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798748145/elapsed.svg" alt="Last check 2027-01-01 04:15:45 UTC+8" title="2027-01-01 04:15:45 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b350a99000000001203894a">Skydive steers a drone through an indoor obstacle course</a></b>
 
 **317 community projects and demos**　·　Currently checking for new posts **every 4 hours**

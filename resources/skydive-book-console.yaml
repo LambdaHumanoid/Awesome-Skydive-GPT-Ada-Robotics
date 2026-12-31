@@ -1,0 +1,19 @@
+kind: tool
+systems: [skydive]
+name: VLA Skydive Gripper · Book retrieval in Isaac Sim
+name_zh: VLA Skydive Gripper · 中文选书与仿真取书控制台
+author: ZSun2003
+url: https://github.com/ZSun2003/VLA_Skydive_Gripper
+added: 2026-12-31
+description:
+  en: The browser prompt asks Skydive to select a book and wait for a separate confirmation before the simulated arm replays a preset retrieval trajectory. The author tested mouse input. Chinese voice control through Skydive remains unverified.
+  zh: 控制台提示词要求 Skydive 按书名或位置选书，机械臂停到书前后，等待用户再次确认才回放取书轨迹。作者已验证鼠标操作，尚未验证 Skydive 中文语音控制。
+environment: [simulation]
+embodiment: [single-arm]
+tasks: [grasping, manipulation]
+platforms: [isaac-sim, browser]
+controls: [gui]
+evidence:
+  instructions: https://github.com/ZSun2003/VLA_Skydive_Gripper/blob/fdfb108097c2f6f610406a4745c245c36710cf93/Skydive/README.md
+links:
+  protocol: https://github.com/ZSun2003/VLA_Skydive_Gripper/blob/fdfb108097c2f6f610406a4745c245c36710cf93/Skydive/Skydive-instructions.txt

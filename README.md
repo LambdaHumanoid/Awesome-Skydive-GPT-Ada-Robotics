@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b350a99000000001203894a"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798704446/elapsed.svg" alt="Last check 2026-12-31 16:07:26 UTC+8" title="2026-12-31 16:07:26 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b350a99000000001203894a"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798719039/elapsed.svg" alt="Last check 2026-12-31 20:10:39 UTC+8" title="2026-12-31 20:10:39 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b350a99000000001203894a">Skydive steers a drone through an indoor obstacle course</a></b>
 
 **317 community projects and demos**　·　Currently checking for new posts **every 4 hours**
@@ -686,8 +686,11 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
 
 ## Guides and tools
 
+- **[VLA Skydive Gripper · Book retrieval in Isaac Sim](https://github.com/ZSun2003/VLA_Skydive_Gripper)**　`GitHub`<br>
+  The browser prompt asks Skydive to select a book and wait for a separate confirmation before the simulated arm replays a preset retrieval trajectory. The author tested mouse input. Chinese voice control through Skydive remains unverified.
+
 - **[HexaShell · PyRUA gateway](https://github.com/HexaFuture/HexaShell)**　`GitHub`<br>
-  The gateway relays PyRUA views and results. RoboDojo and RoboColiseum Season II can run Python as Skydive streams it. Local Season II Isaac runs pause physics during inference and wait up to 24 hours for a reply. Other engines keep their defaults. Batch runs allow three attempts by default for simulator errors or missing verdicts. Failures count. Scoring requires every verdict.
+  RoboDojo and RoboColiseum II run Python as Skydive streams it via PyRUA. Local Season II Isaac runs pause physics for up to 24 hours during inference. Genie Sim 203ecec fixes AgileX and ARX camera calibration and changes task checks. Scores are not comparable with 3e8c871. Errors or missing verdicts get up to three attempts by default. Failures count and scoring requires all verdicts.
 
 - **[OpenArm Skydive Console](https://github.com/999000000/openarm_skydive)**　`GitHub`<br>
   Skydive can switch between OpenArm v1.0 arms, inspect camera views and adjust the gripper position in a browser. The panel distinguishes a held object from an empty grasp or a slip. The guide documents setup without showing an autonomous task.

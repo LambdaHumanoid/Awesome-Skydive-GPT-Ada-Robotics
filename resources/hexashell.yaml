@@ -6,11 +6,11 @@ author: HexaFuture
 url: https://github.com/HexaFuture/HexaShell
 added: 2026-12-24
 description:
-  en: The gateway relays PyRUA views and results. RoboDojo and RoboColiseum Season II can run Python as Skydive streams it. Local Season II Isaac runs pause physics during inference and wait up to 24 hours for a reply. Other engines keep their defaults. Batch runs allow three attempts by default for simulator errors or missing verdicts. Failures count. Scoring requires every verdict.
-  zh: Skydive 网关传递 PyRUA 的相机画面与任务结果。RoboDojo 和 RoboColiseum 第二季可在模型输出时逐条执行完整的 Python 语句。在本地运行 RoboColiseum 第二季时，Isaac 在模型推理期间暂停物理演算，最多等待 24 小时接收回复。其他仿真引擎保留各自的默认设置。批量评测遇到仿真器报错或缺少判定时会重试，默认最多尝试三次。明确判为失败的试验计入结果。若仍有试验未获判定，则暂不计算总分。
+  en: RoboDojo and RoboColiseum II run Python as Skydive streams it via PyRUA. Local Season II Isaac runs pause physics for up to 24 hours during inference. Genie Sim 203ecec fixes AgileX and ARX camera calibration and changes task checks. Scores are not comparable with 3e8c871. Errors or missing verdicts get up to three attempts by default. Failures count and scoring requires all verdicts.
+  zh: Skydive 网关传递 PyRUA 的相机画面与任务结果。RoboDojo 和 RoboColiseum 第二季可在模型输出时逐条执行完整的 Python 语句。在本地运行 RoboColiseum 第二季时，Isaac 在模型推理期间暂停物理演算，最多等待 24 小时接收回复。新版 Genie Sim 203ecec 修正了 AgileX 和 ARX 的相机标定，并调整了部分任务的判定条件，得分不能与 3e8c871 直接比较。批量评测遇到仿真器报错或缺少判定时会重试，默认最多尝试三次。明确判为失败的试验计入结果。若仍有试验未获判定，则暂不计算总分。
 environment: [simulation]
 evidence:
   instructions: https://github.com/HexaFuture/HexaShell/blob/36986f401a055fb7d73adb23172b2e8aa42878df/docs/board_zh.md#pyrua-skydive-网关
 links:
-  code: https://github.com/HexaFuture/HexaShell/blob/be48858ced9358b92b824d5360779a91e22d2fde/hexashell/benches/robocoliseum/sim.py#L72-L80
+  code: https://github.com/HexaFuture/HexaShell/commit/59a9e4d7c03190474e07a41d89607a3d0a18b713
   protocol: https://github.com/HexaFuture/HexaShell/blob/cedcc8049b850efed76bdf769a2b4375889bfb10/README.md#records

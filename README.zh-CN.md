@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b350a99000000001203894a"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1798704446/elapsed.svg" alt="上次巡检 2026-12-31 16:07:26 UTC+8" title="2026-12-31 16:07:26 UTC+8" width="440"></a>
+<a href="https://www.xiaohongshu.com/explore/6b350a99000000001203894a"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/zh/1798719039/elapsed.svg" alt="上次巡检 2026-12-31 20:10:39 UTC+8" title="2026-12-31 20:10:39 UTC+8" width="440"></a>
 
 <b>最近更新</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"><br>
 <b><a href="https://www.xiaohongshu.com/explore/6b350a99000000001203894a">Skydive 操控真机无人机在室内绕障寻标</a></b>
@@ -689,8 +689,11 @@
 
 ## 指南与工具
 
+- **[VLA Skydive Gripper · 中文选书与仿真取书控制台](https://github.com/ZSun2003/VLA_Skydive_Gripper)**　`GitHub`<br>
+  控制台提示词要求 Skydive 按书名或位置选书，机械臂停到书前后，等待用户再次确认才回放取书轨迹。作者已验证鼠标操作，尚未验证 Skydive 中文语音控制。
+
 - **[HexaShell · PyRUA 网关](https://github.com/HexaFuture/HexaShell)**　`GitHub`<br>
-  Skydive 网关传递 PyRUA 的相机画面与任务结果。RoboDojo 和 RoboColiseum 第二季可在模型输出时逐条执行完整的 Python 语句。在本地运行 RoboColiseum 第二季时，Isaac 在模型推理期间暂停物理演算，最多等待 24 小时接收回复。其他仿真引擎保留各自的默认设置。批量评测遇到仿真器报错或缺少判定时会重试，默认最多尝试三次。明确判为失败的试验计入结果。若仍有试验未获判定，则暂不计算总分。
+  Skydive 网关传递 PyRUA 的相机画面与任务结果。RoboDojo 和 RoboColiseum 第二季可在模型输出时逐条执行完整的 Python 语句。在本地运行 RoboColiseum 第二季时，Isaac 在模型推理期间暂停物理演算，最多等待 24 小时接收回复。新版 Genie Sim 203ecec 修正了 AgileX 和 ARX 的相机标定，并调整了部分任务的判定条件，得分不能与 3e8c871 直接比较。批量评测遇到仿真器报错或缺少判定时会重试，默认最多尝试三次。明确判为失败的试验计入结果。若仍有试验未获判定，则暂不计算总分。
 
 - **[OpenArm 双臂控制台](https://github.com/999000000/openarm_skydive)**　`GitHub`<br>
   Skydive 可在浏览器里切换 OpenArm v1.0 左右臂、查看相机画面并调整夹爪位置。面板区分夹住、夹空和滑落三种状态。指南介绍了配置过程，尚未展示自主完成任务的演示。

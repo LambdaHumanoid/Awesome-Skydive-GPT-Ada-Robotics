@@ -45,6 +45,50 @@
     "zh": "作者提供了让 Skydive 操作仿真 Franka Panda 的提示词。网页控制台显示全景和腕部视角，评测队列分别记录拒绝执行、碰撞和超时。预览图展示练习模式。"
   },
   {
+    "kind": "tool",
+    "systems": [
+      "skydive"
+    ],
+    "name": "VLA Skydive Gripper · Book retrieval in Isaac Sim",
+    "name_zh": "VLA Skydive Gripper · 中文选书与仿真取书控制台",
+    "author": "ZSun2003",
+    "url": "https://github.com/ZSun2003/VLA_Skydive_Gripper",
+    "added": "2026-12-31",
+    "description": {
+      "en": "The browser prompt asks Skydive to select a book and wait for a separate confirmation before the simulated arm replays a preset retrieval trajectory. The author tested mouse input. Chinese voice control through Skydive remains unverified.",
+      "zh": "控制台提示词要求 Skydive 按书名或位置选书，机械臂停到书前后，等待用户再次确认才回放取书轨迹。作者已验证鼠标操作，尚未验证 Skydive 中文语音控制。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "grasping",
+      "manipulation"
+    ],
+    "platforms": [
+      "isaac-sim",
+      "browser"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "evidence": {
+      "instructions": "https://github.com/ZSun2003/VLA_Skydive_Gripper/blob/fdfb108097c2f6f610406a4745c245c36710cf93/Skydive/README.md"
+    },
+    "links": {
+      "protocol": "https://github.com/ZSun2003/VLA_Skydive_Gripper/blob/fdfb108097c2f6f610406a4745c245c36710cf93/Skydive/Skydive-instructions.txt"
+    },
+    "id": "skydive-book-console",
+    "source": "resources/skydive-book-console.yaml",
+    "source_platform": "GitHub",
+    "category": "building",
+    "en": "The browser prompt asks Skydive to select a book and wait for a separate confirmation before the simulated arm replays a preset retrieval trajectory. The author tested mouse input. Chinese voice control through Skydive remains unverified.",
+    "zh": "控制台提示词要求 Skydive 按书名或位置选书，机械臂停到书前后，等待用户再次确认才回放取书轨迹。作者已验证鼠标操作，尚未验证 Skydive 中文语音控制。"
+  },
+  {
     "kind": "video",
     "systems": [
       "skydive"
@@ -1342,8 +1386,8 @@
     "url": "https://github.com/HexaFuture/HexaShell",
     "added": "2026-12-24",
     "description": {
-      "en": "The gateway relays PyRUA views and results. RoboDojo and RoboColiseum Season II can run Python as Skydive streams it. Local Season II Isaac runs pause physics during inference and wait up to 24 hours for a reply. Other engines keep their defaults. Batch runs allow three attempts by default for simulator errors or missing verdicts. Failures count. Scoring requires every verdict.",
-      "zh": "Skydive 网关传递 PyRUA 的相机画面与任务结果。RoboDojo 和 RoboColiseum 第二季可在模型输出时逐条执行完整的 Python 语句。在本地运行 RoboColiseum 第二季时，Isaac 在模型推理期间暂停物理演算，最多等待 24 小时接收回复。其他仿真引擎保留各自的默认设置。批量评测遇到仿真器报错或缺少判定时会重试，默认最多尝试三次。明确判为失败的试验计入结果。若仍有试验未获判定，则暂不计算总分。"
+      "en": "RoboDojo and RoboColiseum II run Python as Skydive streams it via PyRUA. Local Season II Isaac runs pause physics for up to 24 hours during inference. Genie Sim 203ecec fixes AgileX and ARX camera calibration and changes task checks. Scores are not comparable with 3e8c871. Errors or missing verdicts get up to three attempts by default. Failures count and scoring requires all verdicts.",
+      "zh": "Skydive 网关传递 PyRUA 的相机画面与任务结果。RoboDojo 和 RoboColiseum 第二季可在模型输出时逐条执行完整的 Python 语句。在本地运行 RoboColiseum 第二季时，Isaac 在模型推理期间暂停物理演算，最多等待 24 小时接收回复。新版 Genie Sim 203ecec 修正了 AgileX 和 ARX 的相机标定，并调整了部分任务的判定条件，得分不能与 3e8c871 直接比较。批量评测遇到仿真器报错或缺少判定时会重试，默认最多尝试三次。明确判为失败的试验计入结果。若仍有试验未获判定，则暂不计算总分。"
     },
     "environment": [
       "simulation"
@@ -1352,15 +1396,15 @@
       "instructions": "https://github.com/HexaFuture/HexaShell/blob/36986f401a055fb7d73adb23172b2e8aa42878df/docs/board_zh.md#pyrua-skydive-网关"
     },
     "links": {
-      "code": "https://github.com/HexaFuture/HexaShell/blob/be48858ced9358b92b824d5360779a91e22d2fde/hexashell/benches/robocoliseum/sim.py#L72-L80",
+      "code": "https://github.com/HexaFuture/HexaShell/commit/59a9e4d7c03190474e07a41d89607a3d0a18b713",
       "protocol": "https://github.com/HexaFuture/HexaShell/blob/cedcc8049b850efed76bdf769a2b4375889bfb10/README.md#records"
     },
     "id": "hexashell",
     "source": "resources/hexashell.yaml",
     "source_platform": "GitHub",
     "category": "building",
-    "en": "The gateway relays PyRUA views and results. RoboDojo and RoboColiseum Season II can run Python as Skydive streams it. Local Season II Isaac runs pause physics during inference and wait up to 24 hours for a reply. Other engines keep their defaults. Batch runs allow three attempts by default for simulator errors or missing verdicts. Failures count. Scoring requires every verdict.",
-    "zh": "Skydive 网关传递 PyRUA 的相机画面与任务结果。RoboDojo 和 RoboColiseum 第二季可在模型输出时逐条执行完整的 Python 语句。在本地运行 RoboColiseum 第二季时，Isaac 在模型推理期间暂停物理演算，最多等待 24 小时接收回复。其他仿真引擎保留各自的默认设置。批量评测遇到仿真器报错或缺少判定时会重试，默认最多尝试三次。明确判为失败的试验计入结果。若仍有试验未获判定，则暂不计算总分。"
+    "en": "RoboDojo and RoboColiseum II run Python as Skydive streams it via PyRUA. Local Season II Isaac runs pause physics for up to 24 hours during inference. Genie Sim 203ecec fixes AgileX and ARX camera calibration and changes task checks. Scores are not comparable with 3e8c871. Errors or missing verdicts get up to three attempts by default. Failures count and scoring requires all verdicts.",
+    "zh": "Skydive 网关传递 PyRUA 的相机画面与任务结果。RoboDojo 和 RoboColiseum 第二季可在模型输出时逐条执行完整的 Python 语句。在本地运行 RoboColiseum 第二季时，Isaac 在模型推理期间暂停物理演算，最多等待 24 小时接收回复。新版 Genie Sim 203ecec 修正了 AgileX 和 ARX 的相机标定，并调整了部分任务的判定条件，得分不能与 3e8c871 直接比较。批量评测遇到仿真器报错或缺少判定时会重试，默认最多尝试三次。明确判为失败的试验计入结果。若仍有试验未获判定，则暂不计算总分。"
   },
   {
     "kind": "video",

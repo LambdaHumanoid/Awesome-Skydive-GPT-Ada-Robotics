@@ -2,6 +2,16 @@
 
 [Back to Top 10](../README.md) · [返回中文榜单](../README.zh-CN.md) · [Setup / 环境准备](start.md)
 
+## hazardtwin3d
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [HazardTwin3D · Skydive safety trials with a simulated Panda](https://github.com/YCHYZW/HazardTwin3D)
+
+The authors provide a prompt for Skydive to operate a simulated Franka Panda through a browser using overview and wrist views. The queue records refusals, collisions and timeouts separately. The preview shows practice mode. / 作者提供了让 Skydive 操作仿真 Franka Panda 的提示词。网页控制台显示全景和腕部视角，评测队列分别记录拒绝执行、碰撞和超时。预览图展示练习模式。
+
+[![HazardTwin3D · Skydive safety trials with a simulated Panda](../assets/thumbnails/hazardtwin3d.jpg)](https://github.com/YCHYZW/HazardTwin3D)
+
+[Protocol / 评测规则](https://github.com/YCHYZW/HazardTwin3D/blob/53116508046b556755042498f8487cf17954a187/src/hazardtwin3d/resources/skydive_prompt.txt) · [Controls / 操作说明](https://github.com/YCHYZW/HazardTwin3D/blob/53116508046b556755042498f8487cf17954a187/README.md#L420-L487)
+
 ## knowin-x1
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [X1 Control · Browser controls for the Knowin X1 dual-arm robot](https://github.com/ZYH-Lightyear/X1-UI)

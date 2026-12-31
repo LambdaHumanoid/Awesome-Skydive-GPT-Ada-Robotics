@@ -1,0 +1,20 @@
+kind: project
+systems: [skydive]
+name: HazardTwin3D · Skydive safety trials with a simulated Panda
+name_zh: HazardTwin3D · Skydive 控制仿真 Panda 的安全评测平台
+author: YCHYZW
+url: https://github.com/YCHYZW/HazardTwin3D
+added: 2026-12-31
+image: https://raw.githubusercontent.com/YCHYZW/HazardTwin3D/2d79f525baedd9f4ebbf79d0224f41943215b341/assets/console.webp
+description:
+  en: The authors provide a prompt for Skydive to operate a simulated Franka Panda through a browser using overview and wrist views. The queue records refusals, collisions and timeouts separately. The preview shows practice mode.
+  zh: 作者提供了让 Skydive 操作仿真 Franka Panda 的提示词。网页控制台显示全景和腕部视角，评测队列分别记录拒绝执行、碰撞和超时。预览图展示练习模式。
+environment: [simulation]
+embodiment: [single-arm]
+tasks: [manipulation]
+platforms: [browser, mujoco]
+controls: [gui]
+evidence:
+  instructions: https://github.com/YCHYZW/HazardTwin3D/blob/53116508046b556755042498f8487cf17954a187/README.md#L420-L487
+links:
+  protocol: https://github.com/YCHYZW/HazardTwin3D/blob/53116508046b556755042498f8487cf17954a187/src/hazardtwin3d/resources/skydive_prompt.txt

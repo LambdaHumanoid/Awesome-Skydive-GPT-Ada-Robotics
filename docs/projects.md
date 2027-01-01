@@ -10,7 +10,7 @@ Skydive uses gripper and desk cameras to guide a real SO-100 through a browser c
 
 [![SO-100 draws a house with two camera views](../assets/thumbnails/so100-drawing.jpg)](https://github.com/godjupit/so100-drawing-system)
 
-[Protocol / 评测规则](https://github.com/godjupit/so100-drawing-system/blob/10cd6ef38a8afc3199452ef304239b912595ef69/paper/data/README.md) · [Controls / 操作说明](https://github.com/godjupit/so100-drawing-system/blob/10cd6ef38a8afc3199452ef304239b912595ef69/paper/%E5%AE%9E%E9%AA%8C%E6%8A%A5%E5%91%8A%E6%A1%86%E6%9E%B6.md#L43-L51) · [Preview / 原图](https://github.com/godjupit/so100-drawing-system/blob/10cd6ef38a8afc3199452ef304239b912595ef69/paper/figures/05-skydive-traces.png)
+[Protocol / 评测规则](https://github.com/godjupit/so100-drawing-system/blob/10cd6ef38a8afc3199452ef304239b912595ef69/paper/data/README.md) · [Controls / 操作说明](https://github.com/godjupit/so100-drawing-system/blob/10cd6ef38a8afc3199452ef304239b912595ef69/paper/%E5%AE%9E%E9%AA%8C%E6%8A%A5%E5%91%8A%E6%A1%86%E6%9E%B6.md#L43-L51) · [Preview / 原图](https://github.com/godjupit/so100-drawing-system/blob/94626a4c25e414fd779c381a8b1a342397fbf062/paper/outline/figures/orange.png)
 
 ## hazardtwin3d
 

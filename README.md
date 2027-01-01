@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b36bd59000000000e001d3f"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798806098/elapsed.svg" alt="Last check 2027-01-01 20:21:38 UTC+8" title="2027-01-01 20:21:38 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b36bd59000000000e001d3f"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798820620/elapsed.svg" alt="Last check 2027-01-02 00:23:40 UTC+8" title="2027-01-02 00:23:40 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b36bd59000000000e001d3f">Two robot arms hang a towel on a rack</a></b>
 
 **319 community projects and demos**　·　Currently checking for new posts **every 4 hours**

@@ -1,0 +1,36 @@
+kind: video
+systems:
+- skydive
+name: DexJoCo · Catch the bucket handle on the third reach
+name_zh: DexJoCo · 第三次下探抓住桶提手
+author: Junha Lee
+url: https://junha-l.github.io/post/skydive-dexjoco/#3-skydive-seems-to-learn-from-failure
+added: '2027-01-02'
+frame:
+  at: 01:01
+  clip: 5
+description:
+  en: After putting a food box in the bucket, Skydive kept the same grasp and reached lower each time. A sideways adjustment on the third reach let the fingers hook the handle and lift the bucket.
+  zh: 放入食品盒后，Skydive 保持相同手型，逐次降低手掌高度。第三次下探时又横移了一点，手指终于勾住提手并提起桶。
+environment:
+- simulation
+embodiment:
+- single-arm
+- dexterous-hand
+tasks:
+- manipulation
+- grasping
+platforms:
+- dexjoco
+- mujoco
+controls:
+- gui
+outcome: success
+incident:
+  en: The first two reaches missed the handle. The third went lower and shifted sideways.
+  zh: 前两次都抓空了，第三次下探更深并横向调整了位置。
+supervision: Lee reports occasional hints and retry prompts across the series without a task-specific count here.
+evidence:
+  demonstrated: https://junha-l.github.io/post/skydive-dexjoco/#3-skydive-seems-to-learn-from-failure
+links:
+  video: https://junha-l.github.io/posts/skydive-dexjoco/bucket-trial2.mp4

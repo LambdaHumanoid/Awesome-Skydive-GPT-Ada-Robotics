@@ -1,0 +1,36 @@
+kind: video
+systems:
+- skydive
+name: DexJoCo · Three ways to line up a hammer and nail
+name_zh: DexJoCo · 三种视角配置下的锤子敲钉实验
+author: Junha Lee
+url: https://junha-l.github.io/post/skydive-dexjoco/#1-skydive-operated-the-gui-without-instructions-on-how-to-use-it
+added: '2027-01-02'
+frame:
+  at: 00:34
+  clip: 3
+description:
+  en: Skydive drove the nail in all three trials. Lee timed about 101 seconds with no camera hint, 68 after explaining how to rotate the view and 43 with four simultaneous views.
+  zh: Skydive 三次都把钉子敲入木板。未提示如何切换视角时约用 101 秒，作者提示可拖动视角后约用 68 秒，同时显示四路画面时约用 43 秒。
+environment:
+- simulation
+embodiment:
+- single-arm
+- dexterous-hand
+tasks:
+- manipulation
+- grasping
+platforms:
+- dexjoco
+- mujoco
+controls:
+- gui
+outcome: success
+incident:
+  en: The first grasp pushed the hammer away. Skydive reset the scene and realigned the hand.
+  zh: 第一次抓取把锤子推开了，Skydive 重置场景后重新对准锤柄。
+supervision: Lee gave a camera hint in trial two and switched to four views in trial three.
+evidence:
+  demonstrated: https://junha-l.github.io/post/skydive-dexjoco/#1-skydive-operated-the-gui-without-instructions-on-how-to-use-it
+links:
+  video: https://junha-l.github.io/posts/skydive-dexjoco/hammer-trial3.mp4

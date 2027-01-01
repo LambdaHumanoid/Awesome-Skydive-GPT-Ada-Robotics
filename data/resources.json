@@ -4,6 +4,348 @@
     "systems": [
       "skydive"
     ],
+    "name": "DexJoCo · Catch the bucket handle on the third reach",
+    "name_zh": "DexJoCo · 第三次下探抓住桶提手",
+    "author": "Junha Lee",
+    "url": "https://junha-l.github.io/post/skydive-dexjoco/#3-skydive-seems-to-learn-from-failure",
+    "added": "2027-01-02",
+    "frame": {
+      "at": "01:01",
+      "clip": 5
+    },
+    "description": {
+      "en": "After putting a food box in the bucket, Skydive kept the same grasp and reached lower each time. A sideways adjustment on the third reach let the fingers hook the handle and lift the bucket.",
+      "zh": "放入食品盒后，Skydive 保持相同手型，逐次降低手掌高度。第三次下探时又横移了一点，手指终于勾住提手并提起桶。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm",
+      "dexterous-hand"
+    ],
+    "tasks": [
+      "manipulation",
+      "grasping"
+    ],
+    "platforms": [
+      "dexjoco",
+      "mujoco"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "outcome": "success",
+    "incident": {
+      "en": "The first two reaches missed the handle. The third went lower and shifted sideways.",
+      "zh": "前两次都抓空了，第三次下探更深并横向调整了位置。"
+    },
+    "supervision": "Lee reports occasional hints and retry prompts across the series without a task-specific count here.",
+    "evidence": {
+      "demonstrated": "https://junha-l.github.io/post/skydive-dexjoco/#3-skydive-seems-to-learn-from-failure"
+    },
+    "links": {
+      "video": "https://junha-l.github.io/posts/skydive-dexjoco/bucket-trial2.mp4"
+    },
+    "image": "assets/frames/lee-dexjoco-bucket.jpg",
+    "thumbnail": "assets/thumbnails/lee-dexjoco-bucket.jpg",
+    "id": "lee-dexjoco-bucket",
+    "source": "videos/lee-dexjoco-bucket.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "After putting a food box in the bucket, Skydive kept the same grasp and reached lower each time. A sideways adjustment on the third reach let the fingers hook the handle and lift the bucket.",
+    "zh": "放入食品盒后，Skydive 保持相同手型，逐次降低手掌高度。第三次下探时又横移了一点，手指终于勾住提手并提起桶。"
+  },
+  {
+    "kind": "video",
+    "systems": [
+      "skydive"
+    ],
+    "name": "DexJoCo · Fold glasses and put them in a case",
+    "name_zh": "DexJoCo · 借助桌面折叠眼镜并装盒",
+    "author": "Junha Lee",
+    "url": "https://junha-l.github.io/post/skydive-dexjoco/#5-i-wouldnt-lend-skydive-my-glasses",
+    "added": "2027-01-02",
+    "frame": {
+      "at": "00:20",
+      "clip": 7
+    },
+    "description": {
+      "en": "After a timeout, Skydive passed the simulation on a retry. The hand held the lenses and struck the temples against the table, a method that could damage real glasses.",
+      "zh": "首次超时后，Skydive 重试通过了仿真评测。灵巧手捏住镜片，把镜腿撞向桌面折叠后装盒，这种动作可能损坏真眼镜。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm",
+      "dexterous-hand"
+    ],
+    "tasks": [
+      "manipulation",
+      "grasping"
+    ],
+    "platforms": [
+      "dexjoco",
+      "mujoco"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "outcome": "success",
+    "incident": {
+      "en": "The retry passed, but gripping the lenses and striking the hinges risked damage.",
+      "zh": "重试通过，但夹持镜片和撞击镜腿可能导致划痕或损坏铰链。"
+    },
+    "supervision": "Lee reports occasional hints and retry prompts across the series without a task-specific count here.",
+    "evidence": {
+      "demonstrated": "https://junha-l.github.io/post/skydive-dexjoco/#5-i-wouldnt-lend-skydive-my-glasses"
+    },
+    "links": {
+      "video": "https://junha-l.github.io/posts/skydive-dexjoco/glasses.mp4"
+    },
+    "image": "assets/frames/lee-dexjoco-glasses.jpg",
+    "thumbnail": "assets/thumbnails/lee-dexjoco-glasses.jpg",
+    "id": "lee-dexjoco-glasses",
+    "source": "videos/lee-dexjoco-glasses.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "After a timeout, Skydive passed the simulation on a retry. The hand held the lenses and struck the temples against the table, a method that could damage real glasses.",
+    "zh": "首次超时后，Skydive 重试通过了仿真评测。灵巧手捏住镜片，把镜腿撞向桌面折叠后装盒，这种动作可能损坏真眼镜。"
+  },
+  {
+    "kind": "video",
+    "systems": [
+      "skydive"
+    ],
+    "name": "DexJoCo · Three ways to line up a hammer and nail",
+    "name_zh": "DexJoCo · 三种视角配置下的锤子敲钉实验",
+    "author": "Junha Lee",
+    "url": "https://junha-l.github.io/post/skydive-dexjoco/#1-skydive-operated-the-gui-without-instructions-on-how-to-use-it",
+    "added": "2027-01-02",
+    "frame": {
+      "at": "00:34",
+      "clip": 3
+    },
+    "description": {
+      "en": "Skydive drove the nail in all three trials. Lee timed about 101 seconds with no camera hint, 68 after explaining how to rotate the view and 43 with four simultaneous views.",
+      "zh": "Skydive 三次都把钉子敲入木板。未提示如何切换视角时约用 101 秒，作者提示可拖动视角后约用 68 秒，同时显示四路画面时约用 43 秒。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm",
+      "dexterous-hand"
+    ],
+    "tasks": [
+      "manipulation",
+      "grasping"
+    ],
+    "platforms": [
+      "dexjoco",
+      "mujoco"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "outcome": "success",
+    "incident": {
+      "en": "The first grasp pushed the hammer away. Skydive reset the scene and realigned the hand.",
+      "zh": "第一次抓取把锤子推开了，Skydive 重置场景后重新对准锤柄。"
+    },
+    "supervision": "Lee gave a camera hint in trial two and switched to four views in trial three.",
+    "evidence": {
+      "demonstrated": "https://junha-l.github.io/post/skydive-dexjoco/#1-skydive-operated-the-gui-without-instructions-on-how-to-use-it"
+    },
+    "links": {
+      "video": "https://junha-l.github.io/posts/skydive-dexjoco/hammer-trial3.mp4"
+    },
+    "image": "assets/frames/lee-dexjoco-hammer.jpg",
+    "thumbnail": "assets/thumbnails/lee-dexjoco-hammer.jpg",
+    "id": "lee-dexjoco-hammer",
+    "source": "videos/lee-dexjoco-hammer.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Skydive drove the nail in all three trials. Lee timed about 101 seconds with no camera hint, 68 after explaining how to rotate the view and 43 with four simultaneous views.",
+    "zh": "Skydive 三次都把钉子敲入木板。未提示如何切换视角时约用 101 秒，作者提示可拖动视角后约用 68 秒，同时显示四路画面时约用 43 秒。"
+  },
+  {
+    "kind": "video",
+    "systems": [
+      "skydive"
+    ],
+    "name": "DexJoCo · Move a mouse and click with the index finger",
+    "name_zh": "DexJoCo · 移动鼠标后伸出食指点击左键",
+    "author": "Junha Lee",
+    "url": "https://junha-l.github.io/post/skydive-dexjoco/#2-skydive-seemed-to-know-which-finger-to-use",
+    "added": "2027-01-02",
+    "frame": {
+      "at": "05:43",
+      "clip": 4
+    },
+    "description": {
+      "en": "After several misses, Lee prompted Skydive to retry. The Allegro hand moved the mouse onto the purple pad with a lateral grasp, then extended its index finger to click.",
+      "zh": "几次失败后，作者提示 Skydive 再试。Allegro 手先侧握鼠标，将它移到紫色鼠标垫上，再伸出食指点击左键。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm",
+      "dexterous-hand"
+    ],
+    "tasks": [
+      "manipulation",
+      "grasping"
+    ],
+    "platforms": [
+      "dexjoco",
+      "mujoco"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "outcome": "success",
+    "incident": {
+      "en": "Lee explicitly asked Skydive to retry after failed attempts.",
+      "zh": "多次失败后，作者明确提示 Skydive 重试。"
+    },
+    "supervision": "Lee explicitly prompted a retry.",
+    "evidence": {
+      "demonstrated": "https://junha-l.github.io/post/skydive-dexjoco/#2-skydive-seemed-to-know-which-finger-to-use"
+    },
+    "links": {
+      "video": "https://junha-l.github.io/posts/skydive-dexjoco/mouse.mp4"
+    },
+    "image": "assets/frames/lee-dexjoco-mouse.jpg",
+    "thumbnail": "assets/thumbnails/lee-dexjoco-mouse.jpg",
+    "id": "lee-dexjoco-mouse",
+    "source": "videos/lee-dexjoco-mouse.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "After several misses, Lee prompted Skydive to retry. The Allegro hand moved the mouse onto the purple pad with a lateral grasp, then extended its index finger to click.",
+    "zh": "几次失败后，作者提示 Skydive 再试。Allegro 手先侧握鼠标，将它移到紫色鼠标垫上，再伸出食指点击左键。"
+  },
+  {
+    "kind": "video",
+    "systems": [
+      "skydive"
+    ],
+    "name": "DexJoCo · Lift a spray bottle but miss the trigger",
+    "name_zh": "DexJoCo · 提起喷壶却没能扣动扳机",
+    "author": "Junha Lee",
+    "url": "https://junha-l.github.io/post/skydive-dexjoco/#6-grasping-the-bottle-was-easier-than-pulling-the-trigger",
+    "added": "2027-01-02",
+    "frame": {
+      "at": "00:46",
+      "clip": 9
+    },
+    "description": {
+      "en": "Skydive brought the spray bottle to the plant. The hand could switch among 31 preset grasps, but it could not hold the bottle steady and pull the trigger to water the plant.",
+      "zh": "Skydive 将喷壶移到植物旁。灵巧手能切换 31 种预设抓型，却没能在握稳瓶身的同时扣动扳机，浇水任务未完成。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm",
+      "dexterous-hand"
+    ],
+    "tasks": [
+      "manipulation",
+      "grasping"
+    ],
+    "platforms": [
+      "dexjoco",
+      "mujoco"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "outcome": "partial",
+    "incident": {
+      "en": "None of the presets coordinated a steady grip with a trigger pull.",
+      "zh": "预设手型未能协调握持瓶身和扣动扳机这两个动作。"
+    },
+    "supervision": "Lee reports occasional hints and retry prompts across the series without a task-specific count here.",
+    "evidence": {
+      "demonstrated": "https://junha-l.github.io/post/skydive-dexjoco/#6-grasping-the-bottle-was-easier-than-pulling-the-trigger"
+    },
+    "links": {
+      "video": "https://junha-l.github.io/posts/skydive-dexjoco/water-trial2.mp4"
+    },
+    "image": "assets/frames/lee-dexjoco-sprayer.jpg",
+    "thumbnail": "assets/thumbnails/lee-dexjoco-sprayer.jpg",
+    "id": "lee-dexjoco-sprayer",
+    "source": "videos/lee-dexjoco-sprayer.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Skydive brought the spray bottle to the plant. The hand could switch among 31 preset grasps, but it could not hold the bottle steady and pull the trigger to water the plant.",
+    "zh": "Skydive 将喷壶移到植物旁。灵巧手能切换 31 种预设抓型，却没能在握稳瓶身的同时扣动扳机，浇水任务未完成。"
+  },
+  {
+    "kind": "video",
+    "systems": [
+      "skydive"
+    ],
+    "name": "DexJoCo · Squeeze tongs against the tabletop",
+    "name_zh": "DexJoCo · 借助桌面开合夹钳",
+    "author": "Junha Lee",
+    "url": "https://junha-l.github.io/post/skydive-dexjoco/#4-skydive-struggled-to-squeeze-the-tongs-in-midair",
+    "added": "2027-01-02",
+    "frame": {
+      "at": "00:46",
+      "clip": 6
+    },
+    "description": {
+      "en": "Skydive pressed the tongs against the table so the handles could reopen as the hand relaxed. DexJoCo counts squeezes on the table, leaving stable midair operation unverified.",
+      "zh": "Skydive 把夹钳抵在桌上，松手时靠桌面托住夹钳，让手柄重新张开。DexJoCo 允许在桌面上完成开合，悬空稳定操作仍未得到验证。"
+    },
+    "environment": [
+      "simulation"
+    ],
+    "embodiment": [
+      "single-arm",
+      "dexterous-hand"
+    ],
+    "tasks": [
+      "manipulation",
+      "grasping"
+    ],
+    "platforms": [
+      "dexjoco",
+      "mujoco"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "outcome": "partial",
+    "incident": {
+      "en": "The hand struggled to keep hold of the tongs as they reopened in midair.",
+      "zh": "夹钳在空中重新张开时，灵巧手难以握稳。"
+    },
+    "supervision": "Lee reports occasional hints and retry prompts across the series without a task-specific count here.",
+    "evidence": {
+      "demonstrated": "https://junha-l.github.io/post/skydive-dexjoco/#4-skydive-struggled-to-squeeze-the-tongs-in-midair"
+    },
+    "links": {
+      "video": "https://junha-l.github.io/posts/skydive-dexjoco/pinch.mp4"
+    },
+    "image": "assets/frames/lee-dexjoco-tongs.jpg",
+    "thumbnail": "assets/thumbnails/lee-dexjoco-tongs.jpg",
+    "id": "lee-dexjoco-tongs",
+    "source": "videos/lee-dexjoco-tongs.yaml",
+    "source_platform": "GitHub",
+    "category": "video",
+    "en": "Skydive pressed the tongs against the table so the handles could reopen as the hand relaxed. DexJoCo counts squeezes on the table, leaving stable midair operation unverified.",
+    "zh": "Skydive 把夹钳抵在桌上，松手时靠桌面托住夹钳，让手柄重新张开。DexJoCo 允许在桌面上完成开合，悬空稳定操作仍未得到验证。"
+  },
+  {
+    "kind": "video",
+    "systems": [
+      "skydive"
+    ],
     "name": "Two robot arms hang a towel on a rack",
     "name_zh": "双臂协作把毛巾挂上横杆",
     "author": "藤椒油",

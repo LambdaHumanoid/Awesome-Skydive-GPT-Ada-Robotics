@@ -1,0 +1,36 @@
+kind: video
+systems:
+- skydive
+name: DexJoCo · Lift a spray bottle but miss the trigger
+name_zh: DexJoCo · 提起喷壶却没能扣动扳机
+author: Junha Lee
+url: https://junha-l.github.io/post/skydive-dexjoco/#6-grasping-the-bottle-was-easier-than-pulling-the-trigger
+added: '2027-01-02'
+frame:
+  at: 00:46
+  clip: 9
+description:
+  en: Skydive brought the spray bottle to the plant. The hand could switch among 31 preset grasps, but it could not hold the bottle steady and pull the trigger to water the plant.
+  zh: Skydive 将喷壶移到植物旁。灵巧手能切换 31 种预设抓型，却没能在握稳瓶身的同时扣动扳机，浇水任务未完成。
+environment:
+- simulation
+embodiment:
+- single-arm
+- dexterous-hand
+tasks:
+- manipulation
+- grasping
+platforms:
+- dexjoco
+- mujoco
+controls:
+- gui
+outcome: partial
+incident:
+  en: None of the presets coordinated a steady grip with a trigger pull.
+  zh: 预设手型未能协调握持瓶身和扣动扳机这两个动作。
+supervision: Lee reports occasional hints and retry prompts across the series without a task-specific count here.
+evidence:
+  demonstrated: https://junha-l.github.io/post/skydive-dexjoco/#6-grasping-the-bottle-was-easier-than-pulling-the-trigger
+links:
+  video: https://junha-l.github.io/posts/skydive-dexjoco/water-trial2.mp4

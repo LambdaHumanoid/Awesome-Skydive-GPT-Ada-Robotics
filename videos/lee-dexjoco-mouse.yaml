@@ -1,0 +1,36 @@
+kind: video
+systems:
+- skydive
+name: DexJoCo · Move a mouse and click with the index finger
+name_zh: DexJoCo · 移动鼠标后伸出食指点击左键
+author: Junha Lee
+url: https://junha-l.github.io/post/skydive-dexjoco/#2-skydive-seemed-to-know-which-finger-to-use
+added: '2027-01-02'
+frame:
+  at: 05:43
+  clip: 4
+description:
+  en: After several misses, Lee prompted Skydive to retry. The Allegro hand moved the mouse onto the purple pad with a lateral grasp, then extended its index finger to click.
+  zh: 几次失败后，作者提示 Skydive 再试。Allegro 手先侧握鼠标，将它移到紫色鼠标垫上，再伸出食指点击左键。
+environment:
+- simulation
+embodiment:
+- single-arm
+- dexterous-hand
+tasks:
+- manipulation
+- grasping
+platforms:
+- dexjoco
+- mujoco
+controls:
+- gui
+outcome: success
+incident:
+  en: Lee explicitly asked Skydive to retry after failed attempts.
+  zh: 多次失败后，作者明确提示 Skydive 重试。
+supervision: Lee explicitly prompted a retry.
+evidence:
+  demonstrated: https://junha-l.github.io/post/skydive-dexjoco/#2-skydive-seemed-to-know-which-finger-to-use
+links:
+  video: https://junha-l.github.io/posts/skydive-dexjoco/mouse.mp4

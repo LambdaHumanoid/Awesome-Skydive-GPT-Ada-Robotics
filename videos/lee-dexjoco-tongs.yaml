@@ -1,0 +1,36 @@
+kind: video
+systems:
+- skydive
+name: DexJoCo · Squeeze tongs against the tabletop
+name_zh: DexJoCo · 借助桌面开合夹钳
+author: Junha Lee
+url: https://junha-l.github.io/post/skydive-dexjoco/#4-skydive-struggled-to-squeeze-the-tongs-in-midair
+added: '2027-01-02'
+frame:
+  at: 00:46
+  clip: 6
+description:
+  en: Skydive pressed the tongs against the table so the handles could reopen as the hand relaxed. DexJoCo counts squeezes on the table, leaving stable midair operation unverified.
+  zh: Skydive 把夹钳抵在桌上，松手时靠桌面托住夹钳，让手柄重新张开。DexJoCo 允许在桌面上完成开合，悬空稳定操作仍未得到验证。
+environment:
+- simulation
+embodiment:
+- single-arm
+- dexterous-hand
+tasks:
+- manipulation
+- grasping
+platforms:
+- dexjoco
+- mujoco
+controls:
+- gui
+outcome: partial
+incident:
+  en: The hand struggled to keep hold of the tongs as they reopened in midair.
+  zh: 夹钳在空中重新张开时，灵巧手难以握稳。
+supervision: Lee reports occasional hints and retry prompts across the series without a task-specific count here.
+evidence:
+  demonstrated: https://junha-l.github.io/post/skydive-dexjoco/#4-skydive-struggled-to-squeeze-the-tongs-in-midair
+links:
+  video: https://junha-l.github.io/posts/skydive-dexjoco/pinch.mp4

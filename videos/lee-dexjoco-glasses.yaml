@@ -1,0 +1,36 @@
+kind: video
+systems:
+- skydive
+name: DexJoCo · Fold glasses and put them in a case
+name_zh: DexJoCo · 借助桌面折叠眼镜并装盒
+author: Junha Lee
+url: https://junha-l.github.io/post/skydive-dexjoco/#5-i-wouldnt-lend-skydive-my-glasses
+added: '2027-01-02'
+frame:
+  at: 00:20
+  clip: 7
+description:
+  en: After a timeout, Skydive passed the simulation on a retry. The hand held the lenses and struck the temples against the table, a method that could damage real glasses.
+  zh: 首次超时后，Skydive 重试通过了仿真评测。灵巧手捏住镜片，把镜腿撞向桌面折叠后装盒，这种动作可能损坏真眼镜。
+environment:
+- simulation
+embodiment:
+- single-arm
+- dexterous-hand
+tasks:
+- manipulation
+- grasping
+platforms:
+- dexjoco
+- mujoco
+controls:
+- gui
+outcome: success
+incident:
+  en: The retry passed, but gripping the lenses and striking the hinges risked damage.
+  zh: 重试通过，但夹持镜片和撞击镜腿可能导致划痕或损坏铰链。
+supervision: Lee reports occasional hints and retry prompts across the series without a task-specific count here.
+evidence:
+  demonstrated: https://junha-l.github.io/post/skydive-dexjoco/#5-i-wouldnt-lend-skydive-my-glasses
+links:
+  video: https://junha-l.github.io/posts/skydive-dexjoco/glasses.mp4

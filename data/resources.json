@@ -3473,8 +3473,8 @@
     "url": "https://github.com/Harvey-015/skydive-plus",
     "added": "2026-12-22",
     "description": {
-      "en": "The single-arm panel shows front, side and gripper views. The ALOHA 2 simulation adds a wrist camera on each arm and supports passing a bar between arms or lifting it together. The author shows Claude handing over the bar. Only browser automation has tested the Skydive page so far.",
-      "zh": "单臂控制台同时显示正面、侧面和夹爪视角。新增的 ALOHA 2 双臂仿真为两臂各配一个腕部摄像头，可在空中交接长条或合力抬起长条。作者演示的双臂交接由 Claude 操控。Skydive 专用页面只做过浏览器自动化测试，尚未用 Skydive 实测。"
+      "en": "The MuJoCo console supports single arms and the ALOHA 2 pair. ROS 2 Jazzy programs can now read cameras and gripper state, move the arm and return errors to the model. Claude wrote the stacking program. The Skydive page has only been tested with browser automation.",
+      "zh": "MuJoCo 控制台支持单臂和 ALOHA 2 双臂。新增的 ROS 2 Jazzy 程序可读取相机和夹爪状态、控制机械臂并向模型反馈报错。叠方块程序由 Claude 编写，Skydive 专用页面仅做过浏览器自动化测试，尚未用 Skydive 实测。"
     },
     "environment": [
       "simulation"
@@ -3488,21 +3488,25 @@
     ],
     "platforms": [
       "mujoco",
-      "browser"
+      "browser",
+      "ros2"
     ],
     "controls": [
       "gui",
       "keyboard"
     ],
     "evidence": {
-      "related": "https://github.com/Harvey-015/skydive-plus/blob/75b1981d255987a5afa1551861a473adf1db88db/README.md"
+      "related": "https://github.com/Harvey-015/skydive-plus/blob/162babd66ac4fb776df0e4c55a6edd39fe2bcb7e/README.md"
+    },
+    "links": {
+      "protocol": "https://github.com/Harvey-015/skydive-plus/blob/162babd66ac4fb776df0e4c55a6edd39fe2bcb7e/docs/PROGRESS.md#L27-L39"
     },
     "id": "skydive-plus",
     "source": "resources/skydive-plus.yaml",
     "source_platform": "GitHub",
     "category": "building",
-    "en": "The single-arm panel shows front, side and gripper views. The ALOHA 2 simulation adds a wrist camera on each arm and supports passing a bar between arms or lifting it together. The author shows Claude handing over the bar. Only browser automation has tested the Skydive page so far.",
-    "zh": "单臂控制台同时显示正面、侧面和夹爪视角。新增的 ALOHA 2 双臂仿真为两臂各配一个腕部摄像头，可在空中交接长条或合力抬起长条。作者演示的双臂交接由 Claude 操控。Skydive 专用页面只做过浏览器自动化测试，尚未用 Skydive 实测。"
+    "en": "The MuJoCo console supports single arms and the ALOHA 2 pair. ROS 2 Jazzy programs can now read cameras and gripper state, move the arm and return errors to the model. Claude wrote the stacking program. The Skydive page has only been tested with browser automation.",
+    "zh": "MuJoCo 控制台支持单臂和 ALOHA 2 双臂。新增的 ROS 2 Jazzy 程序可读取相机和夹爪状态、控制机械臂并向模型反馈报错。叠方块程序由 Claude 编写，Skydive 专用页面仅做过浏览器自动化测试，尚未用 Skydive 实测。"
   },
   {
     "kind": "guide",

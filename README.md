@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://www.xiaohongshu.com/explore/6b36bd59000000000e001d3f"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798791300/elapsed.svg" alt="Last check 2027-01-01 16:15:00 UTC+8" title="2027-01-01 16:15:00 UTC+8" width="440"></a><br>
+<a href="https://www.xiaohongshu.com/explore/6b36bd59000000000e001d3f"><img src="https://skydive-robotics-clock.neatorchid1.chatgpt.site/en/1798806098/elapsed.svg" alt="Last check 2027-01-01 20:21:38 UTC+8" title="2027-01-01 20:21:38 UTC+8" width="440"></a><br>
 <b>Latest update</b> · <img src="assets/labels/red.svg" alt="rednote" height="19" align="absmiddle"> <img src="assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> <b><a href="https://www.xiaohongshu.com/explore/6b36bd59000000000e001d3f">Two robot arms hang a towel on a rack</a></b>
 
 **319 community projects and demos**　·　Currently checking for new posts **every 4 hours**
@@ -731,7 +731,7 @@ An unmarked demo may have succeeded or its final result may be unknown. 🔵 Ind
   Skydive can click a button or press a key on a local web panel to move MicroDuck for a set duration. The panel supports simulation, offline practice and a physical robot. The author notes that pressing STOP sets velocity to zero but lets a skill already in progress finish.
 
 - **[skydive-plus · Single- and dual-arm controls in MuJoCo](https://github.com/Harvey-015/skydive-plus)**　`GitHub`<br>
-  The single-arm panel shows front, side and gripper views. The ALOHA 2 simulation adds a wrist camera on each arm and supports passing a bar between arms or lifting it together. The author shows Claude handing over the bar. Only browser automation has tested the Skydive page so far.
+  The MuJoCo console supports single arms and the ALOHA 2 pair. ROS 2 Jazzy programs can now read cameras and gripper state, move the arm and return errors to the model. Claude wrote the stacking program. The Skydive page has only been tested with browser automation.
 
 - **[Awesome Skydive for Robotics](https://github.com/BobQC/Awesome-Skydive-Robotics)**　`GitHub`<br>
   Compare six ways to control robots with Skydive, from on-screen buttons to delegating tasks to a specialist policy. The guide explains how pauses during inference and repeated attempts affect the interpretation of RoboDojo and RoboClock results.

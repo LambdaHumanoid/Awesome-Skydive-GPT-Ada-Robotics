@@ -2,6 +2,16 @@
 
 [Back to Top 10](../README.md) · [返回中文榜单](../README.zh-CN.md) · [Setup / 环境准备](start.md)
 
+## so100-drawing
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [SO-100 draws a house with two camera views](https://github.com/godjupit/so100-drawing-system)
+
+Skydive uses gripper and desk cameras to guide a real SO-100 through a browser console. The first stroke traces the house in 31 seconds. The photo shows faint ink beside the doorway. Only command logs document the next eight strokes. / Skydive 根据夹爪和桌面相机画面，通过网页控制台指挥 SO-100 真机下笔。首笔用 31 秒勾出房屋轮廓，实拍可见门洞左侧墨迹较淡。后续八笔只有指令日志，未拍到纸面结果。
+
+[![SO-100 draws a house with two camera views](../assets/thumbnails/so100-drawing.jpg)](https://github.com/godjupit/so100-drawing-system)
+
+[Protocol / 评测规则](https://github.com/godjupit/so100-drawing-system/blob/10cd6ef38a8afc3199452ef304239b912595ef69/paper/data/README.md) · [Controls / 操作说明](https://github.com/godjupit/so100-drawing-system/blob/10cd6ef38a8afc3199452ef304239b912595ef69/paper/%E5%AE%9E%E9%AA%8C%E6%8A%A5%E5%91%8A%E6%A1%86%E6%9E%B6.md#L43-L51) · [Preview / 原图](https://github.com/godjupit/so100-drawing-system/blob/10cd6ef38a8afc3199452ef304239b912595ef69/paper/figures/05-skydive-traces.png)
+
 ## hazardtwin3d
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [HazardTwin3D · Skydive safety trials with a simulated Panda](https://github.com/YCHYZW/HazardTwin3D)

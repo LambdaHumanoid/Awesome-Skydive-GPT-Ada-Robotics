@@ -56,6 +56,55 @@
     "systems": [
       "skydive"
     ],
+    "name": "SO-100 draws a house with two camera views",
+    "name_zh": "Skydive 用双相机引导 SO-100 机械臂画房子",
+    "author": "godjupit",
+    "url": "https://github.com/godjupit/so100-drawing-system",
+    "added": "2027-01-01",
+    "image": "https://raw.githubusercontent.com/godjupit/so100-drawing-system/10cd6ef38a8afc3199452ef304239b912595ef69/paper/figures/05-skydive-traces.png",
+    "description": {
+      "en": "Skydive uses gripper and desk cameras to guide a real SO-100 through a browser console. The first stroke traces the house in 31 seconds. The photo shows faint ink beside the doorway. Only command logs document the next eight strokes.",
+      "zh": "Skydive 根据夹爪和桌面相机画面，通过网页控制台指挥 SO-100 真机下笔。首笔用 31 秒勾出房屋轮廓，实拍可见门洞左侧墨迹较淡。后续八笔只有指令日志，未拍到纸面结果。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "manipulation",
+      "drawing"
+    ],
+    "platforms": [
+      "browser"
+    ],
+    "controls": [
+      "gui"
+    ],
+    "supervision": "The log records two power-on commands and a pen depth adjustment. The report does not say who issued them.",
+    "evidence": {
+      "demonstrated": "https://github.com/godjupit/so100-drawing-system/blob/10cd6ef38a8afc3199452ef304239b912595ef69/paper/%E5%AE%9E%E9%AA%8C%E6%8A%A5%E5%91%8A%E6%A1%86%E6%9E%B6.md#L139-L149",
+      "instructions": "https://github.com/godjupit/so100-drawing-system/blob/10cd6ef38a8afc3199452ef304239b912595ef69/paper/%E5%AE%9E%E9%AA%8C%E6%8A%A5%E5%91%8A%E6%A1%86%E6%9E%B6.md#L43-L51"
+    },
+    "links": {
+      "dataset": "https://github.com/godjupit/so100-drawing-system/blob/10cd6ef38a8afc3199452ef304239b912595ef69/SkyDive_arm_console_20261221/logs/skydive_session_20261221.log",
+      "protocol": "https://github.com/godjupit/so100-drawing-system/blob/10cd6ef38a8afc3199452ef304239b912595ef69/paper/data/README.md",
+      "preview": "https://github.com/godjupit/so100-drawing-system/blob/10cd6ef38a8afc3199452ef304239b912595ef69/paper/figures/05-skydive-traces.png"
+    },
+    "thumbnail": "assets/thumbnails/so100-drawing.jpg",
+    "id": "so100-drawing",
+    "source": "projects/so100-drawing/project.yaml",
+    "source_platform": "GitHub",
+    "category": "hardware",
+    "en": "Skydive uses gripper and desk cameras to guide a real SO-100 through a browser console. The first stroke traces the house in 31 seconds. The photo shows faint ink beside the doorway. Only command logs document the next eight strokes.",
+    "zh": "Skydive 根据夹爪和桌面相机画面，通过网页控制台指挥 SO-100 真机下笔。首笔用 31 秒勾出房屋轮廓，实拍可见门洞左侧墨迹较淡。后续八笔只有指令日志，未拍到纸面结果。"
+  },
+  {
+    "kind": "project",
+    "systems": [
+      "skydive"
+    ],
     "name": "HazardTwin3D · Skydive safety trials with a simulated Panda",
     "name_zh": "HazardTwin3D · Skydive 控制仿真 Panda 的安全评测平台",
     "author": "YCHYZW",

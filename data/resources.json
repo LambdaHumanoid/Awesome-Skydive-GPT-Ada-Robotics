@@ -1,5 +1,47 @@
 [
   {
+    "kind": "video",
+    "systems": [
+      "skydive"
+    ],
+    "name": "Two robot arms hang a towel on a rack",
+    "name_zh": "双臂协作把毛巾挂上横杆",
+    "author": "藤椒油",
+    "url": "https://www.xiaohongshu.com/explore/6b36bd59000000000e001d3f",
+    "added": "2027-01-01",
+    "indexed_at": "2027-01-01T08:13:59+08:00",
+    "frame": {
+      "at": "00:37"
+    },
+    "description": {
+      "en": "藤椒油 credits Skydive for this real-world test. Two grippers lift a blue towel over a tabletop rack. At 01:05 both grippers have released it and the towel stays on the bar. The clip speeds up decision waits by 12× and shows arm motion at normal speed.",
+      "zh": "藤椒油在原帖中注明使用 Skydive。两台真机机械臂夹起蓝色毛巾，越过桌面横杆。到 01:05，两只夹爪都已松开，毛巾留在杆上。视频将等待决策的片段加速至 12 倍，机械臂动作按原速播放。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "dual-arm"
+    ],
+    "tasks": [
+      "manipulation",
+      "grasping"
+    ],
+    "outcome": "success",
+    "supervision": "The recording does not show the control interface or establish whether anyone intervened.",
+    "evidence": {
+      "demonstrated": "https://www.xiaohongshu.com/explore/6b36bd59000000000e001d3f"
+    },
+    "image": "assets/frames/dual-arm-towel.jpg",
+    "thumbnail": "assets/thumbnails/dual-arm-towel.jpg",
+    "id": "dual-arm-towel",
+    "source": "videos/dual-arm-towel.yaml",
+    "source_platform": "小红书",
+    "category": "video",
+    "en": "藤椒油 credits Skydive for this real-world test. Two grippers lift a blue towel over a tabletop rack. At 01:05 both grippers have released it and the towel stays on the bar. The clip speeds up decision waits by 12× and shows arm motion at normal speed.",
+    "zh": "藤椒油在原帖中注明使用 Skydive。两台真机机械臂夹起蓝色毛巾，越过桌面横杆。到 01:05，两只夹爪都已松开，毛巾留在杆上。视频将等待决策的片段加速至 12 倍，机械臂动作按原速播放。"
+  },
+  {
     "kind": "project",
     "systems": [
       "skydive"

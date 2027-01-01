@@ -116,6 +116,15 @@
     "event": "branch_creation",
     "published_at": "2026-12-21T09:57:33+08:00"
   },
+  "hazardtwin3d": {
+    "url": "https://github.com/YCHYZW/HazardTwin3D",
+    "commit": "https://github.com/YCHYZW/HazardTwin3D/commit/53116508046b556755042498f8487cf17954a187",
+    "basis": "The first main branch commit ships the Skydive task queues, launch scripts and a GUI prompt for the simulated Franka Panda.",
+    "activity_id": 57711020775,
+    "ref": "refs/heads/main",
+    "event": "branch_creation",
+    "published_at": "2026-12-31T15:31:42+08:00"
+  },
   "hebbian-so101": {
     "url": "https://github.com/Ranvir13/robot-hackathon",
     "commit": "https://github.com/Ranvir13/robot-hackathon/commit/6384a677c0ddab12470c805e8ba61cf7de6c8ad6",

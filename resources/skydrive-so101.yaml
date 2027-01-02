@@ -1,0 +1,19 @@
+kind: tool
+systems: [skydive]
+name: Skydrive · SO-ARM101 camera and motion controls
+name_zh: Skydrive · SO-ARM101 双相机控制台
+author: devesh-aggarwal
+url: https://github.com/devesh-aggarwal/skydrive
+added: 2027-01-02
+description:
+  en: The web console pairs overhead and wrist views with keyboard and mouse controls for Skydive. It supports 3 mm and 9 mm steps. The repository documents setup without showing a completed Skydive run.
+  zh: 网页并排显示俯视和腕部画面，供 Skydive 通过键鼠以 3 毫米或 9 毫米步长移动机械臂。仓库提供接入说明，尚未展示 Skydive 完成任务的实测录像。
+environment: [hardware]
+embodiment: [single-arm]
+tasks: [manipulation]
+platforms: [browser]
+controls: [gui, keyboard, mouse]
+evidence:
+  related: https://github.com/devesh-aggarwal/skydrive/blob/85c9a33360bbbb1a83d78093ebe61113beabb3e3/README.md
+links:
+  code: https://github.com/devesh-aggarwal/skydrive/blob/85c9a33360bbbb1a83d78093ebe61113beabb3e3/skydrive/static/index.html

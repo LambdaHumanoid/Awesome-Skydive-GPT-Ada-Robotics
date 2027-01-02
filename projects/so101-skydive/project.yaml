@@ -1,0 +1,23 @@
+kind: project
+systems: [skydive]
+name: SO-ARM101 adjusts its grasp after missing a block
+name_zh: SO-ARM101 夹空后调整开口，再次抓起蓝色方块
+author: yiqianjin0829-hash
+url: https://github.com/yiqianjin0829-hash/so101-skydive
+added: 2027-01-02
+image: https://raw.githubusercontent.com/yiqianjin0829-hash/so101-skydive/d485dea1c074f0266cf9141d2037c725c28fc240/runs/pick_20270102_103551/032.jpg
+description:
+  en: Skydive used overhead and wrist views to narrow the gripper after a miss. The real arm grasped blocks in five of seven attempts but missed the yellow-on-green stack. A person realigned the wrist camera. An earlier guided trial reached three layers.
+  zh: Skydive 根据俯视和腕部画面，在首次夹空后缩小夹爪开口。真机七次抓取中五次夹住方块，但黄块没能叠到绿块上。腕部相机偏移后由人手动调回。早期有抓取提示的测试曾叠到三层。
+environment: [hardware]
+embodiment: [single-arm]
+tasks: [manipulation, grasping, pick-and-place]
+platforms: [browser]
+controls: [gui, mouse]
+supervision: The operator supplied the goal and interface instructions and realigned the wrist camera. The final 18 rotations followed Skydive's quota cutoff and are excluded.
+evidence:
+  demonstrated: https://github.com/yiqianjin0829-hash/so101-skydive/blob/d485dea1c074f0266cf9141d2037c725c28fc240/README.md#L82-L158
+  instructions: https://github.com/yiqianjin0829-hash/so101-skydive/blob/d485dea1c074f0266cf9141d2037c725c28fc240/README.md#L159-L185
+links:
+  dataset: https://github.com/yiqianjin0829-hash/so101-skydive/tree/d485dea1c074f0266cf9141d2037c725c28fc240/runs/pick_20270102_103551
+  preview: https://github.com/yiqianjin0829-hash/so101-skydive/blob/d485dea1c074f0266cf9141d2037c725c28fc240/runs/pick_20270102_103551/032.jpg

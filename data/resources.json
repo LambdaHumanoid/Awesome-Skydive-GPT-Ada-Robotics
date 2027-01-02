@@ -342,6 +342,100 @@
     "zh": "Skydive 把夹钳抵在桌上，松手时靠桌面托住夹钳，让手柄重新张开。DexJoCo 允许在桌面上完成开合，悬空稳定操作仍未得到验证。"
   },
   {
+    "kind": "tool",
+    "systems": [
+      "skydive"
+    ],
+    "name": "Skydrive · SO-ARM101 camera and motion controls",
+    "name_zh": "Skydrive · SO-ARM101 双相机控制台",
+    "author": "devesh-aggarwal",
+    "url": "https://github.com/devesh-aggarwal/skydrive",
+    "added": "2027-01-02",
+    "description": {
+      "en": "The web console pairs overhead and wrist views with keyboard and mouse controls for Skydive. It supports 3 mm and 9 mm steps. The repository documents setup without showing a completed Skydive run.",
+      "zh": "网页并排显示俯视和腕部画面，供 Skydive 通过键鼠以 3 毫米或 9 毫米步长移动机械臂。仓库提供接入说明，尚未展示 Skydive 完成任务的实测录像。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "manipulation"
+    ],
+    "platforms": [
+      "browser"
+    ],
+    "controls": [
+      "gui",
+      "keyboard",
+      "mouse"
+    ],
+    "evidence": {
+      "related": "https://github.com/devesh-aggarwal/skydrive/blob/85c9a33360bbbb1a83d78093ebe61113beabb3e3/README.md"
+    },
+    "links": {
+      "code": "https://github.com/devesh-aggarwal/skydrive/blob/85c9a33360bbbb1a83d78093ebe61113beabb3e3/skydrive/static/index.html"
+    },
+    "id": "skydrive-so101",
+    "source": "resources/skydrive-so101.yaml",
+    "source_platform": "GitHub",
+    "category": "building",
+    "en": "The web console pairs overhead and wrist views with keyboard and mouse controls for Skydive. It supports 3 mm and 9 mm steps. The repository documents setup without showing a completed Skydive run.",
+    "zh": "网页并排显示俯视和腕部画面，供 Skydive 通过键鼠以 3 毫米或 9 毫米步长移动机械臂。仓库提供接入说明，尚未展示 Skydive 完成任务的实测录像。"
+  },
+  {
+    "kind": "project",
+    "systems": [
+      "skydive"
+    ],
+    "name": "SO-ARM101 adjusts its grasp after missing a block",
+    "name_zh": "SO-ARM101 夹空后调整开口，再次抓起蓝色方块",
+    "author": "yiqianjin0829-hash",
+    "url": "https://github.com/yiqianjin0829-hash/so101-skydive",
+    "added": "2027-01-02",
+    "image": "https://raw.githubusercontent.com/yiqianjin0829-hash/so101-skydive/d485dea1c074f0266cf9141d2037c725c28fc240/runs/pick_20270102_103551/032.jpg",
+    "description": {
+      "en": "Skydive used overhead and wrist views to narrow the gripper after a miss. The real arm grasped blocks in five of seven attempts but missed the yellow-on-green stack. A person realigned the wrist camera. An earlier guided trial reached three layers.",
+      "zh": "Skydive 根据俯视和腕部画面，在首次夹空后缩小夹爪开口。真机七次抓取中五次夹住方块，但黄块没能叠到绿块上。腕部相机偏移后由人手动调回。早期有抓取提示的测试曾叠到三层。"
+    },
+    "environment": [
+      "hardware"
+    ],
+    "embodiment": [
+      "single-arm"
+    ],
+    "tasks": [
+      "manipulation",
+      "grasping",
+      "pick-and-place"
+    ],
+    "platforms": [
+      "browser"
+    ],
+    "controls": [
+      "gui",
+      "mouse"
+    ],
+    "supervision": "The operator supplied the goal and interface instructions and realigned the wrist camera. The final 18 rotations followed Skydive's quota cutoff and are excluded.",
+    "evidence": {
+      "demonstrated": "https://github.com/yiqianjin0829-hash/so101-skydive/blob/d485dea1c074f0266cf9141d2037c725c28fc240/README.md#L82-L158",
+      "instructions": "https://github.com/yiqianjin0829-hash/so101-skydive/blob/d485dea1c074f0266cf9141d2037c725c28fc240/README.md#L159-L185"
+    },
+    "links": {
+      "dataset": "https://github.com/yiqianjin0829-hash/so101-skydive/tree/d485dea1c074f0266cf9141d2037c725c28fc240/runs/pick_20270102_103551",
+      "preview": "https://github.com/yiqianjin0829-hash/so101-skydive/blob/d485dea1c074f0266cf9141d2037c725c28fc240/runs/pick_20270102_103551/032.jpg"
+    },
+    "thumbnail": "assets/thumbnails/so101-skydive.jpg",
+    "id": "so101-skydive",
+    "source": "projects/so101-skydive/project.yaml",
+    "source_platform": "GitHub",
+    "category": "hardware",
+    "en": "Skydive used overhead and wrist views to narrow the gripper after a miss. The real arm grasped blocks in five of seven attempts but missed the yellow-on-green stack. A person realigned the wrist camera. An earlier guided trial reached three layers.",
+    "zh": "Skydive 根据俯视和腕部画面，在首次夹空后缩小夹爪开口。真机七次抓取中五次夹住方块，但黄块没能叠到绿块上。腕部相机偏移后由人手动调回。早期有抓取提示的测试曾叠到三层。"
+  },
+  {
     "kind": "video",
     "systems": [
       "skydive"

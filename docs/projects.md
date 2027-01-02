@@ -2,6 +2,16 @@
 
 [Back to Top 10](../README.md) · [返回中文榜单](../README.zh-CN.md) · [Setup / 环境准备](start.md)
 
+## so101-skydive
+
+<img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [SO-ARM101 adjusts its grasp after missing a block](https://github.com/yiqianjin0829-hash/so101-skydive)
+
+Skydive used overhead and wrist views to narrow the gripper after a miss. The real arm grasped blocks in five of seven attempts but missed the yellow-on-green stack. A person realigned the wrist camera. An earlier guided trial reached three layers. / Skydive 根据俯视和腕部画面，在首次夹空后缩小夹爪开口。真机七次抓取中五次夹住方块，但黄块没能叠到绿块上。腕部相机偏移后由人手动调回。早期有抓取提示的测试曾叠到三层。
+
+[![SO-ARM101 adjusts its grasp after missing a block](../assets/thumbnails/so101-skydive.jpg)](https://github.com/yiqianjin0829-hash/so101-skydive)
+
+[Controls / 操作说明](https://github.com/yiqianjin0829-hash/so101-skydive/blob/d485dea1c074f0266cf9141d2037c725c28fc240/README.md#L159-L185) · [Preview / 原图](https://github.com/yiqianjin0829-hash/so101-skydive/blob/d485dea1c074f0266cf9141d2037c725c28fc240/runs/pick_20270102_103551/032.jpg)
+
 ## so100-drawing
 
 <img src="../assets/labels/github.svg" alt="GitHub" height="19" align="absmiddle"> <img src="../assets/labels/skydive.svg" alt="Skydive" height="19" align="absmiddle"> [SO-100 draws a house with two camera views](https://github.com/godjupit/so100-drawing-system)

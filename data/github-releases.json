@@ -437,6 +437,15 @@
     "event": "branch_creation",
     "published_at": "2026-12-19T10:24:36+08:00"
   },
+  "so100-drawing": {
+    "url": "https://github.com/godjupit/so100-drawing-system",
+    "commit": "https://github.com/godjupit/so100-drawing-system/commit/10cd6ef38a8afc3199452ef304239b912595ef69",
+    "basis": "The initial main branch includes the SkyDive_arm_console_20261221 dual-camera console, launch instructions and SO-100 drawing logs.",
+    "activity_id": 57875235547,
+    "ref": "refs/heads/main",
+    "event": "branch_creation",
+    "published_at": "2027-01-01T13:56:19+08:00"
+  },
   "solved-dive": {
     "url": "https://github.com/RoboXYZ/Solved-Dive",
     "commit": "https://github.com/RoboXYZ/Solved-Dive/commit/e7dc15dbe10194acc7039f8eacb4adcca3355322",
